@@ -8,6 +8,7 @@ Frontier-today/
   index.html
   css/style.css
   js/app.js
+  js/news.js
   README.txt
   assets/
     logo/         frontier-today-logo.png, frontier-today-white.png, frontier-today-icon.png
@@ -19,6 +20,6 @@ Frontier-today/
 Notes
 -----
 - Missing images never show a broken icon: story image -> category placeholder -> news placeholder -> built-in SVG. A missing logo becomes a text wordmark; a missing icon is hidden.
-- Stories are sample data in js/app.js (NEWS array). Replace with your CMS or API.
+- News stories are stored in js/news.js and loaded before js/app.js. Replace/update this file to publish new stories.
 - Weather is static sample text. Connect a weather API for live data.
 - Light header uses the logo; dark footer uses the white logo; icon is the favicon.
