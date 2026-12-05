@@ -8,8 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          unzip -o Frontier-Today-website-ready.zip
-          rm Frontier-Today-website-ready.zip
+          for f in *.zi*; do unzip -o "$f"; rm "$f"; done
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add -A
