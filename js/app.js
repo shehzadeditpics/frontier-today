@@ -2,18 +2,21 @@
 'use strict';
 const A='./assets/';
 const CATS=[
- {id:'all',label:'Home',icon:'pakistan'},{id:'breaking',label:'Breaking',icon:'breaking'},
- {id:'kpk',label:'KPK',icon:'kpk'},{id:'districts',label:'Districts',icon:'districts'},
- {id:'pakistan',label:'Pakistan',icon:'pakistan'},{id:'politics',label:'Politics',icon:'politics'},
- {id:'weather',label:'Weather',icon:'weather'},{id:'local',label:'Local',icon:'local'},
- {id:'opinion',label:'Opinion',icon:'opinion'},{id:'education',label:'Education',icon:'education'},
- {id:'sports',label:'Sports',icon:'sports'}
+ {id:'all',label:'صفحہ اول',icon:'pakistan'},{id:'breaking',label:'بریکنگ',icon:'breaking'},
+ {id:'kpk',label:'خیبر پختونخوا',icon:'kpk'},{id:'sindh',label:'سندھ',icon:'pakistan'},
+ {id:'balochistan',label:'بلوچستان',icon:'pakistan'},{id:'punjab',label:'پنجاب',icon:'pakistan'},
+ {id:'districts',label:'اضلاع',icon:'districts'},
+ {id:'pakistan',label:'پاکستان',icon:'pakistan'},{id:'politics',label:'سیاست',icon:'politics'},
+ {id:'weather',label:'موسم',icon:'weather'},{id:'local',label:'مقامی',icon:'local'},
+ {id:'opinion',label:'رائے',icon:'opinion'},{id:'education',label:'تعلیم',icon:'education'},
+ {id:'sports',label:'کھیل',icon:'sports'}
 ];
 const PH={kpk:'kpk-placeholder.jpg',districts:'kpk-placeholder.jpg',local:'kpk-placeholder.jpg',pakistan:'pakistan-placeholder.jpg',politics:'pakistan-placeholder.jpg'};
 const DISTRICTS=['Peshawar','Mardan','Swat','Abbottabad','Kohat','Bannu','Dera Ismail Khan','Swabi','Charsadda','Mansehra','Chitral','Nowshera'];
 
-const NEWS=window.NEWS||[];
-const WEATHER=[['Peshawar','24°C, clear'],['Swat','14°C, cloudy'],['Abbottabad','16°C, light rain'],['Islamabad','22°C, haze'],['Karachi','31°C, sunny']];
+/* NEWS is loaded from ./js/news.js before this file. */
+const NEWS = Array.isArray(window.NEWS) ? window.NEWS : [];
+const WEATHER=[['موسم کی تازہ صورتحال','محکمہ موسمیات کی سرکاری پیش گوئی ملاحظہ کریں']];
 
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -65,7 +68,9 @@ function renderTabs(){
  wire($('#tabList'));
 }
 function renderHero(){
- const [m,...rest]=NEWS.filter(n=>n.hero);
+ const featured=NEWS.filter(n=>n.hero);
+ if(!featured.length){$('#heroSection').innerHTML='<p class="empty">اس وقت نمایاں خبر دستیاب نہیں۔</p>';return;}
+ const [m,...rest]=featured;
  $('#heroSection').innerHTML=`<article class="hero-main" data-id="${m.id}">${img(m.img,m.title,m.cat)}
   <div><span class="kicker"><img src="${iconOf(m.cat)}" alt="" data-fallback="icon">${esc(label(m.cat))}</span>
   <h1>${esc(m.title)}</h1><p>${esc(m.sum)}</p><p class="meta">${esc(m.author)} &middot; ${esc(m.time)}</p></div></article>
@@ -93,12 +98,11 @@ function renderStatic(){
 }
 function setCat(c){state.cat=c;renderTabs();renderList();$('#tabs').classList.remove('open');$('#burger').setAttribute('aria-expanded','false');}
 
-document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('.card[data-id]'))location.href='article.html?id='+e.target.dataset.id;});
 document.addEventListener('click',e=>{
  const t=e.target.closest('.tab');if(t)return setCat(t.dataset.cat);
  const d=e.target.closest('.chip');if(d){state.q=d.dataset.d;$('#q').value=state.q;return setCat('all');}
- const a=e.target.closest('[data-id]');
- if(a){e.preventDefault();location.href='article.html?id='+a.dataset.id;}
+ if(e.target.closest('a[data-id]'))e.preventDefault();
+ /* Hook: open the article page here, e.g. location.href='article.html?id='+id */
 });
 $('#searchForm').addEventListener('submit',e=>{e.preventDefault();state.q=$('#q').value;renderList();});
 $('#q').addEventListener('input',e=>{state.q=e.target.value;renderList();});

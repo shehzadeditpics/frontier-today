@@ -1,19 +1,107 @@
-/* NEWS DATA: edit this file to add or change stories.
-   body: full story text. Use | to start a new paragraph. */
-(function(){var A='./assets/';
-window.NEWS=[
- {id:1,cat:'kpk',title:'Provincial cabinet reviews winter relief plan for upper districts',sum:'Officials outline road clearing, fuel supply and health outreach ahead of snowfall.',img:A+'banners/hero-news.jpg',body:'Officials outline road clearing, fuel supply and health outreach ahead of snowfall. |This is sample text. Replace it with the full story by editing js/news.js.',author:'Staff Reporter',time:'2 hours ago',hero:true},
- {id:2,cat:'breaking',title:'Traffic diverted on main Peshawar route after heavy rain',sum:'Rescue teams are on site; commuters are advised to use alternate roads.',img:A+'banners/secondary-news.jpg',body:'Rescue teams are on site; commuters are advised to use alternate roads. |This is sample text. Replace it with the full story by editing js/news.js.',author:'Newsdesk',time:'35 min ago',hero:true},
- {id:3,cat:'politics',title:'National Assembly session to take up budget amendments',sum:'Parliamentary leaders agreed on an agenda after consultations.',body:'Parliamentary leaders agreed on an agenda after consultations. |This is sample text. Replace it with the full story by editing js/news.js.',author:'Political Desk',time:'3 hours ago',hero:true},
- {id:4,cat:'districts',title:'Swat tourism operators prepare for the winter season',sum:'Hotels and guides report rising early bookings.',body:'Hotels and guides report rising early bookings. |This is sample text. Replace it with the full story by editing js/news.js.',author:'Swat Correspondent',time:'4 hours ago'},
- {id:5,cat:'education',title:'Board announces revised schedule for secondary examinations',sum:'Students can find the updated date sheet on the board website.',body:'Students can find the updated date sheet on the board website. |This is sample text. Replace it with the full story by editing js/news.js.',author:'Education Desk',time:'5 hours ago'},
- {id:6,cat:'sports',title:'Peshawar hosts regional youth cricket trials',sum:'More than 300 players are expected over three days.',body:'More than 300 players are expected over three days. |This is sample text. Replace it with the full story by editing js/news.js.',author:'Sports Desk',time:'6 hours ago',video:true},
- {id:7,cat:'weather',title:'Met office forecasts cold wave across northern areas',sum:'Night temperatures may fall well below average.',body:'Night temperatures may fall well below average. |This is sample text. Replace it with the full story by editing js/news.js.',author:'Weather Desk',time:'7 hours ago'},
- {id:8,cat:'local',title:'Mardan residents demand repair of damaged link road',sum:'Locals say the road has been unsafe since the last monsoon.',body:'Locals say the road has been unsafe since the last monsoon. |This is sample text. Replace it with the full story by editing js/news.js.',author:'Mardan Reporter',time:'8 hours ago'},
- {id:9,cat:'pakistan',title:'Exporters report steady demand in new quarter',sum:'Trade bodies call for lower energy costs to stay competitive.',body:'Trade bodies call for lower energy costs to stay competitive. |This is sample text. Replace it with the full story by editing js/news.js.',author:'Business Desk',time:'9 hours ago'},
- {id:10,cat:'kpk',title:'Health department expands mobile clinics in remote tehsils',sum:'Teams will visit villages on a weekly rotation.',body:'Teams will visit villages on a weekly rotation. |This is sample text. Replace it with the full story by editing js/news.js.',author:'Health Reporter',time:'Yesterday'},
- {id:11,cat:'opinion',title:'Why local governments need predictable funding',sum:'',body:'This is sample text. Replace it with the full story by editing js/news.js.',author:'Guest columnist',time:'Today'},
- {id:12,cat:'opinion',title:'Classrooms, not slogans, will shape the next decade',sum:'',body:'This is sample text. Replace it with the full story by editing js/news.js.',author:'Education analyst',time:'Today'},
- {id:13,cat:'districts',title:'Abbottabad volunteers clean up public parks',sum:'Residents and municipal staff worked together over the weekend.',body:'Residents and municipal staff worked together over the weekend. |This is sample text. Replace it with the full story by editing js/news.js.',author:'Abbottabad Reporter',time:'Yesterday'}
+/* FRONTIER TODAY — Urdu news data
+   Edition: 05 December 2026
+   Story text uses | between paragraphs. Sources and photo credits are included. */
+(function () {
+  window.NEWS = [
+  {
+    "id": 1,
+    "cat": "breaking",
+    "title": "ریکوڈک منصوبے کے کیمپ پر حملہ؛ پانچ افراد جاں بحق، یرغمالیوں کی بازیابی کے لیے آپریشن جاری",
+    "sum": "بلوچستان حکومت کے مطابق ایک سکیورٹی اہلکار اور چار شہری جاں بحق ہوئے؛ حکام نے 950 افراد کو محفوظ مقام پر منتقل کرنے کی اطلاع دی۔",
+    "img": "https://i.dawn.com/primary/2026/12/05171711592d67b.webp",
+    "body": "بلوچستان حکومت کے مطابق ضلع چاغی میں ریکوڈک کان کنی منصوبے کے کیمپ پر حملے اور اس کے بعد فائرنگ کے تبادلے میں ایک سکیورٹی اہلکار اور چار شہری جاں بحق ہوئے۔ |حکومتی بیان کے مطابق چار سکیورٹی اہلکار اور دس شہری زخمی ہوئے، جبکہ تقریباً 950 افراد کو محفوظ مقام پر منتقل کیا گیا اور کیمپ کے بڑے حصے کلیئر کر دیے گئے۔ |حکام نے بتایا کہ باقی یرغمالیوں کی محفوظ رہائی کے لیے کارروائی جاری ہے۔ صورتحال سے متعلق مزید تفصیلات سرکاری ذرائع سے سامنے آنے پر خبر اپ ڈیٹ کی جائے گی۔",
+    "author": "ماخذ: Dawn",
+    "time": "5 دسمبر 2026",
+    "hero": true,
+    "sourceUrl": "https://www.dawn.com/news/2049174"
+  },
+  {
+    "id": 2,
+    "cat": "kpk",
+    "title": "خیبر پختونخوا میں موسم سرما کی پہلی بارش اور بالائی علاقوں میں برفباری",
+    "sum": "پشاور میں وقفے وقفے سے ہلکی بارش ہوئی؛ ناران، کاغان، کوہستان اور گلیات کے پہاڑی علاقوں میں برفباری رپورٹ ہوئی۔",
+    "img": "https://i.dawn.com/primary/2026/12/0502432062cf48d.jpg",
+    "body": "خیبر پختونخوا کے مختلف علاقوں میں موسم سرما کی پہلی بارش ہوئی جبکہ بالائی علاقوں میں برفباری سے سردی کی شدت بڑھ گئی۔ |ڈان کی رپورٹ کے مطابق پشاور میں وقفے وقفے سے ہلکی بارش ہوئی۔ ناران، کاغان، سرن اور کونش وادیوں، کوہستان اور گلیات کے بعض علاقوں میں برفباری ریکارڈ کی گئی۔ |ناران اور بعض بلند علاقوں کی سڑکیں سیاحوں کی حفاظت کے پیش نظر بند کی گئیں۔ مسافروں کو مقامی انتظامیہ اور ٹریفک پولیس کی ہدایات پر عمل کرنے کا مشورہ دیا گیا ہے۔",
+    "author": "ماخذ: Dawn",
+    "time": "5 دسمبر 2026",
+    "sourceUrl": "https://www.dawn.com/news/2049070/kp-receives-first-rain-snowfall-of-winter-season"
+  },
+  {
+    "id": 3,
+    "cat": "sindh",
+    "title": "کراچی میں بارش کے دوران ٹریفک حادثہ، ماں اور بیٹا جاں بحق",
+    "sum": "پنجاب چورنگی انڈر پاس کے قریب موٹر سائیکل پھسلنے کے بعد دونوں ایک گاڑی کی زد میں آ گئے، پولیس کے مطابق۔",
+    "img": "https://i.dawn.com/primary/2026/12/051147071dae50d.webp",
+    "body": "کراچی کے بعض علاقوں میں ہلکی بارش کے دوران پنجاب چورنگی انڈر پاس کے قریب موٹر سائیکل پھسلنے سے ماں اور بیٹا جاں بحق ہو گئے۔ |پولیس کے مطابق موٹر سائیکل سے گرنے کے بعد دونوں ایک نامعلوم گاڑی کی زد میں آ گئے۔ جاں بحق ہونے والوں کی شناخت 52 سالہ شبانہ مجید اور ان کے 20 سالہ بیٹے فہد کے نام سے ہوئی۔ |محکمہ موسمیات نے کراچی میں جزوی ابر آلود موسم اور کہیں کہیں بوندا باندی کا امکان ظاہر کیا تھا۔",
+    "author": "ماخذ: Dawn",
+    "time": "5 دسمبر 2026",
+    "sourceUrl": "https://www.dawn.com/news/2049190/2-killed-as-light-rain-reported-in-parts-of-karachi"
+  },
+  {
+    "id": 4,
+    "cat": "sindh",
+    "title": "کراچی میں 300 بستروں پر مشتمل بچوں کے اسپتال کا افتتاح",
+    "sum": "ایس آئی یو ٹی کے نئے اسپتال میں بچوں کے گردوں اور دل کے پیچیدہ امراض کے علاج سمیت خصوصی طبی سہولیات فراہم ہوں گی۔",
+    "img": "https://i.dawn.com/primary/2026/12/0502110356c1f62.webp",
+    "body": "کراچی میں ایس آئی یو ٹی کے 300 بستروں پر مشتمل مریم بشیر داؤد چلڈرنز اسپتال کا باضابطہ افتتاح کر دیا گیا۔ |ڈان کی رپورٹ کے مطابق 14 منزلہ اسپتال میں بچوں کے گردوں اور دل کے پیچیدہ امراض کے علاج کے لیے خصوصی سہولیات، ایمرجنسی، آپریشن تھیٹرز، انتہائی نگہداشت اور ڈائیلاسز کی سہولت شامل ہے۔ |اسپتال کی مجموعی لاگت تقریباً 9.76 ارب روپے بتائی گئی ہے۔ ادارے کے مطابق طبی خدمات بلا معاوضہ فراہم کی جائیں گی۔",
+    "author": "ماخذ: Dawn",
+    "time": "5 دسمبر 2026",
+    "sourceUrl": "https://www.dawn.com/news/2049042/300-bed-childrens-hospital-inaugurated-at-siut"
+  },
+  {
+    "id": 5,
+    "cat": "balochistan",
+    "title": "کوئٹہ میں گیس پریشر اور زائد بلنگ کا مسئلہ؛ وزیراعلیٰ نے سوئی سدرن حکام طلب کر لیے",
+    "sum": "وزیراعلیٰ سرفراز بگٹی نے سردی میں شہریوں کو مناسب گیس پریشر فراہم کرنے اور شکایات دور کرنے کی ہدایت کی۔",
+    "img": "https://i.dawn.com/primary/2026/12/050452021670078.jpg",
+    "body": "وزیراعلیٰ بلوچستان سرفراز بگٹی نے کوئٹہ میں گیس پریشر کی کمی اور زائد بلنگ سے متعلق شکایات کا نوٹس لیتے ہوئے سوئی سدرن گیس کمپنی کے سینئر حکام کو طلب کیا۔ |ڈان کے مطابق وزیراعلیٰ نے ہدایت کی کہ شہریوں کو سرد موسم میں مناسب گیس پریشر فراہم کیا جائے اور زائد بلنگ کی شکایات فوری دور کی جائیں۔ |اجلاس میں کمپنی حکام نے گیس کی فراہمی اور صارفین کو درپیش مسائل پر بریفنگ دی۔",
+    "author": "ماخذ: Dawn",
+    "time": "5 دسمبر 2026",
+    "sourceUrl": "https://www.dawn.com/news/2049136"
+  },
+  {
+    "id": 6,
+    "cat": "punjab",
+    "title": "پنجاب میں سی ٹی ڈی کی کارروائیاں؛ 22 مشتبہ افراد گرفتار",
+    "sum": "ترجمان کے مطابق صوبے کے مختلف اضلاع میں انٹیلی جنس بنیادوں پر کارروائیاں کی گئیں؛ گرفتاریاں قانونی عمل کے تابع ہیں۔",
+    "img": "https://i.dawn.com/primary/2026/03/2815313247f35ed.webp",
+    "body": "کاؤنٹر ٹیررازم ڈیپارٹمنٹ کے ترجمان کے مطابق پنجاب کے مختلف اضلاع میں انٹیلی جنس بنیادوں پر کارروائیوں کے دوران 22 مشتبہ افراد کو گرفتار کیا گیا۔ |ترجمان نے بتایا کہ صوبے بھر میں 384 کارروائیاں کی گئیں اور 383 افراد کو پوچھ گچھ کے لیے حراست میں لیا گیا۔ گرفتاریاں لاہور، راولپنڈی، سرگودھا، بہاولنگر، میانوالی، بھکر، سیالکوٹ، اوکاڑہ، گوجرانوالہ، حافظ آباد، منڈی بہاؤالدین اور فیصل آباد سے ہوئیں۔ |یہ الزامات حکام کے بیان سے منسوب ہیں؛ ملزمان کی ذمہ داری کا تعین عدالت کرے گی۔",
+    "author": "ماخذ: Dawn",
+    "time": "5 دسمبر 2026",
+    "sourceUrl": "https://www.dawn.com/news/2049199"
+  },
+  {
+    "id": 7,
+    "cat": "punjab",
+    "title": "دھند کے باعث پنجاب کے بڑے ہوائی اڈوں پر پروازیں متاثر",
+    "sum": "لاہور، سیالکوٹ، ملتان، فیصل آباد اور اسلام آباد میں کم حدِ نگاہ کے باعث پروازوں کے شیڈول میں تبدیلیاں کی گئیں۔",
+    "img": "https://i.dawn.com/primary/2026/12/0502432062cf48d.jpg",
+    "body": "گھنی دھند اور کم حدِ نگاہ کے باعث لاہور، سیالکوٹ، ملتان، فیصل آباد اور اسلام آباد کے ہوائی اڈوں پر ملکی اور بین الاقوامی پروازیں متاثر ہوئیں۔ |ڈان کی رپورٹ کے مطابق بعض پروازوں کا رخ دوسرے ہوائی اڈوں کی جانب موڑا گیا۔ پی آئی اے نے مسافروں کو ہدایت کی کہ ایئرپورٹ روانہ ہونے سے پہلے اپنی پرواز کا تازہ شیڈول معلوم کریں۔ |بلوچستان میں بارش اور برفباری کے خدشے کے پیش نظر حساس تفریحی مقامات، دریاؤں کے کناروں اور ڈیموں کے قریب دفعہ 144 نافذ کرنے کی اطلاع بھی دی گئی۔",
+    "author": "ماخذ: Dawn",
+    "time": "5 دسمبر 2026",
+    "sourceUrl": "https://www.dawn.com/news/2049141/fog-hits-flights-rain-snowfall-disrupt-road-travel-in-punjab-quetta"
+  },
+  {
+    "id": 8,
+    "cat": "pakistan",
+    "title": "پاکستان، سعودی عرب، ترکیہ اور مصر کا غزہ اور خلیجی صورتحال پر تبادلۂ خیال",
+    "sum": "دوحہ فورم کے موقع پر چار ممالک کے وزرائے خارجہ کی ملاقات؛ اسحاق ڈار نے کشیدگی کم کرنے کے لیے سفارت کاری پر زور دیا۔",
+    "img": "https://i.dawn.com/primary/2026/12/05204107775b3e5.webp",
+    "body": "دفتر خارجہ کے مطابق پاکستان، سعودی عرب، ترکیہ اور مصر کے وزرائے خارجہ نے دوحہ فورم کے موقع پر علاقائی صورتحال، غزہ اور خلیج میں کشیدگی پر تبادلۂ خیال کیا۔ |نائب وزیراعظم اور وزیر خارجہ اسحاق ڈار نے اختلافات کے حل اور کشیدگی کم کرنے کے لیے سفارتی کوششیں تیز کرنے کی ضرورت پر زور دیا۔ |ملاقات میں چاروں ممالک نے علاقائی امن و استحکام کے لیے مشاورت اور رابطے جاری رکھنے کے عزم کا اعادہ کیا۔",
+    "author": "ماخذ: Dawn / دفتر خارجہ",
+    "time": "5 دسمبر 2026",
+    "sourceUrl": "https://www.dawn.com/news/2049185"
+  },
+  {
+    "id": 9,
+    "cat": "pakistan",
+    "title": "وزیر خزانہ کے دورۂ امریکا میں آئی ایم ایف اور جی 24 سے اہم اقتصادی امور پر بات چیت",
+    "sum": "محمد اورنگزیب نے عالمی مالیاتی اداروں کے حکام سے ملاقاتوں میں اقتصادی اصلاحات، موسمیاتی مالیات اور اسلام آباد میں اجلاس کی تیاریوں پر گفتگو کی۔",
+    "img": "https://i.dawn.com/primary/2026/12/05204107775b3e5.webp",
+    "body": "وزیر خزانہ محمد اورنگزیب نے واشنگٹن کا تین روزہ دورہ مکمل کیا، جس کے دوران آئی ایم ایف کے سینئر حکام، امریکی وزیر خزانہ اور جی 24 سیکریٹریٹ سے ملاقاتیں ہوئیں۔ |ڈان کی رپورٹ کے مطابق گفتگو میں اقتصادی اصلاحات، موسمیاتی مالیات، قرض لینے والے ممالک کے فورم اور جی 24 کی آئندہ ترجیحات زیر بحث آئیں۔ |وزیر خزانہ نے فروری کے اوائل میں اسلام آباد میں تکنیکی اجلاس منعقد کرنے کی تجویز بھی دی۔",
+    "author": "ماخذ: Dawn",
+    "time": "5 دسمبر 2026",
+    "sourceUrl": "https://www.dawn.com/news/2049093/aurangzeb-wraps-up-key-economic-meetings-in-us"
+  }
 ];
 })();
