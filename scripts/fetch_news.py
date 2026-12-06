@@ -1,0 +1,109 @@
+#!/usr/bin/env python3
+"""Fetch headlines from news RSS feeds and write data/news.json.
+Only headline + short summary + link + image URL are stored; readers click through to the source."""
+import json, re, sys, html, hashlib, urllib.request
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
+from datetime import datetime, timezone, timedelta
+
+FEEDS = [  # (source, url) - add or remove freely; dead feeds are skipped
+ ("BBC اردو", "https://feeds.bbci.co.uk/urdu/rss.xml"),
+ ("Dawn", "https://www.dawn.com/feeds/home"),
+ ("Express Tribune", "https://tribune.com.pk/feed/home"),
+ ("Express Tribune", "https://tribune.com.pk/feed/pakistan"),
+ ("Express Tribune", "https://tribune.com.pk/feed/sport"),
+ ("The Nation", "https://www.nation.com.pk/rss/pakistan"),
+ ("The News", "https://www.thenews.com.pk/rss/1/1"),
+ ("Geo News", "https://www.geo.tv/rss/1/1"),
+ ("Express Urdu", "https://www.express.pk/feed/"),
+ ("Jang", "https://jang.com.pk/rss/1/1"),
+]
+KPK = "peshawar khyber pakhtunkhwa kpk swat mardan abbottabad kohat bannu waziristan chitral swabi charsadda mansehra nowshera dera ismail pashtun پشاور خیبر".split()
+CATS = {"sports":"cricket match psl hockey football olympic team won sports کرکٹ","politics":"assembly senate pti pml ppp minister election parliament court govt prime","weather":"rain snow weather flood forecast met office temperature","education":"school university students exam board hec education"}
+BREAKING = "breaking blast attack killed martyred earthquake flood terror encounter".split()
+UA = {"User-Agent": "FrontierTodayBot/1.0 (+https://shehzadeditpics.github.io/frontier-today/)"}
+
+def clean(t): return re.sub(r"\s+"," ",html.unescape(re.sub(r"<[^>]+>"," ",t or ""))).strip()
+def local(tag): return tag.rsplit("}",1)[-1]
+
+def parse(xml_bytes, source):
+    out=[]; root=ET.fromstring(xml_bytes)
+    for it in root.iter():
+        if local(it.tag) not in ("item","entry"): continue
+        f={}
+        img=""
+        for c in it:
+            n=local(c.tag)
+            if n in ("content","thumbnail","enclosure") and c.get("url") and not img:
+                if "image" in (c.get("type") or "image") or n=="thumbnail": img=c.get("url")
+            elif n=="link": f["link"]=c.get("href") or (c.text or "").strip()
+            else: f.setdefault(n,(c.text or ""))
+        raw=f.get("description") or f.get("summary") or f.get("encoded") or ""
+        if not img:
+            m=re.search(r'<img[^>]+src=["\']([^"\']+)',html.unescape(raw)); img=m.group(1) if m else ""
+        try: d=parsedate_to_datetime(f.get("pubDate") or f.get("published") or f.get("updated"))
+        except Exception: d=datetime.now(timezone.utc)
+        if d.tzinfo is None: d=d.replace(tzinfo=timezone.utc)
+        title=clean(f.get("title"))
+        if title and f.get("link"):
+            out.append(dict(title=title,summary=clean(raw)[:220],url=f["link"],image=img,source=source,date=d.isoformat()))
+    return out
+
+PROV = [("kpk",KPK),
+ ("sindh","karachi sindh hyderabad sukkur larkana کراچی سندھ حیدرآباد".split()),
+ ("balochistan","quetta balochistan gwadar کوئٹہ بلوچستان گوادر".split()),
+ ("punjab","lahore punjab faisalabad multan rawalpindi لاہور پنجاب ملتان فیصل".split())]
+TOPIC = [("sports","cricket match psl hockey football olympic sports کرکٹ میچ کھیل".split()),
+ ("weather","rain snow weather flood forecast temperature بارش برفباری موسم سیلاب".split()),
+ ("education","school university students exam board hec education تعلیم یونیورسٹی امتحان".split()),
+ ("politics","assembly senate pti pml ppp minister election parliament court prime وزیر اسمبلی سینیٹ عدالت انتخاب".split())]
+BREAKING += "دھماکہ حملہ جاں بحق زلزلہ فائرنگ".split()
+MONTHS = "جنوری فروری مارچ اپریل مئی جون جولائی اگست ستمبر اکتوبر نومبر دسمبر".split()
+
+def classify(it):
+    t=(it["title"]+" "+it["summary"]).lower()
+    cat=None
+    if any(w in t for w in TOPIC[0][1]): cat="sports"
+    if not cat:
+        for c,ws in PROV:
+            if any(w in t for w in ws): cat=c;break
+    if not cat:
+        for c,ws in TOPIC[1:]:
+            if any(w in t for w in ws): cat=c;break
+    it["category"]=cat or "pakistan"
+    it["breaking"]=any(w in t for w in BREAKING)
+    return it
+
+def to_story(it, hero=False):
+    d=datetime.fromisoformat(it["date"]).astimezone(timezone(timedelta(hours=5)))
+    body=(it["summary"]+" |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔") if it["summary"] else "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔"
+    s={"id":int(hashlib.md5(it["url"].encode()).hexdigest()[:7],16),"cat":it["cat"],"title":it["title"],"sum":it["summary"],
+       "img":it["image"],"body":body,"author":"ماخذ: "+it["source"],"time":f"{d.day} {MONTHS[d.month-1]} {d.year}","sourceUrl":it["url"]}
+    if hero: s["hero"]=True
+    return s
+
+def main():
+    items=[]
+    for src,url in FEEDS:
+        try:
+            req=urllib.request.Request(url,headers=UA)
+            items+=parse(urllib.request.urlopen(req,timeout=20).read(),src)
+        except Exception as e: print("skip",src,url,e,file=sys.stderr)
+    seen=set(); uniq=[]
+    for it in sorted(items,key=lambda x:x["date"],reverse=True):
+        k=re.sub(r"\W+","",it["title"].lower())[:60]
+        if k in seen: continue
+        seen.add(k); uniq.append(classify(it))
+    uniq=uniq[:60]
+    if len(uniq)<5: print("too few items; keeping old file"); return
+    now=datetime.now(timezone.utc); nb=0
+    for it in uniq:
+        fresh=(now-datetime.fromisoformat(it["date"])).total_seconds()<12*3600
+        if it["breaking"] and fresh and nb<3: it["cat"]="breaking"; nb+=1
+        else: it["cat"]=it["category"]
+    uniq.sort(key=lambda x:(x["cat"]!="breaking"))
+    stories=[to_story(it,i==0) for i,it in enumerate(uniq)]
+    js="/* Auto-generated by scripts/fetch_news.py - do not edit by hand */\n(function () {\n  window.NEWS = "+json.dumps(stories,ensure_ascii=False,indent=1)+";\n})();\n"
+    open("js/news.js","w",encoding="utf-8").write(js)
+    print("wrote",len(stories),"stories")
+main()
