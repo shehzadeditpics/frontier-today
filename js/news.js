@@ -33,19 +33,19 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 71348566,
+  "id": 129716615,
   "cat": "breaking",
-  "title": "'RAW was the mastermind': Naqvi says India behind attack on Reko Diq mining project camp",
-  "sum": "Key details V-8 vehicle, 2,000 kg of military-grade explosives used in the attack 1 soldier martyred; 5 civilians and 3 foreigners also lost their lives Naqvi says “not one per cent” doubt that India is behind the attack Highlights the use of Afghan soil by terrorists, cautions world against “another 9/11” Says Pakistan to ask all UNSC members to proscribe BLA Interior minister briefs PM on…",
-  "img": "https://i.dawn.com/large/2026/12/061602257457c10.webp",
-  "body": "Key details V-8 vehicle, 2,000 kg of military-grade explosives used in the attack 1 soldier martyred; 5 civilians and 3 foreigners also lost their lives Naqvi says “not one per cent” doubt that India is behind the attack Highlights the use of Afghan soil by terrorists, cautions world against “another 9/11” Says Pakistan to ask all UNSC members to proscribe BLA Interior minister briefs PM on… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2049428/raw-was-the-mastermind-naqvi-says-india-behind-attack-on-reko-diq-mining-project-camp",
-  "lang": "en",
+  "title": "حوثیوں کا ریاض میں الفیصلیہ ٹاور پر حملہ، سعودی عرب نے ’معمولی نقصان‘ کی تصدیق کر دی",
+  "sum": "یمن کے حوثی انصار اللہ گروپ نے دعویٰ کیا ہے کہ اس نے سعودی دارالحکومت ریاض میں واقع الفیصلیہ ٹاور کو ڈرون حملے میں نشانہ بنایا ہے۔ سعودی حکام نے ایک دفتری ٹاور کو معمولی نقصان پہنچنے کی تصدیق کرتے ہوئے کہا ہے کہ اس واقعے میں کوئی جانی نقصان نہیں ہوا۔ حوثیوں کے مطابق یہ حملہ صنعا پر سعودی قیادت والے اتحاد کی کارروائی کے جواب میں کیا گیا۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a88/live/7d7ceef0-f1aa-11f1-99a1-253766e7ad8b.png",
+  "body": "یمن کے حوثی انصار اللہ گروپ نے دعویٰ کیا ہے کہ اس نے سعودی دارالحکومت ریاض میں واقع الفیصلیہ ٹاور کو ڈرون حملے میں نشانہ بنایا ہے۔ سعودی حکام نے ایک دفتری ٹاور کو معمولی نقصان پہنچنے کی تصدیق کرتے ہوئے کہا ہے کہ اس واقعے میں کوئی جانی نقصان نہیں ہوا۔ حوثیوں کے مطابق یہ حملہ صنعا پر سعودی قیادت والے اتحاد کی کارروائی کے جواب میں کیا گیا۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "7 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c8y5x9g5kz20t?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
   "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
  },
  {
   "id": 69377110,
@@ -76,6 +76,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
+ },
+ {
+  "id": 148804638,
+  "cat": "pakistan",
+  "title": "Pakistan calls for accountability, religious freedom on Babri Masjid demolition anniversary",
+  "sum": "A file photograph shows Hindu activists climbing the dome of the Babri Masjid in Ayodhya during its demolition on December 6, 1992. —AFPIslamabad raises concerns over Muslim places of worship.Two recent mosque demolitions draw scrutiny in India.Pakistan calls on India to safeguard...",
+  "img": "https://www.geo.tv/assets/uploads/2026-12-07/694091_034224_updates.jpg",
+  "body": "A file photograph shows Hindu activists climbing the dome of the Babri Masjid in Ayodhya during its demolition on December 6, 1992. —AFPIslamabad raises concerns over Muslim places of worship.Two recent mosque demolitions draw scrutiny in India.Pakistan calls on India to safeguard... |Read the full story at the original source →",
+  "author": "ماخذ: Geo News",
+  "time": "7 دسمبر 2026",
+  "sourceUrl": "https://www.geo.tv/latest/694091-pakistan-urges-global-action-to-protect-minorities-in-india-on-babri-masjid-demolition-anniversary",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Geo News"
  },
  {
   "id": 44775196,
@@ -228,6 +243,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 71348566,
+  "cat": "politics",
+  "title": "'RAW was the mastermind': Naqvi says India behind attack on Reko Diq mining project camp",
+  "sum": "Key details V-8 vehicle, 2,000 kg of military-grade explosives used in the attack 1 soldier martyred; 5 civilians and 3 foreigners also lost their lives Naqvi says “not one per cent” doubt that India is behind the attack Highlights the use of Afghan soil by terrorists, cautions world against “another 9/11” Says Pakistan to ask all UNSC members to proscribe BLA Interior minister briefs PM on…",
+  "img": "https://i.dawn.com/large/2026/12/061602257457c10.webp",
+  "body": "Key details V-8 vehicle, 2,000 kg of military-grade explosives used in the attack 1 soldier martyred; 5 civilians and 3 foreigners also lost their lives Naqvi says “not one per cent” doubt that India is behind the attack Highlights the use of Afghan soil by terrorists, cautions world against “another 9/11” Says Pakistan to ask all UNSC members to proscribe BLA Interior minister briefs PM on… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2049428/raw-was-the-mastermind-naqvi-says-india-behind-attack-on-reko-diq-mining-project-camp",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
   "id": 47246741,
   "cat": "pakistan",
   "title": "Israeli military kills chief of Hamas's armed wing in Gaza strike",
@@ -241,21 +271,6 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 129716615,
-  "cat": "punjab",
-  "title": "حوثیوں کا ریاض میں الفیصلیہ ٹاور پر حملہ، سعودی عرب نے ’معمولی نقصان‘ کی تصدیق کر دی",
-  "sum": "یمن کے حوثی انصار اللہ گروپ نے دعویٰ کیا ہے کہ اس نے سعودی دارالحکومت ریاض میں واقع الفیصلیہ ٹاور کو ڈرون حملے میں نشانہ بنایا ہے۔ سعودی حکام نے ایک دفتری ٹاور کو معمولی نقصان پہنچنے کی تصدیق کرتے ہوئے کہا ہے کہ اس واقعے میں کوئی جانی نقصان نہیں ہوا۔ حوثیوں کے مطابق یہ حملہ صنعا پر سعودی قیادت والے اتحاد کی کارروائی کے جواب میں کیا گیا۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a88/live/7d7ceef0-f1aa-11f1-99a1-253766e7ad8b.png",
-  "body": "یمن کے حوثی انصار اللہ گروپ نے دعویٰ کیا ہے کہ اس نے سعودی دارالحکومت ریاض میں واقع الفیصلیہ ٹاور کو ڈرون حملے میں نشانہ بنایا ہے۔ سعودی حکام نے ایک دفتری ٹاور کو معمولی نقصان پہنچنے کی تصدیق کرتے ہوئے کہا ہے کہ اس واقعے میں کوئی جانی نقصان نہیں ہوا۔ حوثیوں کے مطابق یہ حملہ صنعا پر سعودی قیادت والے اتحاد کی کارروائی کے جواب میں کیا گیا۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "7 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c8y5x9g5kz20t?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
  },
  {
   "id": 6059846,
@@ -288,21 +303,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 136286098,
-  "cat": "pakistan",
-  "title": "ریکوڈک پر دہشت گرد حملے کی مذمت کرتے ہیں اور پاکستان کے ساتھ کھڑے ہیں، امریکا",
-  "sum": "حملہ ناکام بنانے اور متعدد قیمتی جانیں بچانے کے لیے پاک فوج کی بروقت کارروائی کی تعریف",
-  "img": "",
-  "body": "حملہ ناکام بنانے اور متعدد قیمتی جانیں بچانے کے لیے پاک فوج کی بروقت کارروائی کی تعریف |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848157/we-condemn-the-terrorist-attack-at-reko-diq-and-stand-with-pakistan-says-the-us-2848157",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
   "id": 114039425,
   "cat": "punjab",
   "title": "CDF meets German FM, pledges to strengthen bilateral cooperation in defence, security",
@@ -316,6 +316,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 63873717,
+  "cat": "pakistan",
+  "title": "Downed US F-16 was mistakenly shot down by American aircraft",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Financial Times",
+  "time": "7 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNXzRRZHBxVkhESW1QSnNzOUdPMUtmYzVaY0E1TWplQk9pOEdSVWZVYy02VmxYRHJkU204bXowMEFiaVo0VzJVRm5RanN2dGI5SU1ibWZaYlJzMnJEdmJLSW5BdE5lRENKX1pKOTRqZkQwOXo1cmp5eFFhV0VLSkdoaUVsUTQ?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Financial Times"
  },
  {
   "id": 42774251,
@@ -378,6 +393,21 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
+  "id": 113157175,
+  "cat": "pakistan",
+  "title": "Tax reforms beyond rate cuts",
+  "sum": "Refunds, uncertainty weigh on businesses; WHT ties up working capital",
+  "img": "",
+  "body": "Refunds, uncertainty weigh on businesses; WHT ties up working capital |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2644254/tax-reforms-beyond-rate-cuts",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
+ },
+ {
   "id": 188256397,
   "cat": "pakistan",
   "title": "Who will pay for new provinces?",
@@ -393,19 +423,19 @@
   "sourceName": "Express Tribune"
  },
  {
-  "id": 99386513,
+  "id": 78364740,
   "cat": "pakistan",
-  "title": "US Says F-16 Fighter Downed Near Iran Due to Friendly Fire",
-  "sum": "",
+  "title": "Tax compliance is a governance problem",
+  "sum": "Trust and enforcement quality, not tax-paying culture, shape willingness to pay",
   "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Bloomberg",
-  "time": "7 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZURZS2hCVDFyZDFTV0EwS3ZCTUF1MW1yRWtwSzRmN241YjJLdU9Sa21DQjJsVWlCUjloSUFIV1hLbGRKSXcwTk5zQnJ3T1MxUmRyb25Ma1VQanJjX3JFVXFNdERBUzd6ekZ6UkpzOXFfZlRCREVRaW0wbjRPMFNmQjdNR2hDeTdQcjhaYlRBS1JNb2N6MFdWMmhBTGhBOHhOZktKUDRJX2dMUjhud09pZThvbw?oc=5",
+  "body": "Trust and enforcement quality, not tax-paying culture, shape willingness to pay |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2644252/tax-compliance-is-a-governance-problem",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Bloomberg"
+  "sourceName": "Express Tribune"
  },
  {
   "id": 240088002,
@@ -633,21 +663,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 87124805,
-  "cat": "pakistan",
-  "title": "Netanyahu on course to be ousted as Gadi Eisenkot announces new government, but challenges remain",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: CNN",
-  "time": "7 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMFVUanJhR3hJOVFTSVJLTmw2NUxoNDRVcTJXeEFvSWF0Qm9xRWdfUEY5cHhqTVMyOEpTLUFRWW5JMm9KeW1TcnRSdHlQM2QtVldEdURUX09wMldtVXRubTFGTnFSWGZJREV1QXFKaFNtcElFcHY2bExQM3RQMDBBdTJqVjZMVERDZkEzM2tXVE1PYzdSbG5tNA?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "CNN"
- },
- {
   "id": 184992591,
   "cat": "balochistan",
   "title": "کوئٹہ: کمشنر رخشان ڈویژن بازیاب ہوگئے، سرکاری ذرائع",
@@ -723,36 +738,6 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 264177589,
-  "cat": "politics",
-  "title": "CDF Munir urges Germany to support action against terrorist networks",
-  "sum": "CDF Munir meets German foreign minister, stresses stronger cooperation on counterterrorism and regional security",
-  "img": "",
-  "body": "CDF Munir meets German foreign minister, stresses stronger cooperation on counterterrorism and regional security |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2644235/cdf-munir-urges-germany-to-support-action-against-terrorist-networks",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
- },
- {
-  "id": 16729111,
-  "cat": "politics",
-  "title": "Parliament's joint session on Dec 8 expected to extend governor's rule in KP",
-  "sum": "The Parliament House in Islamabad. — Twitter/NAofPakistanSpeaker Ayaz Sadiq will preside over joint sitting.Zardari also summons Senate session on Monday.Resolution requires a majority of members in session. President Asif Ali Zardari has summoned a joint sitting of...",
-  "img": "https://www.geo.tv/assets/uploads/2026-12-06/694075_115833_updates.jpg",
-  "body": "The Parliament House in Islamabad. — Twitter/NAofPakistanSpeaker Ayaz Sadiq will preside over joint sitting.Zardari also summons Senate session on Monday.Resolution requires a majority of members in session. President Asif Ali Zardari has summoned a joint sitting of... |Read the full story at the original source →",
-  "author": "ماخذ: Geo News",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.geo.tv/latest/694075-president-zardari-summons-joint-parliament-session-on-dec-8",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Geo News"
- },
- {
   "id": 94667045,
   "cat": "pakistan",
   "title": "واٹس ایپ کا صارفین کے لیے نیا سیکیورٹی فیچر متعارف",
@@ -766,6 +751,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 32731999,
+  "cat": "politics",
+  "title": "وزیراعظم شہباز شریف کی نواز شریف سے ملاقات، ریکوڈک واقعہ پر گہرے دکھ کا اظہار",
+  "sum": "وزیراعظم شہباز شریف نے جاتی عمر میں پارٹی صدر اور سابق وزیراعظم نواز شریف سے ملاقات کی ہے۔نواز شریف سے شہباز شریف کی ملاقات کے وقت...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-06/b_1639822_071705_updates.jpg",
+  "body": "وزیراعظم شہباز شریف نے جاتی عمر میں پارٹی صدر اور سابق وزیراعظم نواز شریف سے ملاقات کی ہے۔نواز شریف سے شہباز شریف کی ملاقات کے وقت... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1639822",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
  },
  {
   "id": 165815094,
@@ -991,21 +991,6 @@
   "district": "Tank",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 85900928,
-  "cat": "districts",
-  "title": "Exhumation confirms woman killed for ‘honour’ in Dera Ismail Khan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "19 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE05by1EVklPTU1Ya2lOZ2pqbTRNX003UlBzeW1JamtTaTg3aDNlajVVSVhUb2tCeFo4X2NuZEw5ZHJLZ1M4LVdxUg?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 88215714,
@@ -1351,6 +1336,21 @@
   "district": "Lower South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "ARYnews.tv"
+ },
+ {
+  "id": 107786464,
+  "cat": "districts",
+  "title": "6 terrorists killed, 2 soldiers martyred during Dera Ismail Khan IBO: ISPR",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "25 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE12RFd2MnZlcERzYTVGQkRXa2FJcUpqWGdPYkpnZzA3MXpQZXBnRHlwUk5BeExkdU9nZ0w0Sk5sVjMxM2Q1MGg0RA?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  },
  {
   "id": 10711119,
