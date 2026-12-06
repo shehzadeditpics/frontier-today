@@ -1,4 +1,3 @@
-
 #!/usr/bin/env python3
 """Fetch headlines from news RSS feeds and write data/news.json.
 Only headline + short summary + link + image URL are stored; readers click through to the source."""
@@ -8,7 +7,7 @@ from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone, timedelta
 
 GN = lambda q: "https://news.google.com/rss/search?q="+urllib.parse.quote(q)+"&hl=ur&gl=PK&ceid=PK:ur"
-FEEDS = [
+FEEDS = [  # URDU sources pehle (zyada), phir English. Dead feeds khud skip ho jate hain - link add/remove kar sakte hain
  ("BBC اردو", "https://feeds.bbci.co.uk/urdu/rss.xml"),
  ("ایکسپریس اردو", "https://www.express.pk/feed/"),
  ("جنگ", "https://jang.com.pk/rss/1/1"),
@@ -28,8 +27,8 @@ FEEDS = [
  ("The News", "https://www.thenews.com.pk/rss/1/1"),
  ("Geo News", "https://www.geo.tv/rss/1/1"),
 ]
-
 GNE = lambda q: "https://news.google.com/rss/search?q="+urllib.parse.quote(q)+"&hl=en-PK&gl=PK&ceid=PK:en"
+# Zila-war khabrein: (zila, feed url). Sirf neeche wali mustanad akhbaron/channels ki khabar li jati hai.
 DISTRICT_FEEDS = [
  ("Tank", GN("ٹانک")), ("Tank", GNE("Tank district Khyber Pakhtunkhwa")),
  ("Dera Ismail Khan", GN("ڈیرہ اسماعیل خان")), ("Dera Ismail Khan", GNE("Dera Ismail Khan")),
@@ -39,7 +38,6 @@ DISTRICT_FEEDS = [
  ("Upper South Waziristan", GN("اپر جنوبی وزیرستان")), ("Upper South Waziristan", GNE("Upper South Waziristan")),
  ("Lower South Waziristan", GN("لوئر جنوبی وزیرستان")), ("Lower South Waziristan", GNE("Lower South Waziristan")),
 ]
-
 DIST_KEYS = {"Tank":["tank district","district tank","ٹانک"],
  "Dera Ismail Khan":["dera ismail khan","d.i. khan","d i khan","dera ismail","ڈیرہ اسماعیل","ڈی آئی خان","ڈیرہ اسمعیل"],
  "Peshawar":["peshawar","پشاور"],
@@ -48,9 +46,7 @@ DIST_KEYS = {"Tank":["tank district","district tank","ٹانک"],
  "South Waziristan":["south waziristan","جنوبی وزیرستان","ساؤتھ وزیرستان"],
  "North Waziristan":["north waziristan","miranshah","شمالی وزیرستان","نارتھ وزیرستان","میران شاہ"]}
 TRUSTED = ["dawn","tribune","the news","geo","ary","samaa","dunya","bbc","app.com.pk","associated press of pakistan","jang","express","nawa","aaj","92 news","independent urdu","independenturdu","business recorder","daily times","the nation","pakistan today","radio pakistan","ptv","hum news","24 news","abbtakk","abb takk","urdu point","reuters","al jazeera","anadolu","voa","ڈان","جیو","جنگ","ایکسپریس","اے آر وائی","سماء","دنیا","نوائے وقت","آج نیوز","بی بی سی","انڈیپنڈنٹ","ریڈیو پاکستان","پاکستان ٹوڈے","اے پی پی","اردو پوائنٹ","ہم نیوز","92 نیوز","ٹوئنٹی فور"]
-
 def trusted(src): s=src.lower(); return any(w in s for w in TRUSTED)
-
 def find_district(text):
     t=text.lower()
     for d,ks in DIST_KEYS.items():
@@ -88,7 +84,7 @@ def parse(xml_bytes, source):
         try: d=parsedate_to_datetime(f.get("pubDate") or f.get("published") or f.get("updated"))
         except Exception: d=datetime.now(timezone.utc)
         if d.tzinfo is None: d=d.replace(tzinfo=timezone.utc)
-        title=clean(f.get("title')); src=source; summ=trim(clean(raw),400)
+        title=clean(f.get("title")); src=source; summ=trim(clean(raw),400)
         if source=="GN":
             src=clean(f.get("source")) or "Google News"
             title=re.sub(r"\s+[-–—]\s+"+re.escape(src)+r"$","",title)
@@ -134,6 +130,7 @@ def to_story(it, hero=False):
     if hero: s["hero"]=True
     return s
 
+
 def main():
     items=[]
     for src,url in FEEDS:
@@ -158,7 +155,7 @@ def main():
         d=x.get("district")
         if d and cnt.get(d,0)<8: cnt[d]=cnt.get(d,0)+1; dist.append(x)
     rest=[x for x in uniq if x not in dist]
-    ur_items=[x for x in rest if is_urdu(x["title"])][:34]
+    ur_items=[x for x in rest if is_urdu(x["title"])][:34]   # Urdu akhbaar zyada
     en_items=[x for x in rest if not is_urdu(x["title"])][:16]
     uniq=sorted(dist+ur_items+en_items,key=lambda x:x["date"],reverse=True)
     if len(uniq)<5: print("too few items; keeping old file"); return
