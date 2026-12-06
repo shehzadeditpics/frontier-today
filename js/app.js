@@ -2,19 +2,13 @@
 'use strict';
 const A='./assets/';
 const CATS=[
- {id:'all',label:'صفحہ اول',icon:'pakistan'},
- {id:'breaking',label:'بریکنگ',icon:'breaking'},
- {id:'kpk',label:'خیبر پختونخوا',icon:'kpk'},
- {id:'sindh',label:'سندھ',icon:'pakistan'},
- {id:'balochistan',label:'بلوچستان',icon:'pakistan'},
- {id:'punjab',label:'پنجاب',icon:'pakistan'},
+ {id:'all',label:'صفحہ اول',icon:'pakistan'},{id:'breaking',label:'بریکنگ',icon:'breaking'},
+ {id:'kpk',label:'خیبر پختونخوا',icon:'kpk'},{id:'sindh',label:'سندھ',icon:'pakistan'},
+ {id:'balochistan',label:'بلوچستان',icon:'pakistan'},{id:'punjab',label:'پنجاب',icon:'pakistan'},
  {id:'districts',label:'اضلاع',icon:'districts'},
- {id:'pakistan',label:'پاکستان',icon:'pakistan'},
- {id:'politics',label:'سیاست',icon:'politics'},
- {id:'weather',label:'موسم',icon:'weather'},
- {id:'local',label:'مقامی',icon:'local'},
- {id:'opinion',label:'رائے',icon:'opinion'},
- {id:'education',label:'تعلیم',icon:'education'},
+ {id:'pakistan',label:'پاکستان',icon:'pakistan'},{id:'politics',label:'سیاست',icon:'politics'},
+ {id:'weather',label:'موسم',icon:'weather'},{id:'local',label:'مقامی',icon:'local'},
+ {id:'opinion',label:'رائے',icon:'opinion'},{id:'education',label:'تعلیم',icon:'education'},
  {id:'sports',label:'کھیل',icon:'sports'}
 ];
 const PH={kpk:'kpk-placeholder.jpg',districts:'kpk-placeholder.jpg',local:'kpk-placeholder.jpg',pakistan:'pakistan-placeholder.jpg',politics:'pakistan-placeholder.jpg'};
@@ -34,6 +28,7 @@ const state={cat:'all',q:''};
 
 function img(src,alt,cat){return `<img src="${esc(src||phFor(cat))}" alt="${esc(alt||'')}" loading="lazy" data-cat="${esc(cat||'')}">`;}
 
+/* Fallback chain: image -> category placeholder -> news placeholder -> inline SVG. Logo -> text wordmark. Icon -> hidden. */
 function wire(root){
  (root||document).querySelectorAll('img').forEach(im=>{
   if(im.dataset.wired)return;im.dataset.wired=1;
@@ -58,13 +53,11 @@ function filtered(){
   return !q||(n.title+' '+n.sum+' '+label(n.cat)+' '+(n.district||'')).toLowerCase().includes(q);
  });
 }
-
 function srcLink(n){
  if(!n.sourceUrl||!/^https?:\/\//i.test(n.sourceUrl))return '';
  const t=n.linkText||(n.lang==='en'?'Read the full story at the original source →':'مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←');
  return `<a class="src-link" dir="auto" href="${esc(n.sourceUrl)}" target="_blank" rel="noopener noreferrer nofollow" style="display:inline-block;margin:8px 0 0;padding:6px 12px;background:#0a1f3d;color:#fff;border-radius:6px;font-size:.85rem;text-decoration:none">${esc(t)}</a>`;
 }
-
 function card(n){
  const poster=n.video?A+'placeholders/video-placeholder.jpg':n.img;
  return `<article class="card" tabindex="0" data-id="${n.id}">
@@ -75,12 +68,10 @@ function card(n){
    <div class="by"><img src="${A}placeholders/author-placeholder.png" alt="" data-fallback="author"><span class="meta">${esc(n.author)} &middot; ${esc(n.time)}</span></div>
   </div></article>`;
 }
-
 function renderTabs(){
  $('#tabList').innerHTML=CATS.map(c=>`<button class="tab" role="tab" aria-selected="${c.id===state.cat}" data-cat="${c.id}"><img src="${iconOf(c.icon)}" alt="" data-fallback="icon">${c.label}</button>`).join('');
  wire($('#tabList'));
 }
-
 function renderHero(){
  const featured=NEWS.filter(n=>n.hero);
  if(!featured.length){$('#heroSection').innerHTML='<p class="empty">اس وقت نمایاں خبر دستیاب نہیں۔</p>';return;}
@@ -91,7 +82,6 @@ function renderHero(){
   <div class="hero-side">${rest.map(card).join('')}</div>`;
  wire($('#heroSection'));
 }
-
 function renderList(){
  const list=filtered().filter(n=>n.cat!=='opinion'||state.cat==='opinion'||state.q);
  $('#listTitle').textContent=state.cat==='all'?'Latest':label(state.cat);
@@ -100,7 +90,6 @@ function renderList(){
  $('#empty').hidden=list.length>0;
  wire($('#grid'));
 }
-
 function renderStatic(){
  const br=NEWS.filter(n=>n.cat==='breaking'||n.hero);
  $('#tickerMove').innerHTML=br.map(n=>`<a href="#" data-id="${n.id}">${esc(n.title)}</a>`).join('');
@@ -112,18 +101,16 @@ function renderStatic(){
  $('#today').textContent=new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
  $('#yr').textContent=new Date().getFullYear();
 }
-
 function setCat(c){state.cat=c;renderTabs();renderList();$('#tabs').classList.remove('open');$('#burger').setAttribute('aria-expanded','false');}
 
 document.addEventListener('click',e=>{
- if(e.target.closest('a.src-link'))return;
+ if(e.target.closest('a.src-link'))return; /* asal source link: naye tab mein khulne dein */
  const t=e.target.closest('.tab');if(t)return setCat(t.dataset.cat);
  const d=e.target.closest('.chip');if(d){state.q=d.dataset.d;$('#q').value=state.q;return setCat('all');}
  if(e.target.closest('a[data-id]'))e.preventDefault();
  const c=e.target.closest('[data-id]');
- if(c)location.href='article.html?id='+c.dataset.id;
+if(c)location.href='article.html?id='+c.dataset.id;
 });
-
 $('#searchForm').addEventListener('submit',e=>{e.preventDefault();state.q=$('#q').value;renderList();});
 $('#q').addEventListener('input',e=>{state.q=e.target.value;renderList();});
 $('#burger').addEventListener('click',()=>{const o=$('#tabs').classList.toggle('open');$('#burger').setAttribute('aria-expanded',o);});
