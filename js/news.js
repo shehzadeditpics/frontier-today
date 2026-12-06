@@ -2,38 +2,104 @@
 (function () {
   window.NEWS = [
  {
-  "id": 129716615,
+  "id": 71348566,
   "cat": "breaking",
-  "title": "ریکوڈک حملے میں عسکریت پسندوں نے دو ہزار کلو گرام بارود سے بھری گاڑی استعمال کی: وزیرِ اعلی بلوچستان کا دعویٰ",
-  "sum": "اتوار کو وفاقی وزیرِ داخلہ محسن نقوی کے ہمراہ نیوز کانفرنس کرتے ہوئے سرفراز بگٹی نے کہا کہ حملے کا آغاز چار دسمبر کی رات 10 بج کر 45 منٹ پر ہوا، جب حملہ آور ایک بڑی گاڑی میں ریکوڈک کیمپ کی جانب بڑھے۔ اُنھوں نے دعویٰ کیا ",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8379/live/b8129c40-f16e-11f1-b77b-cf755c7e0b43.jpg",
-  "body": "اتوار کو وفاقی وزیرِ داخلہ محسن نقوی کے ہمراہ نیوز کانفرنس کرتے ہوئے سرفراز بگٹی نے کہا کہ حملے کا آغاز چار دسمبر کی رات 10 بج کر 45 منٹ پر ہوا، جب حملہ آور ایک بڑی گاڑی میں ریکوڈک کیمپ کی جانب بڑھے۔ اُنھوں نے دعویٰ کیا  |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: BBC اردو",
+  "title": "'RAW was the mastermind': Naqvi says India behind attack on Reko Diq mining project camp",
+  "sum": "Key details V-8 vehicle, 2,000 kg of military-grade explosives used in the attack 1 soldier martyred; 5 civilians and 3 foreigners also lost their lives Naqvi says “not one per cent” doubt India behind the attack Highlig",
+  "img": "https://i.dawn.com/large/2026/12/061602257457c10.webp",
+  "body": "Key details V-8 vehicle, 2,000 kg of military-grade explosives used in the attack 1 soldier martyred; 5 civilians and 3 foreigners also lost their lives Naqvi says “not one per cent” doubt India behind the attack Highlig |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Dawn",
   "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c8y5x9g5kz20t?at_medium=RSS&at_campaign=rss",
+  "sourceUrl": "https://www.dawn.com/news/2049428/raw-was-the-mastermind-naqvi-says-india-behind-attack-on-reko-diq-mining-project-camp",
   "hero": true
  },
  {
-  "id": 58627231,
+  "id": 68182739,
   "cat": "breaking",
-  "title": "ریکوڈک واقعہ، بلوچستان پر نہیں، پاکستان کے مستقبل پر حملہ ہے: عظمیٰ بخاری",
-  "sum": "عظمیٰ بخاری : فائل فوٹو وزیر اطلاعات پنجاب عظمیٰ بخاری کا کہنا ہے کہ یہ جو ریکوڈک کی مٹی پر ہمارے مزدوروں کا خون بہایا گیا ہے، یہ صرف...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-06/b_1639809_050629_updates.jpg",
-  "body": "عظمیٰ بخاری : فائل فوٹو وزیر اطلاعات پنجاب عظمیٰ بخاری کا کہنا ہے کہ یہ جو ریکوڈک کی مٹی پر ہمارے مزدوروں کا خون بہایا گیا ہے، یہ صرف... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Jang",
+  "title": "Pakistan conveys 'deepest condolences' over deaths of 3 foreigners in Reko Diq camp attack",
+  "sum": "Foreign Secretary Ambassador Asim Iftikhar Ahmad has conveyed Pakistan’s “deepest condolences” to Australian and South African diplomats on the deaths of their nationals in a terrorist attack on the Reko Diq mining proje",
+  "img": "https://i.dawn.com/large/2026/12/061100489cd60e3.webp",
+  "body": "Foreign Secretary Ambassador Asim Iftikhar Ahmad has conveyed Pakistan’s “deepest condolences” to Australian and South African diplomats on the deaths of their nationals in a terrorist attack on the Reko Diq mining proje |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Dawn",
   "time": "6 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1639809"
+  "sourceUrl": "https://www.dawn.com/news/2049413/pakistan-conveys-deepest-condolences-over-deaths-of-3-foreigners-in-reko-diq-camp-attack"
  },
  {
-  "id": 224892412,
+  "id": 129716615,
   "cat": "breaking",
-  "title": "Indian spy agency RAW ‘directly' involved in Reko Diq mine attack, says Naqvi",
-  "sum": "Interior Minister Mohsin Naqvi and Balochistan Chief Minister Sarfraz Bugti are addressing the presser on December 6, 2026. — Screengrab via Geo News Naqvi says India paying $500 for uploading videos of attacks.Adds 25 m",
-  "img": "https://www.geo.tv/assets/uploads/2026-12-06/694054_040734_updates.jpg",
-  "body": "Interior Minister Mohsin Naqvi and Balochistan Chief Minister Sarfraz Bugti are addressing the presser on December 6, 2026. — Screengrab via Geo News Naqvi says India paying $500 for uploading videos of attacks.Adds 25 m |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Geo News",
+  "title": "ریکوڈک حملہ: انڈیا نے پاکستان کے الزامات مسترد کر دیے، ’داخلی ناکامیوں کا ملبہ دوسروں پر نہ ڈالیں‘",
+  "sum": "انڈین وزارتِ خارجہ کی جانب سے جاری بیان میں کہا گیا ہے کہ پاکستانی حکام کی جانب سے بلوچستان میں حملے کے بارے میں عائد کیے گئے الزامات کو ’واضح طور پر مسترد‘ کیا جاتا ہے۔ بیان میں کہا گیا کہ پاکستان کی جانب سے دوسروں پر ا",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91da/live/0502b9e0-f192-11f1-99b6-a35a62fa4264.jpg",
+  "body": "انڈین وزارتِ خارجہ کی جانب سے جاری بیان میں کہا گیا ہے کہ پاکستانی حکام کی جانب سے بلوچستان میں حملے کے بارے میں عائد کیے گئے الزامات کو ’واضح طور پر مسترد‘ کیا جاتا ہے۔ بیان میں کہا گیا کہ پاکستان کی جانب سے دوسروں پر ا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: BBC اردو",
   "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.geo.tv/latest/694054-indian-spy-agency-raw-directly-involved-in-reko-diq-mine-attack-says-naqvi"
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c8y5x9g5kz20t?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "id": 114039425,
+  "cat": "pakistan",
+  "title": "CDF meets German FM, pledges to strengthen bilateral cooperation in defence, security",
+  "sum": "Chief of Defence Forces (CDF) and Chief of the Army Staff Field Marshal Asim Munir on Sunday reiterated Pakistan’s commitment to strengthening bilateral cooperation with Germany, particularly in the areas of defence and ",
+  "img": "https://i.dawn.com/large/2026/12/06205200371ea9c.webp",
+  "body": "Chief of Defence Forces (CDF) and Chief of the Army Staff Field Marshal Asim Munir on Sunday reiterated Pakistan’s commitment to strengthening bilateral cooperation with Germany, particularly in the areas of defence and  |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Dawn",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2049420/cdf-meets-german-fm-pledges-to-strengthen-bilateral-cooperation-in-defence-security"
+ },
+ {
+  "id": 140693559,
+  "cat": "sindh",
+  "title": "Karachi commuters face traffic diversions, road closures for Sindh Culture Day rallies",
+  "sum": "Several roads across Karachi, particularly in the city’s Red Zone, were closed to traffic during the day on Sunday due to rallies for Sindhi Culture Day, with alternative routes suggested for commuters. By around 8:30pm,",
+  "img": "https://i.dawn.com/large/2026/12/0613495597e9c6b.webp",
+  "body": "Several roads across Karachi, particularly in the city’s Red Zone, were closed to traffic during the day on Sunday due to rallies for Sindhi Culture Day, with alternative routes suggested for commuters. By around 8:30pm, |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Dawn",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2049412/karachi-commuters-face-traffic-diversions-road-closures-for-sindh-culture-day-rallies"
+ },
+ {
+  "id": 74564887,
+  "cat": "punjab",
+  "title": "وزیراعظم کی وفاقی و صوبائی حکومتوں کو گندم اور آٹے کی قیمتوں میں استحکام کیلئے قریبی رابطہ رکھنے کی ہدایت",
+  "sum": "وزیراعظم شہباز شریف نے وفاقی و صوبائی حکومتوں کو گندم اور آٹے کی قیمتوں میں استحکام کے لیے قریبی رابطہ رکھنے کی ہدایت کی۔لاہور میں...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-06/b_1639832_085821_updates.jpg",
+  "body": "وزیراعظم شہباز شریف نے وفاقی و صوبائی حکومتوں کو گندم اور آٹے کی قیمتوں میں استحکام کے لیے قریبی رابطہ رکھنے کی ہدایت کی۔لاہور میں... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Jang",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1639832"
+ },
+ {
+  "id": 217110139,
+  "cat": "punjab",
+  "title": "ایف آئی اے اینٹی ہیومن ٹریفکنگ سرکل کی لاہور، گوجرانولہ، سرگودھا میں کارروائیاں، 3 ایجنٹ گرفتار",
+  "sum": "ترجمان ایف آئی اے لاہور نے کہا ہے کہ اینٹی ہیومن ٹریفکنگ سرکل کی لاہور، گوجرانولہ اور سرگودھا میں کارروائیاں جاری ہیں۔ترجمان ایف آئی...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-06/b_1639826_085339_updates.jpg",
+  "body": "ترجمان ایف آئی اے لاہور نے کہا ہے کہ اینٹی ہیومن ٹریفکنگ سرکل کی لاہور، گوجرانولہ اور سرگودھا میں کارروائیاں جاری ہیں۔ترجمان ایف آئی... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Jang",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1639826"
+ },
+ {
+  "id": 123590276,
+  "cat": "politics",
+  "title": "US Senate Democratic leader Chuck Schumer to retire in 2028 after a nearly 5-decade career",
+  "sum": "US Senator Chuck Schumer, a New York Democrat, will not seek re-election in 2028, a spokesperson confirmed on Sunday, ending what will be a nearly five-decade career in Congress and capping it with the next two years as ",
+  "img": "https://i.dawn.com/large/2026/01/090751428d77d57.webp",
+  "body": "US Senator Chuck Schumer, a New York Democrat, will not seek re-election in 2028, a spokesperson confirmed on Sunday, ending what will be a nearly five-decade career in Congress and capping it with the next two years as  |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Dawn",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2049435/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028-after-a-nearly-5-decade-career"
+ },
+ {
+  "id": 264255571,
+  "cat": "politics",
+  "title": "PTI rejects 'misleading narrative' that Bushra Bibi refused medical treatment",
+  "sum": "The PTI has maintained that Bushra Bibi, the spouse of former prime minister and party founder Imran Khan, did not refuse medical treatment, condemning what it called a “misleading narrative”. “The core committee strongl",
+  "img": "https://i.dawn.com/large/2026/03/2920411699190c5.webp",
+  "body": "The PTI has maintained that Bushra Bibi, the spouse of former prime minister and party founder Imran Khan, did not refuse medical treatment, condemning what it called a “misleading narrative”. “The core committee strongl |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Dawn",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2049432/pti-rejects-misleading-narrative-that-bushra-bibi-refused-medical-treatment"
  },
  {
   "id": 184992591,
@@ -124,6 +190,28 @@
   "sourceUrl": "https://jang.com.pk/news/1639819"
  },
  {
+  "id": 82827688,
+  "cat": "pakistan",
+  "title": "Bangladesh 'eager' for India talks as Ganges water treaty nears expiry",
+  "sum": "Bangladesh said on Sunday it was “eagerly awaiting” a dialogue with India on a water treaty vital for its irrigation and freshwater fisheries before the agreement expires next week. The 30-year treaty governing how the t",
+  "img": "https://i.dawn.com/large/2026/12/06173100e9ec489.webp",
+  "body": "Bangladesh said on Sunday it was “eagerly awaiting” a dialogue with India on a water treaty vital for its irrigation and freshwater fisheries before the agreement expires next week. The 30-year treaty governing how the t |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Dawn",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2049430/bangladesh-eager-for-india-talks-as-ganges-water-treaty-nears-expiry"
+ },
+ {
+  "id": 18939950,
+  "cat": "sindh",
+  "title": "Just govern us",
+  "sum": "WHEN Bilawal Bhutto-Zardari warned that if Sindh were divided by force, “there will be blood on the streets of Karachi, not garbage,” the city did what it always does. It laughed and created memes. At least he’s noticed ",
+  "img": "https://i.dawn.com/large/2025/10/68fd8162725b8.jpg",
+  "body": "WHEN Bilawal Bhutto-Zardari warned that if Sindh were divided by force, “there will be blood on the streets of Karachi, not garbage,” the city did what it always does. It laughed and created memes. At least he’s noticed  |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Dawn",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2049383/just-govern-us"
+ },
+ {
   "id": 111466731,
   "cat": "balochistan",
   "title": "چینی سفارتخانے نے چاغی میں دہشتگرد حملے پر افسوس کا اظہار کیا",
@@ -168,6 +256,50 @@
   "sourceUrl": "https://jang.com.pk/news/1639815"
  },
  {
+  "id": 12073649,
+  "cat": "pakistan",
+  "title": "لوئس ہیملٹن کی دولت کی غیر منصفانہ تقسیم پر تنقید، ایلون مسک نے ’منافق‘ قرار دے دیا",
+  "sum": "لوئس ہیملٹن نے ابوظبی میں دورانِ پریس کانفرنس غزہ کی صورتحال اور دنیا میں بڑھتی معاشی ناہمواری پر اظہار خیال کیا تھا",
+  "img": "",
+  "body": "لوئس ہیملٹن نے ابوظبی میں دورانِ پریس کانفرنس غزہ کی صورتحال اور دنیا میں بڑھتی معاشی ناہمواری پر اظہار خیال کیا تھا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Express Urdu",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848127/elon-musk-labels-lewis-hamilton-a-hypocrite-2848127"
+ },
+ {
+  "id": 8070892,
+  "cat": "sindh",
+  "title": "سندھ اوپن انٹرنیشنل اسکواش چیمپئن شپ کا آغاز، پاکستان کے محمد عاصم خان فتح سے ہمکنار",
+  "sum": "سابق قومی چیمپئن ناصر اقبال مات کھا کر ایونٹ سے باہر ہو گئے",
+  "img": "",
+  "body": "سابق قومی چیمپئن ناصر اقبال مات کھا کر ایونٹ سے باہر ہو گئے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Express Urdu",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848126/sindh-open-international-squash-championship-2848126"
+ },
+ {
+  "id": 136710546,
+  "cat": "balochistan",
+  "title": "’دو ہزار کلو بارود والی گاڑی کا استعمال‘: ریکوڈک حملے کی ذمے داری قبول کرنے والی بی ایل ایف کتنی منظم ہے؟",
+  "sum": "مقامی حکام نے ابتدائی طور پر کہا تھا کہ اس حملے کے پیچھے بلوچستان لبریشن آرمی (بی ایل اے) کا ہاتھ ہے جسے پاکستان کے علاوہ اقوام متحدہ، برطانیہ اور امریکہ سمیت مغربی ممالک کالعدم دہشت گرد گروہ قرار دیتے ہیں۔ لیکن بعد ازاں",
+  "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8aa9/live/d0bc2c90-f18a-11f1-9de7-17714087e269.jpg",
+  "body": "مقامی حکام نے ابتدائی طور پر کہا تھا کہ اس حملے کے پیچھے بلوچستان لبریشن آرمی (بی ایل اے) کا ہاتھ ہے جسے پاکستان کے علاوہ اقوام متحدہ، برطانیہ اور امریکہ سمیت مغربی ممالک کالعدم دہشت گرد گروہ قرار دیتے ہیں۔ لیکن بعد ازاں |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: BBC اردو",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.com/urdu/articles/cm1ewqppl11zo?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "id": 58627231,
+  "cat": "balochistan",
+  "title": "ریکوڈک واقعہ، بلوچستان پر نہیں، پاکستان کے مستقبل پر حملہ ہے: عظمیٰ بخاری",
+  "sum": "عظمیٰ بخاری : فائل فوٹو وزیر اطلاعات پنجاب عظمیٰ بخاری کا کہنا ہے کہ یہ جو ریکوڈک کی مٹی پر ہمارے مزدوروں کا خون بہایا گیا ہے، یہ صرف...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-06/b_1639809_050629_updates.jpg",
+  "body": "عظمیٰ بخاری : فائل فوٹو وزیر اطلاعات پنجاب عظمیٰ بخاری کا کہنا ہے کہ یہ جو ریکوڈک کی مٹی پر ہمارے مزدوروں کا خون بہایا گیا ہے، یہ صرف... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Jang",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1639809"
+ },
+ {
   "id": 89803493,
   "cat": "pakistan",
   "title": "ریکوڈک کے گیٹ پر 2 ہزار کلو بارود سے بھری گاڑی روک کر تباہ کی گئی",
@@ -177,6 +309,17 @@
   "author": "ماخذ: Jang",
   "time": "6 دسمبر 2026",
   "sourceUrl": "https://jang.com.pk/news/1639811"
+ },
+ {
+  "id": 224892412,
+  "cat": "balochistan",
+  "title": "Indian spy agency RAW ‘directly' involved in Reko Diq mine attack, says Naqvi",
+  "sum": "Interior Minister Mohsin Naqvi and Balochistan Chief Minister Sarfraz Bugti are addressing the presser on December 6, 2026. — Screengrab via Geo News Naqvi says India paying $500 for uploading videos of attacks.Adds 25 m",
+  "img": "https://www.geo.tv/assets/uploads/2026-12-06/694054_040734_updates.jpg",
+  "body": "Interior Minister Mohsin Naqvi and Balochistan Chief Minister Sarfraz Bugti are addressing the presser on December 6, 2026. — Screengrab via Geo News Naqvi says India paying $500 for uploading videos of attacks.Adds 25 m |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Geo News",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://www.geo.tv/latest/694054-indian-spy-agency-raw-directly-involved-in-reko-diq-mine-attack-says-naqvi"
  },
  {
   "id": 259810897,
@@ -201,6 +344,17 @@
   "sourceUrl": "https://www.express.pk/story/2848123/fifas-attention-is-promoting-football-in-pakistan-says-pakistan-football-federation-president-2848123"
  },
  {
+  "id": 14761299,
+  "cat": "balochistan",
+  "title": "Quetta Corps commander visits Reko Diq after attack, reviews security",
+  "sum": "Corps commander commends security personnel for neutralising attackers and rescuing hostages",
+  "img": "",
+  "body": "Corps commander commends security personnel for neutralising attackers and rescuing hostages |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Express Tribune",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2644224/quetta-corps-commander-visits-reko-diq-after-attack-reviews-security"
+ },
+ {
   "id": 85688331,
   "cat": "pakistan",
   "title": "راولاکوٹ میں عوامی ایکشن کمیٹی کا چھ ماہ سے جاری احتجاجی دھرنا ختم کرنے کا اعلان",
@@ -212,6 +366,17 @@
   "sourceUrl": "https://www.bbc.com/urdu/articles/c6kgrl4xmpypo?at_medium=RSS&at_campaign=rss"
  },
  {
+  "id": 54413110,
+  "cat": "pakistan",
+  "title": "Death toll from central Nigeria attacks rises to at least 64: Red Cross",
+  "sum": "Responsibility for attacks on Berom and Fulani villages and the cause of violence remained unclear",
+  "img": "",
+  "body": "Responsibility for attacks on Berom and Fulani villages and the cause of violence remained unclear |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Express Tribune",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2644222/death-toll-from-central-nigeria-attacks-rises-to-at-least-64-red-cross"
+ },
+ {
   "id": 147223753,
   "cat": "sindh",
   "title": "کراچی: انسانی اسمگلنگ نیٹ ورک بے نقاب، دو بنگلا دیشی شہری بازیاب، ملزم گرفتار",
@@ -221,6 +386,17 @@
   "author": "ماخذ: Express Urdu",
   "time": "6 دسمبر 2026",
   "sourceUrl": "https://www.express.pk/story/2848118/karachi-human-trafficking-network-exposed-two-bangladeshi-nationals-rescued-suspect-arrested-2848118"
+ },
+ {
+  "id": 139169822,
+  "cat": "education",
+  "title": "French teens demand right to vote at 16",
+  "sum": "Students' protests over teacher shortages and poor classrooms have escalated into cost-of-living demonstrations",
+  "img": "",
+  "body": "Students' protests over teacher shortages and poor classrooms have escalated into cost-of-living demonstrations |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Express Tribune",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2644221/french-teens-demand-right-to-vote-at-16"
  },
  {
   "id": 29267753,
@@ -256,6 +432,17 @@
   "sourceUrl": "https://www.express.pk/story/2848116/beauty-queen-found-dead-at-home-2848116"
  },
  {
+  "id": 224891415,
+  "cat": "weather",
+  "title": "Shanghai heat shatters December record as snowstorm hits Beijing",
+  "sum": "Shanghai broke its December temperature record for a second consecutive day on Sunday, with mercury in the eastern Chinese metropolis climbing to 26.6°C, even as a snowstorm arrived in Beijing. The unusual warm spell fol",
+  "img": "https://i.dawn.com/large/2026/12/0615135312ddf55.webp",
+  "body": "Shanghai broke its December temperature record for a second consecutive day on Sunday, with mercury in the eastern Chinese metropolis climbing to 26.6°C, even as a snowstorm arrived in Beijing. The unusual warm spell fol |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Dawn",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2049426/shanghai-heat-shatters-december-record-as-snowstorm-hits-beijing"
+ },
+ {
   "id": 216464129,
   "cat": "pakistan",
   "title": "صرف 500 ڈالر میں خریدے گئے اسٹوریج یونٹ سے لاکھوں ڈالر برآمد!",
@@ -276,6 +463,17 @@
   "author": "ماخذ: Express Tribune",
   "time": "6 دسمبر 2026",
   "sourceUrl": "https://tribune.com.pk/story/2644215/president-zardari-pm-shehbaz-call-for-unity-tolerance-on-sindhi-culture-day"
+ },
+ {
+  "id": 52623545,
+  "cat": "politics",
+  "title": "India's SpiceJet auditors flag 'significant doubt' over airline's survival",
+  "sum": "Auditors of India’s SpiceJet said they ‌were unable to give an opinion on its financial statements or determine whether it was appropriate for the cash-strapped airline to prepare its accounts on the assumption that it c",
+  "img": "https://i.dawn.com/large/2026/12/06140949490edd8.webp",
+  "body": "Auditors of India’s SpiceJet said they ‌were unable to give an opinion on its financial statements or determine whether it was appropriate for the cash-strapped airline to prepare its accounts on the assumption that it c |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Dawn",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2049422/indias-spicejet-auditors-flag-significant-doubt-over-airlines-survival"
  },
  {
   "id": 128755408,
@@ -463,204 +661,6 @@
   "author": "ماخذ: Geo News",
   "time": "6 دسمبر 2026",
   "sourceUrl": "https://www.geo.tv/latest/694034-police-officers-refusing-balochistan-postings-risk-losing-jobs-warns-security-czar"
- },
- {
-  "id": 145012992,
-  "cat": "pakistan",
-  "title": "Chinese researchers turn bamboo residues into high-value industrial materials",
-  "sum": "Researchers converted the residues into high-fibre Herb-Plastic Composite while preserving bamboo fibres",
-  "img": "",
-  "body": "Researchers converted the residues into high-fibre Herb-Plastic Composite while preserving bamboo fibres |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Express Tribune",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2644205/chinese-researchers-turn-bamboo-residues-into-high-value-industrial-materials"
- },
- {
-  "id": 101130148,
-  "cat": "politics",
-  "title": "جرمن وزیر خارجہ کی نائب وزیراعظم اسحاق ڈار سے وزارت خارجہ میں ملاقات",
-  "sum": "نائب وزیراعظم اور وزیر خارجہ اسحاق ڈار سے جرمن وزیر خارجہ نے وفود کی سطح پر ملاقات کی، جس میں دوطرفہ تعلقات، سیاسی روابط اور...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-06/b_1639790_122800_updates.jpg",
-  "body": "نائب وزیراعظم اور وزیر خارجہ اسحاق ڈار سے جرمن وزیر خارجہ نے وفود کی سطح پر ملاقات کی، جس میں دوطرفہ تعلقات، سیاسی روابط اور... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Jang",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1639790"
- },
- {
-  "id": 106955708,
-  "cat": "pakistan",
-  "title": "Pakistan eye first blood after washout",
-  "sum": "Hosts seek series lead against England Under-19 in Pindi",
-  "img": "",
-  "body": "Hosts seek series lead against England Under-19 in Pindi |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Express Tribune",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2644204/pakistan-eye-first-blood-after-washout"
- },
- {
-  "id": 86460231,
-  "cat": "pakistan",
-  "title": "دُنیا کے ارب پتی افراد میں 33 نئے انڈین شامل: اڈانی، جندل اور امبانی کی دولت میں کتنا اضافہ ہوا؟",
-  "sum": "سوئس بینک یو بی ایس کی رپورٹ کے مطابق انڈیا میں ارب پتی افراد کی تعداد میں نمایاں اضافہ ہوا ہے۔ سنہ 2025 میں ملک میں 188 ارب پتی تھے، جبکہ 2026 میں یہ تعداد بڑھ کر 211 ہو گئی، یعنی ایک سال کے دوران 33 نئے ارب پتی اس فہرس",
-  "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0f45/live/59359cc0-f166-11f1-b77b-cf755c7e0b43.jpg",
-  "body": "سوئس بینک یو بی ایس کی رپورٹ کے مطابق انڈیا میں ارب پتی افراد کی تعداد میں نمایاں اضافہ ہوا ہے۔ سنہ 2025 میں ملک میں 188 ارب پتی تھے، جبکہ 2026 میں یہ تعداد بڑھ کر 211 ہو گئی، یعنی ایک سال کے دوران 33 نئے ارب پتی اس فہرس |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: BBC اردو",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.com/urdu/articles/cm5y1k09lkq9o?at_medium=RSS&at_campaign=rss"
- },
- {
-  "id": 245028520,
-  "cat": "sindh",
-  "title": "سندھ کلچرل ڈے: کراچی پولیس نے سیکیورٹی پلان کو حتمی شکل دے دی",
-  "sum": "آج سندھ کلچرل ڈے کے موقع پر کراچی پولیس نے سیکیورٹی پلان کو حتمی شکل دے دی۔ بوٹ بیسن کے بینظیر بھٹو پارک میں مرکزی تقریب کے لیے...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-06/b_1639782_111721_updates.jpg",
-  "body": "آج سندھ کلچرل ڈے کے موقع پر کراچی پولیس نے سیکیورٹی پلان کو حتمی شکل دے دی۔ بوٹ بیسن کے بینظیر بھٹو پارک میں مرکزی تقریب کے لیے... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Jang",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1639782"
- },
- {
-  "id": 233218149,
-  "cat": "balochistan",
-  "title": "RAW directly involved in planning Reko Diq attack, says Naqvi",
-  "sum": "Security czar says India using Afghan soil to destabilise Balochistan, urges world to take note of 'serious situation'",
-  "img": "",
-  "body": "Security czar says India using Afghan soil to destabilise Balochistan, urges world to take note of 'serious situation' |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Express Tribune",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2644202/raw-directly-involved-in-planning-reko-diq-attack-says-naqvi"
- },
- {
-  "id": 145963189,
-  "cat": "pakistan",
-  "title": "پاکستانی ڈرامے ’درِ نجات‘ نے یوٹیوب پر 2 ارب ویوز حاصل کرلیے",
-  "sum": "ڈرامے کی بھارت میں بھی غیر معمولی مقبولیت، تقریباً ایک ارب ویوز بھارتی ناظرین کی جانب سے ملے",
-  "img": "",
-  "body": "ڈرامے کی بھارت میں بھی غیر معمولی مقبولیت، تقریباً ایک ارب ویوز بھارتی ناظرین کی جانب سے ملے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Express Urdu",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848095/dar-e-nijaat-crosses-2-billion-views-2848095"
- },
- {
-  "id": 124601981,
-  "cat": "politics",
-  "title": "فیلڈ مارشل سے جرمن وزیرخارجہ کی ملاقات، دو طرفہ دفاعی، سیکیورٹی تعاون مستحکم کرنے کا اعادہ",
-  "sum": "فیلڈ مارشل سید عاصم منیر نے پاکستان اور جرمنی کے درمیان دیرینہ تعلقات پر زور دیا، آئی ایس پی آر",
-  "img": "",
-  "body": "فیلڈ مارشل سید عاصم منیر نے پاکستان اور جرمنی کے درمیان دیرینہ تعلقات پر زور دیا، آئی ایس پی آر |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Express Urdu",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848119/field-marshal-meeting-german-foreign-minister-reaffirm-commitment-to-strengthen-bilateral-defence-and-security-cooperation-2848119"
- },
- {
-  "id": 128609318,
-  "cat": "pakistan",
-  "title": "کتنے فیصد امریکی ایران کے ساتھ جنگ کو ناپسند کرتے ہیں؟ سروے رپورٹ",
-  "sum": "صرف 39% جواب دہندگان کو فوج کی بیرون ملک جنگ جیتنے کی صلاحیت پر زیادہ اعتماد ہے",
-  "img": "",
-  "body": "صرف 39% جواب دہندگان کو فوج کی بیرون ملک جنگ جیتنے کی صلاحیت پر زیادہ اعتماد ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Express Urdu",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848094/iran-war-american-publics-confidence-in-their-military-hits-an-8-year-low-2848094"
- },
- {
-  "id": 219691581,
-  "cat": "politics",
-  "title": "ریکوڈک حملہ بھارت کی سرپرستی میں ہوا، دہشتگردی پر یورپی یونین سے تعاون چاہتے ہیں، اسحاق ڈار",
-  "sum": "عالمی سطح پر دہشتگردی کے خلاف مستقل، بلا امتیاز پالیسی اپنانے کی ضرورت ہے، جرمن وزیر خارجہ سے ملاقات کے بعد گفتگو",
-  "img": "",
-  "body": "عالمی سطح پر دہشتگردی کے خلاف مستقل، بلا امتیاز پالیسی اپنانے کی ضرورت ہے، جرمن وزیر خارجہ سے ملاقات کے بعد گفتگو |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Express Urdu",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848091/reko-diq-attack-was-sponsored-by-india-we-want-cooperation-from-the-european-union-on-terrorism-ishaq-dar-2848091"
- },
- {
-  "id": 110584112,
-  "cat": "pakistan",
-  "title": "خان پور: شادی کی خوشیاں ماتم میں بدل گئیں، کمرے میں گیس بھرنے سے دلہا جاں بحق، دلہن کی حالت تشویشناک",
-  "sum": "گزشتہ روزبابرنامی نوجوان کی شادی کی بارات ہوئی تھی جبکہ آج ان کے ولیمے کی تقریب منعقد ہونا تھی جوکہ منسوخ کردی گی",
-  "img": "",
-  "body": "گزشتہ روزبابرنامی نوجوان کی شادی کی بارات ہوئی تھی جبکہ آج ان کے ولیمے کی تقریب منعقد ہونا تھی جوکہ منسوخ کردی گی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Express Urdu",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848090/khanpur-wedding-celebrations-turn-to-mourning-groom-dies-after-room-fills-with-gas-bride-in-critical-condition-2848090"
- },
- {
-  "id": 25512664,
-  "cat": "pakistan",
-  "title": "میانوالی: اغوا کے بعد اسکول ٹیچر کا گینگ ریپ، مسلح درندے زیادتی کی ویڈیو بھی بناتے رہے",
-  "sum": "ملزمان ویڈیو کے ذریعے ٹیچر کو بلیک میل کرتے رہے، رقم کا مطالبہ کیا اور بعد ازاں ویڈیو اس کے منگیتر کو بھی بھیج دی",
-  "img": "",
-  "body": "ملزمان ویڈیو کے ذریعے ٹیچر کو بلیک میل کرتے رہے، رقم کا مطالبہ کیا اور بعد ازاں ویڈیو اس کے منگیتر کو بھی بھیج دی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Express Urdu",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848088/mianwali-school-teacher-gang-raped-after-being-kidnapped-armed-perpetrators-also-filmed-the-assault-2848088"
- },
- {
-  "id": 48362483,
-  "cat": "pakistan",
-  "title": "ایم آئی 6 کی سربراہ کا روس پر تخریب کاری، قتل اور سائبر حملوں کا الزام",
-  "sum": "برطانیہ نہ تو روس کی تزویراتی شکست کا خواہاں ہے اور نہ ہی اس کی منصوبہ بندی کر رہا ہے",
-  "img": "",
-  "body": "برطانیہ نہ تو روس کی تزویراتی شکست کا خواہاں ہے اور نہ ہی اس کی منصوبہ بندی کر رہا ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Express Urdu",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848087/mi6-chief-accuses-russia-of-sabotage-assassinations-and-cyber-attacks-2848087"
- },
- {
-  "id": 186787320,
-  "cat": "politics",
-  "title": "ریکوڈک حملہ بھارتی ایجنسی ’را‘ نے کرایا جس کے شواہد موجود ہیں، وزیر داخلہ",
-  "sum": "حملے کا الرٹ موصول ہوگیا تھا،افغان صوبے کنڑ میں گورنر کی میزبانی میں دہشت گرد تنظیموں کا اجلاس ہوا تھا جس میں القاعدہ، ٹی ٹی پی اور حافظ گل بہادر گروپ موجود تھے",
-  "img": "",
-  "body": "حملے کا الرٹ موصول ہوگیا تھا،افغان صوبے کنڑ میں گورنر کی میزبانی میں دہشت گرد تنظیموں کا اجلاس ہوا تھا جس میں القاعدہ، ٹی ٹی پی اور حافظ گل بہادر گروپ موجود تھے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Express Urdu",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848086/evidence-exists-that-the-reko-diq-attack-was-planned-by-the-indian-agency-raw-says-interior-minister-2848086"
- },
- {
-  "id": 41532942,
-  "cat": "pakistan",
-  "title": "راولپنڈی: 15 منشیات سپلائرز گرفتار",
-  "sum": "—فائل فوٹوراولپنڈی میں گزشتہ 24 گھنٹوں کے دوران 15 منشیات سپلائرز کو گرفتار کیا گیا ہے۔ترجمان پولیس کے مطابق منشیات سپلائرز کے خلاف...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-06/b_1639776_101234_updates.jpg",
-  "body": "—فائل فوٹوراولپنڈی میں گزشتہ 24 گھنٹوں کے دوران 15 منشیات سپلائرز کو گرفتار کیا گیا ہے۔ترجمان پولیس کے مطابق منشیات سپلائرز کے خلاف... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Jang",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1639776"
- },
- {
-  "id": 5242931,
-  "cat": "pakistan",
-  "title": "راولپنڈی: 4 مطلوب ملزمان زخمی حالت میں گرفتار",
-  "sum": "—فائل فوٹوراولپنڈی میں 4 مخلتف کارروائیوں میں 4 مطلوب ملزمان کو زخمی حالت میں گرفتار کرلیا گیا۔پولیس حکام کے مطابق کارروائیاں...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-06/b_1639778_114410_updates.jpg",
-  "body": "—فائل فوٹوراولپنڈی میں 4 مخلتف کارروائیوں میں 4 مطلوب ملزمان کو زخمی حالت میں گرفتار کرلیا گیا۔پولیس حکام کے مطابق کارروائیاں... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Jang",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1639778"
- },
- {
-  "id": 257502311,
-  "cat": "balochistan",
-  "title": "بلوچستان ڈیوٹی پر نہ جانے والے پولیس افسران کیخلاف سخت فیصلہ کیا ہے: محسن نقوی",
-  "sum": "وفاقی وزیر داخلہ محسن نقوی نے کہا ہے کہ بلوچستان نہ جانے والے پولیس افسران سے متعلق سخت فیصلہ کیا گیا ہے، ایسا نہیں ہوسکتا کہ...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-06/b_1639781_105816_updates.jpg",
-  "body": "وفاقی وزیر داخلہ محسن نقوی نے کہا ہے کہ بلوچستان نہ جانے والے پولیس افسران سے متعلق سخت فیصلہ کیا گیا ہے، ایسا نہیں ہوسکتا کہ... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Jang",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1639781"
- },
- {
-  "id": 45151977,
-  "cat": "balochistan",
-  "title": "کور کمانڈر کوئٹہ کی ریکوڈک آمد، سکیورٹی انتظامات کا جائزہ",
-  "sum": "دہشت گردوں کو ہلاک کرنے اور بڑے پیمانے پر کامیاب ریسکیو آپریشن مکمل کرنے والے سکیورٹی اہلکاروں کی خراج تحسین",
-  "img": "",
-  "body": "دہشت گردوں کو ہلاک کرنے اور بڑے پیمانے پر کامیاب ریسکیو آپریشن مکمل کرنے والے سکیورٹی اہلکاروں کی خراج تحسین |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Express Urdu",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848114/corps-commander-quetta-arrives-in-reko-diq-reviews-security-arrangements-2848114"
  }
 ];
 })();
