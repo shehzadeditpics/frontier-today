@@ -5,9 +5,9 @@
   "id": 71348566,
   "cat": "breaking",
   "title": "'RAW was the mastermind': Naqvi says India behind attack on Reko Diq mining project camp",
-  "sum": "Interior Minister Mohsin Naqvi said on Sunday that India was behind the attack on the Reko Diq mining project camp in Balochistan’s Chagai district, particularly highlighting Indian intelligence agency RAW’s “direct invo",
+  "sum": "Key details V-8 vehicle, 2,000 kg of military-grade explosives used in the attack 1 soldier martyred; 5 civilians, 3 foreigners also lost their lives Naqvi says “not one per cent” doubt India behind the attack Highlights",
   "img": "https://i.dawn.com/large/2026/12/061602257457c10.webp",
-  "body": "Interior Minister Mohsin Naqvi said on Sunday that India was behind the attack on the Reko Diq mining project camp in Balochistan’s Chagai district, particularly highlighting Indian intelligence agency RAW’s “direct invo |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "body": "Key details V-8 vehicle, 2,000 kg of military-grade explosives used in the attack 1 soldier martyred; 5 civilians, 3 foreigners also lost their lives Naqvi says “not one per cent” doubt India behind the attack Highlights |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
   "author": "ماخذ: Dawn",
   "time": "6 دسمبر 2026",
   "sourceUrl": "https://www.dawn.com/news/2049428/raw-was-the-mastermind-naqvi-says-india-behind-attack-on-reko-diq-mining-project-camp",
@@ -36,6 +36,17 @@
   "sourceUrl": "https://jang.com.pk/news/1639809"
  },
  {
+  "id": 123590276,
+  "cat": "politics",
+  "title": "US Senate Democratic leader Chuck Schumer to retire in 2028 after a nearly 5-decade career",
+  "sum": "US Senator Chuck Schumer, a New York Democrat, will not seek re-election in 2028, a spokesperson confirmed on Sunday, ending what will be a nearly five-decade career in Congress and capping it with the next two years as ",
+  "img": "https://i.dawn.com/large/2026/01/090751428d77d57.webp",
+  "body": "US Senator Chuck Schumer, a New York Democrat, will not seek re-election in 2028, a spokesperson confirmed on Sunday, ending what will be a nearly five-decade career in Congress and capping it with the next two years as  |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Dawn",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2049435/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028-after-a-nearly-5-decade-career"
+ },
+ {
   "id": 264255571,
   "cat": "politics",
   "title": "PTI rejects 'misleading narrative' that Bushra Bibi refused medical treatment",
@@ -45,6 +56,17 @@
   "author": "ماخذ: Dawn",
   "time": "6 دسمبر 2026",
   "sourceUrl": "https://www.dawn.com/news/2049432/pti-rejects-misleading-narrative-that-bushra-bibi-refused-medical-treatment"
+ },
+ {
+  "id": 44332815,
+  "cat": "balochistan",
+  "title": "دہشت گرد عناصر بلوچستان کی ترقی، خوشحالی کے دشمن ہیں: ضیاء لانگو",
+  "sum": "وزیر داخلہ بلوچستان ضیاء اللّٰہ لانگو نے کہا ہے کہ دہشت گرد عناصر بلوچستان میں ترقی اور خوشحالی کے دشمن ہیں۔کوئٹہ میں صوبائی وزیر...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-06/b_1639824_072223_updates.jpg",
+  "body": "وزیر داخلہ بلوچستان ضیاء اللّٰہ لانگو نے کہا ہے کہ دہشت گرد عناصر بلوچستان میں ترقی اور خوشحالی کے دشمن ہیں۔کوئٹہ میں صوبائی وزیر... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Jang",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1639824"
  },
  {
   "id": 250607638,
@@ -69,6 +91,17 @@
   "sourceUrl": "https://www.geo.tv/latest/694075-president-zardari-summons-joint-parliament-session-on-dec-8"
  },
  {
+  "id": 32731999,
+  "cat": "politics",
+  "title": "وزیراعظم شہباز شریف کی نواز شریف سے ملاقات، ریکوڈک واقعہ پر گہرے دکھ کا اظہار",
+  "sum": "وزیراعظم شہباز شریف نے جاتی عمر میں پارٹی صدر اور سابق وزیراعظم نواز شریف سے ملاقات کی ہے۔نواز شریف سے شہباز شریف کی ملاقات کے وقت...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-06/b_1639822_071705_updates.jpg",
+  "body": "وزیراعظم شہباز شریف نے جاتی عمر میں پارٹی صدر اور سابق وزیراعظم نواز شریف سے ملاقات کی ہے۔نواز شریف سے شہباز شریف کی ملاقات کے وقت... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Jang",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1639822"
+ },
+ {
   "id": 210869081,
   "cat": "punjab",
   "title": "پی ٹی آئی کا پنجاب کے بلدیاتی انتخابات میں حصہ لینے کا فیصلہ",
@@ -78,6 +111,17 @@
   "author": "ماخذ: Jang",
   "time": "6 دسمبر 2026",
   "sourceUrl": "https://jang.com.pk/news/1639816"
+ },
+ {
+  "id": 22101994,
+  "cat": "balochistan",
+  "title": "سرفراز بگٹی کا ریکوڈک حملے میں بھارتی مداخلت کے اہم شواہد سامنے لانے کا اعلان",
+  "sum": "وزیراعلیٰ بلوچستان سرفراز بگٹی نے ریکوڈک حملے میں بھارتی مداخلت سے متعلق اہم شواہد سامنے لانے کا اعلان کیا ہے۔میڈیا کے روبرو سرفراز...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-06/b_1639819_063110_updates.jpg",
+  "body": "وزیراعلیٰ بلوچستان سرفراز بگٹی نے ریکوڈک حملے میں بھارتی مداخلت سے متعلق اہم شواہد سامنے لانے کا اعلان کیا ہے۔میڈیا کے روبرو سرفراز... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Jang",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1639819"
  },
  {
   "id": 82827688,
@@ -201,6 +245,39 @@
   "sourceUrl": "https://www.dawn.com/news/2049426/shanghai-heat-shatters-december-record-as-snowstorm-hits-beijing"
  },
  {
+  "id": 129716615,
+  "cat": "balochistan",
+  "title": "ریکوڈک حملے میں عسکریت پسندوں نے دو ہزار کلو گرام بارود سے بھری گاڑی استعمال کی: وزیرِ اعلی بلوچستان کا دعویٰ",
+  "sum": "اتوار کو وفاقی وزیرِ داخلہ محسن نقوی کے ہمراہ نیوز کانفرنس کرتے ہوئے سرفراز بگٹی نے کہا کہ حملے کا آغاز چار دسمبر کی رات 10 بج کر 45 منٹ پر ہوا، جب حملہ آور ایک بڑی گاڑی میں ریکوڈک کیمپ کی جانب بڑھے۔ اُنھوں نے دعویٰ کیا ",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8379/live/b8129c40-f16e-11f1-b77b-cf755c7e0b43.jpg",
+  "body": "اتوار کو وفاقی وزیرِ داخلہ محسن نقوی کے ہمراہ نیوز کانفرنس کرتے ہوئے سرفراز بگٹی نے کہا کہ حملے کا آغاز چار دسمبر کی رات 10 بج کر 45 منٹ پر ہوا، جب حملہ آور ایک بڑی گاڑی میں ریکوڈک کیمپ کی جانب بڑھے۔ اُنھوں نے دعویٰ کیا  |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: BBC اردو",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c8y5x9g5kz20t?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "id": 216464129,
+  "cat": "pakistan",
+  "title": "صرف 500 ڈالر میں خریدے گئے اسٹوریج یونٹ سے لاکھوں ڈالر برآمد!",
+  "sum": "یہ اسٹوریج معروف امریکی شو اسٹوریج وارز کے نیلام کنندہ ڈین ڈاٹسن کے ذریعے فروخت کیا گیا",
+  "img": "",
+  "body": "یہ اسٹوریج معروف امریکی شو اسٹوریج وارز کے نیلام کنندہ ڈین ڈاٹسن کے ذریعے فروخت کیا گیا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Express Urdu",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848115/mans-500-storage-unit-purchase-2848115"
+ },
+ {
+  "id": 45151977,
+  "cat": "balochistan",
+  "title": "کور کمانڈر کوئٹہ کی ریکوڈک آمد، سکیورٹی انتظامات کا جائزہ",
+  "sum": "دہشت گردوں کو ہلاک کرنے اور بڑے پیمانے پر کامیاب ریسکیو آپریشن مکمل کرنے والے سکیورٹی اہلکاروں کی خراج تحسین",
+  "img": "",
+  "body": "دہشت گردوں کو ہلاک کرنے اور بڑے پیمانے پر کامیاب ریسکیو آپریشن مکمل کرنے والے سکیورٹی اہلکاروں کی خراج تحسین |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Express Urdu",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848114/corps-commander-quetta-arrives-in-reko-diq-reviews-security-arrangements-2848114"
+ },
+ {
   "id": 52623545,
   "cat": "politics",
   "title": "India's SpiceJet auditors flag 'significant doubt' over airline's survival",
@@ -212,15 +289,15 @@
   "sourceUrl": "https://www.dawn.com/news/2049422/indias-spicejet-auditors-flag-significant-doubt-over-airlines-survival"
  },
  {
-  "id": 129716615,
-  "cat": "balochistan",
-  "title": "ریکوڈک حملے میں عسکریت پسندوں نے دو ہزار کلو گرام بارود سے بھری گاڑی استعمال کی: وزیرِ اعلی بلوچستان کا دعویٰ",
-  "sum": "اتوار کو وفاقی وزیرِ داخلہ محسن نقوی کے ہمراہ نیوز کانفرنس کرتے ہوئے سرفراز بگٹی نے کہا کہ حملے کا آغاز چار دسمبر کی رات 10 بج کر 45 منٹ پر ہوا، جب حملہ آور ایک بڑی گاڑی میں ریکوڈک کیمپ کی جانب بڑھے۔ اُنھوں نے دعویٰ کیا ",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8379/live/b8129c40-f16e-11f1-b77b-cf755c7e0b43.jpg",
-  "body": "اتوار کو وفاقی وزیرِ داخلہ محسن نقوی کے ہمراہ نیوز کانفرنس کرتے ہوئے سرفراز بگٹی نے کہا کہ حملے کا آغاز چار دسمبر کی رات 10 بج کر 45 منٹ پر ہوا، جب حملہ آور ایک بڑی گاڑی میں ریکوڈک کیمپ کی جانب بڑھے۔ اُنھوں نے دعویٰ کیا  |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: BBC اردو",
+  "id": 35667214,
+  "cat": "pakistan",
+  "title": "کورونا وائرس کی نئی قسم پی جے 2.1 کا دنیا میں پھیلاؤ، پاکستان میں بھی کیسز کا خدشہ",
+  "sum": "کورونا وائرس وقت کے ساتھ اپنی جینیاتی ساخت تبدیلیاں کرتا ہے اور نئی اقسام سامنے آتی رہتی ہیں، پروفیسر ڈاکٹر سعید خان",
+  "img": "",
+  "body": "کورونا وائرس وقت کے ساتھ اپنی جینیاتی ساخت تبدیلیاں کرتا ہے اور نئی اقسام سامنے آتی رہتی ہیں، پروفیسر ڈاکٹر سعید خان |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Express Urdu",
   "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c8y5x9g5kz20t?at_medium=RSS&at_campaign=rss"
+  "sourceUrl": "https://www.express.pk/story/2848112/corona-virus-new-variant-pj21-spread-worldwide-cases-feared-in-pakistan-2848112"
  },
  {
   "id": 142032632,
@@ -520,6 +597,17 @@
   "sourceUrl": "https://www.express.pk/story/2848090/khanpur-wedding-celebrations-turn-to-mourning-groom-dies-after-room-fills-with-gas-bride-in-critical-condition-2848090"
  },
  {
+  "id": 25512664,
+  "cat": "pakistan",
+  "title": "میانوالی: اغوا کے بعد اسکول ٹیچر کا گینگ ریپ، مسلح درندے زیادتی کی ویڈیو بھی بناتے رہے",
+  "sum": "ملزمان ویڈیو کے ذریعے ٹیچر کو بلیک میل کرتے رہے، رقم کا مطالبہ کیا اور بعد ازاں ویڈیو اس کے منگیتر کو بھی بھیج دی",
+  "img": "",
+  "body": "ملزمان ویڈیو کے ذریعے ٹیچر کو بلیک میل کرتے رہے، رقم کا مطالبہ کیا اور بعد ازاں ویڈیو اس کے منگیتر کو بھی بھیج دی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Express Urdu",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848088/mianwali-school-teacher-gang-raped-after-being-kidnapped-armed-perpetrators-also-filmed-the-assault-2848088"
+ },
+ {
   "id": 48362483,
   "cat": "pakistan",
   "title": "ایم آئی 6 کی سربراہ کا روس پر تخریب کاری، قتل اور سائبر حملوں کا الزام",
@@ -529,6 +617,17 @@
   "author": "ماخذ: Express Urdu",
   "time": "6 دسمبر 2026",
   "sourceUrl": "https://www.express.pk/story/2848087/mi6-chief-accuses-russia-of-sabotage-assassinations-and-cyber-attacks-2848087"
+ },
+ {
+  "id": 186787320,
+  "cat": "politics",
+  "title": "ریکوڈک حملہ بھارتی ایجنسی ’را‘ نے کرایا جس کے شواہد موجود ہیں، وزیر داخلہ",
+  "sum": "حملے کا الرٹ موصول ہوگیا تھا،افغان صوبے کنڑ میں گورنر کی میزبانی میں دہشت گرد تنظیموں کا اجلاس ہوا تھا جس میں القاعدہ، ٹی ٹی پی اور حافظ گل بہادر گروپ موجود تھے",
+  "img": "",
+  "body": "حملے کا الرٹ موصول ہوگیا تھا،افغان صوبے کنڑ میں گورنر کی میزبانی میں دہشت گرد تنظیموں کا اجلاس ہوا تھا جس میں القاعدہ، ٹی ٹی پی اور حافظ گل بہادر گروپ موجود تھے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
+  "author": "ماخذ: Express Urdu",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848086/evidence-exists-that-the-reko-diq-attack-was-planned-by-the-indian-agency-raw-says-interior-minister-2848086"
  },
  {
   "id": 41532942,
@@ -562,105 +661,6 @@
   "author": "ماخذ: Jang",
   "time": "6 دسمبر 2026",
   "sourceUrl": "https://jang.com.pk/news/1639781"
- },
- {
-  "id": 22486379,
-  "cat": "pakistan",
-  "title": "Broken record: A monstrous plan, protection of minorities and meeting Truman",
-  "sum": "In the issues of October 6-12, 1947, Pakistan reiterated its opposition to the partition of Mandatory Palestine at the UN, rightly referring to it as a “monstrosity”. The subsequent Nakba carried out by the Zionists, and",
-  "img": "https://i.dawn.com/large/2026/10/11021618a8042ef.webp",
-  "body": "In the issues of October 6-12, 1947, Pakistan reiterated its opposition to the partition of Mandatory Palestine at the UN, rightly referring to it as a “monstrosity”. The subsequent Nakba carried out by the Zionists, and |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Dawn",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2049245/broken-record-a-monstrous-plan-protection-of-minorities-and-meeting-truman"
- },
- {
-  "id": 100765135,
-  "cat": "pakistan",
-  "title": "گلیمر، تنازعات اور عمران خان سے منسوب افواہیں: زینت امان کی بے باک زندگی پر ’دی ڈرٹی پکچر ٹو‘",
-  "sum": "زینت امان یہ کہتی رہی ہیں کہ ’میں عمران کو صرف ایک اچھا دوست اور خیرخواہ قرار دوں گی۔۔۔ وہاں (پاکستان میں) میں ایک عوامی موضوع بن گئی تھی، لیکن میرے اور عمران کے درمیان شادی کا سوال کبھی پیدا ہی نہیں ہوا۔‘",
-  "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/542c/live/a6488e40-f0d1-11f1-9105-71ad8febac3b.jpg",
-  "body": "زینت امان یہ کہتی رہی ہیں کہ ’میں عمران کو صرف ایک اچھا دوست اور خیرخواہ قرار دوں گی۔۔۔ وہاں (پاکستان میں) میں ایک عوامی موضوع بن گئی تھی، لیکن میرے اور عمران کے درمیان شادی کا سوال کبھی پیدا ہی نہیں ہوا۔‘ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: BBC اردو",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.com/urdu/articles/ck8dv53m5nrpo?at_medium=RSS&at_campaign=rss"
- },
- {
-  "id": 22378049,
-  "cat": "punjab",
-  "title": "Murree receives light snowfall, rain expected to continue in twin cities",
-  "sum": "Youngsters sit around the fire as the temperature falls after light rain in Islamabad on Saturday. — APP RAWALPINDI: Light snowfall occurred in Murree, while rain lashed the twin cities of Rawalpindi and Islamabad on Sat",
-  "img": "https://i.dawn.com/large/2026/12/060322538b834fc.webp",
-  "body": "Youngsters sit around the fire as the temperature falls after light rain in Islamabad on Saturday. — APP RAWALPINDI: Light snowfall occurred in Murree, while rain lashed the twin cities of Rawalpindi and Islamabad on Sat |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Dawn",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2049268/murree-receives-light-snowfall-rain-expected-to-continue-in-twin-cities"
- },
- {
-  "id": 252413282,
-  "cat": "weather",
-  "title": "Malcolm McDowell on the lost art of curiosity",
-  "sum": "Actor discusses new film 'Last Train to Fortune', how moviegoing experience has changed",
-  "img": "",
-  "body": "Actor discusses new film 'Last Train to Fortune', how moviegoing experience has changed |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Express Tribune",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2644198/malcolm-mcdowell-on-the-lost-art-of-curiosity"
- },
- {
-  "id": 139297133,
-  "cat": "sports",
-  "title": "سابق بھارتی کرکٹر دماغ میں خون جمنے کے باعث اسپتال منتقل",
-  "sum": "ڈاکٹروں نے ایک ہفتے تک اسپتال میں رکھنے کا امکان ظاہر کردیا",
-  "img": "",
-  "body": "ڈاکٹروں نے ایک ہفتے تک اسپتال میں رکھنے کا امکان ظاہر کردیا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Express Urdu",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848081/vinod-kambli-hospitalised-brain-blood-clot-2848081"
- },
- {
-  "id": 188435268,
-  "cat": "sindh",
-  "title": "Bilawal urges Sindh people to reject politics of division",
-  "sum": "• PPP to celebrate Culture Day with the theme of Dharti Maa Aahe; Zardari says province embraces others without losing cultural identity • Asad Umar rejects Sindh’s division, seeks changes to Article 140-A ISLAMABAD / KA",
-  "img": "https://i.dawn.com/large/2026/11/201852049581208.webp",
-  "body": "• PPP to celebrate Culture Day with the theme of Dharti Maa Aahe; Zardari says province embraces others without losing cultural identity • Asad Umar rejects Sindh’s division, seeks changes to Article 140-A ISLAMABAD / KA |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Dawn",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2049347/bilawal-urges-sindh-people-to-reject-politics-of-division"
- },
- {
-  "id": 108506214,
-  "cat": "pakistan",
-  "title": "اسرائیلی فوج نے مغربی کنارے پر چھاپے کے دوران فلسطینی نوجوان شہید کر دیا",
-  "sum": "متاثرہ احمد محمد عبدالرزاق ابو سل کو تشویشناک حالت میں بیت المقدس لے جایا گیا تھا",
-  "img": "",
-  "body": "متاثرہ احمد محمد عبدالرزاق ابو سل کو تشویشناک حالت میں بیت المقدس لے جایا گیا تھا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Express Urdu",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848080/israeli-army-kills-palestinian-teen-during-west-bank-raid-2848080"
- },
- {
-  "id": 68256243,
-  "cat": "sindh",
-  "title": "سندھی تہذیب انسانیت کیلئے بے لوث محبت کی عکاس ہے: وزیراعظم شہباز شریف",
-  "sum": "فائل فوٹووزیراعظم شہباز شریف نے کہا ہے کہ سندھی تہذیب انسانیت کے لیے بے لوث محبت کی عکاس ہے۔انہوں نے سندھ کے یومِ ثقافت پر سندھ کے...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-06/b_1639775_095114_updates.jpg",
-  "body": "فائل فوٹووزیراعظم شہباز شریف نے کہا ہے کہ سندھی تہذیب انسانیت کے لیے بے لوث محبت کی عکاس ہے۔انہوں نے سندھ کے یومِ ثقافت پر سندھ کے... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Jang",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1639775"
- },
- {
-  "id": 212383463,
-  "cat": "pakistan",
-  "title": "اسلام کی توہین کسی صورت برداشت نہیں کروں گا، خبیب نورماگومیدوف",
-  "sum": "میرے لیے مسلمان اور اللہ کا بندہ ہونا زندگی کی دیگر تمام کامیابیوں سے زیادہ اہم ہے، سابق عالمی چیمپئن",
-  "img": "",
-  "body": "میرے لیے مسلمان اور اللہ کا بندہ ہونا زندگی کی دیگر تمام کامیابیوں سے زیادہ اہم ہے، سابق عالمی چیمپئن |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں۔",
-  "author": "ماخذ: Express Urdu",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848078/khabib-nurmagomedov-on-respecting-islam-2848078"
  }
 ];
 })();
