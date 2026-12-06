@@ -16,5 +16,34 @@
 <footer class="foot"><div class="wrap"><p class="small">&copy; <span id="yr"></span> Frontier Today</p></div></footer>
 <script src="./js/news.js"></script>
 <script src="./js/article.js"></script>
+<script>
+/* Asal source link button: "مکمل خبر ... لنک دیکھیں" wali line ko clickable button bana deta hai */
+(function(){
+ function run(){
+  var box=document.getElementById('article'); if(!box||box.dataset.srcDone)return;
+  var id=new URLSearchParams(location.search).get('id');
+  var n=(window.NEWS||[]).find(function(x){return String(x.id)===String(id);});
+  if(!n||!n.sourceUrl||!/^https?:\/\//i.test(n.sourceUrl))return;
+  if(!box.children.length)return;            /* article.js ne abhi render nahi kiya */
+  box.dataset.srcDone='1';
+  var en=(n.lang==='en');
+  var txt=n.linkText||(en?'Read the full story at the original source →':'مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←');
+  var a=document.createElement('a');
+  a.href=n.sourceUrl; a.target='_blank'; a.rel='noopener noreferrer nofollow'; a.textContent=txt; a.setAttribute('dir','auto');
+  a.style.cssText='display:inline-block;padding:10px 18px;background:#0a1f3d;color:#fff;border-radius:6px;text-decoration:none;font-size:1rem';
+  var wrap=document.createElement('p'); wrap.style.margin='16px 0'; wrap.appendChild(a);
+  /* purani sirf-text wali line dhoond kar badal do, warna body ke baad laga do */
+  var ps=[].slice.call(box.querySelectorAll('p')), old=null;
+  ps.forEach(function(p){ if(/اصل ماخذ|original source/i.test(p.textContent)) old=p; });
+  if(old) old.replaceWith(wrap); else box.appendChild(wrap);
+  box.querySelectorAll('h1,p').forEach(function(e){ e.setAttribute('dir','auto'); });
+ }
+ run();
+ document.addEventListener('DOMContentLoaded',run);
+ window.addEventListener('load',run);
+ var box=document.getElementById('article');
+ if(box&&window.MutationObserver){ var mo=new MutationObserver(function(){run(); if(box.dataset.srcDone)mo.disconnect();}); mo.observe(box,{childList:true}); }
+})();
+</script>
 </body>
 </html>
