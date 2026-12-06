@@ -29,6 +29,34 @@ FEEDS = [
  ("Geo News", "https://www.geo.tv/rss/1/1"),
 ]
 
+GNE = lambda q: "https://news.google.com/rss/search?q="+urllib.parse.quote(q)+"&hl=en-PK&gl=PK&ceid=PK:en"
+DISTRICT_FEEDS = [
+ ("Tank", GN("ٹانک")), ("Tank", GNE("Tank district Khyber Pakhtunkhwa")),
+ ("Dera Ismail Khan", GN("ڈیرہ اسماعیل خان")), ("Dera Ismail Khan", GNE("Dera Ismail Khan")),
+ ("Peshawar", GN("پشاور")), ("Peshawar", GNE("Peshawar")),
+ ("North Waziristan", GN("شمالی وزیرستان")), ("North Waziristan", GNE("North Waziristan")),
+ ("South Waziristan", GN("جنوبی وزیرستان")), ("South Waziristan", GNE("South Waziristan")),
+ ("Upper South Waziristan", GN("اپر جنوبی وزیرستان")), ("Upper South Waziristan", GNE("Upper South Waziristan")),
+ ("Lower South Waziristan", GN("لوئر جنوبی وزیرستان")), ("Lower South Waziristan", GNE("Lower South Waziristan")),
+]
+
+DIST_KEYS = {"Tank":["tank district","district tank","ٹانک"],
+ "Dera Ismail Khan":["dera ismail khan","d.i. khan","d i khan","dera ismail","ڈیرہ اسماعیل","ڈی آئی خان","ڈیرہ اسمعیل"],
+ "Peshawar":["peshawar","پشاور"],
+ "Upper South Waziristan":["upper south waziristan","south waziristan upper","ladha","اپر جنوبی وزیرستان","اپر ساؤتھ وزیرستان"],
+ "Lower South Waziristan":["lower south waziristan","south waziristan lower","لوئر جنوبی وزیرستان","لوئر ساؤتھ وزیرستان"],
+ "South Waziristan":["south waziristan","جنوبی وزیرستان","ساؤتھ وزیرستان"],
+ "North Waziristan":["north waziristan","miranshah","شمالی وزیرستان","نارتھ وزیرستان","میران شاہ"]}
+TRUSTED = ["dawn","tribune","the news","geo","ary","samaa","dunya","bbc","app.com.pk","associated press of pakistan","jang","express","nawa","aaj","92 news","independent urdu","independenturdu","business recorder","daily times","the nation","pakistan today","radio pakistan","ptv","hum news","24 news","abbtakk","abb takk","urdu point","reuters","al jazeera","anadolu","voa","ڈان","جیو","جنگ","ایکسپریس","اے آر وائی","سماء","دنیا","نوائے وقت","آج نیوز","بی بی سی","انڈیپنڈنٹ","ریڈیو پاکستان","پاکستان ٹوڈے","اے پی پی","اردو پوائنٹ","ہم نیوز","92 نیوز","ٹوئنٹی فور"]
+
+def trusted(src): s=src.lower(); return any(w in s for w in TRUSTED)
+
+def find_district(text):
+    t=text.lower()
+    for d,ks in DIST_KEYS.items():
+        if any(k in t for k in ks): return d
+    return None
+
 KPK = "peshawar khyber pakhtunkhwa kpk swat mardan abbottabad kohat bannu waziristan chitral swabi charsadda mansehra nowshera dera ismail pashtun پشاور خیبر".split()
 CATS = {"sports":"cricket match psl hockey football olympic team won sports کرکٹ","politics":"assembly senate pti pml ppp minister election parliament court govt prime","weather":"rain snow weather flood forecast met office temperature","education":"school university students exam board hec education"}
 BREAKING = "breaking blast attack killed martyred earthquake flood terror encounter".split()
@@ -60,7 +88,7 @@ def parse(xml_bytes, source):
         try: d=parsedate_to_datetime(f.get("pubDate") or f.get("published") or f.get("updated"))
         except Exception: d=datetime.now(timezone.utc)
         if d.tzinfo is None: d=d.replace(tzinfo=timezone.utc)
-        title=clean(f.get("title")); src=source; summ=trim(clean(raw),400)
+        title=clean(f.get("title')); src=source; summ=trim(clean(raw),400)
         if source=="GN":
             src=clean(f.get("source")) or "Google News"
             title=re.sub(r"\s+[-–—]\s+"+re.escape(src)+r"$","",title)
@@ -90,6 +118,8 @@ def classify(it):
     if not cat:
         for c,ws in TOPIC[1:]:
             if any(w in t for w in ws): cat=c;break
+    d=it.get("district") or find_district(it["title"]+" "+it["summary"])
+    if d and cat!="sports": it["district"]=d; cat="districts"
     it["category"]=cat or "pakistan"
     it["breaking"]=any(w in t for w in BREAKING)
     return it
@@ -100,7 +130,7 @@ def to_story(it, hero=False):
     linkText=("مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←" if ur else "Read the full story at the original source →")
     body=(it["summary"]+" |"+linkText) if it["summary"] else linkText
     s={"id":int(hashlib.md5(it["url"].encode()).hexdigest()[:7],16),"cat":it["cat"],"title":it["title"],"sum":it["summary"],
-       "img":it["image"],"body":body,"author":"ماخذ: "+it["source"],"time":f"{d.day} {MONTHS[d.month-1]} {d.year}","sourceUrl":it["url"],"lang":"ur" if ur else "en","linkText":linkText,"sourceName":it["source"]}
+       "img":it["image"],"body":body,"author":"ماخذ: "+it["source"],"time":f"{d.day} {MONTHS[d.month-1]} {d.year}","sourceUrl":it["url"],"lang":"ur" if ur else "en","district":it.get("district",""),"linkText":linkText,"sourceName":it["source"]}
     if hero: s["hero"]=True
     return s
 
@@ -112,14 +142,25 @@ def main():
             got=parse(urllib.request.urlopen(req,timeout=20).read(),src)
             print("ok  ",src,len(got),"items",url[:70]); items+=got
         except Exception as e: print("skip",src,url,e,file=sys.stderr)
+    for dname,url in DISTRICT_FEEDS:
+        try:
+            req=urllib.request.Request(url,headers=UA)
+            got=[dict(x,district=dname) for x in parse(urllib.request.urlopen(req,timeout=20).read(),"GN") if trusted(x["source"])]
+            print("ok  ",dname,len(got),"trusted items"); items+=got
+        except Exception as e: print("skip district",dname,e,file=sys.stderr)
     seen=set(); uniq=[]
     for it in sorted(items,key=lambda x:x["date"],reverse=True):
         k=re.sub(r"\W+","",it["title"].lower())[:60]
         if k in seen: continue
         seen.add(k); uniq.append(classify(it))
-    ur_items=[x for x in uniq if is_urdu(x["title"])][:40]
-    en_items=[x for x in uniq if not is_urdu(x["title"])][:20]
-    uniq=sorted(ur_items+en_items,key=lambda x:x["date"],reverse=True)
+    dist=[]; cnt={}
+    for x in uniq:
+        d=x.get("district")
+        if d and cnt.get(d,0)<8: cnt[d]=cnt.get(d,0)+1; dist.append(x)
+    rest=[x for x in uniq if x not in dist]
+    ur_items=[x for x in rest if is_urdu(x["title"])][:34]
+    en_items=[x for x in rest if not is_urdu(x["title"])][:16]
+    uniq=sorted(dist+ur_items+en_items,key=lambda x:x["date"],reverse=True)
     if len(uniq)<5: print("too few items; keeping old file"); return
     now=datetime.now(timezone.utc); nb=0
     for it in uniq:
