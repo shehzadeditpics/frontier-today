@@ -53,13 +53,18 @@ function filtered(){
   return !q||(n.title+' '+n.sum+' '+label(n.cat)).toLowerCase().includes(q);
  });
 }
+function srcLink(n){
+ if(!n.sourceUrl||!/^https?:\/\//i.test(n.sourceUrl))return '';
+ const t=n.linkText||(n.lang==='en'?'Read the full story at the original source →':'مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←');
+ return `<a class="src-link" dir="auto" href="${esc(n.sourceUrl)}" target="_blank" rel="noopener noreferrer nofollow" style="display:inline-block;margin:8px 0 0;padding:6px 12px;background:#0a1f3d;color:#fff;border-radius:6px;font-size:.85rem;text-decoration:none">${esc(t)}</a>`;
+}
 function card(n){
  const poster=n.video?A+'placeholders/video-placeholder.jpg':n.img;
  return `<article class="card" tabindex="0" data-id="${n.id}">
   <div class="${n.video?'video':''}">${img(poster,n.title,n.cat)}</div>
   <div class="card-body">
    <span class="tag"><img src="${iconOf(n.cat)}" alt="" data-fallback="icon">${esc(label(n.cat))}</span>
-   <h3>${esc(n.title)}</h3><p>${esc(n.sum)}</p>
+   <h3 dir="auto">${esc(n.title)}</h3><p dir="auto">${esc(n.sum)}</p>${srcLink(n)}
    <div class="by"><img src="${A}placeholders/author-placeholder.png" alt="" data-fallback="author"><span class="meta">${esc(n.author)} &middot; ${esc(n.time)}</span></div>
   </div></article>`;
 }
@@ -73,7 +78,7 @@ function renderHero(){
  const [m,...rest]=featured;
  $('#heroSection').innerHTML=`<article class="hero-main" data-id="${m.id}">${img(m.img,m.title,m.cat)}
   <div><span class="kicker"><img src="${iconOf(m.cat)}" alt="" data-fallback="icon">${esc(label(m.cat))}</span>
-  <h1>${esc(m.title)}</h1><p>${esc(m.sum)}</p><p class="meta">${esc(m.author)} &middot; ${esc(m.time)}</p></div></article>
+  <h1 dir="auto">${esc(m.title)}</h1><p dir="auto">${esc(m.sum)}</p>${srcLink(m)}<p class="meta">${esc(m.author)} &middot; ${esc(m.time)}</p></div></article>
   <div class="hero-side">${rest.map(card).join('')}</div>`;
  wire($('#heroSection'));
 }
@@ -99,6 +104,7 @@ function renderStatic(){
 function setCat(c){state.cat=c;renderTabs();renderList();$('#tabs').classList.remove('open');$('#burger').setAttribute('aria-expanded','false');}
 
 document.addEventListener('click',e=>{
+ if(e.target.closest('a.src-link'))return; /* asal source link: naye tab mein khulne dein */
  const t=e.target.closest('.tab');if(t)return setCat(t.dataset.cat);
  const d=e.target.closest('.chip');if(d){state.q=d.dataset.d;$('#q').value=state.q;return setCat('all');}
  if(e.target.closest('a[data-id]'))e.preventDefault();
