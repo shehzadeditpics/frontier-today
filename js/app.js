@@ -102,7 +102,8 @@ document.addEventListener('click',e=>{
  const t=e.target.closest('.tab');if(t)return setCat(t.dataset.cat);
  const d=e.target.closest('.chip');if(d){state.q=d.dataset.d;$('#q').value=state.q;return setCat('all');}
  if(e.target.closest('a[data-id]'))e.preventDefault();
- /* Hook: open the article page here, e.g. location.href='article.html?id='+id */
+ const c=e.target.closest('[data-id]');
+if(c)location.href='article.html?id='+c.dataset.id;
 });
 $('#searchForm').addEventListener('submit',e=>{e.preventDefault();state.q=$('#q').value;renderList();});
 $('#q').addEventListener('input',e=>{state.q=e.target.value;renderList();});
