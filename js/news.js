@@ -48,6 +48,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 196806175,
+  "cat": "balochistan",
+  "title": "سلامتی کونسل کی ریکوڈک کان کنی منصوبے پر دہشتگردوں کے حملے کی شدید مذمت",
+  "sum": "اقوام متحدہ کی سلامتی کونسل نےبلوچستان کے ضلع چاغی میں ریکوڈک کان کنی منصوبے پر دہشتگردوں کے حملے کی شدید مذمت کی ہے اور اسے بزدلانہ...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-08/b_1640277_043313_updates.jpg",
+  "body": "اقوام متحدہ کی سلامتی کونسل نےبلوچستان کے ضلع چاغی میں ریکوڈک کان کنی منصوبے پر دہشتگردوں کے حملے کی شدید مذمت کی ہے اور اسے بزدلانہ... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1640277",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
+ },
+ {
   "id": 33826022,
   "cat": "pakistan",
   "title": "ریکوڈک میں دہشتگردی: یورپی یونین کی مذمت، پاکستان سے اظہار یکجہتی",
@@ -61,6 +76,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
+ },
+ {
+  "id": 154469215,
+  "cat": "politics",
+  "title": "Parliament to vote on extension of KP governor's rule today",
+  "sum": "The Parliament House in Islamabad. — X@NAofPakistan/File Proposed extension of governor's rule will take effect from Dec 11.Governor rule requires parliamentary nod every two months.It can't remain in force for more than six months, per Constitution. <p...",
+  "img": "https://www.geo.tv/assets/uploads/2026-12-08/694235_034938_updates.jpg",
+  "body": "The Parliament House in Islamabad. — X@NAofPakistan/File Proposed extension of governor's rule will take effect from Dec 11.Governor rule requires parliamentary nod every two months.It can't remain in force for more than six months, per Constitution. <p... |Read the full story at the original source →",
+  "author": "ماخذ: Geo News",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://www.geo.tv/latest/694235-parliament-to-vote-on-extension-of-kp-governors-rule-today",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Geo News"
  },
  {
   "id": 107237504,
@@ -183,6 +213,51 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 241265874,
+  "cat": "pakistan",
+  "title": "یمن میں سعودی فضائی حملے میں نو افراد ہلاک، 20 زخمی: حوثیوں کا دعویٰ",
+  "sum": "حوثیوں سے وابستہ ذرائع ابلاغ کے مطابق پیر کو یمن کے دارالحکومت صنعا اور تین دیگر صوبوں میں ہونے والے سعودی فضائی حملوں میں کم از کم نو افراد ہلاک اور 20 زخمی ہو گئے ہیں۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/355e/live/948570d0-f273-11f1-a094-5fdc692f3e33.png",
+  "body": "حوثیوں سے وابستہ ذرائع ابلاغ کے مطابق پیر کو یمن کے دارالحکومت صنعا اور تین دیگر صوبوں میں ہونے والے سعودی فضائی حملوں میں کم از کم نو افراد ہلاک اور 20 زخمی ہو گئے ہیں۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c6n90q103yx4t?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
+  "id": 87967733,
+  "cat": "pakistan",
+  "title": "The New Covid Variant PJ.2.1 Appeared in a Single Evolutionary Leap",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Forbes",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONzhwWkxOTDNMX3F4ZTM0V0pka1p6b2J4bm5KZkM2RXN2YWp5enJ5UEc1QjBUQ2owOTB3T1JFUFU2UEFzRVZoS3NSTlNDVUtHcnNjU1ZrQjJnSlY2Rm9oMHpZM1labnNwMTJlQ3FjNl9LN2RxaXBkYWFXdTNfejFJZGpsMWdacmVqVXBvc1BCeHIzRlVndU0zdUNhM0c0em0tRWZ5VlRSMjY?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Forbes"
+ },
+ {
+  "id": 150807675,
+  "cat": "pakistan",
+  "title": "UN Security Council condemns deadly militant assault on Pakistan’s Reko Diq mine",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Arab News",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdlBncy1uOWl4cnNXdExaMGFvbGNQampVR0c3UWtBb0lrS3hoWHlTc1QzSklFTVVJVW54eHNYaDJEU1J2cFlCWXo3enctYXY3VWJmVG5WZUtQdVkxbkJZeVF6UzZfLUlLNVNmaTNPVjN4ZGpyb3doRjVDNG9laTJzT2tXZS1KZUluZVBKNUZxUHJlVUgyUnh3RkhCX1NSYlNjX2dVOWpDak5DcGo1MHZnY1M2cXdZd1NmVlE?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Arab News"
+ },
+ {
   "id": 246208102,
   "cat": "kpk",
   "title": "خیبر پختونخوا کے 3 سینئر پولیس افسران کی خدمات بلوچستان حکومت کے سپرد",
@@ -211,36 +286,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 241265874,
-  "cat": "pakistan",
-  "title": "یمن میں سعودی فضائی حملے میں نو افراد ہلاک، 20 زخمی: حوثیوں کا دعویٰ",
-  "sum": "حوثیوں سے وابستہ ذرائع ابلاغ کے مطابق پیر کو یمن کے دارالحکومت صنعا اور تین دیگر صوبوں میں ہونے والے سعودی فضائی حملوں میں کم از کم نو افراد ہلاک اور 20 زخمی ہو گئے ہیں۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/355e/live/948570d0-f273-11f1-a094-5fdc692f3e33.png",
-  "body": "حوثیوں سے وابستہ ذرائع ابلاغ کے مطابق پیر کو یمن کے دارالحکومت صنعا اور تین دیگر صوبوں میں ہونے والے سعودی فضائی حملوں میں کم از کم نو افراد ہلاک اور 20 زخمی ہو گئے ہیں۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c6n90q103yx4t?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
- },
- {
-  "id": 169114935,
-  "cat": "pakistan",
-  "title": "Stock Market Today: Tesla Shares Slide After SpaceX Merger Talks End — Live Updates",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: WSJ",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSlZvQnkta2NVaUs4NWg2cGRfUVFmS2ZteXI5bUxfTTJVLVFfeURlcmZENWJDaDRXbUtqMGxPMmR1V3BaRUs5OHhldHdoN2plT2VRWDJ5VjBpREoxSjhjSFlwUkRIV0RCQ1U4MFl4R2VMeVkza2llbzhuQnAwdU5ETnF6dXJGT0U?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "WSJ"
  },
  {
   "id": 56686589,
@@ -331,21 +376,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 261508666,
-  "cat": "pakistan",
-  "title": "Pakistanis hold candlelight vigil for Australian and 2 South Africans killed in mining camp attack",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Washington Post",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOamkxeWo5TEJLN3h3ZXFSQ1B1RkdDMmRJRnlHQmU2aW5KVG1YSDUxOE5sOHRWR1lWRTI2YmpEeDM0bFdNdDJVMkJNVWpYc1Q1cWF3QjA3TnRQRHU2VUR3UGh0R0hrMTZLUGxLQmhYaW5pR0VtRHhpRWpLVUZYb0pmR25vNVVPQTVZbF9xTmJXRnZMOUhxMEdrSm91Sk5tZ3BMZmxtaXBXRV9hRUFTLXVfblBRUW5ETnRPWWRuRUcxSElaVG4wVG0yOE9FSmtWRjdOMktsLV9PRmhRcThnRmd3azQzbV9MMXhD?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Washington Post"
  },
  {
   "id": 54830225,
@@ -468,6 +498,21 @@
   "sourceName": "Express Tribune"
  },
  {
+  "id": 153169026,
+  "cat": "pakistan",
+  "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Bloomberg.com",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Bloomberg.com"
+ },
+ {
   "id": 108484601,
   "cat": "pakistan",
   "title": "مستقل سیاسی تصفیہ کی تلاش",
@@ -571,36 +616,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 95817850,
-  "cat": "pakistan",
-  "title": "Oil Steady After Two-Day Drop as Middle East Hostilities Persist",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Bloomberg.com",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQVd2R1l3SWs3ejNaMXlpcFBRdjNWZktGb3V2TFFhem5xd1ZmRkhxckhQTm1Ya2JITzRuRTdWMG5jWFpZc2pSTFJ3STJHbnhjeUVOcmVpUXNIcVliSS1CS0c3RUdZZnFBX0hwQ0VseVFyRVZFS0RVTHlLbUNUSTlJV0l6ZmtLTXg4TlA0WkhXWmtWNTVCcV94YUV3Sk4?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Bloomberg.com"
- },
- {
-  "id": 194288217,
-  "cat": "pakistan",
-  "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Al Jazeera",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUIwbnJiQVBickVidERYbE05RlJkT2dmcExpd1c1MXhkeFNuUHhwQjdreTFib3lBRDltZ1NpVUY1X1FJanhzSWlGQnN4bFdaYTQ5OXpHdVBNb1A4M001dlBiTS1ZMk9EQ0FKUlVUaVJMVl9HM3o3dlY2a2hVWEtScVJabDNfd0hhTnptN2VyZjhqMWhxWkFpSG1FRmlaLXd5MHRHUlFn0gGrAUFVX3lxTE9sM2xvSEVDekxsSW5QUmEwa19RY00yZFNQSnE5V0dxODVuZXZaZHNtWHZQTHdsQkx3VVJYQVM4bGNKTFdMVEZuTHJtdU1hd2M2T2NKSEx4TGtYNUoxS0hVMnRpc2JMbG9pTElPVXNVU25fUDdIWEJwV2M0aG1EQTFBeWVrRmNzd1RTZmRfaWRhczllVVdKSDE4NU1VRUFCRlpCOURiLVd4V050OA?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Al Jazeera"
  },
  {
   "id": 245457740,
@@ -738,21 +753,6 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 264136014,
-  "cat": "pakistan",
-  "title": "7 نومولود کو انجیکشن لگا کر قتل کرنے والی نرس بے قصور ہے؛ ڈاکٹر کے بیان نے ہلچل مچادی",
-  "sum": "36 سالہ نرس لوسی لیٹبی سات بچوں کے قتل اور سات دیگر کو قتل کرنے کی کوشش میں 15 عمر قید کی سزائیں کاٹ رہی ہے",
-  "img": "",
-  "body": "36 سالہ نرس لوسی لیٹبی سات بچوں کے قتل اور سات دیگر کو قتل کرنے کی کوشش میں 15 عمر قید کی سزائیں کاٹ رہی ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "7 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848317/lucy-letby-case-new-police-probe-doctor-claims-2848317",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
   "id": 117571091,
   "cat": "districts",
   "title": "Peshawar Roti Price Hike | Rs 35 Roti | Food Inflation Pakistan - Aaj News",
@@ -858,6 +858,21 @@
   "sourceName": "Pakwheels"
  },
  {
+  "id": 58473381,
+  "cat": "districts",
+  "title": "N Waziristan relieves six absentee doctors",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "5 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSGY4YXN3LS1BZmNQZUliR3h0dy16SUxTRUhiUk80ZTZTelczRGZRZ0RsbXRtRDU2eEhuR1dnUWNWOXA2dEdWTU5IWVBIV09KdzZNeC1iTlFyNXRjdmFhQUNlNWVCRG9VRUNTbk5Fb3Raa0hiWWtNcE16M2hTeThIZmNsZzYxQdIBjgFBVV95cUxQMmRPbW0zRWp6a3FZRGZna2hoOTZzYW4tdlFMb3hLblNMU18xbXpsOVhNRVQzcU83S2kyNDZfRjFZaGR5TUdXTXQ5cUlLNlBNZjVTZEp6NE5RMGFCVXR4c1o5MENycC1RMTc3YTVUR0M4UzZESGYyeG0xYjBHcFJfa2luUEFtT0d5TjFuV0hB?oc=5",
+  "lang": "en",
+  "district": "South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
   "id": 224635750,
   "cat": "districts",
   "title": "Peshawar police ban road blockades during rallies",
@@ -948,36 +963,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 106626441,
-  "cat": "districts",
-  "title": "Field Marshal Munir visits North Waziristan, reviews security situation",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Business Recorder",
-  "time": "20 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUEhweFE3WWRyVVVicUZKazNwSnBwWHNJYjJ6MkhhRE1fTDc0bGZrbHZwNi1qTDkwV183UHhJdGVHVmZxYUdQNzZqM016czJ3a1BYVV9tOWlUWHU2OEtNNXZVUXJTQXpscTV5Z2NGS05LbElkWG5KLUVCZXE5NlNtTEhnVEFLMHRjZmRCdV9nU1ZKZXEyc1JMeDlqcEc3R1hfS0RBTktmOVVkUDZtQ2pZ0gFWQVVfeXFMTVh2NzZYNnRjVEVQWmxLSE9qZlowYm9qUzBNXzJpZ2VQZ3VFdjhHeldWU2E1TUdDbjI4Z21NM1lVcHMyVlV2c1lmQkFqTWlBeGw3WVFTclE?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Business Recorder"
- },
- {
-  "id": 159448595,
-  "cat": "districts",
-  "title": "CDF Munir vows to 'decisively eliminate terrorism' from K-P in North Waziristan visit",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "20 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWjdBUV9yb0s2QTVDSm05YTZtYnZCMFNDSTNhTVpkcXl1OVhRUXlTdFBSSzBGSVFxWTR5WklrdElnOVVkVWVINnE4QkRtMnNNWnRrVG1nN1QtTDY4RV9ONzFBbnpuUUpQOWJOQmItTFNfMTlSVlRybmtSZlkyWjBXMVB0dUJsR2ZOVWNkZ1dnM05PZWJsclEzN25wbC0wcm9ScGlWNnJIR0oxUl80a192SVVmRmNia3hhSHfSAcIBQVVfeXFMTWlKR05RQ1J1c3dlUFFPeXFwQnRhVFpoVjA2RGtHeHcxZjJrMjVmVDU3UWdNQzU0Wm5qOXBteW5uTktZdmhJeHFNVEpzakZMSmRqNDRlcUdKVVpQaUFqXzFYNnpPajR0R28ybFFHNVRDOVAzSTJZazdnbzVrUC1uZ1hhY1hKZzM5UGYtVXRxVDhQcHF4N1N5R2s1UXpJMGdMSkp0YVpjc3JQakQwcFBBQmk2UTZydUtBUG1qcC1GUVBWRkE?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
   "id": 249084417,
   "cat": "districts",
   "title": "Pakistan Army Chief Vows to Eliminate Militancy During Visit to North Waziristan",
@@ -1023,21 +1008,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 209234047,
-  "cat": "districts",
-  "title": "Major among soldiers embraced martyrdom: 24 terrorists killed in separate IBOs in North Waziristan, Balochistan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Business Recorder",
-  "time": "15 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQlhGOVVHZ0d5T3pkZHZuMjhsVXFpc3FadE1wS2ZHRWh3X1Jsc3ZtbWNxdm5xNkt3aldrUTFnRFR0UUJKQzBubmFLRDRIcmtuMGgzUy1CZ1hmNEN3eXpSOEtyemEwcDdIU09Sb2FjdEdUbE9lRU9XQVYzWVJPemVtUE5iNHY0dzNDX3E0a3ZTVmFhWElHc090QV9MWkdSWkkwTmduaTlSdHk4S2hHYVZjdDlJOFZPSk9BTlE3Smg5aGNHQ2M3dGNFME91Uk4zVEg5MThaM2d1RDU4cFdhYkFrZUVhNNIBVkFVX3lxTE9jT3ltT2NTdzI2eTJ1ZUZjOUlHbXFsT3VpNFp5YkdiYWN3eGQ1VXpmbXhDSWtpc1ZOSXZiM2g0U2h5OG9XWV96X056NnFqTG9wajVwNGl3?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Business Recorder"
- },
- {
   "id": 4872386,
   "cat": "districts",
   "title": "Two soldiers martyred, 16 terrorists killed in K-P operations: ISPR",
@@ -1068,21 +1038,6 @@
   "sourceName": "Anadolu Ajansı"
  },
  {
-  "id": 21681307,
-  "cat": "districts",
-  "title": "Major among four soldiers martyred, 24 terrorists killed in Balochistan, KP operations: ISPR",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Business Recorder",
-  "time": "14 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ2hZeGlDWTQzdk5ieGpXd3d4UUN0R282WlUyOGxTU0oySW5rYVJWV2JPX1JrenpQQV9mZ20zQnRKODl3cmM3WmxRUDEzSFZPTnptbFhMUlBlbTc4REliaDZRS2d4S20zSVBhOXd4RloxU05nSW1ZVldmci15SF9hbkY5am0xbF9Oa2FlVFk0clJWTGNTTTFHM3hXb1dvbTBKYTdrd0NobHhNS3N5QXA5ak1qVHpybGtGZ3fSAVZBVV95cUxNVjBPeUJXcXB6SHNVY3VuZXh5NjBXbWVNOThLV3EwU1hQRXEyOV92WGI4YmlkWEp4blFrWXRwOGpuYXpNV3BtWXAzekp5R0hYYURqZXhaZw?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Business Recorder"
- },
- {
   "id": 223931343,
   "cat": "districts",
   "title": "3 killed, 13 injured in collision of coach and motorcycle in KP's DI Khan",
@@ -1094,6 +1049,36 @@
   "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAyUVlCbmF4SnpNS2JXbjlPcm9Ca2RjT1BCM3RtbGVTOFo0YkFObktVNzJPMkFYcmxkWTVBckN3dHl5b1Byd2JOYQ?oc=5",
   "lang": "en",
   "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 153186850,
+  "cat": "districts",
+  "title": "Matric exams postponed in North Waziristan due to security situation",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "10 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAtZml2dEw5b3dwc0dxQVNhX0ZEVXNGZFVwNzFqclBKSlliRlR2VlcwV3FKR1haaFZZbnRhQU1WT3liVjk3WVFURQ?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 131326346,
+  "cat": "districts",
+  "title": "Security forces neutralise terrorists’ hideouts in North Waziristan’s Mir Ali: ISPR - Pakistan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "9 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ucXBtbDdWTUNPTFprRThaYTJ1ZGVqbXdCWW5PeTNwT3lmV0FTZHhtRThjcXlELVlkaFpVSU1aajRyUnZoZjhBeQ?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
  },
@@ -1278,6 +1263,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 61065626,
+  "cat": "districts",
+  "title": "Policeman martyred in North Waziristan attack",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "28 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5saUlVbDFzUzk2d09MdTVWcVg5dTFwYkg5YklKUzhLX2JFSTlIMVR1Q01xemlVX3F3UnJJNE5aNGRCdDZ3dUkxQQ?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
   "id": 24078231,
   "cat": "districts",
   "title": "Army destroys Afghan border check posts after 5 of a family injured, one killed in Angoor Adda: official",
@@ -1353,21 +1353,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 194070030,
-  "cat": "districts",
-  "title": "13 measles cases recorded in South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "21 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTT0g4V0Y0anpvZldodTNyR2FXRjg5SVRKQms4SGxOUEN5X2Q2UnZ1VzUzS1dBNzhNd0ZJZVh0WnZWZU5JWXYtUg?oc=5",
-  "lang": "en",
-  "district": "South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 85898033,
   "cat": "districts",
   "title": "Ram Leela Temple in Dera Ismail Khan sealed amid demolition fears",
@@ -1381,6 +1366,21 @@
   "district": "Dera Ismail Khan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 166999791,
+  "cat": "districts",
+  "title": "Khawaja Asif denies military seeking mineral licences in KP",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: ARYnews.tv",
+  "time": "17 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZUpTSXBiMWdaVlFITnlzWmlLck5fUXVkM3dnenhESnQxdkRhZGlaV0huVlJqb3hoRnU1NFhrZm5qQkF2V09vRm5TaXdWQ2dBUWRNbk9xeWFwVDBlZWRFRkF6WnNNVW9Iem5TWTh6WFkzdmtyd3ZxT3VYODJnRlFRNXRmYWI?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "ARYnews.tv"
  },
  {
   "id": 35927895,
@@ -1563,21 +1563,6 @@
   "sourceName": "The Express Tribune"
  },
  {
-  "id": 21235342,
-  "cat": "districts",
-  "title": "PHC orders ‘fair policy’ for ex-Fata reserved seats in medical and dental colleges",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "5 جولائی 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9GNHFDaDlBOUxVVTlzeE95RUd3Y244TUtKc1ZLZDlDX0M1aW5sZ3owcDhQV0xlbklyYm1kM0NkdlJWaXVhUU55eQ?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 196914176,
   "cat": "districts",
   "title": "SHO among 7 police personnel kidnapped in South Waziristan",
@@ -1591,6 +1576,21 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 32944636,
+  "cat": "districts",
+  "title": "SHO and BDU Members Kidnapped After UXO Mission in S. Waziri",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Pakistan Today",
+  "time": "24 جون 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOal82dFQwVU1ZMk1PblUwaFNrNVZkWk9nbEo4LXVHVWFIY09KOFdfYnA2WkxEZUZqVHZoVlNqZTJYajA2N3lLUzN5aVhfYW9xdlBCZ2Q3RnJJaXhJNHFXdzhhT0RUVlZmWlpYcFJOdFU4RUNFMmVPQS1DOEl2dU4tRDd1YlNFX25kY2tGU21ySldETjVzU3RqMzRVdV9zRng0QXA5cHl1SkQ1X09YX2NHQ21QTVAtZTJpNGxueVFlUU1OVy02RzVVaDF5VQ?oc=5",
+  "lang": "en",
+  "district": "Upper South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Pakistan Today"
  }
 ];
 })();
