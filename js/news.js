@@ -18,21 +18,6 @@
   "hero": true
  },
  {
-  "id": 85200112,
-  "cat": "breaking",
-  "title": "On Babri mosque demolition anniversary, FO urges world to act on challenges faced by India's minorities",
-  "sum": "The Foreign Office (FO) on Sunday called on the international community to acknowledge the challenges faced by religious minorities in India and play their role in their protection. The statement was issued on the anniversary of the demolition of the Babri mosque in India’s Ayodhya. In 1992, a Hindu mob destroyed the famous mosque, triggering riots that killed about 2,000 people across India,…",
-  "img": "https://i.dawn.com/large/2019/03/5c82238f52a4e.jpg",
-  "body": "The Foreign Office (FO) on Sunday called on the international community to acknowledge the challenges faced by religious minorities in India and play their role in their protection. The statement was issued on the anniversary of the demolition of the Babri mosque in India’s Ayodhya. In 1992, a Hindu mob destroyed the famous mosque, triggering riots that killed about 2,000 people across India,… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2049441/on-babri-mosque-demolition-anniversary-fo-urges-world-to-act-on-challenges-faced-by-indias-minorities",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 129716615,
   "cat": "breaking",
   "title": "حوثیوں کا ریاض میں الفیصلیہ ٹاور پر حملہ، سعودی عرب نے ’معمولی نقصان‘ کی تصدیق کر دی",
@@ -46,6 +31,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "BBC اردو"
+ },
+ {
+  "id": 54114019,
+  "cat": "breaking",
+  "title": "کراچی، نامعلوم افراد کی فائرنگ سے پولیس اہلکار زخمی، ملزمان فرار",
+  "sum": "زخمی اہلکار کی شناخت 27 سالہ احمر کے نام سے ہوئی ہے",
+  "img": "",
+  "body": "زخمی اہلکار کی شناخت 27 سالہ احمر کے نام سے ہوئی ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848158/karachi-police-officer-injured-in-firing-by-unidentified-individuals-suspects-flee-2848158",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 69377110,
@@ -132,6 +132,36 @@
   "author": "ماخذ: Dawn",
   "time": "7 دسمبر 2026",
   "sourceUrl": "https://www.dawn.com/news/2049412/two-routes-reopen-several-remain-closed-in-karachi-as-sindhi-culture-day-rallies-end",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 37283726,
+  "cat": "pakistan",
+  "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Guardian",
+  "time": "7 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS0NnZjNkcXBCTDhDczloR083VHhpcW1SNEJUV1l6aVhQdnZWdUxGWVk0R2hwRTc5ZWVlX1NleDl5b1pXTG5QbHd2QWhETWZOZk9udlo2NDBjOGRIMEFscE1qb0FSeW9qRjJOZEJCdHFVUlRiN2psOUdab2pDMlNQeHl5ZUVvU2M?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Guardian"
+ },
+ {
+  "id": 85200112,
+  "cat": "pakistan",
+  "title": "On Babri mosque demolition anniversary, FO urges world to act on challenges faced by India's minorities",
+  "sum": "The Foreign Office (FO) on Sunday called on the international community to acknowledge the challenges faced by religious minorities in India and play their role in their protection. The statement was issued on the anniversary of the demolition of the Babri mosque in India’s Ayodhya. In 1992, a Hindu mob destroyed the famous mosque, triggering riots that killed about 2,000 people across India,…",
+  "img": "https://i.dawn.com/large/2019/03/5c82238f52a4e.jpg",
+  "body": "The Foreign Office (FO) on Sunday called on the international community to acknowledge the challenges faced by religious minorities in India and play their role in their protection. The statement was issued on the anniversary of the demolition of the Babri mosque in India’s Ayodhya. In 1992, a Hindu mob destroyed the famous mosque, triggering riots that killed about 2,000 people across India,… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2049441/on-babri-mosque-demolition-anniversary-fo-urges-world-to-act-on-challenges-faced-by-indias-minorities",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
@@ -228,6 +258,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 110786157,
+  "cat": "pakistan",
+  "title": "Tianwen 2 conducts 1st asteroid sampling",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: China Daily Global Edition",
+  "time": "7 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM3VreVlUUGlVZnA0ZTFZWFNrcWE5V05sMzdHSFBYNF9ocUczR1VVUDJpM1ZiMEpaV0M4YU5odUhfZlRBbnlDVEQ0NFRheHBYelhNM0JQcXdZTGtlZ1VldFNmb19RcTVPRjd6WkxJLS1nWGdqbVpHUUxIcERFRjlHMWZB?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "China Daily Global Edition"
+ },
+ {
   "id": 123590276,
   "cat": "politics",
   "title": "US Senate Democratic leader Chuck Schumer to retire in 2028 after a nearly 5-decade career",
@@ -303,6 +348,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 156148834,
+  "cat": "pakistan",
+  "title": "Hezbollah supporters block Beirut airport route amid government clashes",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: France 24",
+  "time": "7 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdEctUjNBSDlrWkxlQ1oxY1NlOGpQU3NYNWRBQ1pFX3NDX0c0aFpqNF91OVd0VVJPejNNbEJXS3FZdXNEMUFRa3c1TGhVZ2NWRGhmZnVsd3k1N1poNV9PcHZHUXY3cDBGTWxjLWxWU2ZBWW1jVUd1V0ZlcE5QOFlBZXFWQUc1akttaU12bUxQbTR1NVQ5WXE0Y3o4dldXclRkY283VlZTbVJ0dkM5OWoyTVEyWC1QcmlneFBkaQ?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "France 24"
+ },
+ {
   "id": 114039425,
   "cat": "punjab",
   "title": "CDF meets German FM, pledges to strengthen bilateral cooperation in defence, security",
@@ -318,19 +378,19 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 63873717,
+  "id": 161133219,
   "cat": "pakistan",
-  "title": "Downed US F-16 was mistakenly shot down by American aircraft",
+  "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
-  "author": "ماخذ: Financial Times",
+  "author": "ماخذ: Reuters",
   "time": "7 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNXzRRZHBxVkhESW1QSnNzOUdPMUtmYzVaY0E1TWplQk9pOEdSVWZVYy02VmxYRHJkU204bXowMEFiaVo0VzJVRm5RanN2dGI5SU1ibWZaYlJzMnJEdmJLSW5BdE5lRENKX1pKOTRqZkQwOXo1cmp5eFFhV0VLSkdoaUVsUTQ?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Financial Times"
+  "sourceName": "Reuters"
  },
  {
   "id": 42774251,
@@ -408,30 +468,15 @@
   "sourceName": "Express Tribune"
  },
  {
-  "id": 188256397,
+  "id": 101614241,
   "cat": "pakistan",
-  "title": "Who will pay for new provinces?",
-  "sum": "Before seeking larger share, provinces must be able to broaden revenue base",
+  "title": "Revising colonial forest laws for sustainable forestry",
+  "sum": "Outdated regulations, ownership issues continue to fuel deforestation",
   "img": "",
-  "body": "Before seeking larger share, provinces must be able to broaden revenue base |Read the full story at the original source →",
+  "body": "Outdated regulations, ownership issues continue to fuel deforestation |Read the full story at the original source →",
   "author": "ماخذ: Express Tribune",
   "time": "6 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2644251/who-will-pay-for-new-provinces",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
- },
- {
-  "id": 78364740,
-  "cat": "pakistan",
-  "title": "Tax compliance is a governance problem",
-  "sum": "Trust and enforcement quality, not tax-paying culture, shape willingness to pay",
-  "img": "",
-  "body": "Trust and enforcement quality, not tax-paying culture, shape willingness to pay |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2644252/tax-compliance-is-a-governance-problem",
+  "sourceUrl": "https://tribune.com.pk/story/2644256/revising-colonial-forest-laws-for-sustainable-forestry",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
@@ -513,21 +558,6 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 237320663,
-  "cat": "pakistan",
-  "title": "Houthi drone strikes iconic Riyadh tower",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Al Jazeera",
-  "time": "7 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Al Jazeera"
- },
- {
   "id": 30593886,
   "cat": "sports",
   "title": "شاہین آفریدی کا ورلڈ کپ 2027 تک لیگ کرکٹ سے دور رہنے کا فیصلہ",
@@ -603,6 +633,36 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
+  "id": 108399048,
+  "cat": "pakistan",
+  "title": "لندن؛ سونے کی قیمت میں ہوشربا اضافہ؛ شہری زیادہ منافع کیلیے دھڑا دھڑ زیور بیچنے لگے",
+  "sum": "ایک ہی سونے کے زیورات کے لیے مختلف کاروباری اداروں کی جانب سے 1100 سے 1900 پاؤنڈ تک کی پیشکشیں سامنے آئیں",
+  "img": "",
+  "body": "ایک ہی سونے کے زیورات کے لیے مختلف کاروباری اداروں کی جانب سے 1100 سے 1900 پاؤنڈ تک کی پیشکشیں سامنے آئیں |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848139/gold-price-raise-in-london-2848139",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 31448763,
+  "cat": "punjab",
+  "title": "حوثیوں نے سعودی عرب کے الفیصلیہ ٹاور پر حملے کی ذمہ داری قبول کرلی، مزید حملوں کی دھمکی",
+  "sum": "سعودی اتحادی فوج کے ترجمان میجر جنرل ترکی المالکی نے کہا کہ ریاض میں ایک دفتری عمارت کو پروجیکٹائل سے نشانہ بنایا گیا",
+  "img": "",
+  "body": "سعودی اتحادی فوج کے ترجمان میجر جنرل ترکی المالکی نے کہا کہ ریاض میں ایک دفتری عمارت کو پروجیکٹائل سے نشانہ بنایا گیا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "6 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848138/houthi-accept-responsibility-to-attack-tower-in-riyadh-2848138",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
   "id": 42336249,
   "cat": "sindh",
   "title": "کراچی: جلتی سگریٹ بستر میں رکھ کر سوجانے سے ایک شخص جھلس کر جاں بحق",
@@ -646,21 +706,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 264255571,
-  "cat": "politics",
-  "title": "PTI rejects 'misleading narrative' that Bushra Bibi refused medical treatment",
-  "sum": "The PTI has maintained that Bushra Bibi, the spouse of former prime minister and party founder Imran Khan, did not refuse medical treatment, condemning what it called a “misleading narrative”. “The core committee strongly condemns the misleading narrative suggesting that Bushra Bibi has refused medical treatment,” a statement released by the PTI on Sunday said following an overnight meeting of…",
-  "img": "https://i.dawn.com/large/2026/03/2920411699190c5.webp",
-  "body": "The PTI has maintained that Bushra Bibi, the spouse of former prime minister and party founder Imran Khan, did not refuse medical treatment, condemning what it called a “misleading narrative”. “The core committee strongly condemns the misleading narrative suggesting that Bushra Bibi has refused medical treatment,” a statement released by the PTI on Sunday said following an overnight meeting of… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2049432/pti-rejects-misleading-narrative-that-bushra-bibi-refused-medical-treatment",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 184992591,
@@ -717,51 +762,6 @@
   "author": "ماخذ: جنگ",
   "time": "6 دسمبر 2026",
   "sourceUrl": "https://jang.com.pk/news/1639827",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 214306397,
-  "cat": "pakistan",
-  "title": "سیف علی خان کے بیٹے کا پیدائشی طور پر سماعت کی کمزوری کا اعتراف",
-  "sum": "ابراہیم علی خان اور سارہ علی خان نے کرن جوہر کے پروگرام میں شرکت کی جس کا پرومو جاری کردیا گیا ہے",
-  "img": "",
-  "body": "ابراہیم علی خان اور سارہ علی خان نے کرن جوہر کے پروگرام میں شرکت کی جس کا پرومو جاری کردیا گیا ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848134/saif-ali-khans-son-admits-to-being-born-with-hearing-impairment-2848134",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 94667045,
-  "cat": "pakistan",
-  "title": "واٹس ایپ کا صارفین کے لیے نیا سیکیورٹی فیچر متعارف",
-  "sum": "فیچر کے ذریعے صارفین اپنی پرائیویسی اور سیکیورٹی کو مزید مضبوط بنا سکیں گے",
-  "img": "",
-  "body": "فیچر کے ذریعے صارفین اپنی پرائیویسی اور سیکیورٹی کو مزید مضبوط بنا سکیں گے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848132/whatsapp-is-rolling-out-new-username-2848132",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 32731999,
-  "cat": "politics",
-  "title": "وزیراعظم شہباز شریف کی نواز شریف سے ملاقات، ریکوڈک واقعہ پر گہرے دکھ کا اظہار",
-  "sum": "وزیراعظم شہباز شریف نے جاتی عمر میں پارٹی صدر اور سابق وزیراعظم نواز شریف سے ملاقات کی ہے۔نواز شریف سے شہباز شریف کی ملاقات کے وقت...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-06/b_1639822_071705_updates.jpg",
-  "body": "وزیراعظم شہباز شریف نے جاتی عمر میں پارٹی صدر اور سابق وزیراعظم نواز شریف سے ملاقات کی ہے۔نواز شریف سے شہباز شریف کی ملاقات کے وقت... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1639822",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
@@ -1113,6 +1113,21 @@
   "sourceName": "Hum News English"
  },
  {
+  "id": 144902916,
+  "cat": "districts",
+  "title": "BDU official martyred in South Waziristan IED blast",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "8 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRjh6d1Ezb2lVck10cjcwNThnUHFoSlR4MXVxZmxEVVlKdWphdDhSbzJVbjFZVGNKSHVIWi05N2tBLTlET2V5bUxVVUJSTnhBWVdkckZiclI0NGY0UzFFTS1NSHRuTkhoQV9obnlxenJzV05KNUZPNUx4SkMzSUNRWFBPRWRyOEtyUXlwRV9NSUp0QdIBmgFBVV95cUxNb3hCeGdFckp4dUpYb1BwdTRPWmNXTzFkc3ktUGVzUldmb0F3cmtJeC1FMWRQV0RzNnI2ZVRWa192dmJfQjhVcldFZndqMk5INzhSenA3dUdLeWpaeWFkcDFyR1Q5SnIxc2RGN3FwcmdlWV9IRmhzYkZqWnNqR2hjaEJjblh5bVRCWVQwS2xOQXA5ZmtiTnhWNjB3?oc=5",
+  "lang": "en",
+  "district": "South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
   "id": 139260666,
   "cat": "districts",
   "title": "Bomb Disposal Squad official martyred as IED goes off in KP's South Waziristan",
@@ -1128,21 +1143,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 144902916,
-  "cat": "districts",
-  "title": "BDU official martyred in South Waziristan IED blast",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "8 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRjh6d1Ezb2lVck10cjcwNThnUHFoSlR4MXVxZmxEVVlKdWphdDhSbzJVbjFZVGNKSHVIWi05N2tBLTlET2V5bUxVVUJSTnhBWVdkckZiclI0NGY0UzFFTS1NSHRuTkhoQV9obnlxenJzV05KNUZPNUx4SkMzSUNRWFBPRWRyOEtyUXlwRV9NSUp0QdIBmgFBVV95cUxNb3hCeGdFckp4dUpYb1BwdTRPWmNXTzFkc3ktUGVzUldmb0F3cmtJeC1FMWRQV0RzNnI2ZVRWa192dmJfQjhVcldFZndqMk5INzhSenA3dUdLeWpaeWFkcDFyR1Q5SnIxc2RGN3FwcmdlWV9IRmhzYkZqWnNqR2hjaEJjblh5bVRCWVQwS2xOQXA5ZmtiTnhWNjB3?oc=5",
-  "lang": "en",
-  "district": "Lower South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
   "id": 33080028,
   "cat": "districts",
   "title": "Bomb disposal unit official martyred in IED blast in Upper South Waziristan",
@@ -1153,7 +1153,7 @@
   "time": "7 نومبر 2026",
   "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY3lGX3JUOVhJbWVkb3JVT3ZJSzQwWm1kYTA3ZFh3YkJvMUVVbVI4YUJhYzQ1NkRsV0tkNUVQMGF0dHUzdWlENWFpUWZZUWpVRVA4VTVVNDZiT0dPVVB5RldEZVRLaWo5UVd3OXNiWEt3MW96b0hWUmN3YTB0MVVFZ3NfV1RZMWxZX1MydC1FZmxJYlZPM0dMLXFSY3A0WlNFVFl3WjV0ejhvRENmMDl5WU9B0gG6AUFVX3lxTE02Y0Zmemdxc3FMU1lqRTNQVHBDUV80V2oySW1wTVc2cHUyTzlkaTZxa0FITnRJX2ZPa2R3djUwSngxQjE5LWdRSmVtZWRKVlJWd1pWRVNGWWlQSXZ1d2VSVWt5WXBTdGE4Y2hEQWplWUZfWXBORXI5aGx5WDBTYkJUSXlIQTZhUm9hc0JyUkVOakctTk1HaHRHbkVRTS03YmJ6dFdxNVBiRGNNM0d3Y1M3UVhnaUN4VmFPdw?oc=5",
   "lang": "en",
-  "district": "Upper South Waziristan",
+  "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
  },
@@ -1353,36 +1353,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 10711119,
-  "cat": "districts",
-  "title": "Section 144 imposed in Upper, Lower South Waziristan over security concerns",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "24 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBNU2VHZzJYSlJ1QXZFTF9XY1VvNFVvY1dTU3l5THVOQ2hNdVhjTkE0eERvMEdRSlhiRm53TnRtVzY0LVliV1hRLQ?oc=5",
-  "lang": "en",
-  "district": "South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 194070030,
-  "cat": "districts",
-  "title": "13 measles cases recorded in South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "21 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTT0g4V0Y0anpvZldodTNyR2FXRjg5SVRKQms4SGxOUEN5X2Q2UnZ1VzUzS1dBNzhNd0ZJZVh0WnZWZU5JWXYtUg?oc=5",
-  "lang": "en",
-  "district": "South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 91723914,
   "cat": "districts",
   "title": "ECP director general martyred in K-P’s Tank after gun attack",
@@ -1518,21 +1488,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 221255402,
-  "cat": "districts",
-  "title": "One killed, eight injured in IED blast in Upper South Waziristan’s Makeen Bazaar",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "28 اگست 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNV9ob1NsSzdMN3N1TEFFNm1QTlR6V0FTVHdyX3g0dGJjckhzTHV3RU5YaTlqME44eGlyUmNXVVhJZWthTHpQbkMxd010cHZwWVlremU0enlRdldzUEVGNnpDNFI1N2J6QjBqc25kdF91Q2lmVVNOSFF6dUZPN3BVc1pyb0lLWW5feDhFRks2REE4dGhHQU5LWDhxNE0yOGdWMzNwd3B30gGuAUFVX3lxTE1sbndpcG9vWFRDQ1JMaGVXZ2xIbS1VNkZHcUpRWFEyNVNsaS1LU0ktdE92NmlLQ0gzUVNIc09JU1YyUEtCSUVaLTNHMS0xSVBTOUZmQ1FDeFYxVmJkcUxaYnJqZkhvTWJNV281bTJpVTlyci0tMXprMkVRRE9sbUxNR0NJQW1GXzR6d1hKVE5NaVhUSEhqZXJkR0EtZ3RHM01ISWx5UkpnLXU4Qi1Fdw?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
   "id": 168036327,
   "cat": "districts",
   "title": "Former aide to Taliban commander Mullah Nazir group killed in Lower South Waziristan",
@@ -1546,6 +1501,21 @@
   "district": "Lower South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 175386314,
+  "cat": "districts",
+  "title": "Religious scholar dies in South Waziristan blast",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Geo News",
+  "time": "3 اگست 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZER6czZBV3h5bnR4aGRCM3RpaFgwaGZpR1c1WUIzVVZtaG4teGU4VmZ1VWpOaXBfNjFvZ1RRYjFkYW1lVTAtbTJBaVdqZnRnYU1qTkZmc3NOc1ZWWE1oaWxLLTVYRERubExJTWpJeDJNM2p0bThKLVg2bHJTNjE2a0ZMc0FINzI0?oc=5",
+  "lang": "en",
+  "district": "Lower South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Geo News"
  },
  {
   "id": 208133075,
@@ -1591,6 +1561,36 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 32944636,
+  "cat": "districts",
+  "title": "SHO and BDU Members Kidnapped After UXO Mission in S. Waziri",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Pakistan Today",
+  "time": "24 جون 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOal82dFQwVU1ZMk1PblUwaFNrNVZkWk9nbEo4LXVHVWFIY09KOFdfYnA2WkxEZUZqVHZoVlNqZTJYajA2N3lLUzN5aVhfYW9xdlBCZ2Q3RnJJaXhJNHFXdzhhT0RUVlZmWlpYcFJOdFU4RUNFMmVPQS1DOEl2dU4tRDd1YlNFX25kY2tGU21ySldETjVzU3RqMzRVdV9zRng0QXA5cHl1SkQ1X09YX2NHQ21QTVAtZTJpNGxueVFlUU1OVy02RzVVaDF5VQ?oc=5",
+  "lang": "en",
+  "district": "Upper South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Pakistan Today"
+ },
+ {
+  "id": 165978960,
+  "cat": "districts",
+  "title": "Constable killed by gunmen near his home in Lakki Marwat",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "3 مئی 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdGpjRy1LMlNnbUVfcEtkaHR0aF9OeVFZSHNmXzJxRGg1Y0E3VWRXRzlDeXVlTEZ2aU9iSVBtT0doTFd6eG5oWWJjZHpraE9Yajd6dUQ2MC1pNXNxekt5Nm91R0FTaFlmV3BycXFEazdwbVA4bkQ2UU9JMm1oN2xGZDI4SXhEd3B4enI5WmoxMUk1Nkh1d1JGSjVYN2lRdWJrblhMMlpGSzJoYlNRRnfSAbYBQVVfeXFMUFBWTVZBam84WVNXNEpjNHpkdDFyS1JDdHA1Vk56WndRUFVfTnZ5U0dldllWcTBxdTEwZ29Pa0JnWFFHME9QWTR5cWxpbkJvUzBLWjNOZzhoQkh2WHdLdkdqVWRaN2lzbEpEc1V1aW1ZN3ZRbkZJTkJwdWllYnJfOXFpWUdZMnhfYlE1c210b3pTNGpEZnJtR2FrbjAxTkFxOGRLa2FsTDM4cG1vY1lQSTZnN2hjNXc?oc=5",
+  "lang": "en",
+  "district": "Upper South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
  }
 ];
 })();
