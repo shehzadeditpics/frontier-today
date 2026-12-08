@@ -183,6 +183,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 241265874,
+  "cat": "politics",
+  "title": "ایران پر معاشی پابندیوں کے نفاذ کے لیے ہمارے نمائندے پاکستان اور یورپ سے رابطے میں ہیں: امریکی وزیر خزانہ",
+  "sum": "امریکی وزیر خزانہ سکاٹ بیسنٹ نے کہا ہے کہ ایران کے خلاف اقتصادی دباؤ کی مہم تیز کرنے کے لیے امریکی محکمہ خزانہ کے حکام ترکی، پاکستان، یورپ اور وسطی ایشیا میں اپنے ہم منصبوں کے ساتھ رابطے میں ہیں۔ ان کے مطابق اس مشترکہ کوشش کا مقصد ایران کی بیرون ملک موجود اثاثوں تک رسائی ختم کرکے اس کے مالیاتی نیٹ ورک کو کمزور کرنا اور ایرانی حکومت پر دباؤ بڑھانا ہے۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cca/live/7ea91c20-f319-11f1-88b9-059a8c8889e3.jpg",
+  "body": "امریکی وزیر خزانہ سکاٹ بیسنٹ نے کہا ہے کہ ایران کے خلاف اقتصادی دباؤ کی مہم تیز کرنے کے لیے امریکی محکمہ خزانہ کے حکام ترکی، پاکستان، یورپ اور وسطی ایشیا میں اپنے ہم منصبوں کے ساتھ رابطے میں ہیں۔ ان کے مطابق اس مشترکہ کوشش کا مقصد ایران کی بیرون ملک موجود اثاثوں تک رسائی ختم کرکے اس کے مالیاتی نیٹ ورک کو کمزور کرنا اور ایرانی حکومت پر دباؤ بڑھانا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "9 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c6n90q103yx4t?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 227262406,
   "cat": "politics",
   "title": "Progressive Democrat Alexandria Ocasio-Cortez launches bid to succeed Chuck Schumer in US Senate",
@@ -273,6 +288,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 179561097,
+  "cat": "pakistan",
+  "title": "برازیل میں بلند ترین عمارت تعمیر کرنے کا منصوبہ",
+  "sum": "عمارت میں نصب کی جانے والی تیز رفتار لفٹس ایک منٹ سے بھی کم وقت میں 157 منزلیں طے کرنے کی صلاحیت رکھیں گی",
+  "img": "",
+  "body": "عمارت میں نصب کی جانے والی تیز رفتار لفٹس ایک منٹ سے بھی کم وقت میں 157 منزلیں طے کرنے کی صلاحیت رکھیں گی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848491/incredible-plans-for-worlds-tallest-tower-block-2848491",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
   "id": 99279847,
   "cat": "kpk",
   "title": "4 soldiers martyred in exchange of fire with terrorists along Pak-Afghan border in Kurram: ISPR",
@@ -286,6 +316,36 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 223562915,
+  "cat": "pakistan",
+  "title": "پہلے اسپیشل اولمپکس ایشیا باسکٹ بال مقابلے، پاکستان نے گولڈ میڈل جیت لیا",
+  "sum": "قومی دستے کی قیادت فرخندہ جبین نے کی جبکہ کوچز میں وحید احمد، انس اظہر اور یمنیٰ مسعود شامل تھے",
+  "img": "",
+  "body": "قومی دستے کی قیادت فرخندہ جبین نے کی جبکہ کوچز میں وحید احمد، انس اظہر اور یمنیٰ مسعود شامل تھے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848489/pak-won-gold-2848489",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 121697984,
+  "cat": "pakistan",
+  "title": "اسلام آباد؛ گاڑیوں کی ٹرانسفر فیس میں بڑا اضافہ، نوٹیفکیشن جاری",
+  "sum": "چیف کمشنر اسلام آباد نے الیکٹرک گاڑیوں کی ٹرانسفر فیس میں بھی اضافہ کردیا ہے",
+  "img": "",
+  "body": "چیف کمشنر اسلام آباد نے الیکٹرک گاڑیوں کی ٹرانسفر فیس میں بھی اضافہ کردیا ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848488/islamabad-vehicle-transfer-fees-increase-significantly-notification-issued-2848488",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 88513744,
@@ -333,19 +393,19 @@
   "sourceName": "Geo News"
  },
  {
-  "id": 241265874,
-  "cat": "politics",
-  "title": "ایران پر معاشی پابندیوں کے نفاذ کے لیے ہمارے نمائندے پاکستان اور یورپ سے رابطے میں ہیں: امریکی وزیر خزانہ",
-  "sum": "امریکی وزیر خزانہ سکاٹ بیسنٹ نے کہا ہے کہ ایران کے خلاف اقتصادی دباؤ کی مہم تیز کرنے کے لیے امریکی محکمہ خزانہ کے حکام ترکی، پاکستان، یورپ اور وسطی ایشیا میں اپنے ہم منصبوں کے ساتھ رابطے میں ہیں۔ ان کے مطابق اس مشترکہ کوشش کا مقصد ایران کی بیرون ملک موجود اثاثوں تک رسائی ختم کرکے اس کے مالیاتی نیٹ ورک کو کمزور کرنا اور ایرانی حکومت پر دباؤ بڑھانا ہے۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cca/live/7ea91c20-f319-11f1-88b9-059a8c8889e3.jpg",
-  "body": "امریکی وزیر خزانہ سکاٹ بیسنٹ نے کہا ہے کہ ایران کے خلاف اقتصادی دباؤ کی مہم تیز کرنے کے لیے امریکی محکمہ خزانہ کے حکام ترکی، پاکستان، یورپ اور وسطی ایشیا میں اپنے ہم منصبوں کے ساتھ رابطے میں ہیں۔ ان کے مطابق اس مشترکہ کوشش کا مقصد ایران کی بیرون ملک موجود اثاثوں تک رسائی ختم کرکے اس کے مالیاتی نیٹ ورک کو کمزور کرنا اور ایرانی حکومت پر دباؤ بڑھانا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
+  "id": 167326195,
+  "cat": "pakistan",
+  "title": "The AfD is turning German politics upside-down",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Economist",
   "time": "8 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c6n90q103yx4t?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTWw0WkdPeUVkNG10bDRsWHVzdWk5TnU2ckZ3eEd0M3o4NFJxSFFyNUxnOGUyTXE4SDhueUVfbTZ2LUhDcm54a2dlaVVDcFZHUzZmcXdwUXBJU29BZDZieHNnRXFsWnlxbVYyTG9KMHZWWXQzQ0FrUGtHc1AyZmRpMEt1LWZ5X3JEYUNSX2xHOVlCMGJu?oc=5",
+  "lang": "en",
   "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Economist"
  },
  {
   "id": 70101611,
@@ -378,34 +438,19 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 186449456,
-  "cat": "pakistan",
-  "title": "German migrant organisations call for protection as far-right premier elected",
-  "sum": "",
+  "id": 263190647,
+  "cat": "politics",
+  "title": "Pakistan raises Rs130 billion through first rupee-denominated international bond",
+  "sum": "Advisor to the Finance Minister Khurram Schehzad says the three-year bond carries a coupon rate of 12.50 per cent",
   "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Guardian",
+  "body": "Advisor to the Finance Minister Khurram Schehzad says the three-year bond carries a coupon rate of 12.50 per cent |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
   "time": "8 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTnU2TVN6eVpBSGhKeUdFazNOV1pQeDB6V0twRWtTcDllbHRmdnA1emJRTWp6d2VFNmYyVTZhYVQwSzlJQVFhQTVGWWVoZ1dub2UtUDh0bDZSTDM0dDZmbmI4bEY1d2pCZ0VHUTlxbEV2dGtZbFRxR2tYTEVPYTZ2OEVCN3lnMUE2dTU3ZDNzSmkxQk5fanRjNC1PdzdxTGxfVG9yQU0yYkdqcjJya19YeTFNY1F0NVUxUGRyNjFJX0ZabUNha3BqNFMtMkpqaWFtTW1v?oc=5",
+  "sourceUrl": "https://tribune.com.pk/story/2644595/pakistan-raises-rs130-billion-through-first-rupee-denominated-international-bond",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "The Guardian"
- },
- {
-  "id": 177058614,
-  "cat": "pakistan",
-  "title": "Arab states, MWL condemn Houthi drone strike on Saudi Arabia’s Khamis Mushait gas facility",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Arab News",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQkQxRmxmUGNMRVFFTzlwMjRmcmM0Y0J6a0V4VnE0bVBCR0VLRDlIY2tSSTdrMHh6NTZSRkZzSVB2STdCLVNCV05vdTJVNHZ0SWd4dnRhaFBoek9ZZTBpYlE0OXJnLTlRamFuZzRZZ2NCaVl2WFNvTXQ1Znp1eGFMbm9zamFMd0ctOG1Nc3dQS0wwMlFYSEl5eGhFRzdyZG5Zdm5YZ3k2SW5Ua29mRVE5cHhRcDBiWVlGMEJ4NTBaeEVzS1NIdDhkSGp3UWJGZw?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Arab News"
+  "sourceName": "Express Tribune"
  },
  {
   "id": 160856831,
@@ -513,6 +558,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 268014254,
+  "cat": "pakistan",
+  "title": "فیس بک دوستی؛ اجتماعی زیادتی کے ملزمان دوسری لڑکی کو نشانہ بناتے رنگے ہاتھوں گرفتار",
+  "sum": "اجتماعی زیادتی پر خاتون کی شکایت پولیس نے کارروائی کرتے ہوئے ایک دوسری لڑکی کو زیادتی سے بچالیا، 6 ملزمان گرفتار",
+  "img": "",
+  "body": "اجتماعی زیادتی پر خاتون کی شکایت پولیس نے کارروائی کرتے ہوئے ایک دوسری لڑکی کو زیادتی سے بچالیا، 6 ملزمان گرفتار |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848479/kolkata-bhangar-gang-rape-two-women-six-accused-arrested-2848479",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
   "id": 1110741,
   "cat": "pakistan",
   "title": "ایف بی آئی کا بڑا کریک ڈاؤن؛ امریکا میں بھارت کا ایک اور گینگسٹر میجر سنگھ گرفتار",
@@ -618,6 +678,21 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
+  "id": 32185711,
+  "cat": "kpk",
+  "title": "خیبرپختونخوا: 34 سرکاری جامعات کیلئے مالی گرانٹ کی منظوری",
+  "sum": "محکمہ اعلیٰ تعلیم کی جانب سے صوبے کی 34 سرکاری جامعات کوتدریسی و انتظامی امور جاری رکھنے لیے دوسری قسط کی منظوری",
+  "img": "",
+  "body": "محکمہ اعلیٰ تعلیم کی جانب سے صوبے کی 34 سرکاری جامعات کوتدریسی و انتظامی امور جاری رکھنے لیے دوسری قسط کی منظوری |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848475/kp-34-public-universities-grants-approved-2848475",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
   "id": 188840084,
   "cat": "politics",
   "title": "جاپانی وزیراعظم نے انتخابی فنڈ سے لاکھوں روپے میک اپ پر اُڑا دیئے؛ دلچسپ وجہ بتادی",
@@ -695,88 +770,13 @@
  {
   "id": 84068640,
   "cat": "pakistan",
-  "title": "انفلوئنسر کے فلیٹ سے گر کر نوجوان کی موت، کیا گرل فرینڈ نے چوتھی منزل سے دھکا دیا؟",
+  "title": "انفلوئنسر کے فلیٹ سے گر کر نوجوان کی ہلاکت، کیا گرل فرینڈ نے چوتھی منزل سے دھکا دیا؟",
   "sum": "ابتدائی طور پر چوتھی منزل سے گرنے کا واقعہ خودکشی سمجھا جارہا تھا، تاہم فرانزک ماہرین نے قتل کا امکان ظاہر کیا ہے",
   "img": "",
   "body": "ابتدائی طور پر چوتھی منزل سے گرنے کا واقعہ خودکشی سمجھا جارہا تھا، تاہم فرانزک ماہرین نے قتل کا امکان ظاہر کیا ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "author": "ماخذ: ایکسپریس اردو",
   "time": "8 دسمبر 2026",
   "sourceUrl": "https://www.express.pk/story/2848467/young-man-dies-after-falling-from-influencer-flat-did-his-girlfriend-push-him-2848467",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 145105995,
-  "cat": "pakistan",
-  "title": "مصر: چلتی ٹرین کی چھت پر دوڑنے والے آٹھ سالہ بچے کی ویڈیو وائرل",
-  "sum": "تحقیقات کے دوران ویڈیو میں نظر آنے والے بچے کی شناخت کرلی گئی اور اسے پولیس نے حراست میں لے لیا",
-  "img": "",
-  "body": "تحقیقات کے دوران ویڈیو میں نظر آنے والے بچے کی شناخت کرلی گئی اور اسے پولیس نے حراست میں لے لیا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848466/boy-runs-along-the-roof-of-a-moving-train-2848466",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 46479729,
-  "cat": "weather",
-  "title": "اسموگ پانچواں موسم؟",
-  "sum": "اسموگ اکتوبر سے فروری تک، یعنی پورے پانچ مہینے شہر پر چھائی رہتی ہے",
-  "img": "",
-  "body": "اسموگ اکتوبر سے فروری تک، یعنی پورے پانچ مہینے شہر پر چھائی رہتی ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848464/smog-the-fifth-season-2848464",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 133792977,
-  "cat": "pakistan",
-  "title": "قیدی ماں ملاقات پر آئی بیٹی کا لباس پہن کر جیل سے فرار؛ بیلجیئم میں فلمی منظر",
-  "sum": "44 سالہ جیسیکا لانچینی ماہر نفسیات ہیں جنھیں اپنے شوہر کے قتل کے الزام میں 30 سال قید کی سزا سنائی گئی ہے",
-  "img": "",
-  "body": "44 سالہ جیسیکا لانچینی ماہر نفسیات ہیں جنھیں اپنے شوہر کے قتل کے الزام میں 30 سال قید کی سزا سنائی گئی ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848462/belgium-prison-break-murderer-escapes-swapping-clothes-with-daughter-2848462",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 176072908,
-  "cat": "pakistan",
-  "title": "’جو بچے ہیں سنگ سمیٹ لو‘ نیٹ فلکس پر چھاگئی، پانچ ممالک میں ٹاپ پوزیشن پر آگئی",
-  "sum": "بھارت میں ریلیز نہ ہونے کے باوجود پاکستانی ڈرامے نے سرحدوں سے باہر اپنی مقبولیت کا لوہا منوا لیا",
-  "img": "",
-  "body": "بھارت میں ریلیز نہ ہونے کے باوجود پاکستانی ڈرامے نے سرحدوں سے باہر اپنی مقبولیت کا لوہا منوا لیا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848461/jo-bachay-hain-sang-samait-lo-takes-netflix-by-storm-reaching-the-top-spot-in-five-countries-2848461",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 6588671,
-  "cat": "pakistan",
-  "title": "اسرائیلی پابندی کا الٹا ردعمل، غزہ پر دستاویزی فلم دنیا بھر میں مفت دیکھنے کے لیے دستیاب",
-  "sum": "ضروری ہے کہ یہ دستاویزی فلم زیادہ سے زیادہ لوگوں تک پہنچے اور اسے دیکھنے کے لیے کسی قسم کی رکاوٹ نہ ہو، ہدایتکار",
-  "img": "",
-  "body": "ضروری ہے کہ یہ دستاویزی فلم زیادہ سے زیادہ لوگوں تک پہنچے اور اسے دیکھنے کے لیے کسی قسم کی رکاوٹ نہ ہو، ہدایتکار |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848460/backfire-of-israeli-ban-documentary-on-gaza-made-available-for-free-viewing-worldwide-2848460",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
@@ -828,19 +828,19 @@
   "sourceName": "| Associated Press Of Pakistan"
  },
  {
-  "id": 192849544,
+  "id": 59201233,
   "cat": "districts",
-  "title": "Nine killed as van plunges into ravine in northwest Pakistan",
+  "title": "K-P reviews PTI-era development projects",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
-  "author": "ماخذ: The New Indian Express",
+  "author": "ماخذ: The Express Tribune",
   "time": "8 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcjFGcHN4UkphV2dFWVlockZBNnRmdFAtWjd5NmhqeEJmdWJ0YzJmYnN6Z01YcG9ZNldQanZaZFN6RXA0TlZ4VU9VV0hyVTZ2aVNfOFNvQUdhU3NCRDZHWXQzTHFUeGdzd3lDVDdsa3R1NUtadFZVSE5ENS1zRHkzYmk3OFVDVU05VFpGbkxna3k1LUMtbkQxSmxhNmZSeUhUN3pEWk85bkN6WmxiZWNkWDgwUdIBwAFBVV95cUxONlhSR2JuTHh6NE1hYTlKejNMMFdTcU5id09CTWNrSXV5LVZhWDQ2SkJFY29lZVpiYU9GNjZjMEFaVUkyYUVoY2t6dlBibldzcEpaSDRFc2VpSDl6UWR4djFSeEI4R3lMSWF1QmhVR1A5ei15bDZ6WExCM0t5TEU5MXR2TkFZQmY3VTktaVhQTmtlS0FlX1d6bFVjeE1oWUZSOVZnWmFiWTQzeWhDbTVZWUdYQlhSUzBXRlIzNDY2ZVc?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdmQ3TlhGbm5jVzFxVVFkWUVoRDh3T1NHblRyRzhkVllnNlVmSVYzSmlEb2VzbGFjQWZxQkNzSHlyd2pXN05ZSzRtMEkwcDhlRU5iVG8zLTZwaGhlUVE0OEpaSHFXS05lbXd5WlR6SHRuUmx5eWN1YmMxNk1wcllrNm1lUdIBiwFBVV95cUxQbEtPTE1TaHZfaUFVbDEwLTZWNWZKVXZBY19lMDRYU0JWYjJraVhXeUZEelN3M1g5dV9HVHEyUHdKS2JWSUc4d3NnWUs2YWhoTlhHNmVxVW1rS0QtX1FvYkd6ZVVMNVdnRUp0VE5GU1JHRUFLRmIyTVdqbEVZcXhhOFlYQjhmanZyd2lz?oc=5",
   "lang": "en",
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "The New Indian Express"
+  "sourceName": "The Express Tribune"
  },
  {
   "id": 115253858,
@@ -856,6 +856,21 @@
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 235759991,
+  "cat": "districts",
+  "title": "K-P's mineral wealth - blessing or curse?",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqUmNFbkZYbTdkLTR4QUF2dFdMd00zTUEwY09EVGZIa3ZXVTg1d3JJNXd5M1A2TmpMcUM3djhZVW9GZERKNmx1d3V3eDRfNGNhYjZRQXJHamhWY19zd0dFSUNQeDdZbXZXUGY3cG9MOGRXUmJNTDdyUXdudFVJcWPSAYcBQVVfeXFMTkkzOTA4cllEWGI1amtYcDNSTGlSWUIzWkxFQ2s1RDVnNmpPSUg1OUNfWWNFaVNJMUNvZEZqSG52QzcxN1V3MU5qVnpSNWN2U3YxU3J0NjFjNHAxMGtkTEZmS09vTTlVWlh0Ull2dy03OWJQMXRZZzRNTmppSHE3MmxJSHR3MXlr?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
  },
  {
   "id": 66657832,
@@ -1010,7 +1025,7 @@
  {
   "id": 131326346,
   "cat": "districts",
-  "title": "Security forces neutralise terrorists’ hideouts in North Waziristan’s Mir Ali: ISPR - Pakistan",
+  "title": "Security forces neutralise terrorists’ hideouts in North Waziristan’s Mir Ali: ISPR",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
@@ -1413,21 +1428,6 @@
   "sourceName": "| Associated Press Of Pakistan"
  },
  {
-  "id": 266386382,
-  "cat": "districts",
-  "title": "Security forces kill 7 terrorists in North Waziristan IBO: state media",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "9 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE93Q2h4SWpPRnBTNDg3and0WGRYeWllWGs3VVcxcm5Va3JqMkVpTGE4d0RzamtDUWIwUlc1czJHakFSTFdrM0lrOA?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 135867059,
   "cat": "districts",
   "title": "Section 144 imposed in parts of KP amid security concerns",
@@ -1578,19 +1578,19 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 32944636,
+  "id": 196914176,
   "cat": "districts",
-  "title": "SHO and BDU Members Kidnapped After UXO Mission in S. Waziri",
+  "title": "SHO among 7 police personnel kidnapped in South Waziristan",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
-  "author": "ماخذ: Pakistan Today",
+  "author": "ماخذ: The Express Tribune",
   "time": "24 جون 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOal82dFQwVU1ZMk1PblUwaFNrNVZkWk9nbEo4LXVHVWFIY09KOFdfYnA2WkxEZUZqVHZoVlNqZTJYajA2N3lLUzN5aVhfYW9xdlBCZ2Q3RnJJaXhJNHFXdzhhT0RUVlZmWlpYcFJOdFU4RUNFMmVPQS1DOEl2dU4tRDd1YlNFX25kY2tGU21ySldETjVzU3RqMzRVdV9zRng0QXA5cHl1SkQ1X09YX2NHQ21QTVAtZTJpNGxueVFlUU1OVy02RzVVaDF5VQ?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEVpM3EtOUVPWW1sWERPOFpfS2RISTdVblBFUkRzNEpjWmZ0NFhJcVRXQkxUOWhhY2lELUIwRmxPaGV2YnFoUXZxb3Faa2NBcW9yNUp4djRwcGNWQnFmUkJPVldJSGE1R0JEOG1DbjZESDI4anFUSDh6UGtvNzBPNDB4NTQwbFZybGNqbHVXaUdETldDUzdWdkJKWdIBowFBVV95cUxQY0k3aGN6OGdjN1JUT0FJbGJlWVVLTTdRcFQxSzZ6ZC1VYWlZRkctTUptck9yZjQ0RGYtZS1qWHlSSTdoa0hCbjdFY3BKdGF3QXBZZDRoNWRENWxRTVA1cHN5UmJQZGMwcXRjbGJ1WWdUNUVWeEI4TVZlNXFteTUtSEUwMzJZdTBRYk5QWVZMQmxuUWFwbGNSSXVVeWVOZlp0OWJj?oc=5",
   "lang": "en",
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Pakistan Today"
+  "sourceName": "The Express Tribune"
  }
 ];
 })();
