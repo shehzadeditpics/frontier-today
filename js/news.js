@@ -93,6 +93,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 107201805,
+  "cat": "politics",
+  "title": "Bilawal reiterates offer to end governor's rule if opposition takes responsibility for KP security",
+  "sum": "This collage shows Pakistan Peoples Party Chairman Bilawal Bhutto Zardari and Pakistan Tehreek-e-Insaf Chairman Barrister Gohar addressing a joint session of parliament in Islamabad on December 8, 2026. — Facebook//NationalAssemblyOfPakistanPPP chairman calls for agreement on...",
+  "img": "https://www.geo.tv/assets/uploads/2026-12-08/694340_094037_updates.jpg",
+  "body": "This collage shows Pakistan Peoples Party Chairman Bilawal Bhutto Zardari and Pakistan Tehreek-e-Insaf Chairman Barrister Gohar addressing a joint session of parliament in Islamabad on December 8, 2026. — Facebook//NationalAssemblyOfPakistanPPP chairman calls for agreement on... |Read the full story at the original source →",
+  "author": "ماخذ: Geo News",
+  "time": "9 دسمبر 2026",
+  "sourceUrl": "https://www.geo.tv/latest/694340-bilawal-reiterates-offer-to-end-governors-rule-if-opposition-takes-responsibility-for-kp-security",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Geo News"
+ },
+ {
   "id": 58209143,
   "cat": "politics",
   "title": "قومی اسمبلی کے کل کے اجلاس کا 37 نکاتی ایجنڈا جاری",
@@ -121,6 +136,36 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
+ },
+ {
+  "id": 241265874,
+  "cat": "pakistan",
+  "title": "ریاض کے کنگڈم سینٹر پر حملے کی دھمکی، حوثیوں کی رہائشیوں کو علاقہ خالی کرنے کی تنبیہ",
+  "sum": "یمن کے حوثیوں نے منگل کو سعودی دارالحکومت ریاض میں واقع ایک ٹاور کو خالی کرنے کی وارننگ دیتے ہوئے اسے نشانہ بنانے کی دھمکی دی ہے۔ یہ دھمکی جنوبی سعودی عرب میں حوثیوں کے ایک حملے کے چند گھنٹوں بعد سامنے آئی ہے، جس میں کم از کم چار افراد زخمی ہوئے تھے۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1dc7/live/5589c450-f33e-11f1-bf02-8d4190b3cf30.jpg",
+  "body": "یمن کے حوثیوں نے منگل کو سعودی دارالحکومت ریاض میں واقع ایک ٹاور کو خالی کرنے کی وارننگ دیتے ہوئے اسے نشانہ بنانے کی دھمکی دی ہے۔ یہ دھمکی جنوبی سعودی عرب میں حوثیوں کے ایک حملے کے چند گھنٹوں بعد سامنے آئی ہے، جس میں کم از کم چار افراد زخمی ہوئے تھے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "9 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c6n90q103yx4t?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
+  "id": 119709079,
+  "cat": "politics",
+  "title": "Pakistan warns India against turning shared rivers into a weapon",
+  "sum": "Pakistan's Climate Change Minister Musadik Malik addresses the UN Water Conference in Abu Dhabi on December 8, 2026.— Reporter Malik says India's stance threatens global confidence in int'l water treaties.Warns India's refusal to honour IWT threatens regional water security.Urges...",
+  "img": "https://www.geo.tv/assets/uploads/2026-12-08/694331_084650_updates.jpg",
+  "body": "Pakistan's Climate Change Minister Musadik Malik addresses the UN Water Conference in Abu Dhabi on December 8, 2026.— Reporter Malik says India's stance threatens global confidence in int'l water treaties.Warns India's refusal to honour IWT threatens regional water security.Urges... |Read the full story at the original source →",
+  "author": "ماخذ: Geo News",
+  "time": "9 دسمبر 2026",
+  "sourceUrl": "https://www.geo.tv/latest/694331-pakistan-warns-india-against-turning-shared-rivers-into-a-weapon-says-musadik-malik",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Geo News"
  },
  {
   "id": 214575128,
@@ -183,19 +228,34 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 241265874,
-  "cat": "politics",
-  "title": "ایران پر معاشی پابندیوں کے نفاذ کے لیے ہمارے نمائندے پاکستان اور یورپ سے رابطے میں ہیں: امریکی وزیر خزانہ",
-  "sum": "امریکی وزیر خزانہ سکاٹ بیسنٹ نے کہا ہے کہ ایران کے خلاف اقتصادی دباؤ کی مہم تیز کرنے کے لیے امریکی محکمہ خزانہ کے حکام ترکی، پاکستان، یورپ اور وسطی ایشیا میں اپنے ہم منصبوں کے ساتھ رابطے میں ہیں۔ ان کے مطابق اس مشترکہ کوشش کا مقصد ایران کی بیرون ملک موجود اثاثوں تک رسائی ختم کرکے اس کے مالیاتی نیٹ ورک کو کمزور کرنا اور ایرانی حکومت پر دباؤ بڑھانا ہے۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cca/live/7ea91c20-f319-11f1-88b9-059a8c8889e3.jpg",
-  "body": "امریکی وزیر خزانہ سکاٹ بیسنٹ نے کہا ہے کہ ایران کے خلاف اقتصادی دباؤ کی مہم تیز کرنے کے لیے امریکی محکمہ خزانہ کے حکام ترکی، پاکستان، یورپ اور وسطی ایشیا میں اپنے ہم منصبوں کے ساتھ رابطے میں ہیں۔ ان کے مطابق اس مشترکہ کوشش کا مقصد ایران کی بیرون ملک موجود اثاثوں تک رسائی ختم کرکے اس کے مالیاتی نیٹ ورک کو کمزور کرنا اور ایرانی حکومت پر دباؤ بڑھانا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "9 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c6n90q103yx4t?at_medium=RSS&at_campaign=rss",
+  "id": 29671969,
+  "cat": "sports",
+  "title": "رام مندر کو 70 گرام سونا عطیہ؛ اکھیلش یادو کا چندہ چوری کرنے والوں پر طنز",
+  "sum": "جو لوگ چندہ چراتے ہیں وہ بدروحیں، راکھشس اور معاشرے کے امن و ہم آہنگی کو نقصان پہنچانے والے شیاطین ہیں",
+  "img": "",
+  "body": "جو لوگ چندہ چراتے ہیں وہ بدروحیں، راکھشس اور معاشرے کے امن و ہم آہنگی کو نقصان پہنچانے والے شیاطین ہیں |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848495/akhilesh-yadav-donates-70-gram-gold-ayodhya-ram-temple-2848495",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 207460429,
+  "cat": "punjab",
+  "title": "ایم کیو ایم کا نئے انتظامی یونٹس کےحق میں مظاہروں کی کامیابی کیلیےعوامی رابطہ مہم شروع کرنے کا فیصلہ",
+  "sum": "وسیم اختر کی سربراہی میں پروگرام کو کامیاب بنانے کیلیے ایم کیو ایم کے تنظیمی ذمہ داران کا اہم اجلاس",
+  "img": "",
+  "body": "وسیم اختر کی سربراہی میں پروگرام کو کامیاب بنانے کیلیے ایم کیو ایم کے تنظیمی ذمہ داران کا اہم اجلاس |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848494/mqm-decides-on-a-public-outreach-campaign-to-ensure-the-success-of-demonstrations-in-favor-of-new-administrative-units-2848494",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 227262406,
@@ -211,6 +271,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 252708883,
+  "cat": "punjab",
+  "title": "مشہور گلوکارہ کا 20 سال بعد شوہر سے طلاق لینے کا فیصلہ!",
+  "sum": "47 سالہ گلوکارہ نے منگل 8 دسمبر کو عدالت میں طلاق کی درخواست جمع کرائی",
+  "img": "",
+  "body": "47 سالہ گلوکارہ نے منگل 8 دسمبر کو عدالت میں طلاق کی درخواست جمع کرائی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848492/pink-files-to-divorce-husband-2848492",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 17657166,
@@ -303,6 +378,21 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
+  "id": 16038332,
+  "cat": "pakistan",
+  "title": "جعلی دفاعی معاہدہ؛ امریکی سفارت کار بن کر بھارتی سرمایہ کاروں سے کروڑوں بٹور لیے",
+  "sum": "دفاعی معاہدہ تقریب کیلیے بڑے فارم ہاؤس میں 15 ہزار مربع فٹ کا ہال، 200 فٹ طویل لکڑی کی سرنگ اور ہیلی پیڈ بنایا گیا",
+  "img": "",
+  "body": "دفاعی معاہدہ تقریب کیلیے بڑے فارم ہاؤس میں 15 ہزار مربع فٹ کا ہال، 200 فٹ طویل لکڑی کی سرنگ اور ہیلی پیڈ بنایا گیا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848490/fake-india-us-defence-deal-150-crore-fraud-delhi-2848490",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
   "id": 99279847,
   "cat": "kpk",
   "title": "4 soldiers martyred in exchange of fire with terrorists along Pak-Afghan border in Kurram: ISPR",
@@ -348,6 +438,21 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
+  "id": 231398483,
+  "cat": "pakistan",
+  "title": "Who Won Al-Gharafa vs Al Nassr? Al Nassr Win 3-1 With Late Goals From Félix and Al Ghamdi",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Around Prague",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVjVOYjNzaFdzeEUyTV9vZy1oYkFOQTUxcnVielV6dW5jd0ZxZFRmbjZfSmVMM1EtSlJBUmdsYmI0cXBVOF9oUkloTnZNb0x5Z2NYNTZXLWNWUlUwUjFiR29VTzV2NEdkVWhmenlhMzVjTVRfRmxmbl94dEpiYktPZ1hqRU5nUUt4ODdkQ0Rrd2NXUFdmd3YyWW1JenZpYWtkRHE0NDBsTnl3dUVEVUQ0cHJ2WWxXRVU?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Around Prague"
+ },
+ {
   "id": 88513744,
   "cat": "pakistan",
   "title": "GTA fever",
@@ -378,34 +483,19 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 231555440,
-  "cat": "pakistan",
-  "title": "Four soldiers martyred, 11 terrorists killed along Pak-Afghan border in Kurram: ISPR",
-  "sum": "Sepoy Saqib Khan, Lance Naik Farmanullah, Lance Naik Riaz Hussain and Lance Naik Inshaullah Khan, who embraced martyrdom in the clash with terrorists near the Pak-Afghan border in Kurram on the night between December 6 and 7, 2026. — ISPR Killed terrorists involved in attacking...",
-  "img": "https://www.geo.tv/assets/uploads/2026-12-08/694305_061536_updates.jpg",
-  "body": "Sepoy Saqib Khan, Lance Naik Farmanullah, Lance Naik Riaz Hussain and Lance Naik Inshaullah Khan, who embraced martyrdom in the clash with terrorists near the Pak-Afghan border in Kurram on the night between December 6 and 7, 2026. — ISPR Killed terrorists involved in attacking... |Read the full story at the original source →",
-  "author": "ماخذ: Geo News",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://www.geo.tv/latest/694305-four-soldiers-martyred-11-terrorists-killed-in-kurram-ispr",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Geo News"
- },
- {
-  "id": 167326195,
-  "cat": "pakistan",
-  "title": "The AfD is turning German politics upside-down",
-  "sum": "",
+  "id": 6913795,
+  "cat": "sindh",
+  "title": "کراچی میں نشے کے عادی شخص کی ہلاکت کے الزام میں سابق انٹرنیشنل فٹبالر گرفتار",
+  "sum": "پولیس کے مطابق سابق فٹبالر نے نشے کے عادی شخص کو تاریں چوری کرنے کے الزام میں تشدد کا نشانہ بنایا تھا",
   "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Economist",
+  "body": "پولیس کے مطابق سابق فٹبالر نے نشے کے عادی شخص کو تاریں چوری کرنے کے الزام میں تشدد کا نشانہ بنایا تھا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
   "time": "8 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTWw0WkdPeUVkNG10bDRsWHVzdWk5TnU2ckZ3eEd0M3o4NFJxSFFyNUxnOGUyTXE4SDhueUVfbTZ2LUhDcm54a2dlaVVDcFZHUzZmcXdwUXBJU29BZDZieHNnRXFsWnlxbVYyTG9KMHZWWXQzQ0FrUGtHc1AyZmRpMEt1LWZ5X3JEYUNSX2xHOVlCMGJu?oc=5",
-  "lang": "en",
+  "sourceUrl": "https://www.express.pk/story/2848486/former-international-footballer-arrest-in-karachi-alleged-killed-narcotics-person-2848486",
+  "lang": "ur",
   "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Economist"
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 70101611,
@@ -436,21 +526,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 263190647,
-  "cat": "politics",
-  "title": "Pakistan raises Rs130 billion through first rupee-denominated international bond",
-  "sum": "Advisor to the Finance Minister Khurram Schehzad says the three-year bond carries a coupon rate of 12.50 per cent",
-  "img": "",
-  "body": "Advisor to the Finance Minister Khurram Schehzad says the three-year bond carries a coupon rate of 12.50 per cent |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2644595/pakistan-raises-rs130-billion-through-first-rupee-denominated-international-bond",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
  },
  {
   "id": 160856831,
@@ -556,21 +631,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 268014254,
-  "cat": "pakistan",
-  "title": "فیس بک دوستی؛ اجتماعی زیادتی کے ملزمان دوسری لڑکی کو نشانہ بناتے رنگے ہاتھوں گرفتار",
-  "sum": "اجتماعی زیادتی پر خاتون کی شکایت پولیس نے کارروائی کرتے ہوئے ایک دوسری لڑکی کو زیادتی سے بچالیا، 6 ملزمان گرفتار",
-  "img": "",
-  "body": "اجتماعی زیادتی پر خاتون کی شکایت پولیس نے کارروائی کرتے ہوئے ایک دوسری لڑکی کو زیادتی سے بچالیا، 6 ملزمان گرفتار |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848479/kolkata-bhangar-gang-rape-two-women-six-accused-arrested-2848479",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 1110741,
@@ -708,36 +768,6 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 221017831,
-  "cat": "pakistan",
-  "title": "برازیل؛ 32 مسلح افراد کا اسپتال پر دھاوا، بدنام گینگسٹر کو چھڑانے کی کوشش؛ ویڈیو وائرل",
-  "sum": "وہ برازیل کے طاقتور جرائم پیشہ گروہ فرسٹ کیپیٹل کمانڈ سے منسلک گروہ امیگوس ڈو ایسٹاڈو کا بانی اور سربراہ ہے۔",
-  "img": "",
-  "body": "وہ برازیل کے طاقتور جرائم پیشہ گروہ فرسٹ کیپیٹل کمانڈ سے منسلک گروہ امیگوس ڈو ایسٹاڈو کا بانی اور سربراہ ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848469/bolivia-hospital-attack-32-gunmen-free-brazilian-crime-boss-2848469",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 127225200,
-  "cat": "politics",
-  "title": "وزیرِ اعظم کا عالمی برادری سے دہشتگردی کیخلاف پاکستان کا ساتھ دینے کا مطالبہ",
-  "sum": "وزیرِ اعظم شہباز شریف—فائل فوٹووزیرِ اعظم شہباز شریف نے ریکوڈک حملے میں ملوث دہشت گردو ں اور اُن کے سہولت کاروں کو قانون کے کٹہرے...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-08/b_1640387_031607_updates.jpg",
-  "body": "وزیرِ اعظم شہباز شریف—فائل فوٹووزیرِ اعظم شہباز شریف نے ریکوڈک حملے میں ملوث دہشت گردو ں اور اُن کے سہولت کاروں کو قانون کے کٹہرے... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1640387",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
   "id": 154468326,
   "cat": "districts",
   "title": "پاسکو گندم خوردبرد اسکینڈل: مفرور اسسٹنٹ پرچیز انسپکٹر پشاور سے گرفتار",
@@ -751,36 +781,6 @@
   "district": "Peshawar",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 200033231,
-  "cat": "sindh",
-  "title": "ضیاء لنجار کا سندھ پولیس کے افسران کی بلوچستان میں تعیناتی سے انکار",
-  "sum": "وزیرِ داخلہ سندھ ضیاء لنجار— فائل فوٹو وزیرِ داخلہ سندھ ضیاء لنجار نے سندھ پولیس کے افسران کی بلوچستان میں تعیناتی سے انکار کر...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-08/b_1640389_031957_updates.jpg",
-  "body": "وزیرِ داخلہ سندھ ضیاء لنجار— فائل فوٹو وزیرِ داخلہ سندھ ضیاء لنجار نے سندھ پولیس کے افسران کی بلوچستان میں تعیناتی سے انکار کر... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1640389",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 84068640,
-  "cat": "pakistan",
-  "title": "انفلوئنسر کے فلیٹ سے گر کر نوجوان کی ہلاکت، کیا گرل فرینڈ نے چوتھی منزل سے دھکا دیا؟",
-  "sum": "ابتدائی طور پر چوتھی منزل سے گرنے کا واقعہ خودکشی سمجھا جارہا تھا، تاہم فرانزک ماہرین نے قتل کا امکان ظاہر کیا ہے",
-  "img": "",
-  "body": "ابتدائی طور پر چوتھی منزل سے گرنے کا واقعہ خودکشی سمجھا جارہا تھا، تاہم فرانزک ماہرین نے قتل کا امکان ظاہر کیا ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848467/young-man-dies-after-falling-from-influencer-flat-did-his-girlfriend-push-him-2848467",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 108085060,
@@ -813,6 +813,21 @@
   "sourceName": "| Associated Press Of Pakistan"
  },
  {
+  "id": 214080381,
+  "cat": "districts",
+  "title": "Peshawar News | Shinwari Town Incident | Police Investigation - Aaj News",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Aaj TV",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9sVlpVS2JvbHpYWHRvdVNEQnI0NW1Xa3o5RnFJY19VUWx4dkJ4Qk03ZGZVaDNDNGNrVmRIaG5oY1FablpnUWJIeXl0ZEvSAUxBVV95cUxPbFZaVUtib2x6WFh0b3VTREJyNDVtV2t6OUZxSWNfVVFseHZCeEJNN2RmVWgzQzRja1ZkSGhuaGNRWm5aZ1FiSHl5dGRL?oc=5",
+  "lang": "en",
+  "district": "Peshawar",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Aaj TV"
+ },
+ {
   "id": 170643115,
   "cat": "districts",
   "title": "KP govt withdraws transfer orders of BISE Peshawar chairman",
@@ -828,19 +843,19 @@
   "sourceName": "| Associated Press Of Pakistan"
  },
  {
-  "id": 59201233,
+  "id": 192849544,
   "cat": "districts",
-  "title": "K-P reviews PTI-era development projects",
+  "title": "Nine killed as van plunges into ravine in northwest Pakistan",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
+  "author": "ماخذ: The New Indian Express",
   "time": "8 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdmQ3TlhGbm5jVzFxVVFkWUVoRDh3T1NHblRyRzhkVllnNlVmSVYzSmlEb2VzbGFjQWZxQkNzSHlyd2pXN05ZSzRtMEkwcDhlRU5iVG8zLTZwaGhlUVE0OEpaSHFXS05lbXd5WlR6SHRuUmx5eWN1YmMxNk1wcllrNm1lUdIBiwFBVV95cUxQbEtPTE1TaHZfaUFVbDEwLTZWNWZKVXZBY19lMDRYU0JWYjJraVhXeUZEelN3M1g5dV9HVHEyUHdKS2JWSUc4d3NnWUs2YWhoTlhHNmVxVW1rS0QtX1FvYkd6ZVVMNVdnRUp0VE5GU1JHRUFLRmIyTVdqbEVZcXhhOFlYQjhmanZyd2lz?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcjFGcHN4UkphV2dFWVlockZBNnRmdFAtWjd5NmhqeEJmdWJ0YzJmYnN6Z01YcG9ZNldQanZaZFN6RXA0TlZ4VU9VV0hyVTZ2aVNfOFNvQUdhU3NCRDZHWXQzTHFUeGdzd3lDVDdsa3R1NUtadFZVSE5ENS1zRHkzYmk3OFVDVU05VFpGbkxna3k1LUMtbkQxSmxhNmZSeUhUN3pEWk85bkN6WmxiZWNkWDgwUdIBwAFBVV95cUxONlhSR2JuTHh6NE1hYTlKejNMMFdTcU5id09CTWNrSXV5LVZhWDQ2SkJFY29lZVpiYU9GNjZjMEFaVUkyYUVoY2t6dlBibldzcEpaSDRFc2VpSDl6UWR4djFSeEI4R3lMSWF1QmhVR1A5ei15bDZ6WExCM0t5TEU5MXR2TkFZQmY3VTktaVhQTmtlS0FlX1d6bFVjeE1oWUZSOVZnWmFiWTQzeWhDbTVZWUdYQlhSUzBXRlIzNDY2ZVc?oc=5",
   "lang": "en",
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
+  "sourceName": "The New Indian Express"
  },
  {
   "id": 115253858,
@@ -856,36 +871,6 @@
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 235759991,
-  "cat": "districts",
-  "title": "K-P's mineral wealth - blessing or curse?",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqUmNFbkZYbTdkLTR4QUF2dFdMd00zTUEwY09EVGZIa3ZXVTg1d3JJNXd5M1A2TmpMcUM3djhZVW9GZERKNmx1d3V3eDRfNGNhYjZRQXJHamhWY19zd0dFSUNQeDdZbXZXUGY3cG9MOGRXUmJNTDdyUXdudFVJcWPSAYcBQVVfeXFMTkkzOTA4cllEWGI1amtYcDNSTGlSWUIzWkxFQ2s1RDVnNmpPSUg1OUNfWWNFaVNJMUNvZEZqSG52QzcxN1V3MU5qVnpSNWN2U3YxU3J0NjFjNHAxMGtkTEZmS09vTTlVWlh0Ull2dy03OWJQMXRZZzRNTmppSHE3MmxJSHR3MXlr?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
-  "id": 66657832,
-  "cat": "districts",
-  "title": "Peshawar bans sale of e-cigarettes, vapes to under-21s",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dunya News",
-  "time": "7 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb3FGYTRldExSSGd3TXh5UFFKQUZZV0NRWFYwS2cwenFDaG1mdzFnN2NSUGRaZEpIVW5UY1Bnc2F4RkpQcVV2OE9rWm40NldmcE0teHhNS2o1M0U4M1VaeVZvQmlJVDN3eGM1Rm5ybWlpVkVkVE0xbVJ3M1B1SkVvOUhQSE1OSUhmQkE1eXVjQi0ybTlidlHSAVZBVV95cUxOUW9NMTBoX1BEZjczeEpMRDg4eldOS3VwSVdaN0tPSHF1cTRsRHlMb0QweWJHSmlOQnNnMUhNYXpxZWRuMnZhbkFock4yZkhHa1lEOF9VZw?oc=5",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dunya News"
  },
  {
   "id": 187524318,
@@ -991,6 +976,21 @@
   "district": "Lower South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 4872386,
+  "cat": "districts",
+  "title": "Two soldiers martyred, 16 terrorists killed in K-P operations: ISPR",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "14 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX1FoMXYwSVM5TkNMUzZTR1RGWW40dG1VSVlaYnI2NFVUTUdPaWVnWlNvYXlKUUV3OThncWd1cWo0UEVZRlZTaksxYU5yeGF4UDUxSjdNZkYxUnhhQmJPQVVXY3NwTDViRW9kaFBaTTYyZ1hTTFowWU9xaFZhWnZBQmxkWGRwOHQyNm14VVJsZXF5SURBTDQ0cHYzWGVBSXlvVGtBaQ?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
  },
  {
   "id": 250781642,
@@ -1368,6 +1368,21 @@
   "sourceName": "The New Indian Express"
  },
  {
+  "id": 166999791,
+  "cat": "districts",
+  "title": "Khawaja Asif denies military seeking mineral licences in KP",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: ARYnews.tv",
+  "time": "17 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZUpTSXBiMWdaVlFITnlzWmlLck5fUXVkM3dnenhESnQxdkRhZGlaV0huVlJqb3hoRnU1NFhrZm5qQkF2V09vRm5TaXdWQ2dBUWRNbk9xeWFwVDBlZWRFRkF6WnNNVW9Iem5TWTh6WFkzdmtyd3ZxT3VYODJnRlFRNXRmYWI?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "ARYnews.tv"
+ },
+ {
   "id": 35927895,
   "cat": "districts",
   "title": "Dera Ismail Khan civil society halts demolition of Ram Leela temple",
@@ -1411,21 +1426,6 @@
   "district": "Tank",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 119237673,
-  "cat": "districts",
-  "title": "Maryam Nawaz lauds forces for North Waziristan operation",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: | Associated Press Of Pakistan",
-  "time": "9 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUjNhaFI3Ums3ckdyLWNFNHMzbTJ3V0ptOFdKMVVZTTNVUFUwV0FuaEctOXpEWmNkZ3FZYzZPbkwxcDRuRHlsSHROUUh5dzVqTU05SWpWQXdZbV9VWDlPQkstcUVrckhiOW5jLWdBLTZ3ZU44dHVZZGl6alNEMFpSLVpJS1B5V1gxR1NrVUNHRHY?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "| Associated Press Of Pakistan"
  },
  {
   "id": 135867059,
