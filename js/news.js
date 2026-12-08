@@ -2,6 +2,22 @@
 (function () {
   window.NEWS = [
  {
+  "id": 267453676,
+  "cat": "breaking",
+  "title": "Missile hits central Riyadh after Houthis threaten to attack tower, Reuters witness says",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Reuters",
+  "time": "9 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Reuters",
+  "hero": true
+ },
+ {
   "id": 42859767,
   "cat": "breaking",
   "title": "Brother of South African killed in Reko Diq attack says terrorists sent hostage video",
@@ -14,8 +30,7 @@
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn",
-  "hero": true
+  "sourceName": "Dawn"
  },
  {
   "id": 142069818,
@@ -27,21 +42,6 @@
   "author": "ماخذ: Dawn",
   "time": "8 دسمبر 2026",
   "sourceUrl": "https://www.dawn.com/news/2049862/pakistan-airstrike-in-afghanistan-kills-dozens-of-terrorists-including-high-value-targets-linked-to-reko-diq-attack",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 255575932,
-  "cat": "breaking",
-  "title": "Joint sitting of Parliament approves resolution for extension of governor's rule in KP amid opposition outcry",
-  "sum": "ISLAMABAD: A joint sitting of Parliament on Tuesday approved a resolution extending governor’s rule in Khyber Pakhtunkhwa amid an outcry from the opposition. The Centre had imposed governor’s rule in the province on Oct 11 for an initial period of two months, along with emergency, citing the PTI-led provincial government’s “deliberate disengagement” from the fight against terrorism. As the…",
-  "img": "https://i.dawn.com/large/2026/12/08180723a3e8c2d.webp",
-  "body": "ISLAMABAD: A joint sitting of Parliament on Tuesday approved a resolution extending governor’s rule in Khyber Pakhtunkhwa amid an outcry from the opposition. The Centre had imposed governor’s rule in the province on Oct 11 for an initial period of two months, along with emergency, citing the PTI-led provincial government’s “deliberate disengagement” from the fight against terrorism. As the… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2049855/joint-sitting-of-parliament-approves-resolution-for-extension-of-governors-rule-in-kp-amid-opposition-outcry",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
@@ -61,6 +61,36 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "BBC اردو"
+ },
+ {
+  "id": 2266132,
+  "cat": "education",
+  "title": "سکھر، وومن یونیورسٹی کی ٹرانسپورٹ فیس میں 4 گنا اضافہ، طالبات کا احتجاج",
+  "sum": "احتجاج کے دوران یونیورسٹی انتظامیہ کی جانب سے طالبات کو مبینہ دھمکیاں دینے کی ویڈیو بھی سامنے آئی ہے",
+  "img": "",
+  "body": "احتجاج کے دوران یونیورسٹی انتظامیہ کی جانب سے طالبات کو مبینہ دھمکیاں دینے کی ویڈیو بھی سامنے آئی ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848509/sukkur-womens-university-increases-transport-fees-fourfold-female-students-protest-2848509",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 149357012,
+  "cat": "pakistan",
+  "title": "سکھر پولیس نے 5 کم عمر بچے بازیاب کرا کر ورثاء کے حوالے کر دیے",
+  "sum": "بچوں کی بازیابی ایس ایس پی سکھر احمد چوہدری کے احکامات پر عمل میں لائی گئی",
+  "img": "",
+  "body": "بچوں کی بازیابی ایس ایس پی سکھر احمد چوہدری کے احکامات پر عمل میں لائی گئی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848508/sukkur-police-recovered-5-minor-children-and-handed-them-over-to-their-families-2848508",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 217803718,
@@ -138,34 +168,19 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 15338665,
+  "id": 169247881,
   "cat": "pakistan",
-  "title": "Netanyahu pledges to lead protest against Eisenkot ‘government of disaster’",
+  "title": "Adeyemi 8.5, Raphinha 9 | Barcelona 2-1 Manchester City: Player Ratings",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
-  "author": "ماخذ: Al Jazeera",
+  "author": "ماخذ: Yahoo Sports",
   "time": "9 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZDdpR0VFT2JXTEhKY1dMd2FUWHFFSVB2aTJ2NHljRUZTTWZBeXA0V1AxNDlLRFhsVDZMamktcm9mbWM1N3F6NzlKcjJoaGJkbF8wbzVkQl90QkRndUdvc1FfRXVscUhzVDN2Zk4wRDdVMEpZdUgxTDdhTE1DTjBLWU5WMEMyallEWVdKVy04bXUxVTc5dDJ4WTFyQkNVNWRfZ0ZZelQ3WkVOZ1UzN28tZ9IBtgFBVV95cUxOZ0MyaHJRZVNOeUVMQ3lzNU56MlBITTd0YUtpV2g4Q0ZLUGkzY0hpdFdMaHZSaTFmdWFmQ0ZheUFmRnlCcmhzNTg4TmdwUDRSaEdaRmFiNWNYamFhcGhTNHFXaDRxVTF2NXR4Y0stNzZkS0FVYl9KT2hQTnNvWlczMnNtU1BWdTFCbTV5b2RXMElaOHphZVVjQkF1ejFNcElncmJ3LWNPLTd2TlJaSzc1MG1nM1JsUQ?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVEhxODlhUkowVWlLU2kxVHktVElsTjRaQUhtNHBockliMkpKZURodUJiQ1lZWFJUbEtWT3VqRk5yY1JEeHg0b18xWl9SdmZOanM1ZzQtVDlBMFVndEo2QW1rVTAxMEJGS1BRcEdlN3NtcWdCN0l3eXVINzdfZEtCQnF1NVg?oc=5",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Al Jazeera"
- },
- {
-  "id": 155842158,
-  "cat": "balochistan",
-  "title": "Afghanistan says it struck targets in Pakistan's Balochistan in retaliation for airstrikes",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Reuters",
-  "time": "9 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Reuters"
+  "sourceName": "Yahoo Sports"
  },
  {
   "id": 107201805,
@@ -181,6 +196,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Geo News"
+ },
+ {
+  "id": 157253536,
+  "cat": "pakistan",
+  "title": "Afghanistan claims retaliatory raids in Pakistan after border strikes",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Al Jazeera",
+  "time": "9 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZU9lYkE1SVhrUXB4ME1ydjVMYUx5amJmU2VzVlNNR0lGY25yLWM2V1hGM21DRTZRbk00V0tnMVdPVFdQbjlQbFhHczRDRjduSDVSMVQydmpIS1Y4LVh0VUt3RlJkNlZ0UFZkWkhkR3JpXzFXYkJPbTBIR3pTdlhzQTdfVVc4UVNuYk9uMnpxQXVQUDhuWkktNjd6YVdvNk9aWk9HaklGTGJJNmlCMjZucVhhd9IBuAFBVV95cUxOZXF6SlZJWERFaXdpZU42VHpMUnpPWld3T01WN1ZwcDRzbVMxXzdIVmplSHhjMkNuWHUwRlFRZEdJNlkxV2pMVnk5XzN0WmN5VU04a1RGdnBqTGJ2dWRKQWo4bWpQUHFSYlJ6cUZNSEZ0UXl2bWNjLXIxejlSd2RDM08xa3l4WWt1anNXSm9rVy0wZ3BNZWhsYlRaVW9WbHZyZFVXTGkyMXNLQXZoTjllamliTmdqNXVV?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Al Jazeera"
  },
  {
   "id": 188458851,
@@ -363,6 +393,36 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
+  "id": 52574868,
+  "cat": "pakistan",
+  "title": "Netanyahu urges supporters to protest new coalition outside Knesset Wednesday",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Hill",
+  "time": "9 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeTM0czl6LWZmRHdkX1EtcGcwTHFucmY3QnlxNmFpRHJZOXY0NWdjUTZDaWp3LS1LYmJvajJNTmxjRFo2ZkU4Ul9WbElyMXlra3Z5aGdwdzA5NFEyVnFQNk9oZGxlaHlVVmlsazV0akhsTFFRaWU4TWdrYmR2aGtTUkhoNWs0SjkzUDlBTGNOd9IBlAFBVV95cUxQaDBCc2NiaUVwX091UlhVbGFxYk5HaXBpN09pcjdvUHQ4R0RxWTZlanJtVXJNWTMwMlFiYVA2VmtvYmN6MTlHd1F4UTRmemNXOVRTdDNKT1JDcHdYeWs0Y3h1TlplVlFielNrTjZic0R6UGhPU2xDdU9tUTZmd2FHV0toLVhjTTFUQ1VZd2xuWGRIZXRX?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Hill"
+ },
+ {
+  "id": 188071568,
+  "cat": "pakistan",
+  "title": "Oil prices hold near two-week low as economic worries weigh",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Reuters",
+  "time": "9 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Reuters"
+ },
+ {
   "id": 119709079,
   "cat": "politics",
   "title": "Pakistan warns India against turning shared rivers into a weapon",
@@ -387,21 +447,6 @@
   "author": "ماخذ: Dawn",
   "time": "8 دسمبر 2026",
   "sourceUrl": "https://www.dawn.com/news/2049892/senate-secretariat-says-jui-f-senator-detained-under-mpo-has-been-released",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 103548685,
-  "cat": "politics",
-  "title": "Apple Pay launches in Pakistan as country moves towards cashless economy",
-  "sum": "Apple Pay on Tuesday launched its services in Pakistan, confirmed IT Minister Shaza Fatima Khawaja, describing it as a significant milestone in the country’s digital economy. “Welcome to Pakistan Apple Pay! Glad to see this added to Apple services in Pakistan after successful launch of Apple TV and Apple Music in September this year,” Khawaja wrote on X. She described the launch as a “testament…",
-  "img": "https://i.dawn.com/large/2026/12/0813094134b101f.webp",
-  "body": "Apple Pay on Tuesday launched its services in Pakistan, confirmed IT Minister Shaza Fatima Khawaja, describing it as a significant milestone in the country’s digital economy. “Welcome to Pakistan Apple Pay! Glad to see this added to Apple services in Pakistan after successful launch of Apple TV and Apple Music in September this year,” Khawaja wrote on X. She described the launch as a “testament… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2049858/apple-pay-launches-in-pakistan-as-country-moves-towards-cashless-economy",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
@@ -436,21 +481,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 22389253,
-  "cat": "pakistan",
-  "title": "Houthi drone hits Saudi gas facility as group threatens famous Riyadh tower",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Reuters",
-  "time": "9 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNejRITmZwaG9jWFF3aV9rOEdhOHBFb3k1OEMyYkRaeDk2Y3RwbHRSU1ZGWHl4YXZkQjFtOUh4VnN1N0I1dU1YNnhCNHFuMkJRS3ZQcjExMTI2eFN1QVdwRmRGR09sRUdvazBIU1dnZk10SzN5bWN1czFxMGFHWU9WQzBDYndPVl9PLTRnLTZyNmRPVWdmQTRQQkhqZkJUekxRS0cySDBMeDZqb0xqUEFkZTd0dGlDQkU2V2tpakJZNWhyemhzcjVITHAtZw?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Reuters"
  },
  {
   "id": 29671969,
@@ -738,36 +768,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 22335227,
-  "cat": "pakistan",
-  "title": "پیپلز پارٹی کے ساتھ تحریک انصاف کی باضابطہ کوئی ملاقات نہیں ہوئی: بیرسٹر گوہر",
-  "sum": "بیرسٹر گوہر علی خان۔ چیئرمین پی ٹی آئی بیرسٹر گوہر علی خان نے کہا پیپلز پارٹی کے ساتھ تحریک انصاف کی باضابطہ کوئی ملاقات نہیں ہوئی،...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-08/b_1640403_054150_updates.jpg",
-  "body": "بیرسٹر گوہر علی خان۔ چیئرمین پی ٹی آئی بیرسٹر گوہر علی خان نے کہا پیپلز پارٹی کے ساتھ تحریک انصاف کی باضابطہ کوئی ملاقات نہیں ہوئی،... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1640403",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 130754696,
-  "cat": "kpk",
-  "title": "گورنر فیصل کنڈی نے حکومت سے پی پی کی علیحدگی کی خبر کو اپوزیشن کا خواب کہہ دیا",
-  "sum": "گورنر خیبر پختونخوا فیصل کریم کنڈی نے پیپلز پارٹی کی حکومت سے علیحدگی کی خبروں کو اپوزیشن کا خواب قرار دے دیا۔اسلام آباد میں میڈیا...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-08/b_1640401_053457_updates.jpg",
-  "body": "گورنر خیبر پختونخوا فیصل کریم کنڈی نے پیپلز پارٹی کی حکومت سے علیحدگی کی خبروں کو اپوزیشن کا خواب قرار دے دیا۔اسلام آباد میں میڈیا... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1640401",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
   "id": 154468326,
   "cat": "districts",
   "title": "پاسکو گندم خوردبرد اسکینڈل: مفرور اسسٹنٹ پرچیز انسپکٹر پشاور سے گرفتار",
@@ -843,21 +843,6 @@
   "sourceName": "| Associated Press Of Pakistan"
  },
  {
-  "id": 59201233,
-  "cat": "districts",
-  "title": "K-P reviews PTI-era development projects",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdmQ3TlhGbm5jVzFxVVFkWUVoRDh3T1NHblRyRzhkVllnNlVmSVYzSmlEb2VzbGFjQWZxQkNzSHlyd2pXN05ZSzRtMEkwcDhlRU5iVG8zLTZwaGhlUVE0OEpaSHFXS05lbXd5WlR6SHRuUmx5eWN1YmMxNk1wcllrNm1lUdIBiwFBVV95cUxQbEtPTE1TaHZfaUFVbDEwLTZWNWZKVXZBY19lMDRYU0JWYjJraVhXeUZEelN3M1g5dV9HVHEyUHdKS2JWSUc4d3NnWUs2YWhoTlhHNmVxVW1rS0QtX1FvYkd6ZVVMNVdnRUp0VE5GU1JHRUFLRmIyTVdqbEVZcXhhOFlYQjhmanZyd2lz?oc=5",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
   "id": 115253858,
   "cat": "districts",
   "title": "Polio vaccination drive in Peshawar division from 12th",
@@ -871,6 +856,36 @@
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 235759991,
+  "cat": "districts",
+  "title": "K-P's mineral wealth - blessing or curse?",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqUmNFbkZYbTdkLTR4QUF2dFdMd00zTUEwY09EVGZIa3ZXVTg1d3JJNXd5M1A2TmpMcUM3djhZVW9GZERKNmx1d3V3eDRfNGNhYjZRQXJHamhWY19zd0dFSUNQeDdZbXZXUGY3cG9MOGRXUmJNTDdyUXdudFVJcWPSAYcBQVVfeXFMTkkzOTA4cllEWGI1amtYcDNSTGlSWUIzWkxFQ2s1RDVnNmpPSUg1OUNfWWNFaVNJMUNvZEZqSG52QzcxN1V3MU5qVnpSNWN2U3YxU3J0NjFjNHAxMGtkTEZmS09vTTlVWlh0Ull2dy03OWJQMXRZZzRNTmppSHE3MmxJSHR3MXlr?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 117571091,
+  "cat": "districts",
+  "title": "Peshawar Roti Price Hike | Rs 35 Roti | Food Inflation Pakistan - Aaj News",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Aaj TV",
+  "time": "7 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9zN255ck1TLU9oYnFRVzhveU5Yc0o5d3ZyNmhMSlp5RklPc0ZGU2RVdHVYTzFmdGs2LVd6NVlBX0FrbEw0NmZIcUhGb2LSAUxBVV95cUxPczdueXJNUy1PaGJxUVc4b3lOWHNKOXd2cjZoTEpaeUZJT3NGRlNkVXR1WE8xZnRrNi1XejVZQV9Ba2xMNDZmSHFIRm9i?oc=5",
+  "lang": "en",
+  "district": "Peshawar",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Aaj TV"
  },
  {
   "id": 187524318,
@@ -888,17 +903,17 @@
   "sourceName": "The Express Tribune"
  },
  {
-  "id": 196945232,
+  "id": 58473381,
   "cat": "districts",
-  "title": "DI Khan flyover delay hits businesses",
+  "title": "N Waziristan relieves six absentee doctors",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
   "author": "ماخذ: The Express Tribune",
-  "time": "2 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYQzJlSzVKVmZsWjFlTTNFV2tvUnNaY3NwSjdUTmFIT2Jtb1VxdnFZdGk4eTE1Z0ppeHNYMmliZEFmY0txNFpZSjhFMzNEV0ViRGtvT01nazVCQ3ZPcHRjZF9GUHMxZ041NXk0djRLOFR0MDhhb2kxYlYyS0pUdjTSAYcBQVVfeXFMT1JxZE5DbjZLWUV4eG45WkdEbVlmNkR0Mm9OY1V2ZjlMUjhzVmxEcUpISEdVRnFrWnc4c05zd3UyQmloRldaRkRJUE01VTdlNTJYR2RNeERUWmdIZFQzbnJ5bmlSVGJRbmxsQi1XUkxkWjZHT2xhUnV2WGw3LXpFQ2RJVzl5ZWNn?oc=5",
+  "time": "5 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSGY4YXN3LS1BZmNQZUliR3h0dy16SUxTRUhiUk80ZTZTelczRGZRZ0RsbXRtRDU2eEhuR1dnUWNWOXA2dEdWTU5IWVBIV09KdzZNeC1iTlFyNXRjdmFhQUNlNWVCRG9VRUNTbk5Fb3Raa0hiWWtNcE16M2hTeThIZmNsZzYxQdIBjgFBVV95cUxQMmRPbW0zRWp6a3FZRGZna2hoOTZzYW4tdlFMb3hLblNMU18xbXpsOVhNRVQzcU83S2kyNDZfRjFZaGR5TUdXTXQ5cUlLNlBNZjVTZEp6NE5RMGFCVXR4c1o5MENycC1RMTc3YTVUR0M4UzZESGYyeG0xYjBHcFJfa2luUEFtT0d5TjFuV0hB?oc=5",
   "lang": "en",
-  "district": "Dera Ismail Khan",
+  "district": "North Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
  },
@@ -918,36 +933,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 259731245,
-  "cat": "districts",
-  "title": "Police SHO gunned down in DI Khan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Pakistan Today",
-  "time": "26 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0cUhvRnl2ZTQwTHg0Ql85c0w3MGVadGhHX1JQOWZzMUxuODAxVmlRajA5VjNPUTYxTmhEZWExblRPLXZxbFBIWWpvMnA4ODA1Zk1tbEJnUzVOTlJ6NnlON0pLQUFSSDc3dHFEdE82UUpJQ3BUcXo2dEx3?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Pakistan Today"
- },
- {
-  "id": 59008675,
-  "cat": "districts",
-  "title": "SHO martyred in firing incident in Dera Ismail Khan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "26 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVHh0ZG9ReU1pdGhSTkVtMjdDVDhUclRtU1RTWDRpb0JSTmd0NUtnemxEQUxzRDJmeXNESVdLQzFUYTdna2IzNEJGc241S1d0dmwzNWp5Qkt5aGE2ZEZzZ2loSTAtNmRFQTlvZkZrQ2lZTjYyMmhuVV9BX245ZmdCa2hERUQ4OUpMVUl5WHA5YVV3Z9IBmgFBVV95cUxNYUlQeXk4elNVWnMwOWJ5OUlORFRaY09JNFhnMGVNVjk0eWxGV2VHRloydEFoRHNZWG15eWR1YVRFWVRfczFkNmlRb00zb0ZnbU5jQWRWMlg1N01LTzdvSjlpVk9keHhSTEs5aFphX19iakZUaE5PWW5rRXFfSVd5RUlBekFBUkpBY01uSmd6ZzFVM1dRdnU4RkVn?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
   "id": 238352704,
   "cat": "districts",
   "title": "Two cousins killed in gas cylinder blast in KP's Dera Ismail Khan",
@@ -963,21 +948,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 5491752,
-  "cat": "districts",
-  "title": "Forest officials seize government Acacia timber in Dera Ismail Khan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Nation (Pakistan )",
-  "time": "24 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSmdyd3NrWDdrQmdTU2htNWNfcXlzZ1RFT1BZcTc1N2lKUWtQaFhqeUxOaXFUOHJfRGVFcEhMSlZvTXVaU3l3ajNONmMtSldNWXAyV2w5N2JBd2NGaENQd0txdGZSdERHNDA0TU1PYUdXSFI2RVNFek02ZFpVREQ3VjVDTm1iZzR2eVU2QWhRM2NzSk8xcG4xVUV4V0RhYzc1aTFkbQ?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Nation (Pakistan )"
- },
- {
   "id": 8423552,
   "cat": "districts",
   "title": "On North Waziristan visit, CDF Munir vows to eliminate terrorism, preserve peace in KP",
@@ -991,6 +961,21 @@
   "district": "North Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 106626441,
+  "cat": "districts",
+  "title": "Field Marshal Munir visits North Waziristan, reviews security situation",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Business Recorder",
+  "time": "20 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUEhweFE3WWRyVVVicUZKazNwSnBwWHNJYjJ6MkhhRE1fTDc0bGZrbHZwNi1qTDkwV183UHhJdGVHVmZxYUdQNzZqM016czJ3a1BYVV9tOWlUWHU2OEtNNXZVUXJTQXpscTV5Z2NGS05LbElkWG5KLUVCZXE5NlNtTEhnVEFLMHRjZmRCdV9nU1ZKZXEyc1JMeDlqcEc3R1hfS0RBTktmOVVkUDZtQ2pZ0gFWQVVfeXFMTVh2NzZYNnRjVEVQWmxLSE9qZlowYm9qUzBNXzJpZ2VQZ3VFdjhHeldWU2E1TUdDbjI4Z21NM1lVcHMyVlV2c1lmQkFqTWlBeGw3WVFTclE?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Business Recorder"
  },
  {
   "id": 249084417,
@@ -1038,6 +1023,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 209234047,
+  "cat": "districts",
+  "title": "Major among soldiers embraced martyrdom: 24 terrorists killed in separate IBOs in North Waziristan, Balochistan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Business Recorder",
+  "time": "15 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQlhGOVVHZ0d5T3pkZHZuMjhsVXFpc3FadE1wS2ZHRWh3X1Jsc3ZtbWNxdm5xNkt3aldrUTFnRFR0UUJKQzBubmFLRDRIcmtuMGgzUy1CZ1hmNEN3eXpSOEtyemEwcDdIU09Sb2FjdEdUbE9lRU9XQVYzWVJPemVtUE5iNHY0dzNDX3E0a3ZTVmFhWElHc090QV9MWkdSWkkwTmduaTlSdHk4S2hHYVZjdDlJOFZPSk9BTlE3Smg5aGNHQ2M3dGNFME91Uk4zVEg5MThaM2d1RDU4cFdhYkFrZUVhNNIBVkFVX3lxTE9jT3ltT2NTdzI2eTJ1ZUZjOUlHbXFsT3VpNFp5YkdiYWN3eGQ1VXpmbXhDSWtpc1ZOSXZiM2g0U2h5OG9XWV96X056NnFqTG9wajVwNGl3?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Business Recorder"
+ },
+ {
   "id": 4872386,
   "cat": "districts",
   "title": "Two soldiers martyred, 16 terrorists killed in K-P operations: ISPR",
@@ -1066,51 +1066,6 @@
   "district": "North Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Anadolu Ajansı"
- },
- {
-  "id": 224527440,
-  "cat": "districts",
-  "title": "Police kill wanted TTP commander in Khyber, foil attack in Dera Ismail Khan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "12 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQclRfTzNSQkdnMzctZGpRd2pTc3VsNmRkc3U5Zm83WV8wcUs3bHF6TTVPdy12UkVUS0dIdEYxcElwODZpYXJ4RkdXT2Zxb2ZQWERNejN0VU5nNXVwaHBqRnpaR0hYZHlKbEFGbVpmRXR1WmVpUWFJeUNQN1VuSkJIaE10djBqbXNtUFBLVW54NzRQWTlGMFhwVlU5azJpcmp2SklZX0M5LWZHNVdIMzA3YtIBuAFBVV95cUxNOHVDdEhRU0YtUUl0S1NjbWYwLWZERFQ2UWFnRFM0MndnbDMxV1kySm8xTU1ZcmE5bDdqaTY4a0hZeDNzdVgtTzAyX3gwaVQzZmtjdUZraGlXa0RseklxU2JHamNPSi0wZGNNMW56d0ZBaGM4ckV6YlpOMHVJN21LdWNBdHNzMnk4M2JsMnIwVmVKRjBkaTlFQUxSVUJqWWtYQS1JNjFrSDVrNm9yRWdUOFZIY1RNWHla?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
-  "id": 153186850,
-  "cat": "districts",
-  "title": "Matric exams postponed in North Waziristan due to security situation",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "10 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAtZml2dEw5b3dwc0dxQVNhX0ZEVXNGZFVwNzFqclBKSlliRlR2VlcwV3FKR1haaFZZbnRhQU1WT3liVjk3WVFURQ?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 131326346,
-  "cat": "districts",
-  "title": "Security forces neutralise terrorists’ hideouts in North Waziristan’s Mir Ali: ISPR",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "9 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ucXBtbDdWTUNPTFprRThaYTJ1ZGVqbXdCWW5PeTNwT3lmV0FTZHhtRThjcXlELVlkaFpVSU1aajRyUnZoZjhBeQ?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 53410435,
@@ -1156,6 +1111,36 @@
   "district": "Lower South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 33080028,
+  "cat": "districts",
+  "title": "Bomb disposal unit official martyred in IED blast in Upper South Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "7 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY3lGX3JUOVhJbWVkb3JVT3ZJSzQwWm1kYTA3ZFh3YkJvMUVVbVI4YUJhYzQ1NkRsV0tkNUVQMGF0dHUzdWlENWFpUWZZUWpVRVA4VTVVNDZiT0dPVVB5RldEZVRLaWo5UVd3OXNiWEt3MW96b0hWUmN3YTB0MVVFZ3NfV1RZMWxZX1MydC1FZmxJYlZPM0dMLXFSY3A0WlNFVFl3WjV0ejhvRENmMDl5WU9B0gG6AUFVX3lxTE02Y0Zmemdxc3FMU1lqRTNQVHBDUV80V2oySW1wTVc2cHUyTzlkaTZxa0FITnRJX2ZPa2R3djUwSngxQjE5LWdRSmVtZWRKVlJWd1pWRVNGWWlQSXZ1d2VSVWt5WXBTdGE4Y2hEQWplWUZfWXBORXI5aGx5WDBTYkJUSXlIQTZhUm9hc0JyUkVOakctTk1HaHRHbkVRTS03YmJ6dFdxNVBiRGNNM0d3Y1M3UVhnaUN4VmFPdw?oc=5",
+  "lang": "en",
+  "district": "Upper South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 122325306,
+  "cat": "districts",
+  "title": "PESCO removes three transformers, disconnects six others in DI Khan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: | Associated Press Of Pakistan",
+  "time": "5 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdUF0R1NIR29nWGlrSWZsU1J2Sld5VXFLN2Z3NFBaRERPSFdXNWhadmttcHZzbFh1SXRTczFOSF9GUlhOXzJZSW5yOEpRdXZsbDlkNDByaTkzNWFYeS01RVcxbzQzc0pJVlJRcGFObGhuekhkeVE4SHdlVE1ZdHMzNTBYZFVKRFdudHBsWjNjdUFiZkFveENHTFl5YzRDNmct?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "| Associated Press Of Pakistan"
  },
  {
   "id": 187710951,
@@ -1259,21 +1244,6 @@
   "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE92LXBpV1hDRVcxd00tV2hlb3ltWWtqOEVEZXE4dWZIVEdENUNMWk5YUWNsNEowajZsMzBieEtFSFpwVF9haFRhZA?oc=5",
   "lang": "en",
   "district": "South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 61065626,
-  "cat": "districts",
-  "title": "Policeman martyred in North Waziristan attack",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "28 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5saUlVbDFzUzk2d09MdTVWcVg5dTFwYkg5YklKUzhLX2JFSTlIMVR1Q01xemlVX3F3UnJJNE5aNGRCdDZ3dUkxQQ?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
  },
@@ -1383,19 +1353,64 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 166999791,
+  "id": 85898033,
   "cat": "districts",
-  "title": "Khawaja Asif denies military seeking mineral licences in KP",
+  "title": "Ram Leela Temple in Dera Ismail Khan sealed amid demolition fears",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
-  "author": "ماخذ: ARYnews.tv",
-  "time": "17 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZUpTSXBiMWdaVlFITnlzWmlLck5fUXVkM3dnenhESnQxdkRhZGlaV0huVlJqb3hoRnU1NFhrZm5qQkF2V09vRm5TaXdWQ2dBUWRNbk9xeWFwVDBlZWRFRkF6WnNNVW9Iem5TWTh6WFkzdmtyd3ZxT3VYODJnRlFRNXRmYWI?oc=5",
+  "author": "ماخذ: Dawn",
+  "time": "18 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBIUThqbDF2ekk1UFBWNDBEdlRUMWZPNlF1eUtOODRDUHJsX2t5VDZuejdKT2tPVXliZzdMX0o1S1N1aFBUUTFxbg?oc=5",
   "lang": "en",
-  "district": "North Waziristan",
+  "district": "Dera Ismail Khan",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "ARYnews.tv"
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 41766203,
+  "cat": "districts",
+  "title": "Pakistan seals 200-year-old Hindu temple after demolition attempt sparks protests",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The New Indian Express",
+  "time": "18 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOV3JvOTYzQ3RfSDJqVEZUbmY4LWxHMVhkWlpVdDNOY2hVOWl4QzU2ZnNyajV5ZWlGSmpzemJWSEJ2WllHdDU5NkJiel9uM25zTk1jQW5fejJJWTVNN0V2Y1pWV0QxVTNYMkhUSVJ6dnR6djU5X2paY2JIWTFWb0F5Y3hjTU1CQWVqaXFOZVBITWRSNFNKWkozdkpxdFRvTkM3ZDdTbnYwRm5TZC1DVExzeWpNeGFBQWdwLUJkYlR0OVgySEtXRVRESWNSRmrSAdoBQVVfeXFMTVp2U2tpUWxJcHVIQXM1Ry0wSERxVWlEOFNWdHhGdUVlRjhRMHRrZGIyMzNBbHcyOFdlVTA3VG1hekkxVXBqMWh0bmwzVW5mWFI0elNZMXN0Q2VSWldwNEtPdGRnWV92WUFNWF9LMjNkcm5OZThwS1NaQkdPR0dzMWdyMkdkU1ZwZGUzU0VmVHU1a3dwenBIV09XbnU1dFdZeUVCNjFrYzduRkxNNUs2V0t5ZDU5RlBDOFhGVjdLWS1xSFhNV3JpQ0RMRjdFWTNtTXhYeGlNQjZWaVE?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The New Indian Express"
+ },
+ {
+  "id": 35927895,
+  "cat": "districts",
+  "title": "Dera Ismail Khan civil society halts demolition of Ram Leela temple",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "15 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB5NjJhc1VKdnhMWXgzd1o0MzV5UTZzZVgzUEZGa29GN0pMdkg4WF9USE5sc1Z1UDZaNm9hNExpZk1vZWxrT2tOaA?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 201520502,
+  "cat": "districts",
+  "title": "Section 144 imposed in DI Khan, pillion riding and public gatherings banned",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "14 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBIc0h6V01EeU45QUhwdGxTdWFzNC1OVVFTTVUyTEFWT282YUE2V0hWcnlmdkt1MVB6S1VRcXRDTDdqMUJWQ212SQ?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  },
  {
   "id": 91723914,
@@ -1576,21 +1591,6 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 32944636,
-  "cat": "districts",
-  "title": "SHO and BDU Members Kidnapped After UXO Mission in S. Waziri",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Pakistan Today",
-  "time": "24 جون 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOal82dFQwVU1ZMk1PblUwaFNrNVZkWk9nbEo4LXVHVWFIY09KOFdfYnA2WkxEZUZqVHZoVlNqZTJYajA2N3lLUzN5aVhfYW9xdlBCZ2Q3RnJJaXhJNHFXdzhhT0RUVlZmWlpYcFJOdFU4RUNFMmVPQS1DOEl2dU4tRDd1YlNFX25kY2tGU21ySldETjVzU3RqMzRVdV9zRng0QXA5cHl1SkQ1X09YX2NHQ21QTVAtZTJpNGxueVFlUU1OVy02RzVVaDF5VQ?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Pakistan Today"
  }
 ];
 })();
