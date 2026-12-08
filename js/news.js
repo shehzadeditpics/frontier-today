@@ -2,6 +2,22 @@
 (function () {
   window.NEWS = [
  {
+  "id": 261508666,
+  "cat": "breaking",
+  "title": "Pakistanis hold candlelight vigil for Australian and 2 South Africans killed in mining camp attack",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Washington Post",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOamkxeWo5TEJLN3h3ZXFSQ1B1RkdDMmRJRnlHQmU2aW5KVG1YSDUxOE5sOHRWR1lWRTI2YmpEeDM0bFdNdDJVMkJNVWpYc1Q1cWF3QjA3TnRQRHU2VUR3UGh0R0hrMTZLUGxLQmhYaW5pR0VtRHhpRWpLVUZYb0pmR25vNVVPQTVZbF9xTmJXRnZMOUhxMEdrSm91Sk5tZ3BMZmxtaXBXRV9hRUFTLXVfblBRUW5ETnRPWWRuRUcxSElaVG4wVG0yOE9FSmtWRjdOMktsLV9PRmhRcThnRmd3azQzbV9MMXhD?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Washington Post",
+  "hero": true
+ },
+ {
   "id": 259304895,
   "cat": "breaking",
   "title": "ریکوڈک حملہ، فورسز کے پاس اطلاع تھی ایسی کوئی چیز ہوسکتی ہے، طلال چوہدری",
@@ -14,8 +30,7 @@
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ",
-  "hero": true
+  "sourceName": "جنگ"
  },
  {
   "id": 192514482,
@@ -33,19 +48,19 @@
   "sourceName": "Geo News"
  },
  {
-  "id": 109729117,
-  "cat": "breaking",
-  "title": "Naqvi reiterates India's 'clear' involvement in Reko Diq attack, says world will have to join Pakistan in fight against terrorism",
-  "sum": "ISLAMABAD: Interior Minister Mohsin Naqvi said on Monday that neighbouring India’s involvement in the terrorist attack on the Reko Diq mining camp was “clear”, adding that the world would have to join Pakistan in the fight against terrorism. He made the remarks while speaking on the floor of the National Assembly. Eight people, including three foreigners, were killed on Saturday after terrorists…",
-  "img": "https://i.dawn.com/large/2026/12/0719131827e9680.webp",
-  "body": "ISLAMABAD: Interior Minister Mohsin Naqvi said on Monday that neighbouring India’s involvement in the terrorist attack on the Reko Diq mining camp was “clear”, adding that the world would have to join Pakistan in the fight against terrorism. He made the remarks while speaking on the floor of the National Assembly. Eight people, including three foreigners, were killed on Saturday after terrorists… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "7 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2049663/naqvi-reiterates-indias-clear-involvement-in-reko-diq-attack-says-world-will-have-to-join-pakistan-in-fight-against-terrorism",
-  "lang": "en",
+  "id": 75490199,
+  "cat": "pakistan",
+  "title": "ذیشان کا خلا میں نماز ادا کرنا چین کا اسلام اور مسلمانوں کا احترام ظاہر کرتا ہے، وکٹر گاو",
+  "sum": "چینی تجزیہ کار وکٹر گاو کا کہنا ہے کہ ذیشان علی کا خلا میں نماز پڑھنا اس بات کا بھی اظہار ہے کہ چین اسلام اور مسلمانوں کا کس قدر احترام...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-08/b_1640318_045629_updates.jpg",
+  "body": "چینی تجزیہ کار وکٹر گاو کا کہنا ہے کہ ذیشان علی کا خلا میں نماز پڑھنا اس بات کا بھی اظہار ہے کہ چین اسلام اور مسلمانوں کا کس قدر احترام... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1640318",
+  "lang": "ur",
   "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
  },
  {
   "id": 196806175,
@@ -183,6 +198,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 241265874,
+  "cat": "pakistan",
+  "title": "یمن میں سعودی فضائی حملے میں نو افراد ہلاک، 20 زخمی: حوثیوں کا دعویٰ",
+  "sum": "حوثیوں سے وابستہ ذرائع ابلاغ کے مطابق پیر کو یمن کے دارالحکومت صنعا اور تین دیگر صوبوں میں ہونے والے سعودی فضائی حملوں میں کم از کم نو افراد ہلاک اور 20 زخمی ہو گئے ہیں۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/355e/live/948570d0-f273-11f1-a094-5fdc692f3e33.png",
+  "body": "حوثیوں سے وابستہ ذرائع ابلاغ کے مطابق پیر کو یمن کے دارالحکومت صنعا اور تین دیگر صوبوں میں ہونے والے سعودی فضائی حملوں میں کم از کم نو افراد ہلاک اور 20 زخمی ہو گئے ہیں۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c6n90q103yx4t?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 106766411,
   "cat": "politics",
   "title": "PTI open to cooperation with PPP if it votes against KP governor's rule extension: Qaiser",
@@ -196,6 +226,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Geo News"
+ },
+ {
+  "id": 176383208,
+  "cat": "pakistan",
+  "title": "کوٹری، سی این جی اسٹیشن پر گیس فلنگ کے دوران زوردار دھماکا، گاڑی کو شدید نقصان پہنچا",
+  "sum": "دھماکے کے وقت ڈاٹسن میں موجود بھینس زخمی ہوگئی جسے بعد ازاں موقع پر ہی ذبح کردیا گیا",
+  "img": "",
+  "body": "دھماکے کے وقت ڈاٹسن میں موجود بھینس زخمی ہوگئی جسے بعد ازاں موقع پر ہی ذبح کردیا گیا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848337/a-powerful-explosion-occurred-during-gas-filling-at-a-cng-station-in-kotri-causing-severe-damage-to-the-vehicle-2848337",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 69911531,
@@ -213,21 +258,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 241265874,
-  "cat": "pakistan",
-  "title": "یمن میں سعودی فضائی حملے میں نو افراد ہلاک، 20 زخمی: حوثیوں کا دعویٰ",
-  "sum": "حوثیوں سے وابستہ ذرائع ابلاغ کے مطابق پیر کو یمن کے دارالحکومت صنعا اور تین دیگر صوبوں میں ہونے والے سعودی فضائی حملوں میں کم از کم نو افراد ہلاک اور 20 زخمی ہو گئے ہیں۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/355e/live/948570d0-f273-11f1-a094-5fdc692f3e33.png",
-  "body": "حوثیوں سے وابستہ ذرائع ابلاغ کے مطابق پیر کو یمن کے دارالحکومت صنعا اور تین دیگر صوبوں میں ہونے والے سعودی فضائی حملوں میں کم از کم نو افراد ہلاک اور 20 زخمی ہو گئے ہیں۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c6n90q103yx4t?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
- },
- {
   "id": 87967733,
   "cat": "pakistan",
   "title": "The New Covid Variant PJ.2.1 Appeared in a Single Evolutionary Leap",
@@ -241,21 +271,6 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Forbes"
- },
- {
-  "id": 150807675,
-  "cat": "pakistan",
-  "title": "UN Security Council condemns deadly militant assault on Pakistan’s Reko Diq mine",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Arab News",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdlBncy1uOWl4cnNXdExaMGFvbGNQampVR0c3UWtBb0lrS3hoWHlTc1QzSklFTVVJVW54eHNYaDJEU1J2cFlCWXo3enctYXY3VWJmVG5WZUtQdVkxbkJZeVF6UzZfLUlLNVNmaTNPVjN4ZGpyb3doRjVDNG9laTJzT2tXZS1KZUluZVBKNUZxUHJlVUgyUnh3RkhCX1NSYlNjX2dVOWpDak5DcGo1MHZnY1M2cXdZd1NmVlE?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Arab News"
  },
  {
   "id": 246208102,
@@ -333,6 +348,36 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 221992962,
+  "cat": "pakistan",
+  "title": "NASA research on wound healing and muscle loss on the ISS",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: KarloBag.eu",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUVhsc3FoQXl6Rm1rZU53RUZEUWV5X3RlLVlQN3c3OGZScWFBbm5TSjVoT0YxcWl4SEp0ZkwtWHN5djVZbjFsOU5XMUszU0xrZGxxWkQyY0JKTHRUZ2FWR09UQ1NuRjlUTlFwRXFDV1pNVS04dldMZ0d2RXJJS0NNclRkLU9uUlROXzdjLVpwZHFfR3BJVjltVjE2bmt4WWtJMWtJcXdXbU5lOGFiRDJDUk9GV3RsTGR3QVdRU3Z3?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "KarloBag.eu"
+ },
+ {
+  "id": 109729117,
+  "cat": "politics",
+  "title": "Naqvi reiterates India's 'clear' involvement in Reko Diq attack, says world will have to join Pakistan in fight against terrorism",
+  "sum": "ISLAMABAD: Interior Minister Mohsin Naqvi said on Monday that neighbouring India’s involvement in the terrorist attack on the Reko Diq mining camp was “clear”, adding that the world would have to join Pakistan in the fight against terrorism. He made the remarks while speaking on the floor of the National Assembly. Eight people, including three foreigners, were killed on Saturday after terrorists…",
+  "img": "https://i.dawn.com/large/2026/12/0719131827e9680.webp",
+  "body": "ISLAMABAD: Interior Minister Mohsin Naqvi said on Monday that neighbouring India’s involvement in the terrorist attack on the Reko Diq mining camp was “clear”, adding that the world would have to join Pakistan in the fight against terrorism. He made the remarks while speaking on the floor of the National Assembly. Eight people, including three foreigners, were killed on Saturday after terrorists… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "7 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2049663/naqvi-reiterates-indias-clear-involvement-in-reko-diq-attack-says-world-will-have-to-join-pakistan-in-fight-against-terrorism",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
   "id": 27080117,
   "cat": "sindh",
   "title": "ایم کیو ایم کے ماضی کے اتحادی جئے سندھ تحریک والے ہیں، قادر پٹیل",
@@ -391,21 +436,6 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Geo News"
- },
- {
-  "id": 130720051,
-  "cat": "pakistan",
-  "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Al Jazeera",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZWZzX1lVdTFUdld6YkppQXhHMWpIUXhDZHlnM19ZUjhEMUc2TTU2ckdMLXNpS0RXM0Yza2NaVl9CR3h2VUhOX19zR09ULUd2OHBrQmRPVlpPeFhCbTd4THpSdEU4MHVDaDQ4c2FteTNvZHhjMzdGTnNEZmZaamw4WkVVemcyRE1MQ0RYdnJtM2RSaWJUY3Iwd3NGTFZuYlVjdmRUSTZzOXhqbFZTX0k3RkxsZWdRZ9IBuwFBVV95cUxQTzhXRERISnJ5LVhodEtPOWo3OHFRVFJYU0lDakN4SkdYMng1c0J0LVJQQmc1U2U5T29yUUhDWlRIY1FDUWxKZTVvZkR3UTN6aUdOUi1UNm9BMGdya1A2RDlmVW9RSk1ER2lZZzJsdjZ3dGJZYl9UR0dqY1JuZmVjem5SeGxYUXRwTkE0WDRQNnJzV2J3VjBFQ2FPa21heEd4VGVuRGV6TW1CRTRCNnE0VHFKekhWVV9JcVdR?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Al Jazeera"
  },
  {
   "id": 116351280,
@@ -498,19 +528,19 @@
   "sourceName": "Express Tribune"
  },
  {
-  "id": 153169026,
-  "cat": "pakistan",
-  "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+  "id": 237351637,
+  "cat": "weather",
+  "title": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
-  "author": "ماخذ: Bloomberg.com",
+  "author": "ماخذ: The Guardian",
   "time": "8 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ3BWdDZtc0ZvNWlnOEYyWTU3dThuQU9YVlVvMEh5S013N1dJVDdxcFVfckJ2cnRfdmt2LThwdS05QjYwcC1zTFZncldtQXZpWGNqT3d4YmhVN0hTQm5FU1VMYmNkMTRJcWhaVHJLX213UTZnT1dVQ1ZodUpWaEswRVdkYmFlMG9TUzU5MElDa2VXaWNtQi02blNDdUNpV0ttMy14Z3FR?oc=5",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Bloomberg.com"
+  "sourceName": "The Guardian"
  },
  {
   "id": 108484601,
@@ -648,6 +678,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 16602920,
+  "cat": "pakistan",
+  "title": "ریکوڈک حملے کے منصوبہ ساز اور مالی معاونین کو انصاف کے کٹہرے میں لایا جائے، سلامتی کونسل کا مطالبہ",
+  "sum": "سلامتی کونسل نے حملے میں متاثرہ افراد کے اہل خانہ سے تعزیت اور ہمدردی کا اظہار کیا",
+  "img": "",
+  "body": "سلامتی کونسل نے حملے میں متاثرہ افراد کے اہل خانہ سے تعزیت اور ہمدردی کا اظہار کیا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848338/security-council-demands-that-the-planners-and-financiers-of-the-reko-diq-attack-be-brought-to-justice-2848338",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
   "id": 52949352,
   "cat": "punjab",
   "title": "لاہور میں 1 ہزار روپے کے تنازع پر چھوٹا بھائی چھریوں کے وار سے قتل",
@@ -657,6 +702,21 @@
   "author": "ماخذ: ایکسپریس اردو",
   "time": "7 دسمبر 2026",
   "sourceUrl": "https://www.express.pk/story/2848321/younger-brother-stabbed-to-death-over-rs-1000-dispute-in-lahore-2848321",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 267159435,
+  "cat": "punjab",
+  "title": "برطانیہ میں 16 سال سے کم عمر بچوں کے سوشل میڈیا استعمال پر پابندی کا فیصلہ",
+  "sum": "پابندی 26 مئی 2027 سے نافذ ہو گی",
+  "img": "",
+  "body": "پابندی 26 مئی 2027 سے نافذ ہو گی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848336/uk-to-ban-social-media-use-by-children-under-16-2848336",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
@@ -691,66 +751,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 127379804,
-  "cat": "politics",
-  "title": "وزیراعظم شہباز شریف کا جنوبی افریقی صدر سے رابطہ، دو شہریوں کی ہلاکت پر تعزیت",
-  "sum": "کولاج فوٹو: فائلوزیراعظم شہباز شریف نے جنوبی افریقہ کے صدر سرل راما فوسا سے ٹیلیفونک رابطہ کیا اور ریکوڈک حملے میں جنوبی افریقہ کے...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-07/b_1640118_072541_updates.jpg",
-  "body": "کولاج فوٹو: فائلوزیراعظم شہباز شریف نے جنوبی افریقہ کے صدر سرل راما فوسا سے ٹیلیفونک رابطہ کیا اور ریکوڈک حملے میں جنوبی افریقہ کے... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "7 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1640118",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 87725672,
-  "cat": "politics",
-  "title": "سینیٹ و قومی اسمبلی سے ریکوڈک حملے کیخلاف مذمتی قراردادیں منظور",
-  "sum": "پارلیمان کے دونوں ایوان سینیٹ اور قومی اسمبلی سے ریکوڈک حملے کے خلاف مذمتی قراردادیں منظور کرلی گئیں۔سینیٹ اجلاس میں مذمتی...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-07/b_1640120_074610_updates.jpg",
-  "body": "پارلیمان کے دونوں ایوان سینیٹ اور قومی اسمبلی سے ریکوڈک حملے کے خلاف مذمتی قراردادیں منظور کرلی گئیں۔سینیٹ اجلاس میں مذمتی... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "7 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1640120",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 107726425,
-  "cat": "politics",
-  "title": "بھارتی چینلز نے کمپاؤنڈ کی ایسی فوٹیجز کیسے چلائیں؟ جو کالعدم تنظیم نے اپ لوڈ نہیں کی، محسن نقوی",
-  "sum": "وفاقی وزیر داخلہ سینیٹر محسن نقوی نے کہا ہے کہ دہشت گردی کے خلاف عالمی برادری پاکستان کا ساتھ دے، دہشت گردی کے خلاف اس لڑائی میں دنیا...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-07/b_1640117_072533_updates.jpg",
-  "body": "وفاقی وزیر داخلہ سینیٹر محسن نقوی نے کہا ہے کہ دہشت گردی کے خلاف عالمی برادری پاکستان کا ساتھ دے، دہشت گردی کے خلاف اس لڑائی میں دنیا... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "7 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1640117",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 241266119,
-  "cat": "pakistan",
-  "title": "اسپین: سیاحتی مقام پر آسمانی بجلی کا خوفناک وار",
-  "sum": "سامنے آنے والی فوٹیج میں آسمانی بجلی کا ایک طاقتور شعلہ زمین سے ٹکراتا دکھائی دیتا ہے",
-  "img": "",
-  "body": "سامنے آنے والی فوٹیج میں آسمانی بجلی کا ایک طاقتور شعلہ زمین سے ٹکراتا دکھائی دیتا ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "7 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848318/dramatic-moment-powerful-lightning-bolt-2848318",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 117571091,
@@ -856,21 +856,6 @@
   "district": "Peshawar",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "Pakwheels"
- },
- {
-  "id": 58473381,
-  "cat": "districts",
-  "title": "N Waziristan relieves six absentee doctors",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "5 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSGY4YXN3LS1BZmNQZUliR3h0dy16SUxTRUhiUk80ZTZTelczRGZRZ0RsbXRtRDU2eEhuR1dnUWNWOXA2dEdWTU5IWVBIV09KdzZNeC1iTlFyNXRjdmFhQUNlNWVCRG9VRUNTbk5Fb3Raa0hiWWtNcE16M2hTeThIZmNsZzYxQdIBjgFBVV95cUxQMmRPbW0zRWp6a3FZRGZna2hoOTZzYW4tdlFMb3hLblNMU18xbXpsOVhNRVQzcU83S2kyNDZfRjFZaGR5TUdXTXQ5cUlLNlBNZjVTZEp6NE5RMGFCVXR4c1o5MENycC1RMTc3YTVUR0M4UzZESGYyeG0xYjBHcFJfa2luUEFtT0d5TjFuV0hB?oc=5",
-  "lang": "en",
-  "district": "South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
  },
  {
   "id": 224635750,
@@ -1323,6 +1308,21 @@
   "sourceName": "ARYnews.tv"
  },
  {
+  "id": 177440590,
+  "cat": "districts",
+  "title": "Pakistan will never tolerate attacks on its people, KP governor warns Afghan Taliban",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dunya News",
+  "time": "28 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaE1BQ19xWl9sdTJQZlpmVUNJUHRWd0lMalQ4V0JoR3k4alpmNHMwSXEtaFhRdGdXNG5fYnlySjhfMWpTQTFlUHFNaHc4NkpSLWIybVRNcXB1Zlo1R1E5dEd5dnhaS3l1MlpuZHE4dHZoRHh6RmVwa2xDeXBkT00wYThKUHUxVFdJNVYzVk1mTlNwU3NsdFo5VkNZbGhTel9kWGI5eU45M0tsMnBUQ0HSAVZBVV95cUxOR0RzaHhZUkI2Q1p1UEE0dDZxbnBGbmh5UWJpbTF3dDE3NDgxZ0tkR0dEd21iSWtCWjNGeVFWV3Q2TkdIQkJVUzRsTFJ0M2pkdlR1aHZqUQ?oc=5",
+  "lang": "en",
+  "district": "Lower South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dunya News"
+ },
+ {
   "id": 107786464,
   "cat": "districts",
   "title": "6 terrorists killed, 2 soldiers martyred during Dera Ismail Khan IBO: ISPR",
@@ -1347,6 +1347,21 @@
   "author": "ماخذ: Dawn",
   "time": "24 اکتوبر 2026",
   "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBNU2VHZzJYSlJ1QXZFTF9XY1VvNFVvY1dTU3l5THVOQ2hNdVhjTkE0eERvMEdRSlhiRm53TnRtVzY0LVliV1hRLQ?oc=5",
+  "lang": "en",
+  "district": "South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 194070030,
+  "cat": "districts",
+  "title": "13 measles cases recorded in South Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "21 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTT0g4V0Y0anpvZldodTNyR2FXRjg5SVRKQms4SGxOUEN5X2Q2UnZ1VzUzS1dBNzhNd0ZJZVh0WnZWZU5JWXYtUg?oc=5",
   "lang": "en",
   "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
@@ -1531,21 +1546,6 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 168036327,
-  "cat": "districts",
-  "title": "Former aide to Taliban commander Mullah Nazir group killed in Lower South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "23 اگست 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0S2NlRFU2S3V1MmE3RGdkVDJtcWxxSUV4MTRaQTUzU29kMjFxYWZxLUlpRHUyWmoyUzV2MGFzUURHbDc2OU5EZQ?oc=5",
-  "lang": "en",
-  "district": "Lower South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 604876,
