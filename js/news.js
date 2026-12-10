@@ -33,21 +33,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 263828947,
-  "cat": "breaking",
-  "title": "How Houthi attacks on Saudi civilian infrastructure are a sign of desperation amid mounting military pressure",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Arab News",
-  "time": "10 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQT1VYbVdKOGpfNFZQcm9qNUZXOUo4b3JQd2VDeF91bk5BTm9IMzNTVF9zTTlXZERWalFENC04cFhKLVUyVXpsTjZhYW54NWh4eml5d21OMEVnc3dRZUFDM1FDeXRMd21sejl1WnZFM3RHNkR0WDZtZFdtYjNMa2JmYVp1c29fNmljMUw5TlIwS2FHbU45NlhPdTYxYjNfeGVvMmdmS2p3c2dpMTBQNzNBYjFHdjMtU2ZkR2F3SDZ2akFLSV9pSWxoZ3RPN0VPLVpBTS0zemFhV2VJS2dURG1HRmQ2UTBEVGxmRnE4?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Arab News"
- },
- {
   "id": 102128845,
   "cat": "politics",
   "title": "سوار محمد حسین شہید نشان حیدر کا 55 واں یوم شہادت",
@@ -123,6 +108,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 242750214,
+  "cat": "pakistan",
+  "title": "قطر کی ریاض پر حوثی حملے کی مذمت: ایران میں میزائلوں کی پیداوار ماضی کے مقابلے میں بڑھ گئی، پاسدارانِ انقلاب",
+  "sum": "ایرانی پاسدارانِ انقلاب کے ترجمان نے دعویٰ کیا ہے کہ ملک میں میزائلوں کے ذخائر اور پیداوار دونوں میں اضافہ ہوا ہے۔ انھوں نے امریکہ کی دھمکیوں کو نفسیاتی جنگ قرار دیتے ہوئے کہا کہ واشنگٹن دوبارہ بڑے حملے کی صلاحیت نہیں رکھتا۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c88/live/28785510-f403-11f1-a443-271e54337b63.jpg",
+  "body": "ایرانی پاسدارانِ انقلاب کے ترجمان نے دعویٰ کیا ہے کہ ملک میں میزائلوں کے ذخائر اور پیداوار دونوں میں اضافہ ہوا ہے۔ انھوں نے امریکہ کی دھمکیوں کو نفسیاتی جنگ قرار دیتے ہوئے کہا کہ واشنگٹن دوبارہ بڑے حملے کی صلاحیت نہیں رکھتا۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "10 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmvg2zv0xqy1t?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 25143177,
   "cat": "politics",
   "title": "برطانوی وزیر خارجہ کا اسحاق ڈار سے ٹیلی فونک رابطہ",
@@ -151,6 +151,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
+ },
+ {
+  "id": 146511322,
+  "cat": "sindh",
+  "title": "حیدرآباد، ریکوڈک حملے میں شہید ڈرائیور عثمان گوپانگ کو سپرد خاک کر دیا گیا",
+  "sum": "زخمی بیٹا بھی والد کی میت کے ہمراہ حیدرآباد پہنچا تھا",
+  "img": "",
+  "body": "زخمی بیٹا بھی والد کی میت کے ہمراہ حیدرآباد پہنچا تھا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "9 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848692/hyderabad-driver-usman-gopang-who-was-martyred-in-the-reko-diq-attack-has-been-laid-to-rest-2848692",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 74852362,
@@ -183,19 +198,19 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 242750214,
+  "id": 32574476,
   "cat": "pakistan",
-  "title": "قطر کی ریاض پر حوثی حملے کی مذمت: ایران میں میزائلوں کی پیداوار ماضی کے مقابلے میں بڑھ گئی، پاسدارانِ انقلاب",
-  "sum": "ایرانی پاسدارانِ انقلاب کے ترجمان نے دعویٰ کیا ہے کہ ملک میں میزائلوں کے ذخائر اور پیداوار دونوں میں اضافہ ہوا ہے۔ انھوں نے امریکہ کی دھمکیوں کو نفسیاتی جنگ قرار دیتے ہوئے کہا کہ واشنگٹن دوبارہ بڑے حملے کی صلاحیت نہیں رکھتا۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c88/live/28785510-f403-11f1-a443-271e54337b63.jpg",
-  "body": "ایرانی پاسدارانِ انقلاب کے ترجمان نے دعویٰ کیا ہے کہ ملک میں میزائلوں کے ذخائر اور پیداوار دونوں میں اضافہ ہوا ہے۔ انھوں نے امریکہ کی دھمکیوں کو نفسیاتی جنگ قرار دیتے ہوئے کہا کہ واشنگٹن دوبارہ بڑے حملے کی صلاحیت نہیں رکھتا۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
+  "title": "One year on, has Australia’s social media ban for under-16s worked?",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Al Jazeera",
   "time": "10 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmvg2zv0xqy1t?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNemlQSUF0T2k4LThNRHlzTFduWHh0WFFJRFI3QV81bTVvNUpRUXVSNURJZ2JnelJ6a2J5Q2IxNl9Pd3o5TjBtakNDa2pySXpKUFhpZHZTSGNTZ0tTQWQxU3FzNlFMQko3cGRyMjdTZk9fcE44OWxyRWtTWmdHZmcyZ3ViWUpseWp1ME1vWG1pVVNCUEstdUpIWEQ0b2Faa010M1hhV0ZxSkLSAa4BQVVfeXFMUEo3aWFjdFAxaGplTHQ0SjVmQWNXbDJDUzM0R2EtQm1Dc05VRU1EY2dUYXh2VGpZbzFXR3NuM0E1SXdvaGphejlpOFctZlJDU2czTFAyUUY3bW1wdUxsR0ozeDVoYmZVbklzR0hyUkJ6N29tUUFiSUZKbWVzX3lxN052Q1VJa2tyWkhjMjNiRDNsQzFHaFFFaTU1S0xVRDNwR2FDdHpVLXBRN1oyMmln?oc=5",
+  "lang": "en",
   "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Al Jazeera"
  },
  {
   "id": 175422258,
@@ -316,6 +331,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 81603911,
+  "cat": "pakistan",
+  "title": "Mikel Arteta reaction: What did Arsenal boss say after home loss to Real Madrid?",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Yahoo Sports",
+  "time": "10 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcnpDX2hKZENod0ZLdVRZVEc4b2pHZkdnMFJoY0tJOFh2Z3RfQmVWblJtYjVYd0RKQWpsOUVONldGNzNvUUxLN0c0S2Vsc2lueGZKY3ZjeUktNmJ0eTdiX0hBQWpOajFHQXoyN24xSE4xeU9WRURrZmlVV1J1SVg4QWt0bjNaTnI5LVp3M1kyUDF3WlU?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Yahoo Sports"
  },
  {
   "id": 121276406,
@@ -603,21 +633,6 @@
   "sourceName": "Express Tribune"
  },
  {
-  "id": 253478262,
-  "cat": "politics",
-  "title": "Israeli parliament set to hold confidence vote on new Eisenkot government on Thursday",
-  "sum": "Israel’s ex-military chief Gadi Eisenkot will bring his new government before parliament for a confidence vote on Thursday, the Knesset speaker said, a vote that he must win to unseat Prime Minister Benjamin Netanyahu and take office. The vote could come down to a single member of the Knesset, leaving Israel’s political direction and Netanyahu’s future in the balance at a time of deep regional…",
-  "img": "https://i.dawn.com/large/2026/12/0917444219bfaa3.webp",
-  "body": "Israel’s ex-military chief Gadi Eisenkot will bring his new government before parliament for a confidence vote on Thursday, the Knesset speaker said, a vote that he must win to unseat Prime Minister Benjamin Netanyahu and take office. The vote could come down to a single member of the Knesset, leaving Israel’s political direction and Netanyahu’s future in the balance at a time of deep regional… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "9 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2050105/israeli-parliament-set-to-hold-confidence-vote-on-new-eisenkot-government-on-thursday",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 85095385,
   "cat": "punjab",
   "title": "وسیب ایکسپلورر کے دس سال",
@@ -732,21 +747,6 @@
   "author": "ماخذ: ایکسپریس اردو",
   "time": "9 دسمبر 2026",
   "sourceUrl": "https://www.express.pk/story/2848673/allah-allah-hai-ghazab-josh-e-bayani-uski-2848673",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 153234456,
-  "cat": "pakistan",
-  "title": "حکومتوں کے خفیہ رازاے آئی کی دسترس میں",
-  "sum": "ورچوئل دنیا میں سرگرم جرائم پیشہ گروہوں کے ہتھے چڑھ کر انسان کی نئی ایجاد بتدریج نہایت خطرناک ہونے لگی…سنسنی خیز داستان",
-  "img": "",
-  "body": "ورچوئل دنیا میں سرگرم جرائم پیشہ گروہوں کے ہتھے چڑھ کر انسان کی نئی ایجاد بتدریج نہایت خطرناک ہونے لگی…سنسنی خیز داستان |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "9 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848672/hukoomaton-ke-khufia-raaz-ai-ki-dastaras-mein-2848672",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
@@ -873,21 +873,6 @@
   "sourceName": "The Express Tribune"
  },
  {
-  "id": 165815094,
-  "cat": "districts",
-  "title": "PESCO disconnects six transformers, removes 43 illegal power connections in DIKhan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: | Associated Press Of Pakistan",
-  "time": "6 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY1JWRkNJUlhHdUFYN08xd0VHTmFTUEtkS1BvUlJ5RUVsY0JOMXhIVUhyZmFSbEtkTS1oVzRUQ3QtUXpfemJXMlNxcW0wUC1MNU5NMDB6REZ3MngzZkxFWi1fa1RVNC1JbWNUVWNXdjlMQ3dKa1B5OGhwZkFaWFVJa3NwTDkwWnVSNnJTZXJLRHhQTlZOOXFDOUNVSnpENi1PQldmT0QwcW5DdGts?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "| Associated Press Of Pakistan"
- },
- {
   "id": 160766548,
   "cat": "districts",
   "title": "Peshawar car show celebrates Pakistan’s motoring heritage",
@@ -916,36 +901,6 @@
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "24 News HD"
- },
- {
-  "id": 106812125,
-  "cat": "districts",
-  "title": "Art, calligraphy exhibition held in Dera Ismail Khan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "2 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5pczRZem5BN3RQSk5CWTRJMTZ2UFlERGh5SnFFVlVQZHF0VnRoMnBUN05oYjU1MWdUYjA3Wnd6RzBHcEVVQXdwYQ?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 238352704,
-  "cat": "districts",
-  "title": "Two cousins killed in gas cylinder blast in KP's Dera Ismail Khan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "26 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1iNDQ3aDV1UUFyU1BSTGNnYUhXd09nUWxvUXczOU1FNWRUcjNmdzU3bE8xb1dxSUlfaDFyNDY5TkxtcXpBZkRBSg?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 8423552,
@@ -1128,21 +1083,6 @@
   "sourceName": "The Express Tribune"
  },
  {
-  "id": 122325306,
-  "cat": "districts",
-  "title": "PESCO removes three transformers, disconnects six others in DI Khan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: | Associated Press Of Pakistan",
-  "time": "5 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdUF0R1NIR29nWGlrSWZsU1J2Sld5VXFLN2Z3NFBaRERPSFdXNWhadmttcHZzbFh1SXRTczFOSF9GUlhOXzJZSW5yOEpRdXZsbDlkNDByaTkzNWFYeS01RVcxbzQzc0pJVlJRcGFObGhuekhkeVE4SHdlVE1ZdHMzNTBYZFVKRFdudHBsWjNjdUFiZkFveENHTFl5YzRDNmct?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "| Associated Press Of Pakistan"
- },
- {
   "id": 187710951,
   "cat": "districts",
   "title": "Four polio workers abducted in KP’s Tank district",
@@ -1308,66 +1248,6 @@
   "sourceName": "Dunya News"
  },
  {
-  "id": 107786464,
-  "cat": "districts",
-  "title": "6 terrorists killed, 2 soldiers martyred during Dera Ismail Khan IBO: ISPR",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "25 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE12RFd2MnZlcERzYTVGQkRXa2FJcUpqWGdPYkpnZzA3MXpQZXBnRHlwUk5BeExkdU9nZ0w0Sk5sVjMxM2Q1MGg0RA?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 85898033,
-  "cat": "districts",
-  "title": "Ram Leela Temple in Dera Ismail Khan sealed amid demolition fears",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "18 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBIUThqbDF2ekk1UFBWNDBEdlRUMWZPNlF1eUtOODRDUHJsX2t5VDZuejdKT2tPVXliZzdMX0o1S1N1aFBUUTFxbg?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 35927895,
-  "cat": "districts",
-  "title": "Dera Ismail Khan civil society halts demolition of Ram Leela temple",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "15 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB5NjJhc1VKdnhMWXgzd1o0MzV5UTZzZVgzUEZGa29GN0pMdkg4WF9USE5sc1Z1UDZaNm9hNExpZk1vZWxrT2tOaA?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 201520502,
-  "cat": "districts",
-  "title": "Section 144 imposed in DI Khan, pillion riding and public gatherings banned",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "14 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBIc0h6V01EeU45QUhwdGxTdWFzNC1OVVFTTVUyTEFWT282YUE2V0hWcnlmdkt1MVB6S1VRcXRDTDdqMUJWQ212SQ?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 91723914,
   "cat": "districts",
   "title": "ECP director general martyred in K-P’s Tank after gun attack",
@@ -1396,6 +1276,21 @@
   "district": "North Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "| Associated Press Of Pakistan"
+ },
+ {
+  "id": 81137242,
+  "cat": "districts",
+  "title": "Three terrorists killed in Dera Ismail Khan IBO: state media",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "5 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR0VvRVlGU01vS1Z3aExlWXlFUDlBemY1TU81OUZGM1RJb3FWNndJV202TWlxdDhGY2tRODd2cEN6azJHNFQzaHBMb1N1R1VqUllZa3B3bEotcllzSG9jZXhLZXdnbGE1c0NLcjFMdEluQ3dVYW1HWFlSTmN3OXdCeGg1TXgwdHBzYjRrSXBiX003S3RWb29BZXBxTmY?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
  },
  {
   "id": 135867059,
@@ -1456,6 +1351,66 @@
   "district": "Tank",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 160322567,
+  "cat": "districts",
+  "title": "12 martyred in DI Khan checkpoint suicide blast; two rescuers killed in follow-up attack",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Pakistan Today",
+  "time": "27 ستمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLTdTV0tIaWZEblRnUjZiWE43RWo4RjdMYW5BMFNJZFd1R1NaQkl3d1ZXRnVHVXdSdHNMcXhiSVUteWwwWWhsX25xOE4tLVJnUy1sYkVLVm5jMl93dVhEUnM1TlMtUnlQekF4TU5TX0p1S2VpSWdkU3JnbFUzcVBIS2R2WlQ4dUtna2Zmc2xsQVBYN3Utci16VFdUWmstaTAzU2RTWjdGWHA1aVVPSHNtTDRvaGxHRVg0aVFsZVdvVjk4NFRxYUx5emdxRQ?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Pakistan Today"
+ },
+ {
+  "id": 213553708,
+  "cat": "districts",
+  "title": "13 martyred in suicide attack on DI Khan checkpost",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dunya News",
+  "time": "27 ستمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdVZXcnloNUYtV0pfczBwa0oxLXpIZ0EycS05V1RXNmswNDZVd1Zad0l1dEFBblJtTlpFb25vdGhiODNYdUxrQkQ1WkdDZC1PR1NiVXZQd0cwRkV1Z3MzNFpCNEtqc2lJMVA0WUhqMDY3M1VTQ05ZRzh5ZFZkWnVCX3dxYUI1VUtrMFpEM3JUNHdVTDdX0gFWQVVfeXFMTVdKQkRfamdadUdNTDNUN3VrWktLb2NXbVVpOGdLOWw0M1ZpM05tM01yTDNVYXMtaWktaklXb3hUZU1uMkJwRHEzdzRqV3BWMUdES1hjc0E?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dunya News"
+ },
+ {
+  "id": 179796683,
+  "cat": "districts",
+  "title": "At least 11 killed, 18 injured in K-P's Dera Ismail Khan blast",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "26 ستمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT1NzYWR1emxEZmR2VjM2TGd3bjloWXVsdUlVRDJJQnFwVDJGNmJsMlZZT2JTZk9CNXJ5WmpUZDBkaDBLdGhSV2ZmR3RpdjUwQ2dDX1EteHBzRzd6SG45QXdmSGVTY2tGU190TFMweVdoLVltQ3Q0RGhLa1lxRHdMUXdfSFJsWG1vZUE?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 255567576,
+  "cat": "districts",
+  "title": "11 killed in suspected suicide attack on DI Khan police post; 18 workers abducted in Duki",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Nation (Pakistan )",
+  "time": "26 ستمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVUxyeURjOWdEd2RqS1AwQjB3X3VxdXF4dzlPTXRmN28wTmxlU01LXzVuYnU3M1J5eWNfQXpzcUZNM3h3eHVWMWNiOFVQMTBkRWdYTnhQdVg4V1c0b0RRNl9XS3pNUTVFU2MxX2tpSnRvNFkxSWllZUxmcFZkeXd6bU9zN0VON3pibm5aa2xCbnFyQ2FfSjRlb2ZMNkZvTDc2endCemlZRENETnpGbVdGQjgxLThQVWhr?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Nation (Pakistan )"
  },
  {
   "id": 74333617,
@@ -1578,6 +1533,21 @@
   "sourceName": "Pakistan Today"
  },
  {
+  "id": 191847663,
+  "cat": "districts",
+  "title": "4 TTP terrorists neutralised in Dera Ismail Khan IBO: ISPR",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "23 فروری 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ3NOM2lmdW1kZ2pYRkttR0RreDExVkpnRnJnYVVCY3ZLWHFUZnRlck5nUlg0Q1pHN2RuLWk0TWlaczdOLWZZbVV6V2NuTklSdXFfUTU1b241andCRkt4bUp0REZ1OEZvMm9yM1RZU0ttX0ZEZ0NLRVNtWFRERkxqUjlmWWZmUnVTb0o0UDNUZ3paZlNFOC1iYXln0gGiAUFVX3lxTFBrM0pTcDZOanpOY2t4d1ZMRktFNjBsdi1RWTI1am9yQjA4YnBUbU1tejd0MXhmUUVTbXJHZXRqVmp5c3lRX0VsZWFuSXVkNzAyZkhOTnRmWnJQdjBvT0VfLWl3OXBPZW83NjJoRF8wZ0R4YklmY3NNRzJDUFE2SDFVakVjT1dlQ1FsdDExRm1lUU1IMUd5SEFhSVJOd2QzOU1ZZw?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
   "id": 5532725,
   "cat": "districts",
   "title": "9 killed as avalanche hits house in K-P's Lower Chitral",
@@ -1591,6 +1561,21 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 52650846,
+  "cat": "districts",
+  "title": "Ring leader among 9 terrorists killed in Dera Ismail Khan: ISPR",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "7 اپریل 2025",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE82SXNHQmZZX0F4SVpCd184blowTHFULXR1MjJlTXBIcTNTUEtZWHJDWWpKWmdUd2RpQXBBdy1ET0p3azU0Uk1oMw?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  }
 ];
 })();
