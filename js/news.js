@@ -18,6 +18,21 @@
   "hero": true
  },
  {
+  "id": 73941555,
+  "cat": "sindh",
+  "title": "کراچی میں چار روزہ عالمی اردو کانفرنس کا آغاز",
+  "sum": "اسکرین گریبآرٹس کونسل کراچی میں چار روزہ عالمی اردو کانفرنس کا آغاز ہوگیا۔افتتاحی تقریب میں فیض احمد فیض کی یاد میں خصوصی نشست کا...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-11/b_1641055_040708_updates.jpg",
+  "body": "اسکرین گریبآرٹس کونسل کراچی میں چار روزہ عالمی اردو کانفرنس کا آغاز ہوگیا۔افتتاحی تقریب میں فیض احمد فیض کی یاد میں خصوصی نشست کا... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "11 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1641055",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
+ },
+ {
   "id": 258240576,
   "cat": "sindh",
   "title": "سول اسپتال سے دو روز قبل مبینہ طور پر نومولود بچی اغوا ہوگئی، پولیس",
@@ -93,6 +108,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 242750214,
+  "cat": "politics",
+  "title": "بنیامین نیتن یاہو کا دورِ اقتدار ختم، گادی آئزنکوٹ اسرائیل کے نئے وزیر اعظم منتخب",
+  "sum": "اسرائیلی پارلیمنٹ کنیسٹ نے گادی آئزنکوٹ کی قیادت میں نئی حکومت کے حق میں اعتماد کا ووٹ دے دیا ہے۔ پارلیمنٹ میں ہونے والی ووٹنگ میں آئزنکوٹ کے حکومتی اتحاد نے 58 ووٹ حاصل کیے جبکہ 50 ارکان نے اس کی مخالفت کی۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d3f/live/3d27d550-f4d8-11f1-9160-45f9eb3457b6.jpg",
+  "body": "اسرائیلی پارلیمنٹ کنیسٹ نے گادی آئزنکوٹ کی قیادت میں نئی حکومت کے حق میں اعتماد کا ووٹ دے دیا ہے۔ پارلیمنٹ میں ہونے والی ووٹنگ میں آئزنکوٹ کے حکومتی اتحاد نے 58 ووٹ حاصل کیے جبکہ 50 ارکان نے اس کی مخالفت کی۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "11 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmvg2zv0xqy1t?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 22276581,
   "cat": "districts",
   "title": "بلوچستان میں آج ٹرین سروس معطل رہے گی",
@@ -106,6 +136,66 @@
   "district": "Peshawar",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
+ },
+ {
+  "id": 241588154,
+  "cat": "pakistan",
+  "title": "نو منتخب اسرائیلی کابینہ کی صدر اسحاق ہرزوگ کے ساتھ تصاویر جاری",
+  "sum": "نو منتخب کابینہ نے گادی آئزن کوٹ کے ہمراہ صدر سے سرکاری رہائش گاہ پر ملاقات کی",
+  "img": "",
+  "body": "نو منتخب کابینہ نے گادی آئزن کوٹ کے ہمراہ صدر سے سرکاری رہائش گاہ پر ملاقات کی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "11 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848893/photos-of-the-newly-elected-israeli-cabinet-with-president-isaac-herzog-released-2848893",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 232136983,
+  "cat": "sindh",
+  "title": "کراچی، سول اسپتال سے تین روز کی نومولود بچی اغوا، واقعہ میں ملوث رکشہ ڈرائیور گرفتار",
+  "sum": "تھانہ عید گاہ پولیس نے بچی کے اغواء کامقدمہ اس کے نانا کی مدعیت میں درج کرلیا ہے",
+  "img": "",
+  "body": "تھانہ عید گاہ پولیس نے بچی کے اغواء کامقدمہ اس کے نانا کی مدعیت میں درج کرلیا ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "10 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848892/karachi-three-day-old-newborn-girl-kidnapped-from-civil-hospital-rickshaw-driver-involved-in-the-incident-arrested-2848892",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 226652638,
+  "cat": "sindh",
+  "title": "کراچی، سیکیورٹی یونیفارم میں ملبوس 2 مشتبہ افراد سے 4 رائفلیں برآمد",
+  "sum": "برآمد ہونے والی رائفلوں کے نمبرز زنگ آلود اور خراب ہونے کے باعث شناخت کے قابل نہیں ہیں",
+  "img": "",
+  "body": "برآمد ہونے والی رائفلوں کے نمبرز زنگ آلود اور خراب ہونے کے باعث شناخت کے قابل نہیں ہیں |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "10 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848891/karachi-4-rifles-recovered-from-2-suspects-dressed-in-security-uniforms-2848891",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 82346279,
+  "cat": "sindh",
+  "title": "کراچی، مومن آباد میں پولیس مقابلہ، ایک زخمی سمیت 2 ملزمان گرفتار",
+  "sum": "ملزمان سے غیر قانونی اسلحہ بمعہ ایمونیشن، چلیدہ خولز، چھینے گئے تین موبائل فونز اور نقدی رقم برآمد",
+  "img": "",
+  "body": "ملزمان سے غیر قانونی اسلحہ بمعہ ایمونیشن، چلیدہ خولز، چھینے گئے تین موبائل فونز اور نقدی رقم برآمد |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "10 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848890/police-encounter-in-mominabad-karachi-2-suspects-arrested-including-one-who-was-wounded-2848890",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 105351667,
@@ -123,6 +213,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 138486790,
+  "cat": "sindh",
+  "title": "کراچی، لائنز ایریا صدر پارکنگ پلازہ کے قریب خالی پلاٹ میں لگی آگ پر قابو پا لیا گیا",
+  "sum": "آگ لگنے کے سبب کئی پتھارے اور ٹھیلے جل گئے",
+  "img": "",
+  "body": "آگ لگنے کے سبب کئی پتھارے اور ٹھیلے جل گئے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "10 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2848889/a-fire-that-broke-out-in-a-vacant-plot-near-the-parking-plaza-in-saddar-lines-area-karachi-has-been-brought-under-control-2848889",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
   "id": 28671713,
   "cat": "sindh",
   "title": "Mir Raza murder case: In letter to DIG, family seeks removal of IO, casts doubt over JIT proceedings",
@@ -136,21 +241,6 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 242750214,
-  "cat": "politics",
-  "title": "بنیامین نیتن یاہو کا دورِ اقتدار ختم، گادی آئزنکوٹ اسرائیل کے نئے وزیر اعظم منتخب",
-  "sum": "اسرائیلی پارلیمنٹ کنیسٹ نے گادی آئزنکوٹ کی قیادت میں نئی حکومت کے حق میں اعتماد کا ووٹ دے دیا ہے۔ پارلیمنٹ میں ہونے والی ووٹنگ میں آئزنکوٹ کے حکومتی اتحاد نے 58 ووٹ حاصل کیے جبکہ 50 ارکان نے اس کی مخالفت کی۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d3f/live/3d27d550-f4d8-11f1-9160-45f9eb3457b6.jpg",
-  "body": "اسرائیلی پارلیمنٹ کنیسٹ نے گادی آئزنکوٹ کی قیادت میں نئی حکومت کے حق میں اعتماد کا ووٹ دے دیا ہے۔ پارلیمنٹ میں ہونے والی ووٹنگ میں آئزنکوٹ کے حکومتی اتحاد نے 58 ووٹ حاصل کیے جبکہ 50 ارکان نے اس کی مخالفت کی۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "11 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmvg2zv0xqy1t?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
  },
  {
   "id": 192588261,
@@ -408,21 +498,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 177207,
-  "cat": "pakistan",
-  "title": "5 Camera Settings for the Geminid Meteor Shower",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Fstoppers",
-  "time": "11 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV0FXaGJYUUZhMVlVS0JiTU1mVlNsS2gzOFZCT0ZfTnoxVWNfTzhLX0hvV3IyMTJRSHE3Z2c0T2F3OU5HM3piWGM2cUxzQVpIQ2RPUWppNVJQZ0FLYTZOakwyTEphcDY1S1RpLWVLdU1RZTdSdmE1clIxOWVKQXN4ZjFZYUtIVjFZZTUtN0ZDWVE5MnJJZ09MQmxTUW10clFHQWtDdTVIUjI?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Fstoppers"
- },
- {
   "id": 163945093,
   "cat": "sindh",
   "title": "NCCIA says 10 arrested in raid on 'illegal' call centre in Karachi allegedly defrauding US citizens",
@@ -451,6 +526,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 52665927,
+  "cat": "pakistan",
+  "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: BBC",
+  "time": "11 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yZUdzR0FjMGhDVUVucU5GTTdQa1p3YUZtOFppRWVkZnBDRUFkR0Z3clMxNmFhQkJpc3FhZ2Z3TjRVeFBfUDJiWTA3LU9wNFN2MTNSSnpOX3ptcWs?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "BBC"
  },
  {
   "id": 39884631,
@@ -663,109 +753,19 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 26010258,
+  "id": 219527092,
   "cat": "pakistan",
-  "title": "پیر کے روز پیپلز پارٹی وفد اپوزیشن سے ملاقات کیلئے آئے گا، عامر ڈوگر",
-  "sum": "پاکستان پیپلز پارٹی اور اپوزیشن کے درمیان ملاقات طے ہوگئی، پی ٹی آئی رہنما عامر ڈوگر نے کہا کہ ابھی پیپلز پارٹی اور اپوزیشن...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-10/b_1640972_074733_updates.jpg",
-  "body": "پاکستان پیپلز پارٹی اور اپوزیشن کے درمیان ملاقات طے ہوگئی، پی ٹی آئی رہنما عامر ڈوگر نے کہا کہ ابھی پیپلز پارٹی اور اپوزیشن... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "10 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1640972",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 28540727,
-  "cat": "punjab",
-  "title": "لاہور کے کال سینٹرز پر چھاپے، 82 ملزمان گرفتار",
-  "sum": "نیشنل سائبر کرائم انویسٹی گیشن ایجنسی نے لاہور کے مختلف کال سینٹرز پر چھاپے مار کر 82 ملزمان کو گرفتار کرلیا۔ این سی سی آئی اے کے...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-10/b_1640967_071839_updates.jpg",
-  "body": "نیشنل سائبر کرائم انویسٹی گیشن ایجنسی نے لاہور کے مختلف کال سینٹرز پر چھاپے مار کر 82 ملزمان کو گرفتار کرلیا۔ این سی سی آئی اے کے... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "10 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1640967",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 193021435,
-  "cat": "politics",
-  "title": "انسانی حقوق کے فروغ میں پاکستان نے نمایاں پیش رفت کی ہے، وزیراعظم شہباز شریف",
-  "sum": "فوٹو: پی آئی ڈیعالمی یومِ انسانی حقوق پر وزیراعظم شہباز شریف سے اسلام آباد میں تعینات سفیروں کے وفد نے ملاقات کی۔ اس موقع پر...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-10/b_1640970_115317_updates.jpg",
-  "body": "فوٹو: پی آئی ڈیعالمی یومِ انسانی حقوق پر وزیراعظم شہباز شریف سے اسلام آباد میں تعینات سفیروں کے وفد نے ملاقات کی۔ اس موقع پر... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "10 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1640970",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 132123025,
-  "cat": "pakistan",
-  "title": "پاکستان اور امریکا کی کالعدم بی ایل اے اور بی ایل ایف کو دہشتگرد فہرست میں شامل کرنے پر بات چیت",
-  "sum": "فوٹو: ایکس / ایلیسن ایم ہوکرپاکستان اور امریکا کے درمیان انسدادِ دہشت گردی کے موضوع پر تفصیلی گفتگو کی گئی، سیاسی مشاورت میں کالعدم...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-10/b_1640969_073247_updates.jpg",
-  "body": "فوٹو: ایکس / ایلیسن ایم ہوکرپاکستان اور امریکا کے درمیان انسدادِ دہشت گردی کے موضوع پر تفصیلی گفتگو کی گئی، سیاسی مشاورت میں کالعدم... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "10 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1640969",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 226916273,
-  "cat": "politics",
-  "title": "برطانیہ نے تاریخ میں پہلی بار کس ملک کے تمام شہریوں پر وزٹ ویزا بند کردیے؟",
-  "sum": "برطانوی وزیر داخلہ شبانہ محمود نے دوسرے ممالک کو بھی خبردار کردیا",
+  "title": "سعودی اتحادی فوج نے حوثیوں کے تربیتی کیمپ پر حملے کی ویڈیو جاری کردی",
+  "sum": "یہ ویڈیو سعودی سرکاری ٹیلی وژن الاخباریہ کے تصدیق شدہ چینل پر بھی نشر کی گئی۔",
   "img": "",
-  "body": "برطانوی وزیر داخلہ شبانہ محمود نے دوسرے ممالک کو بھی خبردار کردیا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "body": "یہ ویڈیو سعودی سرکاری ٹیلی وژن الاخباریہ کے تصدیق شدہ چینل پر بھی نشر کی گئی۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "author": "ماخذ: ایکسپریس اردو",
   "time": "10 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2848861/uk-suspends-visitor-visas-for-eritrean-nationals-2848861",
+  "sourceUrl": "https://www.express.pk/story/2848864/saudi-coalition-destroys-houthi-training-camp-2848864",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 74855823,
-  "cat": "pakistan",
-  "title": "چاند نظر آگیا، یکم رجب المرجب 11 دسمبر کو ہو گی",
-  "sum": "پاکستان میں چاند نظر آگیا، یکم رجب المرجب 1448ھ جمعہ 11 دسمبر کو ہو گی۔چیئرمین مولانا عبدالخبیر آزاد کی زیر صدارت مرکزی رویت ہلال...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-10/b_1640962_063250_updates.jpg",
-  "body": "پاکستان میں چاند نظر آگیا، یکم رجب المرجب 1448ھ جمعہ 11 دسمبر کو ہو گی۔چیئرمین مولانا عبدالخبیر آزاد کی زیر صدارت مرکزی رویت ہلال... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "10 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1640962",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 131842771,
-  "cat": "pakistan",
-  "title": "آصفہ زرداری کا آسٹریلیا اور جنوبی افریقہ کے ہائی کمیشنز کا دورہ، ریکوڈک میں شہریوں کی اموات پر تعزیت",
-  "sum": "خاتونِ اوّل بی بی آصفہ بھٹو زرداری نے اسلام آباد میں آسٹریلوی ہائی کمیشن کا دورہ کیا اور ریکوڈک پر دہشت گردوں کے حملے میں...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-10/b_1640964_070806_updates.jpg",
-  "body": "خاتونِ اوّل بی بی آصفہ بھٹو زرداری نے اسلام آباد میں آسٹریلوی ہائی کمیشن کا دورہ کیا اور ریکوڈک پر دہشت گردوں کے حملے میں... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "10 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1640964",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
  },
  {
   "id": 260903965,
@@ -1068,21 +1068,6 @@
   "sourceName": "Hum News English"
  },
  {
-  "id": 144902916,
-  "cat": "districts",
-  "title": "BDU official martyred in South Waziristan IED blast",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "8 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRjh6d1Ezb2lVck10cjcwNThnUHFoSlR4MXVxZmxEVVlKdWphdDhSbzJVbjFZVGNKSHVIWi05N2tBLTlET2V5bUxVVUJSTnhBWVdkckZiclI0NGY0UzFFTS1NSHRuTkhoQV9obnlxenJzV05KNUZPNUx4SkMzSUNRWFBPRWRyOEtyUXlwRV9NSUp0QdIBmgFBVV95cUxNb3hCeGdFckp4dUpYb1BwdTRPWmNXTzFkc3ktUGVzUldmb0F3cmtJeC1FMWRQV0RzNnI2ZVRWa192dmJfQjhVcldFZndqMk5INzhSenA3dUdLeWpaeWFkcDFyR1Q5SnIxc2RGN3FwcmdlWV9IRmhzYkZqWnNqR2hjaEJjblh5bVRCWVQwS2xOQXA5ZmtiTnhWNjB3?oc=5",
-  "lang": "en",
-  "district": "South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
   "id": 139260666,
   "cat": "districts",
   "title": "Bomb Disposal Squad official martyred as IED goes off in KP's South Waziristan",
@@ -1098,6 +1083,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 144902916,
+  "cat": "districts",
+  "title": "BDU official martyred in South Waziristan IED blast",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "8 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRjh6d1Ezb2lVck10cjcwNThnUHFoSlR4MXVxZmxEVVlKdWphdDhSbzJVbjFZVGNKSHVIWi05N2tBLTlET2V5bUxVVUJSTnhBWVdkckZiclI0NGY0UzFFTS1NSHRuTkhoQV9obnlxenJzV05KNUZPNUx4SkMzSUNRWFBPRWRyOEtyUXlwRV9NSUp0QdIBmgFBVV95cUxNb3hCeGdFckp4dUpYb1BwdTRPWmNXTzFkc3ktUGVzUldmb0F3cmtJeC1FMWRQV0RzNnI2ZVRWa192dmJfQjhVcldFZndqMk5INzhSenA3dUdLeWpaeWFkcDFyR1Q5SnIxc2RGN3FwcmdlWV9IRmhzYkZqWnNqR2hjaEJjblh5bVRCWVQwS2xOQXA5ZmtiTnhWNjB3?oc=5",
+  "lang": "en",
+  "district": "Lower South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
   "id": 33080028,
   "cat": "districts",
   "title": "Bomb disposal unit official martyred in IED blast in Upper South Waziristan",
@@ -1108,7 +1108,7 @@
   "time": "7 نومبر 2026",
   "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY3lGX3JUOVhJbWVkb3JVT3ZJSzQwWm1kYTA3ZFh3YkJvMUVVbVI4YUJhYzQ1NkRsV0tkNUVQMGF0dHUzdWlENWFpUWZZUWpVRVA4VTVVNDZiT0dPVVB5RldEZVRLaWo5UVd3OXNiWEt3MW96b0hWUmN3YTB0MVVFZ3NfV1RZMWxZX1MydC1FZmxJYlZPM0dMLXFSY3A0WlNFVFl3WjV0ejhvRENmMDl5WU9B0gG6AUFVX3lxTE02Y0Zmemdxc3FMU1lqRTNQVHBDUV80V2oySW1wTVc2cHUyTzlkaTZxa0FITnRJX2ZPa2R3djUwSngxQjE5LWdRSmVtZWRKVlJWd1pWRVNGWWlQSXZ1d2VSVWt5WXBTdGE4Y2hEQWplWUZfWXBORXI5aGx5WDBTYkJUSXlIQTZhUm9hc0JyUkVOakctTk1HaHRHbkVRTS03YmJ6dFdxNVBiRGNNM0d3Y1M3UVhnaUN4VmFPdw?oc=5",
   "lang": "en",
-  "district": "South Waziristan",
+  "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
  },
@@ -1233,6 +1233,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 24078231,
+  "cat": "districts",
+  "title": "Army destroys Afghan border check posts after 5 of a family injured, one killed in Angoor Adda: official",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "28 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObnZRNXNWS0dpajdORUw1N2swOTExSHFsSy1Pb1lUUEdNUG5rRXEtd1hBWUVlR0dqM3VERGJPZkdnc2x3TEVBVXM4UmlGV0djU0dTMF9QYWxTQ0FZTDRITlhxQVZfNEFTOE9rbWd2MHJEV2tDc0pCQ041U0hycUY0dnJDSWRHWW0zbnM4YUcwSGRHRGV6TlJrZWVvTFVGR2pPYXF0aFluX0FYbzdBWHFNalI3UFlIMG1xRUp0YklmcllKU09yVC1ncXRR?oc=5",
+  "lang": "en",
+  "district": "South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
   "id": 255612425,
   "cat": "districts",
   "title": "KP governor condemns Afghan Taliban shelling on civilian areas in South Waziristan",
@@ -1274,6 +1289,21 @@
   "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE12RFd2MnZlcERzYTVGQkRXa2FJcUpqWGdPYkpnZzA3MXpQZXBnRHlwUk5BeExkdU9nZ0w0Sk5sVjMxM2Q1MGg0RA?oc=5",
   "lang": "en",
   "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 10711119,
+  "cat": "districts",
+  "title": "Section 144 imposed in Upper, Lower South Waziristan over security concerns",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "24 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBNU2VHZzJYSlJ1QXZFTF9XY1VvNFVvY1dTU3l5THVOQ2hNdVhjTkE0eERvMEdRSlhiRm53TnRtVzY0LVliV1hRLQ?oc=5",
+  "lang": "en",
+  "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
  },
@@ -1488,6 +1518,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 221255402,
+  "cat": "districts",
+  "title": "One killed, eight injured in IED blast in Upper South Waziristan’s Makeen Bazaar",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "28 اگست 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNV9ob1NsSzdMN3N1TEFFNm1QTlR6V0FTVHdyX3g0dGJjckhzTHV3RU5YaTlqME44eGlyUmNXVVhJZWthTHpQbkMxd010cHZwWVlremU0enlRdldzUEVGNnpDNFI1N2J6QjBqc25kdF91Q2lmVVNOSFF6dUZPN3BVc1pyb0lLWW5feDhFRks2REE4dGhHQU5LWDhxNE0yOGdWMzNwd3B30gGuAUFVX3lxTE1sbndpcG9vWFRDQ1JMaGVXZ2xIbS1VNkZHcUpRWFEyNVNsaS1LU0ktdE92NmlLQ0gzUVNIc09JU1YyUEtCSUVaLTNHMS0xSVBTOUZmQ1FDeFYxVmJkcUxaYnJqZkhvTWJNV281bTJpVTlyci0tMXprMkVRRE9sbUxNR0NJQW1GXzR6d1hKVE5NaVhUSEhqZXJkR0EtZ3RHM01ISWx5UkpnLXU4Qi1Fdw?oc=5",
+  "lang": "en",
+  "district": "Upper South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
   "id": 168036327,
   "cat": "districts",
   "title": "Former aide to Taliban commander Mullah Nazir group killed in Lower South Waziristan",
@@ -1501,21 +1546,6 @@
   "district": "Lower South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 175386314,
-  "cat": "districts",
-  "title": "Religious scholar dies in South Waziristan blast",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Geo News",
-  "time": "3 اگست 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZER6czZBV3h5bnR4aGRCM3RpaFgwaGZpR1c1WUIzVVZtaG4teGU4VmZ1VWpOaXBfNjFvZ1RRYjFkYW1lVTAtbTJBaVdqZnRnYU1qTkZmc3NOc1ZWWE1oaWxLLTVYRERubExJTWpJeDJNM2p0bThKLVg2bHJTNjE2a0ZMc0FINzI0?oc=5",
-  "lang": "en",
-  "district": "Lower South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Geo News"
  },
  {
   "id": 604876,
@@ -1561,36 +1591,6 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 32944636,
-  "cat": "districts",
-  "title": "SHO and BDU Members Kidnapped After UXO Mission in S. Waziri",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Pakistan Today",
-  "time": "24 جون 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOal82dFQwVU1ZMk1PblUwaFNrNVZkWk9nbEo4LXVHVWFIY09KOFdfYnA2WkxEZUZqVHZoVlNqZTJYajA2N3lLUzN5aVhfYW9xdlBCZ2Q3RnJJaXhJNHFXdzhhT0RUVlZmWlpYcFJOdFU4RUNFMmVPQS1DOEl2dU4tRDd1YlNFX25kY2tGU21ySldETjVzU3RqMzRVdV9zRng0QXA5cHl1SkQ1X09YX2NHQ21QTVAtZTJpNGxueVFlUU1OVy02RzVVaDF5VQ?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Pakistan Today"
- },
- {
-  "id": 165978960,
-  "cat": "districts",
-  "title": "Constable killed by gunmen near his home in Lakki Marwat",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "3 مئی 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdGpjRy1LMlNnbUVfcEtkaHR0aF9OeVFZSHNmXzJxRGg1Y0E3VWRXRzlDeXVlTEZ2aU9iSVBtT0doTFd6eG5oWWJjZHpraE9Yajd6dUQ2MC1pNXNxekt5Nm91R0FTaFlmV3BycXFEazdwbVA4bkQ2UU9JMm1oN2xGZDI4SXhEd3B4enI5WmoxMUk1Nkh1d1JGSjVYN2lRdWJrblhMMlpGSzJoYlNRRnfSAbYBQVVfeXFMUFBWTVZBam84WVNXNEpjNHpkdDFyS1JDdHA1Vk56WndRUFVfTnZ5U0dldllWcTBxdTEwZ29Pa0JnWFFHME9QWTR5cWxpbkJvUzBLWjNOZzhoQkh2WHdLdkdqVWRaN2lzbEpEc1V1aW1ZN3ZRbkZJTkJwdWllYnJfOXFpWUdZMnhfYlE1c210b3pTNGpEZnJtR2FrbjAxTkFxOGRLa2FsTDM4cG1vY1lQSTZnN2hjNXc?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
  }
 ];
 })();
