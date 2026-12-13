@@ -168,6 +168,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 245058061,
+  "cat": "pakistan",
+  "title": "یمن میں حوثیوں کے خلاف سعودی حمایت یافتہ فورسز کی کارروائیاں، 271 جنگجوؤں کو ہلاک یا زخمی کرنے کا دعویٰ",
+  "sum": "یمن میں سعودی حمایت یافتہ فورسز نے دعویٰ کیا ہے کہ حالیہ گھنٹوں کے دوران حوثی باغیوں کے خلاف 1057 فوجی کارروائیوں میں کم از کم 271 حوثی کمانڈرز اور جنگجو ہلاک یا زخمی ہوئے ہیں۔ یمنی فورسز کے ترجمان کے مطابق سعودی لڑاکا طیاروں نے 68 فضائی حملے اور تقریباً 100 ڈرون حملے کیے، جبکہ توپ خانے سے 829 گولے داغے گئے۔ ان کارروائیوں میں حوثیوں کی 111 فوجی گاڑیاں بھی تباہ کرنے کا دعویٰ کیا گیا ہے۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa44/live/f439dad0-f72c-11f1-a177-cdd300155b36.png",
+  "body": "یمن میں سعودی حمایت یافتہ فورسز نے دعویٰ کیا ہے کہ حالیہ گھنٹوں کے دوران حوثی باغیوں کے خلاف 1057 فوجی کارروائیوں میں کم از کم 271 حوثی کمانڈرز اور جنگجو ہلاک یا زخمی ہوئے ہیں۔ یمنی فورسز کے ترجمان کے مطابق سعودی لڑاکا طیاروں نے 68 فضائی حملے اور تقریباً 100 ڈرون حملے کیے، جبکہ توپ خانے سے 829 گولے داغے گئے۔ ان کارروائیوں میں حوثیوں کی 111 فوجی گاڑیاں بھی تباہ کرنے کا دعویٰ کیا گیا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "14 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cklye7zve5qet?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 195314705,
   "cat": "kpk",
   "title": "'Why do they lack the courage to discuss new provinces in cabinet?': PPP's Bokhari rebukes federal ministers",
@@ -181,6 +196,36 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 113284877,
+  "cat": "politics",
+  "title": "Netanyahu, now ex-prime minister, rallies supporters against Israel’s new leader",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Washington Post",
+  "time": "14 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRmRzMEtfMVpCNVZEbVh4MnVaaXIzWkQza2NPZ2lNSWlzRl9TSXo1UTVzbklQQldQV01UZ2JKdW1seS1POXk4U3laY1U4Uk1iUkdwSl84bU4zVHFLdU5UTkFWTkpHTHU0V3dHdnBRaC1zdHRma1AtaEgzMmtyYW55QmViZ3padmRZT1h3ak5Nd1ZieldGemVsbjVwUHV1QVRNcGhSR2VQTlNwSlFHeWRuZjV0cnZpWk5CeEpQOUp3bmlzY2xu?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Washington Post"
+ },
+ {
+  "id": 92336426,
+  "cat": "education",
+  "title": "expert reaction to study examining healthy diet, ultra-processed food content and heart disease",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Science Media Centre",
+  "time": "14 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRXhCQWE0Z3g3aGdNX3ZtejkxLUhDYVg2NmxlS0dfUFNaNHFuajFlYk80aTRVZUpVdkR0MHlFODJTLTZKOGF0UEJTR3o3b185TEo0SURfUGNPblBZMHRGTmdnTlkxR3NuRThKa1dBTmRMbF9ZM0NBMnNQclRaVG9LU2Q1a09MNUpfMklnNXhYZk5HR3ppRnZpUWVyVzFrMTE4V1VwR1Z1aVFmNzZudnFsYk9VNmhxVmlvNUt4VTdtVW1IMHNVWGxldl9R?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Science Media Centre"
  },
  {
   "id": 9566992,
@@ -211,21 +256,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 245058061,
-  "cat": "pakistan",
-  "title": "یمن میں حوثیوں کے خلاف سعودی حمایت یافتہ فورسز کی کارروائیاں، 271 جنگجوؤں کو ہلاک یا زخمی کرنے کا دعویٰ",
-  "sum": "یمن میں سعودی حمایت یافتہ فورسز نے دعویٰ کیا ہے کہ حالیہ گھنٹوں کے دوران حوثی باغیوں کے خلاف 1057 فوجی کارروائیوں میں کم از کم 271 حوثی کمانڈرز اور جنگجو ہلاک یا زخمی ہوئے ہیں۔ یمنی فورسز کے ترجمان کے مطابق سعودی لڑاکا طیاروں نے 68 فضائی حملے اور تقریباً 100 ڈرون حملے کیے، جبکہ توپ خانے سے 829 گولے داغے گئے۔ ان کارروائیوں میں حوثیوں کی 111 فوجی گاڑیاں بھی تباہ کرنے کا دعویٰ کیا گیا ہے۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa44/live/f439dad0-f72c-11f1-a177-cdd300155b36.png",
-  "body": "یمن میں سعودی حمایت یافتہ فورسز نے دعویٰ کیا ہے کہ حالیہ گھنٹوں کے دوران حوثی باغیوں کے خلاف 1057 فوجی کارروائیوں میں کم از کم 271 حوثی کمانڈرز اور جنگجو ہلاک یا زخمی ہوئے ہیں۔ یمنی فورسز کے ترجمان کے مطابق سعودی لڑاکا طیاروں نے 68 فضائی حملے اور تقریباً 100 ڈرون حملے کیے، جبکہ توپ خانے سے 829 گولے داغے گئے۔ ان کارروائیوں میں حوثیوں کی 111 فوجی گاڑیاں بھی تباہ کرنے کا دعویٰ کیا گیا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "14 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cklye7zve5qet?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
  },
  {
   "id": 203905445,
@@ -556,36 +586,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 24193136,
-  "cat": "pakistan",
-  "title": "New Israeli PM planning trip to see Trump next week: source to AFP",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Arab News",
-  "time": "14 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTDV2NWt3enp1OGVfYVdabldVMlRyQmxqbEpUbWpRSWFFNjdCZ3ZwSnA0WmFHOUlHeVVmVmFuVjFIYUJxOWo2WDFNSlRqUnd5UjVVTWJYd1BrY2RzNHFrSVRvZU5RM2tJNlNBZ3M5N3UzVG1aNmw4ZW0xMllUMGZqMHE1bkU3ZEx6amx5VmZGTkxHZ0dMRWFxdXhOX3ctdWd4ZGJKY2c1U1NYWmtPSk1n?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Arab News"
- },
- {
-  "id": 258901469,
-  "cat": "kpk",
-  "title": "2 CTD constables martyred by armed assailants in KP's Shangla",
-  "sum": "SHANGLA/ BANNU: Two constables of the Counter Terrorism Department (CTD) were martyred in an attack by armed men in Khyber Pakhtunkhwa’s Shangla on Sunday. The incident took place in the Kabalgram area of Martung tehsil, where the two constables, who oversaw the security teams deployed for polio campaigns in the union council, were gathering information and monitoring activities related to the…",
-  "img": "https://i.dawn.com/large/2019/06/5d18410f87c1c.jpg",
-  "body": "SHANGLA/ BANNU: Two constables of the Counter Terrorism Department (CTD) were martyred in an attack by armed men in Khyber Pakhtunkhwa’s Shangla on Sunday. The incident took place in the Kabalgram area of Martung tehsil, where the two constables, who oversaw the security teams deployed for polio campaigns in the union council, were gathering information and monitoring activities related to the… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "13 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2050969/2-ctd-constables-martyred-by-armed-assailants-in-kps-shangla",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 50387392,
@@ -1038,6 +1038,21 @@
   "sourceName": "thekabultribune.com"
  },
  {
+  "id": 106626441,
+  "cat": "districts",
+  "title": "Field Marshal Munir visits North Waziristan, reviews security situation",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Business Recorder",
+  "time": "20 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUEhweFE3WWRyVVVicUZKazNwSnBwWHNJYjJ6MkhhRE1fTDc0bGZrbHZwNi1qTDkwV183UHhJdGVHVmZxYUdQNzZqM016czJ3a1BYVV9tOWlUWHU2OEtNNXZVUXJTQXpscTV5Z2NGS05LbElkWG5KLUVCZXE5NlNtTEhnVEFLMHRjZmRCdV9nU1ZKZXEyc1JMeDlqcEc3R1hfS0RBTktmOVVkUDZtQ2pZ0gFWQVVfeXFMTVh2NzZYNnRjVEVQWmxLSE9qZlowYm9qUzBNXzJpZ2VQZ3VFdjhHeldWU2E1TUdDbjI4Z21NM1lVcHMyVlV2c1lmQkFqTWlBeGw3WVFTclE?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Business Recorder"
+ },
+ {
   "id": 25373655,
   "cat": "districts",
   "title": "22 terrorists killed in multiple K-P operations: ISPR",
@@ -1098,34 +1113,19 @@
   "sourceName": "Anadolu Ajansı"
  },
  {
-  "id": 153186850,
+  "id": 21681307,
   "cat": "districts",
-  "title": "Matric exams postponed in North Waziristan due to security situation",
+  "title": "Major among four soldiers martyred, 24 terrorists killed in Balochistan, KP operations: ISPR",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "10 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAtZml2dEw5b3dwc0dxQVNhX0ZEVXNGZFVwNzFqclBKSlliRlR2VlcwV3FKR1haaFZZbnRhQU1WT3liVjk3WVFURQ?oc=5",
+  "author": "ماخذ: Business Recorder",
+  "time": "14 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ2hZeGlDWTQzdk5ieGpXd3d4UUN0R282WlUyOGxTU0oySW5rYVJWV2JPX1JrenpQQV9mZ20zQnRKODl3cmM3WmxRUDEzSFZPTnptbFhMUlBlbTc4REliaDZRS2d4S20zSVBhOXd4RloxU05nSW1ZVldmci15SF9hbkY5am0xbF9Oa2FlVFk0clJWTGNTTTFHM3hXb1dvbTBKYTdrd0NobHhNS3N5QXA5ak1qVHpybGtGZ3fSAVZBVV95cUxNVjBPeUJXcXB6SHNVY3VuZXh5NjBXbWVNOThLV3EwU1hQRXEyOV92WGI4YmlkWEp4blFrWXRwOGpuYXpNV3BtWXAzekp5R0hYYURqZXhaZw?oc=5",
   "lang": "en",
   "district": "North Waziristan",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 131326346,
-  "cat": "districts",
-  "title": "Security forces neutralise terrorists’ hideouts in North Waziristan’s Mir Ali: ISPR",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "9 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ucXBtbDdWTUNPTFprRThaYTJ1ZGVqbXdCWW5PeTNwT3lmV0FTZHhtRThjcXlELVlkaFpVSU1aajRyUnZoZjhBeQ?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
+  "sourceName": "Business Recorder"
  },
  {
   "id": 139260666,
