@@ -96,9 +96,9 @@
   "id": 176299220,
   "cat": "politics",
   "title": "Pakistan, Muslim nations decry Israeli strikes on Gaza, demand immediate halt to aggression",
-  "sum": "Foreign ministers of Qatar, Pakistan, Saudi Arabia, Türkiye, Jordan and Indonesia, along with representatives of the United Arab Emirates, pose for a photograph during a meeting to discuss the US-backed Gaza peace plan in Istanbul on November 3, 2025.— AFPNations urge end to Israeli...",
+  "sum": "Foreign ministers of Qatar, Pakistan, Saudi Arabia, Türkiye, Jordan and Indonesia, along with representatives of the United Arab Emirates, pose for a photograph during a meeting to discuss the US-backed Gaza peace plan in Istanbul on November 3, 2025.— AFPNations urge end to...",
   "img": "https://www.geo.tv/assets/uploads/2026-12-14/694966_012813_updates.jpg",
-  "body": "Foreign ministers of Qatar, Pakistan, Saudi Arabia, Türkiye, Jordan and Indonesia, along with representatives of the United Arab Emirates, pose for a photograph during a meeting to discuss the US-backed Gaza peace plan in Istanbul on November 3, 2025.— AFPNations urge end to Israeli... |Read the full story at the original source →",
+  "body": "Foreign ministers of Qatar, Pakistan, Saudi Arabia, Türkiye, Jordan and Indonesia, along with representatives of the United Arab Emirates, pose for a photograph during a meeting to discuss the US-backed Gaza peace plan in Istanbul on November 3, 2025.— AFPNations urge end to... |Read the full story at the original source →",
   "author": "ماخذ: Geo News",
   "time": "14 دسمبر 2026",
   "sourceUrl": "https://www.geo.tv/latest/694966-pakistan-seven-muslim-countries-condemn-israeli-strikes-on-gaza-demand-end-to-attacks",
@@ -213,6 +213,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 245058061,
+  "cat": "pakistan",
+  "title": "یمن میں حوثیوں کے خلاف سعودی حمایت یافتہ فورسز کی کارروائیاں، 271 جنگجوؤں کو ہلاک یا زخمی کرنے کا دعویٰ",
+  "sum": "یمن میں سعودی حمایت یافتہ فورسز نے دعویٰ کیا ہے کہ حالیہ گھنٹوں کے دوران حوثی باغیوں کے خلاف 1057 فوجی کارروائیوں میں کم از کم 271 حوثی کمانڈرز اور جنگجو ہلاک یا زخمی ہوئے ہیں۔ یمنی فورسز کے ترجمان کے مطابق سعودی لڑاکا طیاروں نے 68 فضائی حملے اور تقریباً 100 ڈرون حملے کیے، جبکہ توپ خانے سے 829 گولے داغے گئے۔ ان کارروائیوں میں حوثیوں کی 111 فوجی گاڑیاں بھی تباہ کرنے کا دعویٰ کیا گیا ہے۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa44/live/f439dad0-f72c-11f1-a177-cdd300155b36.png",
+  "body": "یمن میں سعودی حمایت یافتہ فورسز نے دعویٰ کیا ہے کہ حالیہ گھنٹوں کے دوران حوثی باغیوں کے خلاف 1057 فوجی کارروائیوں میں کم از کم 271 حوثی کمانڈرز اور جنگجو ہلاک یا زخمی ہوئے ہیں۔ یمنی فورسز کے ترجمان کے مطابق سعودی لڑاکا طیاروں نے 68 فضائی حملے اور تقریباً 100 ڈرون حملے کیے، جبکہ توپ خانے سے 829 گولے داغے گئے۔ ان کارروائیوں میں حوثیوں کی 111 فوجی گاڑیاں بھی تباہ کرنے کا دعویٰ کیا گیا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "14 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cklye7zve5qet?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 203905445,
   "cat": "sports",
   "title": "'ACC should exist only if it serves a purpose': Naqvi casts doubt on Asian cricket body's future",
@@ -273,19 +288,34 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 245058061,
+  "id": 212778620,
   "cat": "pakistan",
-  "title": "یمن میں حوثیوں کے خلاف سعودی حمایت یافتہ فورسز کی کارروائیاں، 271 جنگجوؤں کو ہلاک یا زخمی کرنے کا دعویٰ",
-  "sum": "یمن میں سعودی حمایت یافتہ فورسز نے دعویٰ کیا ہے کہ حالیہ گھنٹوں کے دوران حوثی باغیوں کے خلاف 1057 فوجی کارروائیوں میں کم از کم 271 حوثی کمانڈرز اور جنگجو ہلاک یا زخمی ہوئے ہیں۔ یمنی فورسز کے ترجمان کے مطابق سعودی لڑاکا طیاروں نے 68 فضائی حملے اور تقریباً 100 ڈرون حملے کیے، جبکہ توپ خانے سے 829 گولے داغے گئے۔ ان کارروائیوں میں حوثیوں کی 111 فوجی گاڑیاں بھی تباہ کرنے کا دعویٰ کیا گیا ہے۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa44/live/f439dad0-f72c-11f1-a177-cdd300155b36.png",
-  "body": "یمن میں سعودی حمایت یافتہ فورسز نے دعویٰ کیا ہے کہ حالیہ گھنٹوں کے دوران حوثی باغیوں کے خلاف 1057 فوجی کارروائیوں میں کم از کم 271 حوثی کمانڈرز اور جنگجو ہلاک یا زخمی ہوئے ہیں۔ یمنی فورسز کے ترجمان کے مطابق سعودی لڑاکا طیاروں نے 68 فضائی حملے اور تقریباً 100 ڈرون حملے کیے، جبکہ توپ خانے سے 829 گولے داغے گئے۔ ان کارروائیوں میں حوثیوں کی 111 فوجی گاڑیاں بھی تباہ کرنے کا دعویٰ کیا گیا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
+  "title": "Indonesia military helicopter crash kills six soldiers, injures another",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Al Jazeera",
   "time": "14 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cklye7zve5qet?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU2JkUTlVdEFoaXl1MG5wWnR3V20xN2NXM3dSQ2tJaERNUVdXS2sxT2tuUU4tckRXdXhhQ2FnRS0wQWVmejVUUkRCUkFCSldMLV9aVWZxYU1uUUE1ck9DNzk5MEFyeVBDNTI4SHZFbGQ2R3VsQVRzRkQ3ZGNLd29fU1RnbE5fSEpTalpqOGhqNTRIZ3JkemJGYjVXbmkwRGo3YWVEc1FnMmpqR0l0Zkt2VjNR0gG3AUFVX3lxTE9ZVTJWU1czbURVRDlYSHlmbVJmbXNTbGRrTWRkOHl3bHI0ZU1BMnduMHVMUjNKaHN4NGpGSnJUUVJwaEZBaTdoU0xrMnVNSFUxazhuaklGT1dwUVhnRjFaUE9pQkQ4SWNMYV9KZ1ZzSExZREpQUkFDRzA0UjUySUU3dkZLM1M3V0dIOE1Kc0ZQdi1qX1JTQU8zWExoNVFEc1BUODJiZW0wcmFGOVZMSFMwNS1TRE5hOA?oc=5",
+  "lang": "en",
   "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Al Jazeera"
+ },
+ {
+  "id": 163027050,
+  "cat": "pakistan",
+  "title": "Xi Arrives for G20 as US Shrugs Off China’s Chip Threats",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Bloomberg",
+  "time": "14 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRlZlamNfZ2l2clFHWEhrQXg2NDI0SHBudFhZbHE3TW5DWFl3MDN5U1d2QUxJek1HeGEwU0lpQldjYnlUc1VBMXp1enhYQlc1b0ZBWW1YUEYybU4zY2luNGNGaVRkRXpXYmM1VXlpMlhSQ3ZNWF9TdjZZVEZKSm9BbkdLazJZalVTdVJmeFltTFcxY1pqSjNsOUhJZVJPR1ZjVTdITU5mUFFpdElHOXV3?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Bloomberg"
  },
  {
   "id": 14004517,
@@ -513,21 +543,6 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 218761488,
-  "cat": "pakistan",
-  "title": "Trump Is Preparing to Host New Israeli Leader at Mar-a-Lago Next Week",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: WSJ",
-  "time": "14 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU2MtQW04dlVMVk14VS1peXRhSTNaMTdDTS1rSzF6WnM0WGxTb19NaElxelIwQ2dyc1hqTUFIYzJWa3RZS1FFVUxkdlBFNTdfWHFoMWNCUnByalVJOHloQXpPdkpIOVhrYXh2ODA1WGVIcHBzc1AyZlJtNDdJYzN0MndtRnhIMHVMMWN2QzluNVN5QTRhVkdUT3llSFVrNG5lMXU1RjlId2NheFpSWlVWbW9KNWRPUEE?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "WSJ"
- },
- {
   "id": 81433413,
   "cat": "politics",
   "title": "قومی اسمبلی اجلاس کا نیا ایجنڈا، ایم کیو ایم کا شرکت یا عدم شرکت پر غور",
@@ -541,6 +556,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
+ },
+ {
+  "id": 24193136,
+  "cat": "pakistan",
+  "title": "New Israeli PM planning trip to see Trump next week: source to AFP",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Arab News",
+  "time": "14 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTDV2NWt3enp1OGVfYVdabldVMlRyQmxqbEpUbWpRSWFFNjdCZ3ZwSnA0WmFHOUlHeVVmVmFuVjFIYUJxOWo2WDFNSlRqUnd5UjVVTWJYd1BrY2RzNHFrSVRvZU5RM2tJNlNBZ3M5N3UzVG1aNmw4ZW0xMllUMGZqMHE1bkU3ZEx6amx5VmZGTkxHZ0dMRWFxdXhOX3ctdWd4ZGJKY2c1U1NYWmtPSk1n?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Arab News"
  },
  {
   "id": 258901469,
@@ -603,36 +633,6 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 118353400,
-  "cat": "politics",
-  "title": "New Israel FM reaches out to world, vows to address Palestinian suffering",
-  "sum": "Israel’s new foreign minister vowed on Sunday to turn around “catastrophic” handling of international relations by ousted prime minister Benjamin Netanyahu and promised not to treat Palestinian suffering as a “weapon”. Hours after sometimes violent right-wing demonstrations called by Netanyahu against the new government of Prime Minister Gadi Eisenkot, new top diplomat Yair Lapid said Israel…",
-  "img": "https://i.dawn.com/large/2021/06/60d05c07b61ca.jpg",
-  "body": "Israel’s new foreign minister vowed on Sunday to turn around “catastrophic” handling of international relations by ousted prime minister Benjamin Netanyahu and promised not to treat Palestinian suffering as a “weapon”. Hours after sometimes violent right-wing demonstrations called by Netanyahu against the new government of Prime Minister Gadi Eisenkot, new top diplomat Yair Lapid said Israel… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "13 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2050972/new-israel-fm-reaches-out-to-world-vows-to-address-palestinian-suffering",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 260946425,
-  "cat": "pakistan",
-  "title": "How The Xiaomi 18 Pro Challenges The iPhone 18 Pro And Galaxy S26 Ultra",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Yahoo Tech",
-  "time": "14 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRHdpNU9XM1dta2F3UENlb2VCNDVIci1weXlFczNFRWNlWWZVMTFwZWJUZ2NXN25jeTZQVEhaai10VFZkMFh0QXdfOXN3Y2ZPc0NMQmlXS0pCU19LTExmajFvTzNmQ1BPeEJTVjQydkRoVXRkQWFmQjZRdDM1YkNWLUhkZHhmRFcyYkwxVTFR?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Yahoo Tech"
- },
- {
   "id": 203216347,
   "cat": "politics",
   "title": "ن لیگ کی قومی اسمبلی اجلاس سے قبل اتحادیوں میں کشیدگی ختم کروانے کیلئے کوششیں شروع",
@@ -663,7 +663,7 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 232228986,
+  "id": 117495713,
   "cat": "districts",
   "title": "Four children killed as rain causes house collapse in North Waziristan",
   "sum": "",
@@ -671,7 +671,7 @@
   "body": "Read the full story at the original source →",
   "author": "ماخذ: The Express Tribune",
   "time": "13 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTlNpek56SHVSa2d6Nk1pbENRSzVHRE1XdFY4M2M2aTlUN0JldmlNUno0VFFmOWJtd1FmOURiYlZINTE3S1FwOGRHVEdOczlsdW1mNVh5MllqMHlnLUJQYVd0WkEwMGZEeS1feFpIMXdMTGRGRTVHNnJoWklDdmg4NU9CTWxxOFFHMnNESVBFUTRwQUl2a3dXVzBRbS0yWjBiR1ZmcGxYRWRaUGJFTVdRSUd2dw?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSWw2d0ZVNkJQZmExa3pRZklrbzk0RU9KR0k5bXVZV3RUa1RmUjFIN3JvbFl0RzZxR1FaMmtPV2lQbkRHTHFLaXVKRDdKcG5uU1l0REtidXJaUGZoYVlXMTVncndfNi0wbG5vbnppeWlkaXY0cHBCaFhfZlVRS2RKbnczMDV0eXB4TFBGQTlQVzdlTmlYa0tvdGpiaTFkRlhIbHdJZHNESVduVTQ?oc=5",
   "lang": "en",
   "district": "North Waziristan",
   "linkText": "Read the full story at the original source →",
@@ -813,6 +813,51 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
+  "id": 224583139,
+  "cat": "districts",
+  "title": "Chief Justice of the Peshawar High Court, Honourable Mr. Justice S. M. Attique Shah, delivers a judicial keynote address at the Pakistan International Disputes Weekend 2026 (PIDW26)",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: | Associated Press Of Pakistan",
+  "time": "13 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPMnpZcDJudHdTWWF1RTlZcE1qN1J5OEVLeDdQNU95dmxmUjZhbXlLN25XU2RwUy10cW8taGxtX3VtTXVIdEpNTE5fTHNLY0lyWDloVnhqenktYUpiV1F0eWFyYndmTHZ4VGs4ekU1ZlVwS1R0Vk1LQURpbE1zdWp3UDZVaGxOQVItMFpKUDNpeUs1OGE2R0Zqc2xaLW4zTEtqWnVHSTliTnFLRHRJV1FPeTVGMzExa1FzTUhvRV9ZR2hTZ3dkT3BBam5LZXFRODhkNEVsQzJ1RFRxN0lfdnBpOENSZE1GSU8xcmVEbndFNnptNEZoLTZISjZBSExSekNhcEZySkYxSVkyOHk0ZUczTlE4eEFCU1VTNnljaFZ2VFZLVDA4NE1iYS1yaGxfaGdNNGtpRlFBdno?oc=5",
+  "lang": "en",
+  "district": "Peshawar",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "| Associated Press Of Pakistan"
+ },
+ {
+  "id": 155450434,
+  "cat": "districts",
+  "title": "Peshawar, Sialkot struggle as 13 wickets fall on opening day of QeAT Gold final",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Geo Super",
+  "time": "13 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbkRqbUhrVWhyajI3VDU4Z1dkcXZCam1MZ3BaUnFwb1JGVTF6bmgxdTl0ZFlDUlBRSzZGVzFsRk9MOFJuX0lwS1BvZ19odTFqamVGT0FvNGJTbWE1a21yek1tTEhVRnB3Y2pVamFTaGV4LTNubnRPbEtya0xQM2VzZHNRUFlNWkFSTmVRRVFBa3hYUnhwWWdIcXpBSlRrcmstNmZkblVBQUJVRGZhak1tall4d0RxZ9IBsgFBVV95cUxNc1l4ZVlJUWh0NWQtc29jN3JES2V0R1pWUkI3OGVYcmQxSndqRnlOUjZLRHNLWDN1QXpZTWRVbFoxcmI0RkZvdUoySWFXWmp5eUw0aDFnZ2pFVTZLZDFNU0E0Y2ZBakJDWW1yZnNZUTIxX2ltWkdtemFwUzg5aDlxMml3Q1hQYWdUR2x0ek5pZXZiVVNNMlNJckM3UkFEMjBwSGZBNDVnLXYtQXZSWVIxYVlR?oc=5",
+  "lang": "en",
+  "district": "Peshawar",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Geo Super"
+ },
+ {
+  "id": 68452327,
+  "cat": "districts",
+  "title": "Horsemen from 70 clubs compete tent pegging championship",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: | Associated Press Of Pakistan",
+  "time": "13 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPamNFM1NzUEdUWFlwTnplcXVJajNCOXhwRHpQRlZxUVM5d1RFbHJ4cTlZaTJYNnY1VDlsTTlYVXBFeDdnd2E5MmgtSzR1bU5ydFJjNTJkajBMMk90clRPLUJaQ05ydUI0MWtlVG5MNEFHdnVCMDhBRzlxOTN0Q0Voamt3VXk5by05Q0E3Z28tUUc?oc=5",
+  "lang": "en",
+  "district": "Peshawar",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "| Associated Press Of Pakistan"
+ },
+ {
   "id": 100470967,
   "cat": "districts",
   "title": "Over 1,000 school buildings in KP declared hazardous",
@@ -826,6 +871,21 @@
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 7291743,
+  "cat": "districts",
+  "title": "Blind spots in the blue sky",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "13 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0M2J5eEh3Ul9Hb2RKT3dLZkxGdjZHNzNJSnJjZUxjZDlhQTVhR0d4TDNRMGpUSGZULU1zVEx1NU9hNHZnMGlLSC1iaW5rcHpGMFBVR1FrS243TXprWHZSeWpDdXgzZWZwdEppVG5HVy1QQdIBekFVX3lxTE93N1F3SG9meFdMTFdISndUOGJmdmVtTjdpaF9kZ2h2VEpxcE12cldsdThMQlRjeWVFTDlEMG5lSDJNQkl0alFaRkI3NmF2b2Z0Wk01VWZlaVo4bENKeFk5cXp3bVhuN0ZJbUpTenhuUFZaNkFUbXljUGpR?oc=5",
+  "lang": "en",
+  "district": "Peshawar",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
  },
  {
   "id": 43536520,
@@ -858,36 +918,6 @@
   "sourceName": "| Associated Press Of Pakistan"
  },
  {
-  "id": 63825613,
-  "cat": "districts",
-  "title": "Blind spots in the blue sky",
-  "sum": "As Peshawar's skies grow hazy, broken monitoring leaves residents breathing polluted air without the full picture",
-  "img": "",
-  "body": "As Peshawar's skies grow hazy, broken monitoring leaves residents breathing polluted air without the full picture |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "13 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2645333/blind-spots-in-the-blue-sky",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
- },
- {
-  "id": 69507992,
-  "cat": "districts",
-  "title": "HIV cases in KP rise to 10,758, Peshawar tops list of registered patients",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Nation (Pakistan )",
-  "time": "13 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ0xtX2N6TG4xVjUtVjZWallnNWJES19zVk9QNmRIOTNjQzBkUUl4eVdBSll4ano4ZHY2VkFRS2ZMLUNtWnU0NnJTQ3pHSlVMTTdQQmx5WncwWExFUDRKZ3RZb3RfZzFpLUNpak5xWHpBZW40UFBpbkp3SnpUd2gwNllCcDQwR0lJcUlIQUJNRzAzTGxrY2xVZWVMSEI1ei1CVjg4?oc=5",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Nation (Pakistan )"
- },
- {
   "id": 56078730,
   "cat": "districts",
   "title": "شمالی وزیرستان، میر علی میں مکان کی چھت گرنے سے 4 بچے جاں بحق، 2 زخمی",
@@ -901,21 +931,6 @@
   "district": "North Waziristan",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 31480387,
-  "cat": "districts",
-  "title": "کاکشال پشاور میں برائے فروخت ہائی اسپیڈ موٹر سائیکلیں",
-  "sum": "",
-  "img": "",
-  "body": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: Pakwheels",
-  "time": "10 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xY0JpTlFhYmo1aUE1NVBwREktbXI4bTVhYzF2QVZob0V0dV9WZGJNSmpvcWE5WkVGVVo5V2NrX1B4Ul9qckZSQ1MyVFkxSEo2X3kxNnl1NUo0QW9YdUVaQXlHWW44dThTSl9IdXJCY1N3R3BkYXpNeEtmcm1HZw?oc=5",
-  "lang": "ur",
-  "district": "Peshawar",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "Pakwheels"
  },
  {
   "id": 263912125,
@@ -961,21 +976,6 @@
   "district": "Tank",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 243267561,
-  "cat": "districts",
-  "title": "پی آئی اے کی پرواز پشاور کے بجائے کراچی میں اتر گئی",
-  "sum": "",
-  "img": "",
-  "body": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: TV ONE USA",
-  "time": "29 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU3FPMUJDQkdaLVdETUdrMmU2UzVrRFJHd0ltVGNyejMyZ19KVWpTTGVyU3BOY3pSMzBjenNJdy0yNzdkSWlvTlRmM0w2RDd0TTJLWGFWTVRoeXRSb1FlN2Jjd1dSS0Z4aXZSNDZzb1F4Q0tacnd2UHVTWlFiV1hmQ0h3?oc=5",
-  "lang": "ur",
-  "district": "Peshawar",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "TV ONE USA"
  },
  {
   "id": 187228001,
@@ -1248,6 +1248,21 @@
   "sourceName": "The Express Tribune"
  },
  {
+  "id": 98028627,
+  "cat": "districts",
+  "title": "Pakistan forces destroy Afghan border posts after unprovoked firing in South Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: 24 News HD",
+  "time": "1 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWGpsOV9mWFJTZUFJeER6WmRrSzdMM203RTFxMFR6T3Z4b1lTRXRET0hwa0g2ZUJnbDJteURTdmhnWUdpbHZCdVhheHRXZVN6eEU5SnVHVU5va0daNmtseUVZSEFVdDdHbG02VW44YkpFMjkxMDgyVV9sOGJkZXY1SmtSa3V0WWh0SVNxWEFVUHVIbGtFYy15dWRqY0hXQTYxNUNqQkZKR1JGOWhVSkpLUmRmdGQ?oc=5",
+  "lang": "en",
+  "district": "South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "24 News HD"
+ },
+ {
   "id": 207985137,
   "cat": "districts",
   "title": "Pakistan responds to unprovoked firing from Afghan posts along border in Lower South Waziristan: DC",
@@ -1364,21 +1379,6 @@
   "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE12RFd2MnZlcERzYTVGQkRXa2FJcUpqWGdPYkpnZzA3MXpQZXBnRHlwUk5BeExkdU9nZ0w0Sk5sVjMxM2Q1MGg0RA?oc=5",
   "lang": "en",
   "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 10711119,
-  "cat": "districts",
-  "title": "Section 144 imposed in Upper, Lower South Waziristan over security concerns",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "24 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBNU2VHZzJYSlJ1QXZFTF9XY1VvNFVvY1dTU3l5THVOQ2hNdVhjTkE0eERvMEdRSlhiRm53TnRtVzY0LVliV1hRLQ?oc=5",
-  "lang": "en",
-  "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
  },
