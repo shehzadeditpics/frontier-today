@@ -168,6 +168,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 114546782,
+  "cat": "pakistan",
+  "title": "ایران کے پاس کبھی جوہری ہتھیار نہیں ہونے چاہییں: صدر ٹرمپ",
+  "sum": "‘جی 20 اجلاس میں امریکی صدر ڈونلڈ ٹرمپ نے اپنے ابتدائی خطاب میں کہا کہ ’اگر ہم ایران کا معاملہ حل کر لیں اور روس اور یوکرین کی جنگ بھی ختم ہو جائے تو دنیا کی صورتحال کافی بہتر نظر آئے گی۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2b3/live/d062e8e0-f7f4-11f1-a177-cdd300155b36.jpg",
+  "body": "‘جی 20 اجلاس میں امریکی صدر ڈونلڈ ٹرمپ نے اپنے ابتدائی خطاب میں کہا کہ ’اگر ہم ایران کا معاملہ حل کر لیں اور روس اور یوکرین کی جنگ بھی ختم ہو جائے تو دنیا کی صورتحال کافی بہتر نظر آئے گی۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "15 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cwm2mqzgrq7lt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 62467346,
   "cat": "pakistan",
   "title": "افغانستان سے متعلق تہران میں 4 ملکی رابطہ گروپ کا اہم اجلاس",
@@ -331,21 +346,6 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Geo News"
- },
- {
-  "id": 114546782,
-  "cat": "pakistan",
-  "title": "ایران کے پاس کبھی جوہری ہتھیار نہیں ہونے چاہییں: صدر ٹرمپ",
-  "sum": "‘جی 20 اجلاس میں امریکی صدر ڈونلڈ ٹرمپ نے اپنے ابتدائی خطاب میں کہا کہ ’اگر ہم ایران کا معاملہ حل کر لیں اور روس اور یوکرین کی جنگ بھی ختم ہو جائے تو دنیا کی صورتحال کافی بہتر نظر آئے گی۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2b3/live/d062e8e0-f7f4-11f1-a177-cdd300155b36.jpg",
-  "body": "‘جی 20 اجلاس میں امریکی صدر ڈونلڈ ٹرمپ نے اپنے ابتدائی خطاب میں کہا کہ ’اگر ہم ایران کا معاملہ حل کر لیں اور روس اور یوکرین کی جنگ بھی ختم ہو جائے تو دنیا کی صورتحال کافی بہتر نظر آئے گی۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "15 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cwm2mqzgrq7lt?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
  },
  {
   "id": 143444411,
@@ -843,34 +843,19 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 109176354,
+  "id": 190693857,
   "cat": "districts",
-  "title": "PM Shehbaz says security situation in K-P improved after imposition of governor's rule",
+  "title": "COAS & CDF visits Corps Headquarters Peshawar, stresses coordination among army, Police & LEAs",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
+  "author": "ماخذ: | Associated Press Of Pakistan",
   "time": "14 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa3N5MkR1ZWt4RVB0clBlRDh3TWhrOG5ndlk4bTBHLUVncFVXdDZBeWc5UkpxVkMzSlVJam9HM29ST3RMSG40WUg2QkVlaExKazMwR09CSVBkcWFWc2FTbk9KVDRxenc4RXRlTW1WUFhpMExxajZvNndwQWVsVlFGMVBmNTkwS3A4cFo1dm83dlFkMGZQVVdBdUVBaVY0UURxU3pYTjRleXRrS29MSFRMeVAteUY5NVQydHZjZ09wbw?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOFNlZXpOblgwRW52SFRZSXI3ZmJjS190OWZPZWtBcWRoODlWVnRMNVdvdWtvUGlhN01OMEZqN0lHbGxiOXpFQ2dvVVZhZEFGMlJLUVBzMkZzSkdpUDk0TVB6N1pfRXFfd09UdE5jbmc3MW1nSEhrSWNNY2VNU2FiaUQyVHFidUhxdU1PMk1kVHpCNDAxZUtjUU5KTG1uN0tPVElKRElqeHR2SFZoaF9tWDduNGZjdWliUmpHRzF3?oc=5",
   "lang": "en",
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
-  "id": 169906641,
-  "cat": "districts",
-  "title": "CDF Munir stresses intelligence sharing, inter-agency coordination to counter terrorism in K-P: ISPR",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "14 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNnlwWFpTS19sNTJqSlVjNlA1bWVlN0U1NlRsWkY5Ykdtbll2SmVRVEJtV2tGMTdRUTM3cTY2LWlQb3ZiTmdteHBST004Tm9FdlRRX2hnS0h1VkVRdDd2d1hlczl4ZjdVSTdQNmVoaUl3S2lyTXNadmQyaFgxOE51SnJaYXUtaVdyTUNWWS1Nai0wZDVTTmloUzJIOFJCSlNWRUFMNmlnRDB2aThTUWNLVFFwZW5lM0E5MUJKajExcHdVOVQ2anhB?oc=5",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
+  "sourceName": "| Associated Press Of Pakistan"
  },
  {
   "id": 24196530,
@@ -886,6 +871,21 @@
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "| Associated Press Of Pakistan"
+ },
+ {
+  "id": 132424283,
+  "cat": "districts",
+  "title": "PM says 'positive reports' emerging on KP security after governor's rule imposition",
+  "sum": "Prime Minister Shehbaz Sharif addresses a meeting of the Khyber Pakhtunkhwa Apex Committee in Peshawar, December 14, 2026. — Screengrab via YouTube/Geo NewsPM says Rs60 billion had already been transferred to KP govt.Hails political, military leadership for efforts to combat...",
+  "img": "https://www.geo.tv/assets/uploads/2026-12-14/695021_035240_updates.jpg",
+  "body": "Prime Minister Shehbaz Sharif addresses a meeting of the Khyber Pakhtunkhwa Apex Committee in Peshawar, December 14, 2026. — Screengrab via YouTube/Geo NewsPM says Rs60 billion had already been transferred to KP govt.Hails political, military leadership for efforts to combat... |Read the full story at the original source →",
+  "author": "ماخذ: Geo News",
+  "time": "14 دسمبر 2026",
+  "sourceUrl": "https://www.geo.tv/latest/695021-pm-shehbaz-says-positive-reports-emerging-on-kp-security-after-governors-rule-imposition",
+  "lang": "en",
+  "district": "Peshawar",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Geo News"
  },
  {
   "id": 50516902,
