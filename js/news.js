@@ -2,6 +2,37 @@
 (function () {
   window.NEWS = [
  {
+  "id": 133160253,
+  "cat": "breaking",
+  "title": "کراچی، تیز رفتار موٹرسائیکل سوار سامنے جانے والے ٹریلر سے ٹکرا کر جاں بحق",
+  "sum": "جاں بحق ہونے والے شخص کی شناخت 21 سالہ فضل الرحمان ولد گلستان کے نام سے کی گئی",
+  "img": "",
+  "body": "جاں بحق ہونے والے شخص کی شناخت 21 سالہ فضل الرحمان ولد گلستان کے نام سے کی گئی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "14 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2849327/karachi-speeding-motorcyclist-dies-after-colliding-with-a-trailer-ahead-2849327",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو",
+  "hero": true
+ },
+ {
+  "id": 186413724,
+  "cat": "breaking",
+  "title": "کراچی، گلشن حدید میں ڈاکوؤں کی فائرنگ سے ایک شخص زخمی",
+  "sum": "زخمی ہونے والے شخص کی شناخت 45 سالہ ظاہر ولی ولد سعید اکبر کے نام سے کی گئی",
+  "img": "",
+  "body": "زخمی ہونے والے شخص کی شناخت 45 سالہ ظاہر ولی ولد سعید اکبر کے نام سے کی گئی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "14 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2849326/one-person-injured-in-firing-by-robbers-in-karachis-gulshan-e-hadeed-2849326",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
   "id": 45568393,
   "cat": "breaking",
   "title": "Gaza civil defence says Israeli strikes kill 4, including young girl",
@@ -14,38 +45,7 @@
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn",
-  "hero": true
- },
- {
-  "id": 14480190,
-  "cat": "breaking",
-  "title": "Death toll from Serbian blasts rises to 13, government seeks cause",
-  "sum": "Serbian authorities were investigating on Sunday the cause of a series of blasts at an explosives factory in a Belgrade suburb that killed 13 people, injured more than 1,700, and left residents picking through their ruined homes. The cause of the disaster at a facility run by a state-owned defence and chemical manufacturing company was unclear, and authorities have not ruled out sabotage.…",
-  "img": "https://i.dawn.com/large/2026/12/13145505c9675b8.webp",
-  "body": "Serbian authorities were investigating on Sunday the cause of a series of blasts at an explosives factory in a Belgrade suburb that killed 13 people, injured more than 1,700, and left residents picking through their ruined homes. The cause of the disaster at a facility run by a state-owned defence and chemical manufacturing company was unclear, and authorities have not ruled out sabotage.… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "13 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2050960/death-toll-from-serbian-blasts-rises-to-13-government-seeks-cause",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 200011701,
-  "cat": "breaking",
-  "title": "ریکوڈک حملہ",
-  "sum": "گزشتہ سال معرکہ حق میں پاک فوج نے بھارت کو جس شرم ناک اور عبرت ناک شکست سے دوچار کیا تھا",
-  "img": "",
-  "body": "گزشتہ سال معرکہ حق میں پاک فوج نے بھارت کو جس شرم ناک اور عبرت ناک شکست سے دوچار کیا تھا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "13 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2849316/reko-diq-attack-2849316",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 256158521,
@@ -61,6 +61,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
+ },
+ {
+  "id": 245058061,
+  "cat": "pakistan",
+  "title": "یمن میں حوثیوں کے خلاف سعودی حمایت یافتہ فورسز کی کارروائیاں، 271 جنگجوؤں کو ہلاک یا زخمی کرنے کا دعویٰ",
+  "sum": "یمن میں سعودی حمایت یافتہ فورسز نے دعویٰ کیا ہے کہ حالیہ گھنٹوں کے دوران حوثی باغیوں کے خلاف 1057 فوجی کارروائیوں میں کم از کم 271 حوثی کمانڈرز اور جنگجو ہلاک یا زخمی ہوئے ہیں۔ یمنی فورسز کے ترجمان کے مطابق سعودی لڑاکا طیاروں نے 68 فضائی حملے اور تقریباً 100 ڈرون حملے کیے، جبکہ توپ خانے سے 829 گولے داغے گئے۔ ان کارروائیوں میں حوثیوں کی 111 فوجی گاڑیاں بھی تباہ کرنے کا دعویٰ کیا گیا ہے۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa44/live/f439dad0-f72c-11f1-a177-cdd300155b36.png",
+  "body": "یمن میں سعودی حمایت یافتہ فورسز نے دعویٰ کیا ہے کہ حالیہ گھنٹوں کے دوران حوثی باغیوں کے خلاف 1057 فوجی کارروائیوں میں کم از کم 271 حوثی کمانڈرز اور جنگجو ہلاک یا زخمی ہوئے ہیں۔ یمنی فورسز کے ترجمان کے مطابق سعودی لڑاکا طیاروں نے 68 فضائی حملے اور تقریباً 100 ڈرون حملے کیے، جبکہ توپ خانے سے 829 گولے داغے گئے۔ ان کارروائیوں میں حوثیوں کی 111 فوجی گاڑیاں بھی تباہ کرنے کا دعویٰ کیا گیا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "14 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cklye7zve5qet?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
  },
  {
   "id": 125118340,
@@ -93,6 +108,36 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 239635155,
+  "cat": "pakistan",
+  "title": "The Game Awards 2026 Full Winners List",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: IMDb",
+  "time": "14 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TMUlCX1ppb0prclV6YWJ6amRqTEM2dUhHQmZCcGdDZXMtR2p4Uno3UXVURUxjZzJZaU1RVmhNcUtpSlEyMkR6NVktWXRmaURYTjZiVXhPNGhsdFIzc1E2NWI1S3c5MTQ?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "IMDb"
+ },
+ {
+  "id": 113284877,
+  "cat": "politics",
+  "title": "Netanyahu, now ex-prime minister, rallies supporters against Israel’s new leader",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Washington Post",
+  "time": "14 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRmRzMEtfMVpCNVZEbVh4MnVaaXIzWkQza2NPZ2lNSWlzRl9TSXo1UTVzbklQQldQV01UZ2JKdW1seS1POXk4U3laY1U4Uk1iUkdwSl84bU4zVHFLdU5UTkFWTkpHTHU0V3dHdnBRaC1zdHRma1AtaEgzMmtyYW55QmViZ3padmRZT1h3ak5Nd1ZieldGemVsbjVwUHV1QVRNcGhSR2VQTlNwSlFHeWRuZjV0cnZpWk5CeEpQOUp3bmlzY2xu?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Washington Post"
+ },
+ {
   "id": 176299220,
   "cat": "politics",
   "title": "Pakistan, Muslim nations decry Israeli strikes on Gaza, demand immediate halt to aggression",
@@ -106,6 +151,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Geo News"
+ },
+ {
+  "id": 197720756,
+  "cat": "sindh",
+  "title": "کراچی، کپڑے کے گودام میں آتشزدگی سے بھاری مالیت کا سامان خاکستر، آگ پر قابو ہا لیا گیا",
+  "sum": "اطلاع ملتے ہی پولیس، فائر بریگیڈ، سندھ ریسکیو 1122 اور فلاحی اداروں کے رضاکار موقع پر پہنچ گئے",
+  "img": "",
+  "body": "اطلاع ملتے ہی پولیس، فائر بریگیڈ، سندھ ریسکیو 1122 اور فلاحی اداروں کے رضاکار موقع پر پہنچ گئے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "14 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2849324/karachi-goods-of-significant-value-reduced-to-ashes-in-a-fire-at-a-clothing-warehouse-the-blaze-has-been-brought-under-control-2849324",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 14627669,
@@ -168,19 +228,19 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 245058061,
+  "id": 8502969,
   "cat": "pakistan",
-  "title": "یمن میں حوثیوں کے خلاف سعودی حمایت یافتہ فورسز کی کارروائیاں، 271 جنگجوؤں کو ہلاک یا زخمی کرنے کا دعویٰ",
-  "sum": "یمن میں سعودی حمایت یافتہ فورسز نے دعویٰ کیا ہے کہ حالیہ گھنٹوں کے دوران حوثی باغیوں کے خلاف 1057 فوجی کارروائیوں میں کم از کم 271 حوثی کمانڈرز اور جنگجو ہلاک یا زخمی ہوئے ہیں۔ یمنی فورسز کے ترجمان کے مطابق سعودی لڑاکا طیاروں نے 68 فضائی حملے اور تقریباً 100 ڈرون حملے کیے، جبکہ توپ خانے سے 829 گولے داغے گئے۔ ان کارروائیوں میں حوثیوں کی 111 فوجی گاڑیاں بھی تباہ کرنے کا دعویٰ کیا گیا ہے۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa44/live/f439dad0-f72c-11f1-a177-cdd300155b36.png",
-  "body": "یمن میں سعودی حمایت یافتہ فورسز نے دعویٰ کیا ہے کہ حالیہ گھنٹوں کے دوران حوثی باغیوں کے خلاف 1057 فوجی کارروائیوں میں کم از کم 271 حوثی کمانڈرز اور جنگجو ہلاک یا زخمی ہوئے ہیں۔ یمنی فورسز کے ترجمان کے مطابق سعودی لڑاکا طیاروں نے 68 فضائی حملے اور تقریباً 100 ڈرون حملے کیے، جبکہ توپ خانے سے 829 گولے داغے گئے۔ ان کارروائیوں میں حوثیوں کی 111 فوجی گاڑیاں بھی تباہ کرنے کا دعویٰ کیا گیا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
+  "title": "Plant-based diets with different food processing levels and cardiovascular disease, type 2 diabetes, and death",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Oxford Academic",
   "time": "14 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cklye7zve5qet?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbkF2SjNQeG1JcENhNHBkN25uS1IxVThGVWhUNXhudWdBMnNFREExN1dURm1sX2tUX05KOElJSFlESFhNeWdMT2ZGS2NaZE1aT3N5WDVRc2NOLXR0a1RNVjRpSnVxdXlBT3o1TEc4c2xBT3oyV3Y2OTg0OEdfOFJ5aXIwZTVhWkloUWV3MGt0WkczZ2I1MVdmdlRxYjZwcE9mOTl3MVJR?oc=5",
+  "lang": "en",
   "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Oxford Academic"
  },
  {
   "id": 195314705,
@@ -198,34 +258,19 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 113284877,
-  "cat": "politics",
-  "title": "Netanyahu, now ex-prime minister, rallies supporters against Israel’s new leader",
+  "id": 234331515,
+  "cat": "pakistan",
+  "title": "Wanda Maximoff's Return In Avengers: Doomsday Hyped By MCU Star",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Washington Post",
+  "author": "ماخذ: ScreenRant",
   "time": "14 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRmRzMEtfMVpCNVZEbVh4MnVaaXIzWkQza2NPZ2lNSWlzRl9TSXo1UTVzbklQQldQV01UZ2JKdW1seS1POXk4U3laY1U4Uk1iUkdwSl84bU4zVHFLdU5UTkFWTkpHTHU0V3dHdnBRaC1zdHRma1AtaEgzMmtyYW55QmViZ3padmRZT1h3ak5Nd1ZieldGemVsbjVwUHV1QVRNcGhSR2VQTlNwSlFHeWRuZjV0cnZpWk5CeEpQOUp3bmlzY2xu?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOXFBeTJSdXl1TWpxa19Wa2hHcVAtZTZaSWNkYlZybzFBZjlvdUo0MURfMWtEaFREWjVjR01lNFFqb2Qxb1hnRmpRdmJqWXlnckZZWFoycHNhUmI3ZXFoV2w4cWJIVzhNWmczOTI0ejUzeDNtZnA4MTBpV051cDd5LU9MQkZGV2x1a2NGQUdPYw?oc=5",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "The Washington Post"
- },
- {
-  "id": 92336426,
-  "cat": "education",
-  "title": "expert reaction to study examining healthy diet, ultra-processed food content and heart disease",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Science Media Centre",
-  "time": "14 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRXhCQWE0Z3g3aGdNX3ZtejkxLUhDYVg2NmxlS0dfUFNaNHFuajFlYk80aTRVZUpVdkR0MHlFODJTLTZKOGF0UEJTR3o3b185TEo0SURfUGNPblBZMHRGTmdnTlkxR3NuRThKa1dBTmRMbF9ZM0NBMnNQclRaVG9LU2Q1a09MNUpfMklnNXhYZk5HR3ppRnZpUWVyVzFrMTE4V1VwR1Z1aVFmNzZudnFsYk9VNmhxVmlvNUt4VTdtVW1IMHNVWGxldl9R?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Science Media Centre"
+  "sourceName": "ScreenRant"
  },
  {
   "id": 9566992,
@@ -339,13 +384,28 @@
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
-  "author": "ماخذ: Bloomberg",
+  "author": "ماخذ: Bloomberg.com",
   "time": "14 دسمبر 2026",
   "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRlZlamNfZ2l2clFHWEhrQXg2NDI0SHBudFhZbHE3TW5DWFl3MDN5U1d2QUxJek1HeGEwU0lpQldjYnlUc1VBMXp1enhYQlc1b0ZBWW1YUEYybU4zY2luNGNGaVRkRXpXYmM1VXlpMlhSQ3ZNWF9TdjZZVEZKSm9BbkdLazJZalVTdVJmeFltTFcxY1pqSjNsOUhJZVJPR1ZjVTdITU5mUFFpdElHOXV3?oc=5",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Bloomberg"
+  "sourceName": "Bloomberg.com"
+ },
+ {
+  "id": 14480190,
+  "cat": "pakistan",
+  "title": "Death toll from Serbian blasts rises to 13, government seeks cause",
+  "sum": "Serbian authorities were investigating on Sunday the cause of a series of blasts at an explosives factory in a Belgrade suburb that killed 13 people, injured more than 1,700, and left residents picking through their ruined homes. The cause of the disaster at a facility run by a state-owned defence and chemical manufacturing company was unclear, and authorities have not ruled out sabotage.…",
+  "img": "https://i.dawn.com/large/2026/12/13145505c9675b8.webp",
+  "body": "Serbian authorities were investigating on Sunday the cause of a series of blasts at an explosives factory in a Belgrade suburb that killed 13 people, injured more than 1,700, and left residents picking through their ruined homes. The cause of the disaster at a facility run by a state-owned defence and chemical manufacturing company was unclear, and authorities have not ruled out sabotage.… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "13 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2050960/death-toll-from-serbian-blasts-rises-to-13-government-seeks-cause",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  },
  {
   "id": 14004517,
@@ -423,6 +483,21 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
+  "id": 23163105,
+  "cat": "pakistan",
+  "title": "Xiaomi 18, iQOO 16s are official, a look at Samsung's Dynamic Island, Week 50 in review - GSMArena.com news",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: GSMArena.com",
+  "time": "14 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdjdFRkp2bmRnTnE1SzBIcXNxaFRKWHVCdzZrRGhydXRCMWJIS2Y1R0g0V2NlYzNUN0NCQzM0VlRHbGQ0TXFIYXhNR3JQM0dQTGJFNnRybWlINHRVZnZoNTdlQ0RhTGZxSTBVZXNfaTFyWmxkWDhwdkVudkZsV043MmdPTThqQi03dGcwZTVCVEhtODcyODREeFZKeXJnMS1LeS1YY3Y1X0hxSVdod0RiTVNlSDJUY1BKaHRMUGZaY1HSAbwBQVVfeXFMTW1vcWEzYlVzdk42STFHaTNVNzBWUW5ma0k2bEY4RjdILTBTUVRKRzJsUUduZ0xvcWxWUzdFUG9pellEakdaMFpvSHMwcHU2bU9PU1hfNDVVT3ZmMTd5djJ0VldicGh2bzdpZHBLeXZiLVhvWnV0X2lyVkY0d1dpVHVUU3M2a2M4emFhdHZMdlNkVll3RDkzZG1EZGRuY1dYUFllaWRRWDdtRkdSdHFOeDUxMVp3NHV3QzJoTXM?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "GSMArena.com"
+ },
+ {
   "id": 223928038,
   "cat": "districts",
   "title": "دفاعی طاقت کو مزید مضبوط کیجئے!",
@@ -466,51 +541,6 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Express Tribune"
- },
- {
-  "id": 213482879,
-  "cat": "kpk",
-  "title": "Punjab's untapped fiscal muscle",
-  "sum": "Province's tax gap near 75%; it relies mainly on transfers from federal divisible pool",
-  "img": "",
-  "body": "Province's tax gap near 75%; it relies mainly on transfers from federal divisible pool |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "13 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2645426/punjabs-untapped-fiscal-muscle",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
- },
- {
-  "id": 40138669,
-  "cat": "pakistan",
-  "title": "Pakistan must prepare for AI-led cybersecurity risks",
-  "sum": "Artificial intelligence makes digital security patching a national security priority",
-  "img": "",
-  "body": "Artificial intelligence makes digital security patching a national security priority |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "13 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2645425/pakistan-must-prepare-for-ai-led-cybersecurity-risks",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
- },
- {
-  "id": 187553449,
-  "cat": "sports",
-  "title": "After Gambhir's outburst, Indian board tells players, coaches to comment only on 'cricketing matters'",
-  "sum": "India’s cricket board on Sunday issued a stern advisory to the team’s coaches and players to comment only on “cricketing matters” days after head coach Gautam Gambhir’s controversial press conference. In an advisory to the Indian team, seen by AFP , the Board of Control for Cricket in India (BCCI) secretary Devajit Saikia has laid out specific points for future media interactions by team India…",
-  "img": "https://i.dawn.com/large/2026/12/0112595401e2ae4.jpg",
-  "body": "India’s cricket board on Sunday issued a stern advisory to the team’s coaches and players to comment only on “cricketing matters” days after head coach Gautam Gambhir’s controversial press conference. In an advisory to the Indian team, seen by AFP , the Board of Control for Cricket in India (BCCI) secretary Devajit Saikia has laid out specific points for future media interactions by team India… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "13 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2050975/after-gambhirs-outburst-indian-board-tells-players-coaches-to-comment-only-on-cricketing-matters",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 47454992,
@@ -567,6 +597,36 @@
   "author": "ماخذ: ایکسپریس اردو",
   "time": "13 دسمبر 2026",
   "sourceUrl": "https://www.express.pk/story/2849317/the-biggest-secret-of-irfan-siddiquis-life-2849317",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 200011701,
+  "cat": "pakistan",
+  "title": "ریکوڈک حملہ",
+  "sum": "گزشتہ سال معرکہ حق میں پاک فوج نے بھارت کو جس شرم ناک اور عبرت ناک شکست سے دوچار کیا تھا",
+  "img": "",
+  "body": "گزشتہ سال معرکہ حق میں پاک فوج نے بھارت کو جس شرم ناک اور عبرت ناک شکست سے دوچار کیا تھا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "13 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2849316/reko-diq-attack-2849316",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 138000170,
+  "cat": "politics",
+  "title": "پاکستان سمیت R4 اور 4 یورپی ممالک کا جمعے کو برلن میں اجلاس",
+  "sum": "ڈار کا مصری ہم منصب سے رابطہ،برلن اجلاس پر گفتگو، وزیراعظم پاکستان کو دورہ مصرکی دعوت",
+  "img": "",
+  "body": "ڈار کا مصری ہم منصب سے رابطہ،برلن اجلاس پر گفتگو، وزیراعظم پاکستان کو دورہ مصرکی دعوت |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "14 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2849329/r4-and-4-european-countries-including-pakistan-to-meet-in-berlin-on-friday-2849329",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
@@ -663,6 +723,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 136953232,
+  "cat": "districts",
+  "title": "Mehsud, Burki tribes vow to oppose district headquarters’ relocation",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The News Pakistan",
+  "time": "14 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUm9yMjUycDNkMEdKYUFDY1c0TzNJcnEySWE0YVpFZTVFNWVFcnpaZG84bHV4M3NVbW9NdThEcWRGbVhhajRuTktDZ2FsUEFmak9DSXBfTnlYNS1SSUNqVS0zYnl5QURLbm5tQ3didTlnX3N6M3o2d0lNay1pOTVVUlFmZ3VZMDllTWZtYzV4Sy05SGdDZ3RoS2pqUlQ0U01mdHl4bnRn?oc=5",
+  "lang": "en",
+  "district": "Upper South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The News Pakistan"
+ },
+ {
   "id": 117495713,
   "cat": "districts",
   "title": "Four children killed as rain causes house collapse in North Waziristan",
@@ -723,66 +798,6 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 206900390,
-  "cat": "pakistan",
-  "title": "معروف امریکی اداکار لی میجرز 87 برس کی عمر میں انتقال کر گئے",
-  "sum": "اداکار نے 1970 کی دہائی کی مقبول سائنس فکشن ٹی وی سیریز ’دی سکس ملین ڈالر مین‘ میں مرکزی کردار ادا کیا",
-  "img": "",
-  "body": "اداکار نے 1970 کی دہائی کی مقبول سائنس فکشن ٹی وی سیریز ’دی سکس ملین ڈالر مین‘ میں مرکزی کردار ادا کیا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "13 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2849307/renowned-american-actor-lee-majors-has-passed-away-at-the-age-of-87-2849307",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 122449712,
-  "cat": "pakistan",
-  "title": "مردان: ڈمپر ٹرک کی موٹر سائیکل کو ٹکر، دو خواتین سمیت چار افراد جاں بحق",
-  "sum": "ریسکیو 1122 کے مطابق جاں بحق افراد کی لاشوں اور زخمی بچے کو مردان میڈیکل کمپلیکس منتقل کیا گیا",
-  "img": "",
-  "body": "ریسکیو 1122 کے مطابق جاں بحق افراد کی لاشوں اور زخمی بچے کو مردان میڈیکل کمپلیکس منتقل کیا گیا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "13 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2849306/mardan-dumper-truck-hits-motorcycle-four-people-including-two-women-killed-2849306",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 3922880,
-  "cat": "sports",
-  "title": "آئی پی ایل: مچل مارش کے بعد پیٹ کمنز کا شرکت سے متعلق بڑا فیصلہ!",
-  "sum": "مچل مارش نے آئی پی ایل سے کنارہ کشی اختیار کر کے پاکستان سپر لیگ (پی ایس ایل) میں کھیلنے کا فیصلہ کیا ہے",
-  "img": "",
-  "body": "مچل مارش نے آئی پی ایل سے کنارہ کشی اختیار کر کے پاکستان سپر لیگ (پی ایس ایل) میں کھیلنے کا فیصلہ کیا ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "13 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2849305/pat-cummins-on-ipl-2849305",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 193690785,
-  "cat": "pakistan",
-  "title": "پاکستان سمیت آٹھ مسلم ممالک کی غزہ پر اسرائیلی حملوں کی شدید مذمت",
-  "sum": "پاکستان سمیت آٹھ اسلامی ملکوں نے اتوار کو ایک مشترکہ بیان میں غزہ پر اسرائیل کے حالیہ فضائی حملے میں اموات کی شدید مذمت کرتے ہوئے اسرائیل سے مطالبہ کیا ہے کہ وہ حملوں کو فوری طور پر بند کر دے۔ غزہ کی سول ڈیفنس ایجنسی کے مطابق جمعے کو غزہ میں اسرائیلی حملوں کے نتیجے میں چھ سالہ بچی سمیت 10 فلسطینی جان سے گئے تھے۔ اسی طرح ہفتے کو کم از کم سات اور اتوار کو اسرائیلی حملوں کے نتیجے میں سات سالہ بچی…",
-  "img": "https://www.independenturdu.com/sites/default/files/article/main-image/2026/12/13/339041-592397792.jpg",
-  "body": "پاکستان سمیت آٹھ اسلامی ملکوں نے اتوار کو ایک مشترکہ بیان میں غزہ پر اسرائیل کے حالیہ فضائی حملے میں اموات کی شدید مذمت کرتے ہوئے اسرائیل سے مطالبہ کیا ہے کہ وہ حملوں کو فوری طور پر بند کر دے۔ غزہ کی سول ڈیفنس ایجنسی کے مطابق جمعے کو غزہ میں اسرائیلی حملوں کے نتیجے میں چھ سالہ بچی سمیت 10 فلسطینی جان سے گئے تھے۔ اسی طرح ہفتے کو کم از کم سات اور اتوار کو اسرائیلی حملوں کے نتیجے میں سات سالہ بچی… |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: انڈیپنڈنٹ اردو",
-  "time": "13 دسمبر 2026",
-  "sourceUrl": "https://www.independenturdu.com/node/189177",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "انڈیپنڈنٹ اردو"
- },
- {
   "id": 240676083,
   "cat": "districts",
   "title": "Sialkot Blues seize control in Quaid-e-Azam Trophy Gold final",
@@ -826,6 +841,21 @@
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "| Associated Press Of Pakistan"
+ },
+ {
+  "id": 43536520,
+  "cat": "districts",
+  "title": "وزیراعظم شہباز شریف آج پشاور کا دورہ کریں گے",
+  "sum": "گورنر ہاؤس میں کل صوبائی اپیکس کمیٹی کے اجلاس کی صدارت کریں گے، سیاسی شخصیات سے بھی ملیں گے",
+  "img": "",
+  "body": "گورنر ہاؤس میں کل صوبائی اپیکس کمیٹی کے اجلاس کی صدارت کریں گے، سیاسی شخصیات سے بھی ملیں گے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "13 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2849280/prime-minister-shehbaz-sharif-will-visit-peshawar-tomorrow-2849280",
+  "lang": "ur",
+  "district": "Peshawar",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 155450434,
@@ -886,21 +916,6 @@
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 43536520,
-  "cat": "districts",
-  "title": "وزیراعظم شہباز شریف کل پشاور کا دورہ کریں گے",
-  "sum": "گورنر ہاؤس میں کل صوبائی اپیکس کمیٹی کے اجلاس کی صدارت کریں گے، سیاسی شخصیات سے بھی ملیں گے",
-  "img": "",
-  "body": "گورنر ہاؤس میں کل صوبائی اپیکس کمیٹی کے اجلاس کی صدارت کریں گے، سیاسی شخصیات سے بھی ملیں گے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "13 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2849280/prime-minister-shehbaz-sharif-will-visit-peshawar-tomorrow-2849280",
-  "lang": "ur",
-  "district": "Peshawar",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 216786387,
@@ -1128,6 +1143,21 @@
   "sourceName": "Business Recorder"
  },
  {
+  "id": 144902916,
+  "cat": "districts",
+  "title": "BDU official martyred in South Waziristan IED blast",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "8 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRjh6d1Ezb2lVck10cjcwNThnUHFoSlR4MXVxZmxEVVlKdWphdDhSbzJVbjFZVGNKSHVIWi05N2tBLTlET2V5bUxVVUJSTnhBWVdkckZiclI0NGY0UzFFTS1NSHRuTkhoQV9obnlxenJzV05KNUZPNUx4SkMzSUNRWFBPRWRyOEtyUXlwRV9NSUp0QdIBmgFBVV95cUxNb3hCeGdFckp4dUpYb1BwdTRPWmNXTzFkc3ktUGVzUldmb0F3cmtJeC1FMWRQV0RzNnI2ZVRWa192dmJfQjhVcldFZndqMk5INzhSenA3dUdLeWpaeWFkcDFyR1Q5SnIxc2RGN3FwcmdlWV9IRmhzYkZqWnNqR2hjaEJjblh5bVRCWVQwS2xOQXA5ZmtiTnhWNjB3?oc=5",
+  "lang": "en",
+  "district": "South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
   "id": 139260666,
   "cat": "districts",
   "title": "Bomb Disposal Squad official martyred as IED goes off in KP's South Waziristan",
@@ -1143,21 +1173,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 144902916,
-  "cat": "districts",
-  "title": "BDU official martyred in South Waziristan IED blast",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "8 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRjh6d1Ezb2lVck10cjcwNThnUHFoSlR4MXVxZmxEVVlKdWphdDhSbzJVbjFZVGNKSHVIWi05N2tBLTlET2V5bUxVVUJSTnhBWVdkckZiclI0NGY0UzFFTS1NSHRuTkhoQV9obnlxenJzV05KNUZPNUx4SkMzSUNRWFBPRWRyOEtyUXlwRV9NSUp0QdIBmgFBVV95cUxNb3hCeGdFckp4dUpYb1BwdTRPWmNXTzFkc3ktUGVzUldmb0F3cmtJeC1FMWRQV0RzNnI2ZVRWa192dmJfQjhVcldFZndqMk5INzhSenA3dUdLeWpaeWFkcDFyR1Q5SnIxc2RGN3FwcmdlWV9IRmhzYkZqWnNqR2hjaEJjblh5bVRCWVQwS2xOQXA5ZmtiTnhWNjB3?oc=5",
-  "lang": "en",
-  "district": "Lower South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
   "id": 33080028,
   "cat": "districts",
   "title": "Bomb disposal unit official martyred in IED blast in Upper South Waziristan",
@@ -1168,7 +1183,7 @@
   "time": "7 نومبر 2026",
   "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY3lGX3JUOVhJbWVkb3JVT3ZJSzQwWm1kYTA3ZFh3YkJvMUVVbVI4YUJhYzQ1NkRsV0tkNUVQMGF0dHUzdWlENWFpUWZZUWpVRVA4VTVVNDZiT0dPVVB5RldEZVRLaWo5UVd3OXNiWEt3MW96b0hWUmN3YTB0MVVFZ3NfV1RZMWxZX1MydC1FZmxJYlZPM0dMLXFSY3A0WlNFVFl3WjV0ejhvRENmMDl5WU9B0gG6AUFVX3lxTE02Y0Zmemdxc3FMU1lqRTNQVHBDUV80V2oySW1wTVc2cHUyTzlkaTZxa0FITnRJX2ZPa2R3djUwSngxQjE5LWdRSmVtZWRKVlJWd1pWRVNGWWlQSXZ1d2VSVWt5WXBTdGE4Y2hEQWplWUZfWXBORXI5aGx5WDBTYkJUSXlIQTZhUm9hc0JyUkVOakctTk1HaHRHbkVRTS03YmJ6dFdxNVBiRGNNM0d3Y1M3UVhnaUN4VmFPdw?oc=5",
   "lang": "en",
-  "district": "Upper South Waziristan",
+  "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
  },
@@ -1248,21 +1263,6 @@
   "sourceName": "The Express Tribune"
  },
  {
-  "id": 98028627,
-  "cat": "districts",
-  "title": "Pakistan forces destroy Afghan border posts after unprovoked firing in South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: 24 News HD",
-  "time": "1 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWGpsOV9mWFJTZUFJeER6WmRrSzdMM203RTFxMFR6T3Z4b1lTRXRET0hwa0g2ZUJnbDJteURTdmhnWUdpbHZCdVhheHRXZVN6eEU5SnVHVU5va0daNmtseUVZSEFVdDdHbG02VW44YkpFMjkxMDgyVV9sOGJkZXY1SmtSa3V0WWh0SVNxWEFVUHVIbGtFYy15dWRqY0hXQTYxNUNqQkZKR1JGOWhVSkpLUmRmdGQ?oc=5",
-  "lang": "en",
-  "district": "South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "24 News HD"
- },
- {
   "id": 207985137,
   "cat": "districts",
   "title": "Pakistan responds to unprovoked firing from Afghan posts along border in Lower South Waziristan: DC",
@@ -1306,21 +1306,6 @@
   "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 24078231,
-  "cat": "districts",
-  "title": "Army destroys Afghan border check posts after 5 of a family injured, one killed in Angoor Adda: official",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "28 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObnZRNXNWS0dpajdORUw1N2swOTExSHFsSy1Pb1lUUEdNUG5rRXEtd1hBWUVlR0dqM3VERGJPZkdnc2x3TEVBVXM4UmlGV0djU0dTMF9QYWxTQ0FZTDRITlhxQVZfNEFTOE9rbWd2MHJEV2tDc0pCQ041U0hycUY0dnJDSWRHWW0zbnM4YUcwSGRHRGV6TlJrZWVvTFVGR2pPYXF0aFluX0FYbzdBWHFNalI3UFlIMG1xRUp0YklmcllKU09yVC1ncXRR?oc=5",
-  "lang": "en",
-  "district": "South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
  },
  {
   "id": 235044497,
@@ -1546,6 +1531,21 @@
   "district": "Lower South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 93677317,
+  "cat": "districts",
+  "title": "Two tribal elders shot dead in South Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "10 اگست 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZUdIbFdSOThPS01KeWw0WHlxVzdmR2tmeVBRdVhSOEstTFRkMFBBVW96Qi1NQmxhTWhMd1o2amhJSGpZX0M2N2tNR1U0Z0I4WnNVNVNBNnZzVW40ekxLdzFvdUkwRV80OFktcVNkYXZJTGlFR1NJazBaSXIzU2FsSkxlaHZoUVhzR294UtIBlAFBVV95cUxQM01qamhMWTFKQ0NlUm9vV3IyX014Mkw3WHlzZFludnpxbktPZDhUemktZHljdWxLeWU0cmR6Y1c5SjEzNjJybGY1Sk52cGNqZDd6Q0VpbXIwRGptbjF4UU1Ea3ZmaHFiZWJyLWUtNDRuUEk1ckh0X2xMNE9pc1cyZ2xrQ2RQdEtBVjZQVVg3WEJyM25u?oc=5",
+  "lang": "en",
+  "district": "Lower South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
  },
  {
   "id": 604876,
