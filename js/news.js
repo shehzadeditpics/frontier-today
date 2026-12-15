@@ -2,6 +2,22 @@
 (function () {
   window.NEWS = [
  {
+  "id": 109760172,
+  "cat": "breaking",
+  "title": "Apex body set to disband KP peace committees",
+  "sum": "• PM-led forum expresses concern over Bannu, Lakki Marwat bodies operating independently, defying senior officers • Mir Ali cleared of terrorists, to be handed over to police soon, meeting told • Premier directs Dar, Peshawar corps commander, chief secretary to probe rising flour prices • Governor raises concern over reports of wheat smuggling, ‘bribery’ along KP-Punjab border • CDF Munir…",
+  "img": "https://i.dawn.com/large/2026/12/15030343935223d.webp",
+  "body": "• PM-led forum expresses concern over Bannu, Lakki Marwat bodies operating independently, defying senior officers • Mir Ali cleared of terrorists, to be handed over to police soon, meeting told • Premier directs Dar, Peshawar corps commander, chief secretary to probe rising flour prices • Governor raises concern over reports of wheat smuggling, ‘bribery’ along KP-Punjab border • CDF Munir… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "15 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2051350/apex-body-set-to-disband-kp-peace-committees",
+  "lang": "en",
+  "district": "Peshawar",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn",
+  "hero": true
+ },
+ {
   "id": 227486861,
   "cat": "breaking",
   "title": "عمان کے ساحل کے قریب امارات کے پرچم بردار جہاز پر حملہ، 3 اہلکار زخمی، 2 لاپتہ",
@@ -14,8 +30,7 @@
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو",
-  "hero": true
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 51984519,
@@ -33,19 +48,64 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 14075476,
-  "cat": "breaking",
-  "title": "Chinese envoy condemns Reko Diq attack in meeting with DPM Dar",
-  "sum": "Chinese Ambassador Jiang Zaidong reaffirms Beijing's support for Pakistan's counter-terrorism efforts",
-  "img": "",
-  "body": "Chinese Ambassador Jiang Zaidong reaffirms Beijing's support for Pakistan's counter-terrorism efforts |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "14 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2645596/chinese-envoy-condemns-reko-diq-attack-in-meeting-with-dpm-dar",
-  "lang": "en",
+  "id": 114546782,
+  "cat": "pakistan",
+  "title": "ایران کے پاس کبھی جوہری ہتھیار نہیں ہونے چاہییں: صدر ٹرمپ",
+  "sum": "‘جی 20 اجلاس میں امریکی صدر ڈونلڈ ٹرمپ نے اپنے ابتدائی خطاب میں کہا کہ ’اگر ہم ایران کا معاملہ حل کر لیں اور روس اور یوکرین کی جنگ بھی ختم ہو جائے تو دنیا کی صورتحال کافی بہتر نظر آئے گی۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2b3/live/d062e8e0-f7f4-11f1-a177-cdd300155b36.jpg",
+  "body": "‘جی 20 اجلاس میں امریکی صدر ڈونلڈ ٹرمپ نے اپنے ابتدائی خطاب میں کہا کہ ’اگر ہم ایران کا معاملہ حل کر لیں اور روس اور یوکرین کی جنگ بھی ختم ہو جائے تو دنیا کی صورتحال کافی بہتر نظر آئے گی۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "15 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cwm2mqzgrq7lt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
   "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
+  "id": 58687037,
+  "cat": "districts",
+  "title": "Sialkot take 288-run lead as Hasan, Amad rout Peshawar",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "15 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTEpSSVN0SHV6X2ktQWtsNEhLazdYMW16QzlaUjVFTXpybDNMQ2RueVZHeFhqZHVvRjloOFZ5ZDl6M3BySTgwTEp2aG9ZRnRtWlQ3T0RLOFJ3TFNubXUzLUxfcU1kS3RnUi1VSFRIbUJuODdLMUZBLWNLbmNhZlZOUnJ6Q2Nrcnc5cDBrM1FXQWg?oc=5",
+  "lang": "en",
+  "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 11709779,
+  "cat": "pakistan",
+  "title": "آٹو گراف کا کیا کرو گے؟ سیلفی لے لو!",
+  "sum": "حال ہی میں ایک فیسٹیول کے دوران لیجنڈری اداکار سے ملاقات ہوئی، یہ وہی اداکار ہیں جن کے ڈرامے دیکھ دیکھ کر ہم جوان ہوئے۔ ایک زمانے میں بڑی خواہش تھی کہ ان سے ملاقات ہو اور یہ آرزو پوری بھی ہوگئی۔ ہم ٹھہرے 90 کی دہائی کے مسافر، سمارٹ فون ہونے کے باوجود کچھ معاملات میں دقیانوسی ہو جاتے ہیں۔ اسی لیے موصوف سے آٹو گراف کی خواہش کا اظہار کیا تو جواب ملا کہ ’بھئی آٹو گراف کا کیا کرو گے؟ سیلفی ہی لے لو!‘…",
+  "img": "https://www.independenturdu.com/sites/default/files/thumbnails/image/SELFIE%20BANGKOK.jpg",
+  "body": "حال ہی میں ایک فیسٹیول کے دوران لیجنڈری اداکار سے ملاقات ہوئی، یہ وہی اداکار ہیں جن کے ڈرامے دیکھ دیکھ کر ہم جوان ہوئے۔ ایک زمانے میں بڑی خواہش تھی کہ ان سے ملاقات ہو اور یہ آرزو پوری بھی ہوگئی۔ ہم ٹھہرے 90 کی دہائی کے مسافر، سمارٹ فون ہونے کے باوجود کچھ معاملات میں دقیانوسی ہو جاتے ہیں۔ اسی لیے موصوف سے آٹو گراف کی خواہش کا اظہار کیا تو جواب ملا کہ ’بھئی آٹو گراف کا کیا کرو گے؟ سیلفی ہی لے لو!‘… |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: انڈیپنڈنٹ اردو",
+  "time": "15 دسمبر 2026",
+  "sourceUrl": "https://www.independenturdu.com/node/189166",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "انڈیپنڈنٹ اردو"
+ },
+ {
+  "id": 125146685,
+  "cat": "pakistan",
+  "title": "غیر متناسب جنگ، دہشت گردی اور پاکستان کی سٹاک مارکیٹ پر اثرات",
+  "sum": "غیر متناسب جنگ (Asymmetrical Warfare) میں کمزور فریق روایتی فوجی طاقت کا مقابلہ کرنے کی بجائے ریاست کے معاشی مفادات اور بین الاقوامی اعتماد کو نشانہ بنا سکتا ہے جس کے اثرات مالیاتی منڈیوں تک پھیلتے ہیں۔ ریکوڈک پر حملے کے بعد پاکستان سٹاک ایکسچینج (PSX) کا ردعمل اس تعلق کو نمایاں کرتا ہے۔ تاہم مارکیٹ کا ردعمل حملے کی نوعیت، سرمایہ کاروں کے اعتماد اور معاشی حالات کے مطابق بدلتا ہے۔ غیر متناسب جنگ…",
+  "img": "https://www.independenturdu.com/sites/default/files/article/main-image/2026/12/07/400485-1494305366.jpg",
+  "body": "غیر متناسب جنگ (Asymmetrical Warfare) میں کمزور فریق روایتی فوجی طاقت کا مقابلہ کرنے کی بجائے ریاست کے معاشی مفادات اور بین الاقوامی اعتماد کو نشانہ بنا سکتا ہے جس کے اثرات مالیاتی منڈیوں تک پھیلتے ہیں۔ ریکوڈک پر حملے کے بعد پاکستان سٹاک ایکسچینج (PSX) کا ردعمل اس تعلق کو نمایاں کرتا ہے۔ تاہم مارکیٹ کا ردعمل حملے کی نوعیت، سرمایہ کاروں کے اعتماد اور معاشی حالات کے مطابق بدلتا ہے۔ غیر متناسب جنگ… |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: انڈیپنڈنٹ اردو",
+  "time": "15 دسمبر 2026",
+  "sourceUrl": "https://www.independenturdu.com/node/189144",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "انڈیپنڈنٹ اردو"
  },
  {
   "id": 4582620,
@@ -63,6 +123,36 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 119163510,
+  "cat": "pakistan",
+  "title": "Woltemade on target but Juventus lose to Monza in Serie A",
+  "sum": "Atalanta climb to ninth with a 3-0 victory over Genoa",
+  "img": "",
+  "body": "Atalanta climb to ninth with a 3-0 victory over Genoa |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "15 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2645647/woltemade-on-target-but-juventus-lose-to-monza-in-serie-a",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
+ },
+ {
+  "id": 107941043,
+  "cat": "pakistan",
+  "title": "Chinese probe collects sample from rocky asteroid—so what's next?",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Phys.org",
+  "time": "15 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Sem5TZlRMaUJBYWVtZzlQaGxfa29VenA2NVRFMjk5Q1FGUTZ5SFNQOGdxRFdoMUtjeEVodm9LazdVdkp1SGREWFhISzg1dDFBYzM3SGZnVmt5NlBvb0V6aXBOTU9UMlAySjRkcFI5Z0RXZ1EwTk1TeFZR?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Phys.org"
+ },
+ {
   "id": 111414472,
   "cat": "pakistan",
   "title": "Pakistan urges action against militant groups in Afghanistan at Tehran meeting",
@@ -76,6 +166,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Geo News"
+ },
+ {
+  "id": 234156657,
+  "cat": "weather",
+  "title": "The Latest: World leaders tackle Russia-Ukraine war and the global economy at G20 summit",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Washington Post",
+  "time": "15 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTUc4ZUhmZmlaeVZPT0lSV1U0a0VBaVlrOEFyUE1JSkJJSHhaQnZMZllQc3A2WVhQMVN6U01CZW5icXJfZ2oyMGJqaHpWYXNydThmNndkdUZJNGI0c3RKWmExd2pTamFmcVJNcGg4VTJLaFFUU3VFX0F1bEtybHRRVEhtTC1NblFrdEtlanl1XzhiaDJaUXhma2U4VzFWTENuc1R0Q29mamhCMDVyQVpuQldnTmZSTkhreDd6OFd6dHE0S1pmUl9OQmxCZjlheXlLTXloQS16akxUWnB2?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Washington Post"
  },
  {
   "id": 237634793,
@@ -108,19 +213,19 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 114546782,
-  "cat": "pakistan",
-  "title": "ایران کے پاس کبھی جوہری ہتھیار نہیں ہونے چاہییں: صدر ٹرمپ",
-  "sum": "‘جی 20 اجلاس میں امریکی صدر ڈونلڈ ٹرمپ نے اپنے ابتدائی خطاب میں کہا کہ ’اگر ہم ایران کا معاملہ حل کر لیں اور روس اور یوکرین کی جنگ بھی ختم ہو جائے تو دنیا کی صورتحال کافی بہتر نظر آئے گی۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2b3/live/d062e8e0-f7f4-11f1-a177-cdd300155b36.jpg",
-  "body": "‘جی 20 اجلاس میں امریکی صدر ڈونلڈ ٹرمپ نے اپنے ابتدائی خطاب میں کہا کہ ’اگر ہم ایران کا معاملہ حل کر لیں اور روس اور یوکرین کی جنگ بھی ختم ہو جائے تو دنیا کی صورتحال کافی بہتر نظر آئے گی۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
+  "id": 187195001,
+  "cat": "education",
+  "title": "Decision made to reduce winter holidays for Matric, Inter students",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Nation (Pakistan )",
   "time": "15 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cwm2mqzgrq7lt?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd3V5S0Rua3NqUXdJaWtYNEVJcUExWEtISE51N3JtTEREeWxOdThkR29NaTItTUlRaGZJSnMyZG93cUY3enRZTUh1eHR1YWRuRzB4Qmk0S040blM4SnRvY1hzeUk2S3ZQV3ZXN01RMmJWMXNQNFE4ZzBUeE0zUzlUQ3c0c0VCMTNmLW9qWVJ5OHlBU3FiV0tDWGxsZXk?oc=5",
+  "lang": "en",
   "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Nation (Pakistan )"
  },
  {
   "id": 115554734,
@@ -198,21 +303,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 194095058,
-  "cat": "districts",
-  "title": "K-P system to continue until security normalises",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "15 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGtWV3Q3VHBXTGxpcHhPSTdKVnhnY1gtUW55T3hTTmJKVmdER0tFX1J1MjZydVd4R3lYblBlS0JCb05EWV9kOXA3Y2RVcWhrRlNUNFFzeXRFX3N6eWIxbjhNcjlLTncyYmJVVTBrb3ljemdZNGwyazRncmcyWjhjdDZIOTJCWHpncnBULWVB0gGWAUFVX3lxTE9rWTk1cFRpOW1XSjRLUG1DNW9IYXhWOUhVT1JlSS1RclJzOHI1NmlvYmFNd0tiRzR4TExnZzVHYk8tSlhIUDBCbHd6T0RkSUstazJDcmdpenl6bDgtMlNzc0wwMkxxQmpxbVFaZjVuVVNCRUxjR2JtTWFSLXA4Q3dSUDlVdkxCOUdmcXNtQmhuamJuQWQ1QQ?oc=5",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
   "id": 39613662,
   "cat": "pakistan",
   "title": "Harry Brook’s request to pursue £7.75m Pakistan T20 league deal rejected by ECB",
@@ -241,21 +331,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 53909206,
-  "cat": "weather",
-  "title": "G20 summit live: Trump hosts world leaders in Miami for talks on trade, AI and Ukraine",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Reuters",
-  "time": "15 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWHFUTWh6eXZSSU83emxTbDRzblBhUWs2XzUyNC12ZkhJbmhIRU9WeF9FVzRVUTh4THd4SHAzSUxqZ2hjeEpBTnUtYWg2Z3RkZkFUbmp5ZEFFS3F1NE5xWkdKNUlvemNyRzBFcU1DWlllU09xZ1A5S2liTE5Id1ZlcC1PT2tsYl9waW5LS2RlajNMRm9FWDZ5M2M4Mi1JNERPRnNydllqdVN4bkNxQzJIcQ?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Reuters"
  },
  {
   "id": 62467346,
@@ -303,6 +378,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 205211008,
+  "cat": "pakistan",
+  "title": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Bloomberg",
+  "time": "15 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWdFX0JoNW8wbk1FcC05NW42UmlHM1BzYUZNSHJBX1RGQ3ZQS3RaNF8zOEJxRDJlZXVtZmF2dGthU1lhdF9rcEJhSzV1TVJEd1ZOUnMwVjU2WkdZOTgtWXVwbG03MHJfSk5QRm5HVVdlM1ZuTjAyMVBFVEpKaTZQMVFmeFFnUnRxRGViZHpJemdNVjYzN0h0SXctOVNJZw?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Bloomberg"
+ },
+ {
   "id": 167435618,
   "cat": "sports",
   "title": "Hyderabad Kingsmen sign Mitchell Marsh for record $8.4m PSL deal",
@@ -316,6 +406,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 121776869,
+  "cat": "pakistan",
+  "title": "What are the powers of Israel’s new October 7 commission?",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Al Jazeera",
+  "time": "15 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSnlfWGkySy1QX0JQa3J6ZG5sRGd5Tm8wb2FMMnhqbGxZYW5pcHVnSXoxdzF6SGJ1a05WbDczdG1OZTJIU2RId0lOM0JhSExsRFJ4VEF0YzhQVmNkX0ZLVU5qay1WYl9XckZvZk1oTVFzaTBoWHVVRmFyOWtvX2VSSmMtRjZxRnB2VEpVTVFjN1UwUlRWVGJ3Z2U5MmhuZ9IBowFBVV95cUxNQkNKeW9lczVQRTE1VnE0Z2ktaWI1YzJYOTdvWTdUaFpacnNpdktNRFI3OTZ5Z0xSWEV5YjFNUTlZVTVkcEJkZ0lEM2NIZUFqVUdOR3A3dEhmcHVxRG5kTXVMQnNsVy14dEw2YXczRDUwZVZtYU00Y0JHeHd6dVF6aTQ5a2Z6M1VNaVpSUG9wZkdPMi1fZ2plUlZta25HalNrYVVV?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Al Jazeera"
  },
  {
   "id": 72016070,
@@ -408,21 +513,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 210454011,
-  "cat": "districts",
-  "title": "CJP sets deadline for judicial projects",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "15 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUFNLTVg3NFBzXzltSlJTaHEwQUxRSTJVc3BOWXNXazNHby0tTF9jTG1UaDJsdmJhTmNzYXlVVTV0X0w4VW9GcWFjSk9iZW4xYjR2NzdoYXJ6NjFaY3FPdjlhZ05KbmxIRHBPRzg5R3hqcDZnNjVMRE1Eb0pqRGNZVm1B0gGKAUFVX3lxTE1PYnpmUmNWVnNsR3VGRmJPNExpcEljYUZWcG05SFFYdHFrNFg4TjRXTDFUNTBIeWFQX0pVSmM1VmFyNjJwZlNFaE5uemJnbkh3VVhCWWt1RXNZbTBCVndqbUZXY1VIMHEzajdrRFdyVjZrT2NDc0Y4U0ZVR0V2X2JFaVAyekZ3eURuQQ?oc=5",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
   "id": 147778666,
   "cat": "kpk",
   "title": "NA adopts resolution seeking legal action over anti-Pakistan slogans at Karachi rally",
@@ -438,6 +528,21 @@
   "sourceName": "Geo News"
  },
  {
+  "id": 121444660,
+  "cat": "pakistan",
+  "title": "Marsh rejects nation, becomes richest ever",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: News.com.au",
+  "time": "15 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaC1QSUFKRU1lMzR1Wk1FcHV1ZXVDaVJmcWtKX1FOOTA2QXl0aWkybXJBQVBHSklUMFNwLU1ZRWZUREhvVTdyMkRnOXRwbWk0NC1PT2hCQXNIVEZiV0NPQmVZZWZLS0VIOW9sXzlSSVpQMldJblloVld0VXI4Mng4QU9QOXZiNFdzUmNEanlpOWlIYlBYaVJ3VF9KNHJadHdZY1pKQnMxQ3VnSG90Q2ZQMTlwUi1obnhNWWJzWE5HVE1NRlBrVXVSc2RfZnJvbDd3Yk1BcHJlM1JGQjA0RVR1N2x2QUpvZw?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "News.com.au"
+ },
+ {
   "id": 143444411,
   "cat": "pakistan",
   "title": "Govt cuts petrol rate by Rs2 per litre, diesel price by Rs5 per litre",
@@ -451,21 +556,6 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 210871733,
-  "cat": "pakistan",
-  "title": "Hackers breach Etherscan servers using Microsoft flaws",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Yahoo Finance Australia",
-  "time": "15 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOVZVX0h6cV9PeVNHWXVBVHdFendlM3NwekM1d0ZzSXY4QVBxRzNxV1hIa0c1aUZpSk1vX3M2T2lhR1pYSjJUNm5tV0txZWMyNlEwVFVoOWxMV25kQ3BoMEE5b3FGb2NEOFJPYzJhc3MtYUxYb3FHaUhzdHNRRi0wZjF4Z2VwLUtxRXdBT3BSX0Q?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Yahoo Finance Australia"
  },
  {
   "id": 13127652,
@@ -554,21 +644,6 @@
   "sourceUrl": "https://www.dawn.com/news/2051212/cdf-munir-stresses-need-for-synergy-between-army-and-leas-in-fight-against-terrorism-ispr",
   "lang": "en",
   "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 209618116,
-  "cat": "sindh",
-  "title": "NA adopts resolution against anti-state slogans after MQM-P's call-attention notice dropped from agenda",
-  "sum": "ISLAMABAD: In an apparent move to placate the Muttahida Qaumi Movement-Pakistan (MQM-P), the National Assembly on Monday passed a resolution condemning anti-state slogans despite the party’s call-attention notice for the same being removed from the day’s agenda. The matter centres on a case registered in Karachi against a banned group on charges of raising slogans against Pakistan during a public…",
-  "img": "https://i.dawn.com/large/2026/12/141908372fb4d49.webp",
-  "body": "ISLAMABAD: In an apparent move to placate the Muttahida Qaumi Movement-Pakistan (MQM-P), the National Assembly on Monday passed a resolution condemning anti-state slogans despite the party’s call-attention notice for the same being removed from the day’s agenda. The matter centres on a case registered in Karachi against a banned group on charges of raising slogans against Pakistan during a public… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "14 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2051201/na-adopts-resolution-against-anti-state-slogans-after-mqm-ps-call-attention-notice-dropped-from-agenda",
-  "lang": "en",
-  "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
  },
@@ -678,51 +753,6 @@
   "sourceName": "Geo News"
  },
  {
-  "id": 57273353,
-  "cat": "pakistan",
-  "title": "Auto policy hits Rs2.1tr tax hurdle",
-  "sum": "IMF seeks equal new taxes; FBR estimates annual loss at Rs750b by FY31",
-  "img": "",
-  "body": "IMF seeks equal new taxes; FBR estimates annual loss at Rs750b by FY31 |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "14 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2645591/auto-policy-hits-rs21tr-tax-hurdle",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
- },
- {
-  "id": 211566115,
-  "cat": "pakistan",
-  "title": "Olive sector review in Chakwal ahead of gala",
-  "sum": "CEFORT plant demand exceeds 100,000; farm processes 140 tonnes",
-  "img": "",
-  "body": "CEFORT plant demand exceeds 100,000; farm processes 140 tonnes |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "14 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2645595/olive-sector-review-in-chakwal-ahead-of-gala",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
- },
- {
-  "id": 186106734,
-  "cat": "pakistan",
-  "title": "Netherlands discusses GSP+ compliance",
-  "sum": "Envoy pledges sustained support for Pakistan's trade ties with EU",
-  "img": "",
-  "body": "Envoy pledges sustained support for Pakistan's trade ties with EU |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "14 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2645592/netherlands-discusses-gsp-compliance",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
- },
- {
   "id": 227109589,
   "cat": "sindh",
   "title": "کراچی: کروڑوں روپے مالیت کی چرس اسمگل کرنے کی کو شش ناکام",
@@ -792,36 +822,6 @@
   "author": "ماخذ: جنگ",
   "time": "14 دسمبر 2026",
   "sourceUrl": "https://jang.com.pk/news/1642039",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 149143545,
-  "cat": "politics",
-  "title": "کوشش ہوگی کہ تمام لائحہ عمل، معاملات کا حل پارلیمان سے ہو، شیری رحمان",
-  "sum": "پیپلز پارٹی کی نائب صدر سینیٹر شیری رحمان نے کہا ہے کہ ہماری کوشش ہوگی کہ تمام لائحہ عمل اور معاملات کا حل پارلیمان سے ہو۔متحدہ...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-14/b_1642037_080614_updates.jpg",
-  "body": "پیپلز پارٹی کی نائب صدر سینیٹر شیری رحمان نے کہا ہے کہ ہماری کوشش ہوگی کہ تمام لائحہ عمل اور معاملات کا حل پارلیمان سے ہو۔متحدہ... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "14 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1642037",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 39064307,
-  "cat": "politics",
-  "title": "ملک میں نئے میثاق جمہوریت کی ضرورت ہے، اسد قیصر",
-  "sum": "پاکستان تحریک انصاف رہنما اور سابق اسپیکر قومی اسمبلی اسد قیصر نے ملک میں نئے میثاق جمہوریت کی ضرورت پر زور دیا ہے۔جیو نیوز سے گفتگو...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-14/b_1642041_083959_updates.jpg",
-  "body": "پاکستان تحریک انصاف رہنما اور سابق اسپیکر قومی اسمبلی اسد قیصر نے ملک میں نئے میثاق جمہوریت کی ضرورت پر زور دیا ہے۔جیو نیوز سے گفتگو... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "14 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1642041",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
@@ -903,21 +903,6 @@
   "sourceName": "Aaj English TV"
  },
  {
-  "id": 35949912,
-  "cat": "districts",
-  "title": "Four children killed, two injured in North Waziristan house collapse",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Pakistan Today",
-  "time": "14 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTVEzMzYwV29LWk5Od2JEUE5nZWJLYUE2RVdBQ19sU002aWFteDNRdGhtcHJ3djV2MkRDMXh0WE1rbXdzdXJHQUozRlBUdWlYcUlfVkRDRnNadE1vMGNfcG85MkRFQUQzeFF0T2M0T0FvYnlPRDhfV052ZG5lY1JkTjRiUUcxdWRjVlQxaE5fS0E2UFY3Z1pJMEhCS0NDOVk1WnhlcjEtTGkwd1NmX19OSg?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Pakistan Today"
- },
- {
   "id": 136953232,
   "cat": "districts",
   "title": "Mehsud, Burki tribes vow to oppose district headquarters’ relocation",
@@ -933,7 +918,7 @@
   "sourceName": "The News Pakistan"
  },
  {
-  "id": 117495713,
+  "id": 232228986,
   "cat": "districts",
   "title": "Four children killed as rain causes house collapse in North Waziristan",
   "sum": "",
@@ -941,7 +926,7 @@
   "body": "Read the full story at the original source →",
   "author": "ماخذ: The Express Tribune",
   "time": "13 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSWw2d0ZVNkJQZmExa3pRZklrbzk0RU9KR0k5bXVZV3RUa1RmUjFIN3JvbFl0RzZxR1FaMmtPV2lQbkRHTHFLaXVKRDdKcG5uU1l0REtidXJaUGZoYVlXMTVncndfNi0wbG5vbnppeWlkaXY0cHBCaFhfZlVRS2RKbnczMDV0eXB4TFBGQTlQVzdlTmlYa0tvdGpiaTFkRlhIbHdJZHNESVduVTQ?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTlNpek56SHVSa2d6Nk1pbENRSzVHRE1XdFY4M2M2aTlUN0JldmlNUno0VFFmOWJtd1FmOURiYlZINTE3S1FwOGRHVEdOczlsdW1mNVh5MllqMHlnLUJQYVd0WkEwMGZEeS1feFpIMXdMTGRGRTVHNnJoWklDdmg4NU9CTWxxOFFHMnNESVBFUTRwQUl2a3dXVzBRbS0yWjBiR1ZmcGxYRWRaUGJFTVdRSUd2dw?oc=5",
   "lang": "en",
   "district": "North Waziristan",
   "linkText": "Read the full story at the original source →",
@@ -1171,6 +1156,21 @@
   "district": "Lower South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 4872386,
+  "cat": "districts",
+  "title": "Two soldiers martyred, 16 terrorists killed in K-P operations: ISPR",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "14 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX1FoMXYwSVM5TkNMUzZTR1RGWW40dG1VSVlaYnI2NFVUTUdPaWVnWlNvYXlKUUV3OThncWd1cWo0UEVZRlZTaksxYU5yeGF4UDUxSjdNZkYxUnhhQmJPQVVXY3NwTDViRW9kaFBaTTYyZ1hTTFowWU9xaFZhWnZBQmxkWGRwOHQyNm14VVJsZXF5SURBTDQ0cHYzWGVBSXlvVGtBaQ?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
  },
  {
   "id": 224527440,
@@ -1563,6 +1563,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 102842883,
+  "cat": "districts",
+  "title": "Policeman martyred in S. Waziristan attack",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "23 جولائی 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA4TGpCbC0tTlJTN1NiYWFPNk1YY1c0cW12bkRyRnJjYWJfd3NTRW9SS1VNRkE2cDRoREJNTnh4TGhIUU1rUzVPMw?oc=5",
+  "lang": "en",
+  "district": "Upper South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
   "id": 604876,
   "cat": "districts",
   "title": "Tribal district breaks new ground as first woman joins Dispute Resolution Council in K-P's South Waziristan",
@@ -1576,21 +1591,6 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 21235342,
-  "cat": "districts",
-  "title": "PHC orders ‘fair policy’ for ex-Fata reserved seats in medical and dental colleges",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "5 جولائی 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9GNHFDaDlBOUxVVTlzeE95RUd3Y244TUtKc1ZLZDlDX0M1aW5sZ3owcDhQV0xlbklyYm1kM0NkdlJWaXVhUU55eQ?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  }
 ];
 })();
