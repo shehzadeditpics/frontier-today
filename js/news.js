@@ -2,6 +2,22 @@
 (function () {
   window.NEWS = [
  {
+  "id": 33842724,
+  "cat": "breaking",
+  "title": "10 of a family killed as car plunges into canal in Sindh's Matiari",
+  "sum": "HYDERABAD: Ten people from the same family were killed after the vehicle they were travelling in fell into a canal in Sindh’s Matiari area on Wednesday. Police spokesperson Syed Saad Ali told Dawn that all 10 deceased belonged to the same family and hailed from Thana Bula Khan in Jamshoro district. He added that the incident occurred when the vehicle fell into a canal near Bhitshah in Matiari…",
+  "img": "https://i.dawn.com/large/2021/11/6189f5190473c.jpg",
+  "body": "HYDERABAD: Ten people from the same family were killed after the vehicle they were travelling in fell into a canal in Sindh’s Matiari area on Wednesday. Police spokesperson Syed Saad Ali told Dawn that all 10 deceased belonged to the same family and hailed from Thana Bula Khan in Jamshoro district. He added that the incident occurred when the vehicle fell into a canal near Bhitshah in Matiari… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2051694/10-of-a-family-killed-as-car-plunges-into-canal-in-sindhs-matiari",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn",
+  "hero": true
+ },
+ {
   "id": 13130270,
   "cat": "breaking",
   "title": "مٹیاری: قومی شاہراہ پر ٹریلر کی ٹکر سے کار نہر میں گر گئی، ایک ہی خاندان کے 10 افراد جاں بحق",
@@ -14,8 +30,7 @@
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ",
-  "hero": true
+  "sourceName": "جنگ"
  },
  {
   "id": 150115432,
@@ -33,19 +48,19 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 187422199,
-  "cat": "breaking",
-  "title": "کراچی: اسکیم 33 میں فائرنگ، 12 سالہ بچے سمیت 2 افراد زخمی",
-  "sum": "کراچی کے علاقے اسکیم 33 مدینہ کالونی میں فائرنگ سے 12 سال کے بچے سمیت 2 افراد زخمی ہوگئے۔پولیس کے مطابق واقعہ بچوں کی لڑائی کے باعث...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-16/b_1642576_082028_updates.jpg",
-  "body": "کراچی کے علاقے اسکیم 33 مدینہ کالونی میں فائرنگ سے 12 سال کے بچے سمیت 2 افراد زخمی ہوگئے۔پولیس کے مطابق واقعہ بچوں کی لڑائی کے باعث... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "16 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1642576",
-  "lang": "ur",
+  "id": 90313243,
+  "cat": "politics",
+  "title": "Bilawal, PM Shehbaz discuss national, political matters amid raging debate on new provinces",
+  "sum": "PPP Chairman Bilawal Bhutto-Zardari met Prime Minister Shehbaz Sharif in Islamabad, with national and political matters coming under discussion, according to the Prime Minister’s Office (PMO). In a statement, the PMO said PPP’s Sherry Rehman and Syed Naveed Qamar accompanied Bilawal, while National Assembly Speaker Ayaz Sadiq, Adviser to the Prime Minister Rana Sanaullah and Law Minister Azam…",
+  "img": "https://i.dawn.com/large/2026/12/1619202125085ad.webp",
+  "body": "PPP Chairman Bilawal Bhutto-Zardari met Prime Minister Shehbaz Sharif in Islamabad, with national and political matters coming under discussion, according to the Prime Minister’s Office (PMO). In a statement, the PMO said PPP’s Sherry Rehman and Syed Naveed Qamar accompanied Bilawal, while National Assembly Speaker Ayaz Sadiq, Adviser to the Prime Minister Rana Sanaullah and Law Minister Azam… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2051670/bilawal-pm-shehbaz-discuss-national-political-matters-amid-raging-debate-on-new-provinces",
+  "lang": "en",
   "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  },
  {
   "id": 88497994,
@@ -213,19 +228,19 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 90313243,
-  "cat": "politics",
-  "title": "Bilawal, PM Shehbaz discuss national, political matters amid raging debate on new provinces",
-  "sum": "PPP Chairman Bilawal Bhutto-Zardari met Prime Minister Shehbaz Sharif in Islamabad, with national and political matters coming under discussion, according to the Prime Minister’s Office (PMO). In a statement, the PMO said PPP’s Sherry Rehman and Syed Naveed Qamar accompanied Bilawal, while National Assembly Speaker Ayaz Sadiq, Adviser to the Prime Minister Rana Sanaullah and Law Minister Azam…",
-  "img": "https://i.dawn.com/large/2026/12/1619202125085ad.webp",
-  "body": "PPP Chairman Bilawal Bhutto-Zardari met Prime Minister Shehbaz Sharif in Islamabad, with national and political matters coming under discussion, according to the Prime Minister’s Office (PMO). In a statement, the PMO said PPP’s Sherry Rehman and Syed Naveed Qamar accompanied Bilawal, while National Assembly Speaker Ayaz Sadiq, Adviser to the Prime Minister Rana Sanaullah and Law Minister Azam… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
+  "id": 187422199,
+  "cat": "sindh",
+  "title": "کراچی: اسکیم 33 میں فائرنگ، 12 سالہ بچے سمیت 2 افراد زخمی",
+  "sum": "کراچی کے علاقے اسکیم 33 مدینہ کالونی میں فائرنگ سے 12 سال کے بچے سمیت 2 افراد زخمی ہوگئے۔پولیس کے مطابق واقعہ بچوں کی لڑائی کے باعث...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-16/b_1642576_082028_updates.jpg",
+  "body": "کراچی کے علاقے اسکیم 33 مدینہ کالونی میں فائرنگ سے 12 سال کے بچے سمیت 2 افراد زخمی ہوگئے۔پولیس کے مطابق واقعہ بچوں کی لڑائی کے باعث... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
   "time": "16 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2051670/bilawal-pm-shehbaz-discuss-national-political-matters-amid-raging-debate-on-new-provinces",
-  "lang": "en",
+  "sourceUrl": "https://jang.com.pk/news/1642576",
+  "lang": "ur",
   "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
  },
  {
   "id": 268366041,
@@ -303,6 +318,21 @@
   "sourceName": "Geo News"
  },
  {
+  "id": 10597729,
+  "cat": "pakistan",
+  "title": "جنوبی شام میں اسرائیلی بمباری، اقوامِ متحدہ کی امن فوج میں شامل دو نیپالی اہلکار ہلاک",
+  "sum": "اسرائیلی فوج کے مطابق جنوبی شام میں ایک کارروائی کے دوران توپ کا ایک گولہ غلطی سے اقوامِ متحدہ کے ایک کیمپ پر جا گرا، جس کے نتیجے میں اقوام متحدہ کی امن فوج میں شامل دو نیپالی اہلکار ہلاک اور تقریباً 10 افراد زخمی ہوئے۔ شام نے حملے کی مذمت کرتے ہوئے اسے بین الاقوامی قانون کی خلاف ورزی قرار دیا ہے، جبکہ اسرائیل نے واقعے کی تحقیقات کا اعلان کیا ہے۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd8c/live/016b3270-f96d-11f1-aa4a-73337801dd7a.jpg",
+  "body": "اسرائیلی فوج کے مطابق جنوبی شام میں ایک کارروائی کے دوران توپ کا ایک گولہ غلطی سے اقوامِ متحدہ کے ایک کیمپ پر جا گرا، جس کے نتیجے میں اقوام متحدہ کی امن فوج میں شامل دو نیپالی اہلکار ہلاک اور تقریباً 10 افراد زخمی ہوئے۔ شام نے حملے کی مذمت کرتے ہوئے اسے بین الاقوامی قانون کی خلاف ورزی قرار دیا ہے، جبکہ اسرائیل نے واقعے کی تحقیقات کا اعلان کیا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c64gn14x53dxt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 107564685,
   "cat": "kpk",
   "title": "بانی نئے صوبوں کے حق میں ہیں، وہ سمجھتے ہیں عوامی رائے لی جائے: بیرسٹر سیف",
@@ -378,19 +408,34 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 10597729,
+  "id": 27578380,
   "cat": "pakistan",
-  "title": "جنوبی شام میں اسرائیلی بمباری، اقوامِ متحدہ کی امن فوج میں شامل دو نیپالی اہلکار ہلاک",
-  "sum": "اسرائیلی فوج کے مطابق جنوبی شام میں ایک کارروائی کے دوران توپ کا ایک گولہ غلطی سے اقوامِ متحدہ کے ایک کیمپ پر جا گرا، جس کے نتیجے میں اقوام متحدہ کی امن فوج میں شامل دو نیپالی اہلکار ہلاک اور تقریباً 10 افراد زخمی ہوئے۔ شام نے حملے کی مذمت کرتے ہوئے اسے بین الاقوامی قانون کی خلاف ورزی قرار دیا ہے، جبکہ اسرائیل نے واقعے کی تحقیقات کا اعلان کیا ہے۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd8c/live/016b3270-f96d-11f1-aa4a-73337801dd7a.jpg",
-  "body": "اسرائیلی فوج کے مطابق جنوبی شام میں ایک کارروائی کے دوران توپ کا ایک گولہ غلطی سے اقوامِ متحدہ کے ایک کیمپ پر جا گرا، جس کے نتیجے میں اقوام متحدہ کی امن فوج میں شامل دو نیپالی اہلکار ہلاک اور تقریباً 10 افراد زخمی ہوئے۔ شام نے حملے کی مذمت کرتے ہوئے اسے بین الاقوامی قانون کی خلاف ورزی قرار دیا ہے، جبکہ اسرائیل نے واقعے کی تحقیقات کا اعلان کیا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
+  "title": "دیپیکا پڈوکون نے اسکن کیئر برانڈ کے 55 فیصد حصص فروخت کردیے",
+  "sum": "بھارتی بیوٹی ریٹیل کمپنی نائیکا کاروبار کے حصص کے لیے 40 کروڑ 40 لاکھ بھارتی روپے تک کی ادائیگی کرے گی",
+  "img": "",
+  "body": "بھارتی بیوٹی ریٹیل کمپنی نائیکا کاروبار کے حصص کے لیے 40 کروڑ 40 لاکھ بھارتی روپے تک کی ادائیگی کرے گی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
   "time": "16 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c64gn14x53dxt?at_medium=RSS&at_campaign=rss",
+  "sourceUrl": "https://www.express.pk/story/2849815/deepika-padukone-sells-55-stake-in-skincare-venture-for-rs404-million-2849815",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 52925349,
+  "cat": "pakistan",
+  "title": "دبئی کے گلوبل ولیج میں ایونجرز کا ڈرون شو، آسمان پر سپر ہیروز کے جلوے بکھریں گے",
+  "sum": "اس تقریب کے جاری کردہ پوسٹر میں بھی ڈرون شو کی ایک جھلک دکھائی گئی ہے",
+  "img": "",
+  "body": "اس تقریب کے جاری کردہ پوسٹر میں بھی ڈرون شو کی ایک جھلک دکھائی گئی ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "16 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2849814/global-village-to-light-up-dubai-skies-with-avengers-drone-show-2849814",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 132092105,
@@ -406,6 +451,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 110277848,
+  "cat": "pakistan",
+  "title": "’ماتربھومی‘ کے مقابلے میں ’ایتھا‘ کی کامیابی، شردھا کپور نے سلمان خان کےلیے کیا کہا؟",
+  "sum": "اب کسی بڑے اداکار کا نام ہی لوگوں کو سینما گھروں تک لانے کے لیے کافی نہیں، شردھا کپور",
+  "img": "",
+  "body": "اب کسی بڑے اداکار کا نام ہی لوگوں کو سینما گھروں تک لانے کے لیے کافی نہیں، شردھا کپور |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "16 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2849813/etha-success-over-matrubhoomi-what-did-shraddha-kapoor-say-about-salman-khan-2849813",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 25218354,
@@ -498,21 +558,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 100978357,
-  "cat": "pakistan",
-  "title": "Israel ‘inadvertently’ kills two UN peacekeepers in strike in southern Syria",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Guardian",
-  "time": "16 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSWFYZHZSSE1vV21yMDB3emUyRWxSRHNLbVE5UmFoLXNic3NOajNkdENfTjNZc2FXRnlhaldpbzY3eUdwX21NX2NMcnRHVm9nVWJoSlltOXFXbHd1bVNzb29YMFp0Y1A1a2tNQUhaMFdIVzloamlEV0Rsb1VXMEJ2eHZ0TUtmRzhrTzYzWDJ3Z01TLUswZjlqSA?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Guardian"
- },
- {
   "id": 36735065,
   "cat": "pakistan",
   "title": "فلم ’کنگ‘ میں ابھیشیک بچن کے خطرناک ولن روپ نے مداحوں کی توجہ حاصل کرلی",
@@ -541,21 +586,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 209022661,
-  "cat": "districts",
-  "title": "11 Indian-sponsored terrorists killed in North Waziristan IBO",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Pakistan Today",
-  "time": "16 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZXlvN0ZtQ1BUbVZrdm1yRlBKRGZkYTU1MUtFWm1sZlpoN2JKYXlqYzJpcmxCekZMbVpkQ2JKQ1c5MzFyeHYxcnBkWE9JMFR6YmpSTFNNak1QQVVDN1RGYmRaaUJ1bDBkejJuVldzS3FOcndXalpseWNLamx1MEZyeHFxMEpxMF94aXE0bUdVSXhtalNCcTlBV0RSVGdsRHZERlVWLUw5UTg?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Pakistan Today"
  },
  {
   "id": 113378850,
@@ -723,51 +753,6 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 176750396,
-  "cat": "sindh",
-  "title": "کراچی میں سرکاری دفتر سے رشوت لیتے ہوئے 2 ملزمان رنگے ہاتھوں گرفتار",
-  "sum": "اینٹی کرپشن نے ایک شخص کے ذریعے ملزمان کو ٹریپ کیا، ایک لاکھ روپے رشوت کی رقم بھی برآمد",
-  "img": "",
-  "body": "اینٹی کرپشن نے ایک شخص کے ذریعے ملزمان کو ٹریپ کیا، ایک لاکھ روپے رشوت کی رقم بھی برآمد |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "16 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2849797/two-suspects-arrested-red-handed-while-accepting-a-bribe-at-a-government-office-in-karachi-2849797",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 229524281,
-  "cat": "punjab",
-  "title": "حنا جاوید قتل کیس: ’بظاہر تفتیش میں اثر و رسوخ استعمال ہوا‘ عدالتی کمیشن",
-  "sum": "راولپنڈی میں حنا جاوید کے قتل کی تحقیقات سے متعلق قائم ایک رکنی عدالتی کمیشن کا کہنا ہے کہ بادی النظر میں مقدمے کی تحقیقات میں اثرو رسوخ استعمال ہوا ہے اور پنجاب حکومت نے مدعی مقدمہ کی جانب سے کسی درخواست کے بغیر اس مقدمے کی تفتیش کے حوالے سے فیکٹ فائنڈنگ کمیٹی تشکیل دے دی۔",
-  "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2c4a/live/69d01220-f95b-11f1-a177-cdd300155b36.png",
-  "body": "راولپنڈی میں حنا جاوید کے قتل کی تحقیقات سے متعلق قائم ایک رکنی عدالتی کمیشن کا کہنا ہے کہ بادی النظر میں مقدمے کی تحقیقات میں اثرو رسوخ استعمال ہوا ہے اور پنجاب حکومت نے مدعی مقدمہ کی جانب سے کسی درخواست کے بغیر اس مقدمے کی تفتیش کے حوالے سے فیکٹ فائنڈنگ کمیٹی تشکیل دے دی۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "16 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.com/urdu/articles/c39w9z40r429o?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
- },
- {
-  "id": 107433397,
-  "cat": "pakistan",
-  "title": "اسپین: جعلی پیازوں میں چھُپائی 100 کلو گرام کوکین پکڑی گئی",
-  "sum": "کارروائی کے دوران منشیات اسمگلنگ میں ملوث گروہ کے چھ مشتبہ ارکان کو گرفتار کرلیا گیا",
-  "img": "",
-  "body": "کارروائی کے دوران منشیات اسمگلنگ میں ملوث گروہ کے چھ مشتبہ ارکان کو گرفتار کرلیا گیا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "16 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2849796/spanish-police-seize-100kg-2849796",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
   "id": 4953942,
   "cat": "districts",
   "title": "Pakistan reaffirms resolve to eliminate terrorism on 12th anniversary of APS Peshawar incident",
@@ -843,21 +828,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 40547568,
-  "cat": "districts",
-  "title": "Pakistani Forces Kill 11 Suspected Militants in North Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: thekabultribune.com",
-  "time": "16 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ILWFlQjUzeVpJS3hZYTNBUlNRU25Wemc3V1RSc19iZnROS0dEUnNsSl91WGc0UHY1OWpVeTc4ZzZxeEV6NFRQSHQzZ1pWeG8?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "thekabultribune.com"
- },
- {
   "id": 83926105,
   "cat": "districts",
   "title": "قتل کیس میں سابق ڈپٹی اسپیکر خیبرپختونخوا محمود جان بری",
@@ -888,19 +858,19 @@
   "sourceName": "BBC اردو"
  },
  {
-  "id": 243578411,
+  "id": 249584673,
   "cat": "districts",
-  "title": "11 terrorists killed in North Waziristan operation: ISPR",
+  "title": "Abbottabad earn Gold promotion after QT Silver triumph",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
-  "author": "ماخذ: Business Recorder",
+  "author": "ماخذ: The Express Tribune",
   "time": "16 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUGVPOEJiMmd5SlB0aTZWRUJNWk1iUzFNalBRNjNUVGJ5RVVGeER2ckx5S3pKM1pzRkhWZ21DazNzbjNKUUREd2ltRGNaaGRqZEpmbVN2N2NKWmhmRlQyTTZFejRjcjdXX01VMjdBVEdXT1FtUWtZTDhhaUFLVElpekh3b2l6UDRiTjgweGNlZEFkSnBaSlJVclY1Z9IBVkFVX3lxTE9GLTFvQVZpZDNYV1ZzTmhEVXd3OHp1LVljd2NMbU1Fb25NR2FWOTg2Y1RldzdlR1YyRkZiaWc1elVoS0IwZWhrOHlKc0d5VTJtM3lER1l3?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMWhuSzJkTVFlb2ZJQ1ZLRUl2T0NFcndnTFZYUWV2aTREQllVdklaWlhmZEtqQkRnakl2YkladG1lWHkxMW1qRVJldXVLUmlVNkhydjFma2loSnlJNmg4Q2lrZGRTVVJycTU2czVMRFhDQUw1dV9YTWViOG1mbmlQcUlJRUZMUk9Jbms4VTBDVENhMXMydlE?oc=5",
   "lang": "en",
-  "district": "North Waziristan",
+  "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Business Recorder"
+  "sourceName": "The Express Tribune"
  },
  {
   "id": 55540811,
@@ -948,49 +918,19 @@
   "sourceName": "Express Tribune"
  },
  {
-  "id": 216983286,
-  "cat": "districts",
-  "title": "Pakistan marks 12th anniversary of APS Peshawar tragedy",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Nation (Pakistan )",
-  "time": "16 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTkZBUTlkWkVPcUQ5akZ5c2dvV2lZV0JaQjJBaGpBN2d2a1ItNTloV2F2MTBXamVOV2N3TnN1eF9uaktsTkx2WDZ1bTdvaEczSEZsdHlVNEQ3ajRwdXZ6cFRxaGtkWnpjcGZVUjJIazNOVnRCQU5IRjJTN3VJUUgxMUs4MWRyVUZ5UTVXWWpHMnpDNFRj?oc=5",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Nation (Pakistan )"
- },
- {
-  "id": 45936922,
+  "id": 79175375,
   "cat": "districts",
   "title": "11 terrorists killed in intelligence-based operation in North Waziristan: ISPR",
-  "sum": "",
+  "sum": "ISPR says remaining terrorists on the run and attempting to evade security forces under mounting operational pressure",
   "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
+  "body": "ISPR says remaining terrorists on the run and attempting to evade security forces under mounting operational pressure |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
   "time": "16 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZmE3aW9lTFdsMU5RYk5va1ZJUktuOTdUSnBPYldWYXRDUUVVUGwydzdoU01iMTAtUVlPTjVUakNCV3NEWlk4WXNlSEVJZ1NDemQ2WE1FWnlDT0VIRHdyOWdjUzdmUlI0M2VDc2k3WWUyOUlhRHp1bEJ4d19ESmxzZ0ZyVHpseU1SbFRTQ0N6T3lpYnNZMG5YUTFNVXJwcTJBTlo0YktNcl91TWRjWE9idGhLMzHSAbwBQVVfeXFMUGtsbzVETkZWNFlvV3BCVC1hYi1TQjRadTgxbndNdmNpSHM0S1hSV0NfeTN4T2k5NEpaZGQ3c3N4NmJrY3hET0RCMEc3eVNwcGQ5Tm5WYXgzQkY0c25GeXFQSFZiMU1OOFRCUU9JN0hCVFJKczQxTXpRRDJtdVk0UF9Jem9zdFFUbFd6WGo0ajRGX0t1Vjl2TS0xbm1EbTZHN3g5TkFMTjZmcnlIUnBpZlRnT3U0bWMxcC04WWE?oc=5",
+  "sourceUrl": "https://tribune.com.pk/story/2645838/11-terrorists-killed-in-intelligence-based-operation-in-north-waziristan-ispr",
   "lang": "en",
   "district": "North Waziristan",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
-  "id": 123602833,
-  "cat": "districts",
-  "title": "Militants kill 10 civilians in southwestern Pakistan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Anadolu Ajansı",
-  "time": "16 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDN1OGQ3dERXV0VlRlJwd0lpQ292LWdzeEFsQlhYeXFuWjVyQzJCajY5WXZrTURHWnFSclRnYndSUUpqRU1lYnpfQmtUenpQQkw3NlYydVNITk9vVWUyTHJPOVdBNG5OVndWM3lMY3FiWWJUSmljQ0FOX0hxUnM5dUdOdjlZV25fUkFiRXdVX1ZYZW1DOVUxLXBJRWh1Z2s?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Anadolu Ajansı"
+  "sourceName": "Express Tribune"
  },
  {
   "id": 56612263,
@@ -1038,6 +978,21 @@
   "sourceName": "Aaj English TV"
  },
  {
+  "id": 117495713,
+  "cat": "districts",
+  "title": "Four children killed as rain causes house collapse in North Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "13 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSWw2d0ZVNkJQZmExa3pRZklrbzk0RU9KR0k5bXVZV3RUa1RmUjFIN3JvbFl0RzZxR1FaMmtPV2lQbkRHTHFLaXVKRDdKcG5uU1l0REtidXJaUGZoYVlXMTVncndfNi0wbG5vbnppeWlkaXY0cHBCaFhfZlVRS2RKbnczMDV0eXB4TFBGQTlQVzdlTmlYa0tvdGpiaTFkRlhIbHdJZHNESVduVTQ?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
   "id": 263912125,
   "cat": "districts",
   "title": "Mehsud tribal elders oppose relocation of Upper South Waziristan district headquarters",
@@ -1051,21 +1006,6 @@
   "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 8453750,
-  "cat": "districts",
-  "title": "Motorway M-4 section closed due to fog",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: HUM News English",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa0pCM25lQThSUFVSMjlobWVsTm92NHhhNVdSbUw2d0NoVGZ2VTNuV1lOWFVRZ3F0aUc5c2RCblhPd1g1Tmxnb2tKSWRERHBSU0gwWUNyaFAxVXlOQ0FScE82WTF4UnluZWUxMkJleGlwWDhLZnFBRE1xbWRBY2pfRDB2eG8?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "HUM News English"
  },
  {
   "id": 187524318,
@@ -1173,6 +1113,21 @@
   "sourceName": "The Express Tribune"
  },
  {
+  "id": 85900928,
+  "cat": "districts",
+  "title": "Exhumation confirms woman killed for ‘honour’ in Dera Ismail Khan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "19 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE05by1EVklPTU1Ya2lOZ2pqbTRNX003UlBzeW1JamtTaTg3aDNlajVVSVhUb2tCeFo4X2NuZEw5ZHJLZ1M4LVdxUg?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
   "id": 88215714,
   "cat": "districts",
   "title": "South Waziristan police get APCs, security equipment",
@@ -1203,6 +1158,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 4872386,
+  "cat": "districts",
+  "title": "Two soldiers martyred, 16 terrorists killed in K-P operations: ISPR",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "14 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX1FoMXYwSVM5TkNMUzZTR1RGWW40dG1VSVlaYnI2NFVUTUdPaWVnWlNvYXlKUUV3OThncWd1cWo0UEVZRlZTaksxYU5yeGF4UDUxSjdNZkYxUnhhQmJPQVVXY3NwTDViRW9kaFBaTTYyZ1hTTFowWU9xaFZhWnZBQmxkWGRwOHQyNm14VVJsZXF5SURBTDQ0cHYzWGVBSXlvVGtBaQ?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
   "id": 144902916,
   "cat": "districts",
   "title": "BDU official martyred in South Waziristan IED blast",
@@ -1216,21 +1186,6 @@
   "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 139260666,
-  "cat": "districts",
-  "title": "Bomb Disposal Squad official martyred as IED goes off in KP's South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "8 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5peUp0bkFlam9BMmJ5d0ZXbEMtZWJMMnd4TWNJTTd4X2NoTjBEbEFWRG5lLUVfejA2YlpTSWFaSDFoSl9ZbFVpVg?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 33080028,
@@ -1263,21 +1218,6 @@
   "sourceName": "Pakistan Today"
  },
  {
-  "id": 177682623,
-  "cat": "districts",
-  "title": "Pakistan retaliates after Afghan Taliban open fire on border posts in South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The News Pakistan",
-  "time": "2 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWDdRWmxHUGJPelNNUjBDekkyVzZKRmtWbklnMzNfcVQ3SGt6ZkRvOUlsWVRaLWNqRTltUmlsVTA3ZElROS1NdnRzdnpEbEJTSXd4Z3kyci1pM2FKSHA3SjZzY3Qtd2ZUX01HRmhyU24wRkxYeVlTYTNyY1dHZ3dmUkItWklEQlRzNUdQU2ZEREt2VHhnelNEVzVaM1B5VmlxSl9wQWhMOGdkRWl3aTFIcVdsVnJJTDVnUTY4TXZMNGo?oc=5",
-  "lang": "en",
-  "district": "South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The News Pakistan"
- },
- {
   "id": 147957064,
   "cat": "districts",
   "title": "Pakistan Says Its Forces Responded to Afghan Taliban Firing in South Waziristan",
@@ -1293,21 +1233,6 @@
   "sourceName": "thekabultribune.com"
  },
  {
-  "id": 93046681,
-  "cat": "districts",
-  "title": "Security forces respond to unprovoked firing from Afghan border posts: DC South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "1 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWZXa1FpX2ZjUDE3Y2hiS2ZYMEtoTE1hSHNDeGR6dE03Y0FXbklwQ2JHZVRCeUhqQUFobWUxeUhqQ0lXVmJLdTJ4eW93ZnQyNXhYc3ZWbzA0UE1yajJxNnY2TEVjTy04ZUd3Z1NiZlFmY0RORWpBWm1tVVMzbkFTeTBZQ0FNTTd0YTNFa2FUMUxNc2tTQ1RfczYzelZIS2tYMjQxb1A3MGZlbU5tU2tHSFA5c2ltdw?oc=5",
-  "lang": "en",
-  "district": "South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
   "id": 79485057,
   "cat": "districts",
   "title": "Security forces target Afghan Taliban posts after unprovoked firing in South Waziristan: DC",
@@ -1321,6 +1246,21 @@
   "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Geo News"
+ },
+ {
+  "id": 93046681,
+  "cat": "districts",
+  "title": "Security forces respond to unprovoked firing from Afghan border posts: DC South Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "1 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWZXa1FpX2ZjUDE3Y2hiS2ZYMEtoTE1hSHNDeGR6dE03Y0FXbklwQ2JHZVRCeUhqQUFobWUxeUhqQ0lXVmJLdTJ4eW93ZnQyNXhYc3ZWbzA0UE1yajJxNnY2TEVjTy04ZUd3Z1NiZlFmY0RORWpBWm1tVVMzbkFTeTBZQ0FNTTd0YTNFa2FUMUxNc2tTQ1RfczYzelZIS2tYMjQxb1A3MGZlbU5tU2tHSFA5c2ltdw?oc=5",
+  "lang": "en",
+  "district": "South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
  },
  {
   "id": 207985137,
@@ -1347,6 +1287,21 @@
   "author": "ماخذ: Dawn",
   "time": "30 اکتوبر 2026",
   "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MRDhBRW9jZE82Z0gxNG5ZcDVrV0FrS29FYURPWlBvNGJsRC03TXEwQjRDblU1VWhzNE9rTzRIa0FtR1pITzJLTA?oc=5",
+  "lang": "en",
+  "district": "South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 91366529,
+  "cat": "districts",
+  "title": "Two civilians hurt in quadcopter attack in Upper South Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "30 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE92LXBpV1hDRVcxd00tV2hlb3ltWWtqOEVEZXE4dWZIVEdENUNMWk5YUWNsNEowajZsMzBieEtFSFpwVF9haFRhZA?oc=5",
   "lang": "en",
   "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
@@ -1413,6 +1368,21 @@
   "sourceName": "Dunya News"
  },
  {
+  "id": 166999791,
+  "cat": "districts",
+  "title": "Khawaja Asif denies military seeking mineral licences in KP",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: ARYnews.tv",
+  "time": "17 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZUpTSXBiMWdaVlFITnlzWmlLck5fUXVkM3dnenhESnQxdkRhZGlaV0huVlJqb3hoRnU1NFhrZm5qQkF2V09vRm5TaXdWQ2dBUWRNbk9xeWFwVDBlZWRFRkF6WnNNVW9Iem5TWTh6WFkzdmtyd3ZxT3VYODJnRlFRNXRmYWI?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "ARYnews.tv"
+ },
+ {
   "id": 218089568,
   "cat": "districts",
   "title": "Govt notifies 48-member Area Representative and Development Council for 12 K-P districts",
@@ -1423,7 +1393,7 @@
   "time": "17 اکتوبر 2026",
   "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcG95eVlYRjdHcU1xUEZ3QmY3WURiaWwtR1dVNDRyX1FvUDNyYmZoaWIwS1lJWFJ4dTJVd21ZR3QyWDlGU1RzUlJhTmpMN0FKT2ozZ0V0RmYwalNmSjNLLWJJYThKT0hRSF90WldkSXVySS1MMGpYQ0hhamZUZmFaN0xXOEhiLWxMZHNzbEdxa09nc1dNYXpaODVkMkQ0WEp6VE5qU0lxV3Faemx1LWhPdDVrakpwSUJCLW82MVh3b19MWTg?oc=5",
   "lang": "en",
-  "district": "Upper South Waziristan",
+  "district": "Lower South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
  },
@@ -1458,6 +1428,21 @@
   "sourceName": "The Express Tribune"
  },
  {
+  "id": 83381000,
+  "cat": "districts",
+  "title": "Four key commanders among nine terrorists killed in North Waziristan: security sources",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "8 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWDVpUjA0TEVld1g2RWpkbEZDTXRYQ0FmdjJjeEU1eV9FbFc5Mkk0YlJicFp4bDMtb19WN0dmLURVN2RGcVFheEExd2JMZ2MxMzBsalp4NUZMVktpVzFqa3ZWaGZiN0pMTXlCdGx0N2N5SmVsaEpaZlFKVHViMjZWc2VtU3dBRVdTTjVFc3k5NXBQVUFxNWpOcnI2VHVhWlNIbXR5YUhQM3NDLTJETGdPU3ZMNGtzUQ?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
   "id": 135867059,
   "cat": "districts",
   "title": "Section 144 imposed in parts of KP amid security concerns",
@@ -1486,111 +1471,6 @@
   "district": "Lower South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 267832521,
-  "cat": "districts",
-  "title": "Peace committee member killed, 8 injured in IED blast in Upper South Waziristan market",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "28 اگست 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5aS2RjV1cteTVuMUZaZTZDNzFaVDlIRmdYeUlLTmZBalJoR0Jtc1VLdHBLVENMNHkxdG9UYnJ6dkpsUUdfcWs1eA?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 168036327,
-  "cat": "districts",
-  "title": "Former aide to Taliban commander Mullah Nazir group killed in Lower South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "23 اگست 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0S2NlRFU2S3V1MmE3RGdkVDJtcWxxSUV4MTRaQTUzU29kMjFxYWZxLUlpRHUyWmoyUzV2MGFzUURHbDc2OU5EZQ?oc=5",
-  "lang": "en",
-  "district": "Lower South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 102842883,
-  "cat": "districts",
-  "title": "Policeman martyred in S. Waziristan attack",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "23 جولائی 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA4TGpCbC0tTlJTN1NiYWFPNk1YY1c0cW12bkRyRnJjYWJfd3NTRW9SS1VNRkE2cDRoREJNTnh4TGhIUU1rUzVPMw?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 604876,
-  "cat": "districts",
-  "title": "Tribal district breaks new ground as first woman joins Dispute Resolution Council in K-P's South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "7 جولائی 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR0Q5d2hpT1JaYnpWTjdlazJUeU5YSkk3TThWQU5MR1drRC1nb0o2eUJvTzhoVUE4alJodWxMV0wxZDBVWkQ3WjM2ZmthMXRYb1FtVHFGWlhCZUNUbFhUX0NiN3g3R2xYRUlEV1NOX3VZUzhnV3VxN1gzRER4czFWV0NlUkhubVRaTmdMVGVBaEo2VzN6UzVkWExwclJFWDZBR2Rua19oSnRvNndXemlXZGNkNWZmN2RNSEHSAcIBQVVfeXFMUDFEbGxWTGNacXl1c1Z3ZEswV2xmRkt6NFRVMGlXbmNjRXVxN0dWOGZQR2RhdkVrUy03MUVxWkJQLUpfMElGR1Zfc3RUWWtxUTVrcUhpdkFJeEpncUY1WGhKQ0RZcDdPaGpMVmJQODlqOEVZYzMycmlrZ0ZGWldMSHpOTzcweHY5WGRpai1aMkZEeVVrOHgyTERTLWVGeFVfeWpaYkh3b3B1b013N25rdzZGNzBXWHFnbWdRNjlqbW94OUE?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
-  "id": 21235342,
-  "cat": "districts",
-  "title": "PHC orders ‘fair policy’ for ex-Fata reserved seats in medical and dental colleges",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "5 جولائی 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9GNHFDaDlBOUxVVTlzeE95RUd3Y244TUtKc1ZLZDlDX0M1aW5sZ3owcDhQV0xlbklyYm1kM0NkdlJWaXVhUU55eQ?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 92673298,
-  "cat": "districts",
-  "title": "PHC seeks explanation over lack of healthcare facilities in Upper South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: | Associated Press Of Pakistan",
-  "time": "4 جون 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTTk3NVNuUGpmV3gtaVdtTlVxaTBLS2tzQ3lqOWtxc0t0QUVpWXpWeHdrdjZKR1VXVUtPeHFaZVR0N0lJVm9MZi1EUHI5REpIX0VTUVFTZ1ktdm5uTXlyNTJtSFhULUs5VWczYnJUMWRpcnpyODQ5a25nMmxXRFRybU9kamN5N05XRGNTTElrU0NlbU1icnRSN2xuVXg4LWlzeXNhNTRxS1I1N1dYNmc?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "| Associated Press Of Pakistan"
- },
- {
-  "id": 76320205,
-  "cat": "districts",
-  "title": "PHC seeks reply on Upper South Waziristan health plea",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Pakistan Today",
-  "time": "4 جون 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOUV4dnVKei1tNHdObVRvU2x3OFJ1Uk1OT2pLVjNEcHpUV1Y2aHVoa3M4UzhzSHRmQmV5dE1lN2ZPa1lCLWlLV0lCd1JaWFVaMUR2RGNLNk4ydXlYSjJRVVgzczhLUHdkek1ab3E5WUhEblF4ZHdMSW5zS3VnaDZJNHFZVHVaWGFEUjc3YXNUUnhnRHphU2w2ZVlWaUpnR1pBLVNlOTFDZjFtTVhCSVFHc21ZOXZJblpZaVJRVG1aU2lxY2c5?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Pakistan Today"
  }
 ];
 })();
