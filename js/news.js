@@ -48,6 +48,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 63758296,
+  "cat": "pakistan",
+  "title": "نئے صوبوں، این ایف سی فارمولے میں تبدیلی پر بات نہیں ہوئی، ایوا پٹروا",
+  "sum": "آئی ایم ایف مشن برائے پاکستان کی سربراہ ایوا پٹروا نے کہا ہے کہ آئی ایم ایف کی پاکستان سے نئے صوبوں اور این ایف سی فارمولے میں...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-17/b_1642615_015325_updates.jpg",
+  "body": "آئی ایم ایف مشن برائے پاکستان کی سربراہ ایوا پٹروا نے کہا ہے کہ آئی ایم ایف کی پاکستان سے نئے صوبوں اور این ایف سی فارمولے میں... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1642615",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
+ },
+ {
   "id": 90313243,
   "cat": "politics",
   "title": "Bilawal, PM Shehbaz discuss national, political matters amid raging debate on new provinces",
@@ -121,6 +136,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
+ },
+ {
+  "id": 10597729,
+  "cat": "pakistan",
+  "title": "جنوبی شام میں اسرائیلی بمباری، اقوامِ متحدہ کی امن فوج میں شامل دو نیپالی اہلکار ہلاک",
+  "sum": "اسرائیلی فوج کے مطابق جنوبی شام میں ایک کارروائی کے دوران توپ کا ایک گولہ غلطی سے اقوامِ متحدہ کے ایک کیمپ پر جا گرا، جس کے نتیجے میں اقوام متحدہ کی امن فوج میں شامل دو نیپالی اہلکار ہلاک اور تقریباً 10 افراد زخمی ہوئے۔ شام نے حملے کی مذمت کرتے ہوئے اسے بین الاقوامی قانون کی خلاف ورزی قرار دیا ہے، جبکہ اسرائیل نے واقعے کی تحقیقات کا اعلان کیا ہے۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd8c/live/016b3270-f96d-11f1-aa4a-73337801dd7a.jpg",
+  "body": "اسرائیلی فوج کے مطابق جنوبی شام میں ایک کارروائی کے دوران توپ کا ایک گولہ غلطی سے اقوامِ متحدہ کے ایک کیمپ پر جا گرا، جس کے نتیجے میں اقوام متحدہ کی امن فوج میں شامل دو نیپالی اہلکار ہلاک اور تقریباً 10 افراد زخمی ہوئے۔ شام نے حملے کی مذمت کرتے ہوئے اسے بین الاقوامی قانون کی خلاف ورزی قرار دیا ہے، جبکہ اسرائیل نے واقعے کی تحقیقات کا اعلان کیا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c64gn14x53dxt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
  },
  {
   "id": 259285144,
@@ -228,21 +258,6 @@
   "sourceName": "Geo News"
  },
  {
-  "id": 10597729,
-  "cat": "pakistan",
-  "title": "جنوبی شام میں اسرائیلی بمباری، اقوامِ متحدہ کی امن فوج میں شامل دو نیپالی اہلکار ہلاک",
-  "sum": "اسرائیلی فوج کے مطابق جنوبی شام میں ایک کارروائی کے دوران توپ کا ایک گولہ غلطی سے اقوامِ متحدہ کے ایک کیمپ پر جا گرا، جس کے نتیجے میں اقوام متحدہ کی امن فوج میں شامل دو نیپالی اہلکار ہلاک اور تقریباً 10 افراد زخمی ہوئے۔ شام نے حملے کی مذمت کرتے ہوئے اسے بین الاقوامی قانون کی خلاف ورزی قرار دیا ہے، جبکہ اسرائیل نے واقعے کی تحقیقات کا اعلان کیا ہے۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd8c/live/016b3270-f96d-11f1-aa4a-73337801dd7a.jpg",
-  "body": "اسرائیلی فوج کے مطابق جنوبی شام میں ایک کارروائی کے دوران توپ کا ایک گولہ غلطی سے اقوامِ متحدہ کے ایک کیمپ پر جا گرا، جس کے نتیجے میں اقوام متحدہ کی امن فوج میں شامل دو نیپالی اہلکار ہلاک اور تقریباً 10 افراد زخمی ہوئے۔ شام نے حملے کی مذمت کرتے ہوئے اسے بین الاقوامی قانون کی خلاف ورزی قرار دیا ہے، جبکہ اسرائیل نے واقعے کی تحقیقات کا اعلان کیا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c64gn14x53dxt?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
- },
- {
   "id": 256598824,
   "cat": "kpk",
   "title": "FCC moved for release of 114 JUI-F workers, supporters detained under MPO",
@@ -286,6 +301,96 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
+ },
+ {
+  "id": 115571812,
+  "cat": "pakistan",
+  "title": "ECC approves Rs93b extra grants",
+  "sum": "Rs71b for PM's housing scheme; IMF condition on contingency pool undermined",
+  "img": "",
+  "body": "Rs71b for PM's housing scheme; IMF condition on contingency pool undermined |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "16 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2645925/ecc-approves-rs93b-extra-grants",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
+ },
+ {
+  "id": 43286967,
+  "cat": "politics",
+  "title": "Courts clear FBR's factory monitoring",
+  "sum": "Tax authority eyes Rs1tr revenue boost through digital surveillance",
+  "img": "",
+  "body": "Tax authority eyes Rs1tr revenue boost through digital surveillance |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "16 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2645926/courts-clear-fbrs-factory-monitoring",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
+ },
+ {
+  "id": 2795013,
+  "cat": "pakistan",
+  "title": "SM Tanveer set to win FPCCI race",
+  "sum": "He is expected to be elected president as govt rejects pleas against his candidacy",
+  "img": "",
+  "body": "He is expected to be elected president as govt rejects pleas against his candidacy |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "16 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2645921/sm-tanveer-set-to-win-fpcci-race",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
+ },
+ {
+  "id": 120819316,
+  "cat": "pakistan",
+  "title": "Global gains fail to become investment",
+  "sum": "Net FDI falls 34% as 126-visa scheme withdrawn; ranked 1st on terrorism index",
+  "img": "",
+  "body": "Net FDI falls 34% as 126-visa scheme withdrawn; ranked 1st on terrorism index |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "16 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2645924/global-gains-fail-to-become-investment",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
+ },
+ {
+  "id": 25236470,
+  "cat": "pakistan",
+  "title": "Textile exporters demand zero-rating restoration",
+  "sum": "Lower duty drawback rates compound problems for industry",
+  "img": "",
+  "body": "Lower duty drawback rates compound problems for industry |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "16 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2645923/textile-exporters-demand-zero-rating-restoration",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
+ },
+ {
+  "id": 73730410,
+  "cat": "sports",
+  "title": "Cricket players defect from IPL to PSL as Pakistan's league offers record fees and a shorter season",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: DW.com",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLXJNQThrSnRXVWc4VzdwbGt5Rm9qNU9yLUV2Y010bUJtNlVJX0tXUS0wRVVvWWVJeU1qbVp1UEFOUjZHM243QXhUN21JZzRPc3VQYXhSdm40Y05rMDJNVkkwdmN5WnZpSGNuWVZpekxEZHZNbkIzZGVsUzZ1dGpydHFEcnIySU43eHR2eGEwQdIBjwFBVV95cUxPY2lVX0lMcXJERm9rc2R3amxhcTBvSG5pelhVUjVMOHVRMURaa0RDb0JLUmFxM3FuZW8zZEVpaVZlN1NYWmhUdGxyRTFUZFZqaUROblgwellKZ1NWLURaNlNtY2pJcmVFOHlnUlJMQ1JDNGZkSlB4SmtZaXo4TDA4RThBYUxpeXcwVzAyQnNqdw?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "DW.com"
  },
  {
   "id": 28616498,
@@ -423,21 +528,6 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 125078106,
-  "cat": "pakistan",
-  "title": "Oil prices rise more than 2% on US crude stock draw, Middle East tanker attacks",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Reuters",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Reuters"
- },
- {
   "id": 187422199,
   "cat": "sindh",
   "title": "کراچی: اسکیم 33 میں فائرنگ، 12 سالہ بچے سمیت 2 افراد زخمی",
@@ -483,21 +573,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 172296920,
-  "cat": "politics",
-  "title": "PM Shehbaz, Bilawal discuss 'national, political affairs' amid row over new provinces",
-  "sum": "PPP Chairman Bilawal Bhutto Zardari meets Prime Minister Shehbaz Sharif at the Prime Minister’s House on December 16, 2026. — X/@PakPMO Pakistan Peoples Party Chairman Bilawal Bhutto Zardari called on Prime Minister Shehbaz Sharif as the two leaders discussed \"national and...",
-  "img": "https://www.geo.tv/assets/uploads/2026-12-16/695327_074547_updates.jpg",
-  "body": "PPP Chairman Bilawal Bhutto Zardari meets Prime Minister Shehbaz Sharif at the Prime Minister’s House on December 16, 2026. — X/@PakPMO Pakistan Peoples Party Chairman Bilawal Bhutto Zardari called on Prime Minister Shehbaz Sharif as the two leaders discussed \"national and... |Read the full story at the original source →",
-  "author": "ماخذ: Geo News",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://www.geo.tv/latest/695327-pm-shehbaz-bilawal-discuss-national-political-affairs-amid-row-over-new-provinces",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Geo News"
- },
- {
   "id": 126284465,
   "cat": "sindh",
   "title": "کراچی، چھالیہ اسمگلر کی فائرنگ سے زخمی پولیس اہلکار دم توڑ گیا",
@@ -526,66 +601,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 189685274,
-  "cat": "pakistan",
-  "title": "Deep ocean began oxygenating 600 million years ago, ancient seafloor rocks reveal",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Phys.org",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01Yl9QTTJPU1MyUWFNRDZORENnRkNTMEF3Vm4yM0FvTXNqT0pGR2VBcHdqWDVZY3prR0tRWWRoNzViRGVBUFhHQ09CaVY3UDhLNHhTVFhOUWFnNjlvTUtNZHJRT050Q1gzc2dQanVybVJMVkYtVDNtWWN3NA?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Phys.org"
- },
- {
-  "id": 15308356,
-  "cat": "pakistan",
-  "title": "2 Indians arrested after stolen Nvidia chips worth over $200M recovered in California",
-  "sum": "Authorities recover 2 stolen trailers in Southern California; investigation continues to identify additional suspects",
-  "img": "",
-  "body": "Authorities recover 2 stolen trailers in Southern California; investigation continues to identify additional suspects |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "16 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2645907/2-indians-arrested-after-stolen-nvidia-chips-worth-over-200m-recovered-in-california",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
- },
- {
-  "id": 92507577,
-  "cat": "pakistan",
-  "title": "PVARA appoints Sajjad Rehman as managing director for three years",
-  "sum": "Rehman identifies transparent licensing, cybersecurity, and customer protection as his immediate priorities",
-  "img": "",
-  "body": "Rehman identifies transparent licensing, cybersecurity, and customer protection as his immediate priorities |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "16 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2645906/pvara-appoints-sajjad-rehman-as-managing-director-for-three-years",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
- },
- {
-  "id": 182231840,
-  "cat": "sports",
-  "title": "BCCI threatens lifetime bans for Jansen, Marsh and Livingstone over IPL withdrawals",
-  "sum": "South African all-rounder Marco Jansen, Australia’s Mitchell Marsh and England’s Liam Livingstone could face lifetime bans from all playing and non-playing roles in the Indian Premier League (IPL) and the Board of Control for Cricket in India (BCCI) after withdrawing from the tournament despite being under contract with franchises. BCCI secretary Devajit Saikia has warned that the trio will face…",
-  "img": "https://i.dawn.com/large/2026/12/161955247486968.webp",
-  "body": "South African all-rounder Marco Jansen, Australia’s Mitchell Marsh and England’s Liam Livingstone could face lifetime bans from all playing and non-playing roles in the Indian Premier League (IPL) and the Board of Control for Cricket in India (BCCI) after withdrawing from the tournament despite being under contract with franchises. BCCI secretary Devajit Saikia has warned that the trio will face… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "16 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2051608/bcci-threatens-lifetime-bans-for-jansen-marsh-and-livingstone-over-ipl-withdrawals",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 107564685,
@@ -738,21 +753,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 12906411,
-  "cat": "pakistan",
-  "title": "ن لیگ اور پی ٹی آئی رہنماؤں کا پارلیمنٹ کیفے ٹیریا میں آمنا سامنا",
-  "sum": "پارلیمنٹ کیفے ٹیریا میں اپوزیشن جماعت تحریک انصاف اور حکمران جماعت ن لیگ کے رہنماؤں کا آمنا سامنا ہوگیا۔ سر براہ ملاقات پر ن لیگ نے...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-16/b_1642559_063903_updates.jpg",
-  "body": "پارلیمنٹ کیفے ٹیریا میں اپوزیشن جماعت تحریک انصاف اور حکمران جماعت ن لیگ کے رہنماؤں کا آمنا سامنا ہوگیا۔ سر براہ ملاقات پر ن لیگ نے... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "16 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1642559",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
   "id": 217414862,
   "cat": "districts",
   "title": "11 Militants Reportedly Neutralized in Security Operations in North Waziristan - Aaj News",
@@ -888,6 +888,21 @@
   "sourceName": "BBC اردو"
  },
  {
+  "id": 243578411,
+  "cat": "districts",
+  "title": "11 terrorists killed in North Waziristan operation: ISPR",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Business Recorder",
+  "time": "16 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUGVPOEJiMmd5SlB0aTZWRUJNWk1iUzFNalBRNjNUVGJ5RVVGeER2ckx5S3pKM1pzRkhWZ21DazNzbjNKUUREd2ltRGNaaGRqZEpmbVN2N2NKWmhmRlQyTTZFejRjcjdXX01VMjdBVEdXT1FtUWtZTDhhaUFLVElpekh3b2l6UDRiTjgweGNlZEFkSnBaSlJVclY1Z9IBVkFVX3lxTE9GLTFvQVZpZDNYV1ZzTmhEVXd3OHp1LVljd2NMbU1Fb25NR2FWOTg2Y1RldzdlR1YyRkZiaWc1elVoS0IwZWhrOHlKc0d5VTJtM3lER1l3?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Business Recorder"
+ },
+ {
   "id": 55540811,
   "cat": "districts",
   "title": "A week on, mystery shrouds Bank of Khyber cyberattack",
@@ -948,6 +963,21 @@
   "sourceName": "The Nation (Pakistan )"
  },
  {
+  "id": 153482796,
+  "cat": "districts",
+  "title": "Security forces kill 11 militants in North Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Daily Times",
+  "time": "16 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZy1JUmo5UnYxODhwNnZVaWE2czFVWkN1OGVETTA5VFJqNFlOMUxXeldsZUtvNGlWaldnYkdLTTkzUWRXTEFiV3d0aHp1Znoyc1pSNlFZd1ZmSEIydzhtU1pUekFqVzd1RHFRREtNMkphOVVsb0M5RzNhdHRJU3k0MThlQTVORDc4QnM5QjNDSzJ5Zw?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Daily Times"
+ },
+ {
   "id": 79175375,
   "cat": "districts",
   "title": "11 terrorists killed in intelligence-based operation in North Waziristan: ISPR",
@@ -961,21 +991,6 @@
   "district": "North Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Express Tribune"
- },
- {
-  "id": 123602833,
-  "cat": "districts",
-  "title": "Militants kill 10 civilians in southwestern Pakistan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Anadolu Ajansı",
-  "time": "16 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDN1OGQ3dERXV0VlRlJwd0lpQ292LWdzeEFsQlhYeXFuWjVyQzJCajY5WXZrTURHWnFSclRnYndSUUpqRU1lYnpfQmtUenpQQkw3NlYydVNITk9vVWUyTHJPOVdBNG5OVndWM3lMY3FiWWJUSmljQ0FOX0hxUnM5dUdOdjlZV25fUkFiRXdVX1ZYZW1DOVUxLXBJRWh1Z2s?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Anadolu Ajansı"
  },
  {
   "id": 56612263,
@@ -1021,21 +1036,6 @@
   "district": "Tank",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Aaj English TV"
- },
- {
-  "id": 117495713,
-  "cat": "districts",
-  "title": "Four children killed as rain causes house collapse in North Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "13 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSWw2d0ZVNkJQZmExa3pRZklrbzk0RU9KR0k5bXVZV3RUa1RmUjFIN3JvbFl0RzZxR1FaMmtPV2lQbkRHTHFLaXVKRDdKcG5uU1l0REtidXJaUGZoYVlXMTVncndfNi0wbG5vbnppeWlkaXY0cHBCaFhfZlVRS2RKbnczMDV0eXB4TFBGQTlQVzdlTmlYa0tvdGpiaTFkRlhIbHdJZHNESVduVTQ?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
  },
  {
   "id": 263912125,
@@ -1098,6 +1098,21 @@
   "sourceName": "| Associated Press Of Pakistan"
  },
  {
+  "id": 103759021,
+  "cat": "districts",
+  "title": "Subsidized flour distributed at 12 points in Dera Ismail Khan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Nation (Pakistan )",
+  "time": "28 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzZ5ajVzNDJYM3BoYy1LYmx6NE1ldEVXZlN5QkN5T3RIV0dTb1l1N0ZLdjlmTFR1dlFwZUMwSHM2UmFqY0RZQmVXcDl1RE0yRkhoS1dwbzdRMGtZbGlqaG0tbzQwTmdLdUIxUmtDakJJaUw0VExRbzczbllqMjFneFE1akhWa09JSGtzOVlUeTZRZGZ2WUpvdw?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Nation (Pakistan )"
+ },
+ {
   "id": 238352704,
   "cat": "districts",
   "title": "Two cousins killed in gas cylinder blast in KP's Dera Ismail Khan",
@@ -1113,6 +1128,36 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 259731245,
+  "cat": "districts",
+  "title": "Police SHO gunned down in DI Khan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Pakistan Today",
+  "time": "26 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0cUhvRnl2ZTQwTHg0Ql85c0w3MGVadGhHX1JQOWZzMUxuODAxVmlRajA5VjNPUTYxTmhEZWExblRPLXZxbFBIWWpvMnA4ODA1Zk1tbEJnUzVOTlJ6NnlON0pLQUFSSDc3dHFEdE82UUpJQ3BUcXo2dEx3?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Pakistan Today"
+ },
+ {
+  "id": 5491752,
+  "cat": "districts",
+  "title": "Forest officials seize government Acacia timber in Dera Ismail Khan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Nation (Pakistan )",
+  "time": "24 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSmdyd3NrWDdrQmdTU2htNWNfcXlzZ1RFT1BZcTc1N2lKUWtQaFhqeUxOaXFUOHJfRGVFcEhMSlZvTXVaU3l3ajNONmMtSldNWXAyV2w5N2JBd2NGaENQd0txdGZSdERHNDA0TU1PYUdXSFI2RVNFek02ZFpVREQ3VjVDTm1iZzR2eVU2QWhRM2NzSk8xcG4xVUV4V0RhYzc1aTFkbQ?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Nation (Pakistan )"
+ },
+ {
   "id": 25373655,
   "cat": "districts",
   "title": "22 terrorists killed in multiple K-P operations: ISPR",
@@ -1126,21 +1171,6 @@
   "district": "Tank",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 85900928,
-  "cat": "districts",
-  "title": "Exhumation confirms woman killed for ‘honour’ in Dera Ismail Khan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "19 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE05by1EVklPTU1Ya2lOZ2pqbTRNX003UlBzeW1JamtTaTg3aDNlajVVSVhUb2tCeFo4X2NuZEw5ZHJLZ1M4LVdxUg?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 88215714,
@@ -1201,21 +1231,6 @@
   "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 122325306,
-  "cat": "districts",
-  "title": "PESCO removes three transformers, disconnects six others in DI Khan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: | Associated Press Of Pakistan",
-  "time": "5 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdUF0R1NIR29nWGlrSWZsU1J2Sld5VXFLN2Z3NFBaRERPSFdXNWhadmttcHZzbFh1SXRTczFOSF9GUlhOXzJZSW5yOEpRdXZsbDlkNDByaTkzNWFYeS01RVcxbzQzc0pJVlJRcGFObGhuekhkeVE4SHdlVE1ZdHMzNTBYZFVKRFdudHBsWjNjdUFiZkFveENHTFl5YzRDNmct?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "| Associated Press Of Pakistan"
  },
  {
   "id": 187710951,
@@ -1381,21 +1396,6 @@
   "district": "Lower South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dunya News"
- },
- {
-  "id": 107786464,
-  "cat": "districts",
-  "title": "6 terrorists killed, 2 soldiers martyred during Dera Ismail Khan IBO: ISPR",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "25 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE12RFd2MnZlcERzYTVGQkRXa2FJcUpqWGdPYkpnZzA3MXpQZXBnRHlwUk5BeExkdU9nZ0w0Sk5sVjMxM2Q1MGg0RA?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 218089568,
