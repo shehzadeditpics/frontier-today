@@ -2,6 +2,22 @@
 (function () {
   window.NEWS = [
  {
+  "id": 13130270,
+  "cat": "breaking",
+  "title": "مٹیاری: قومی شاہراہ پر ٹریلر کی ٹکر سے کار نہر میں گر گئی، ایک ہی خاندان کے 10 افراد جاں بحق",
+  "sum": "فوٹو: فائلمٹیاری میں بھٹ شاہ کے قریب قومی شاہراہ پر ٹریلر کی ٹکر سے کار نہر میں گر گئی۔ حادثے میں ایک ہی خاندان کے 7 بچوں سمیت 10 افراد...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-16/b_1642598_112452_updates.jpg",
+  "body": "فوٹو: فائلمٹیاری میں بھٹ شاہ کے قریب قومی شاہراہ پر ٹریلر کی ٹکر سے کار نہر میں گر گئی۔ حادثے میں ایک ہی خاندان کے 7 بچوں سمیت 10 افراد... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "16 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1642598",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ",
+  "hero": true
+ },
+ {
   "id": 150115432,
   "cat": "breaking",
   "title": "Israeli strike kills 2 Nepalese peacekeepers at UN facility in Syria, injures 12 others",
@@ -14,8 +30,7 @@
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn",
-  "hero": true
+  "sourceName": "Dawn"
  },
  {
   "id": 187422199,
@@ -33,19 +48,19 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 25218354,
-  "cat": "breaking",
-  "title": "Israel PM Eisenkot vows crackdown after 'racist' anti-Arab riot",
-  "sum": "Israeli Prime Minister Gadi Eisenkot on Wednesday condemned “racist” violence against Arab citizens and vowed a crackdown, after repeated attacks during right-wing protests against his new government. In evening protests on Tuesday in Jerusalem and Saturday in Tel Aviv, far-right supporters of ousted prime minister Benjamin Netanyahu surrounded and assaulted motorists, chanting “Death to the…",
-  "img": "https://i.dawn.com/large/2026/12/061116585f23f13.webp",
-  "body": "Israeli Prime Minister Gadi Eisenkot on Wednesday condemned “racist” violence against Arab citizens and vowed a crackdown, after repeated attacks during right-wing protests against his new government. In evening protests on Tuesday in Jerusalem and Saturday in Tel Aviv, far-right supporters of ousted prime minister Benjamin Netanyahu surrounded and assaulted motorists, chanting “Death to the… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
+  "id": 88497994,
+  "cat": "politics",
+  "title": "وزیراعظم نے بلاول کی بات سنی اور کہا صوبوں پر دوسرا موقف بھی موجود ہے، رانا ثناء",
+  "sum": "وزیراعظم کے مشیر برائے سیاسی امور سینیٹر رانا ثناء اللّٰہ نے کہا ہے کہ شہباز شریف نے بلاول بھٹو کی بات سنی اور کہا صوبوں پر دوسرا موقف...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-16/b_1642596_112001_updates.jpg",
+  "body": "وزیراعظم کے مشیر برائے سیاسی امور سینیٹر رانا ثناء اللّٰہ نے کہا ہے کہ شہباز شریف نے بلاول بھٹو کی بات سنی اور کہا صوبوں پر دوسرا موقف... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
   "time": "16 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2051664/israel-pm-eisenkot-vows-crackdown-after-racist-anti-arab-riot",
-  "lang": "en",
+  "sourceUrl": "https://jang.com.pk/news/1642596",
+  "lang": "ur",
   "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
  },
  {
   "id": 259285144,
@@ -186,9 +201,9 @@
   "id": 189148055,
   "cat": "politics",
   "title": "وزیراعظم شہباز شریف اور بلاول بھٹو کی ملاقات کی اندرونی کہانی سامنے آگئی",
-  "sum": "وزیراعظم شہباز شریف اور چیئرمین پیپلز پارٹی بلاول بھٹو زرداری کے درمیان اہم ملاقات ہوئی، وزیراعظم نے اہم قانون سازی سے قبل پیپلز...",
+  "sum": "وزیراعظم شہباز شریف اور چیئرمین پیپلز پارٹی بلاول بھٹو زرداری کے درمیان اہم ملاقات ہوئی، وزیراعظم نے اہم قانون سازی سے قبل...",
   "img": "https://jang.com.pk/assets/uploads/updates/2026-12-16/b_1642582_093317_updates.jpg",
-  "body": "وزیراعظم شہباز شریف اور چیئرمین پیپلز پارٹی بلاول بھٹو زرداری کے درمیان اہم ملاقات ہوئی، وزیراعظم نے اہم قانون سازی سے قبل پیپلز... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "body": "وزیراعظم شہباز شریف اور چیئرمین پیپلز پارٹی بلاول بھٹو زرداری کے درمیان اہم ملاقات ہوئی، وزیراعظم نے اہم قانون سازی سے قبل... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "author": "ماخذ: جنگ",
   "time": "16 دسمبر 2026",
   "sourceUrl": "https://jang.com.pk/news/1642582",
@@ -363,6 +378,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 10597729,
+  "cat": "pakistan",
+  "title": "جنوبی شام میں اسرائیلی بمباری، اقوامِ متحدہ کی امن فوج میں شامل دو نیپالی اہلکار ہلاک",
+  "sum": "اسرائیلی فوج کے مطابق جنوبی شام میں ایک کارروائی کے دوران توپ کا ایک گولہ غلطی سے اقوامِ متحدہ کے ایک کیمپ پر جا گرا، جس کے نتیجے میں اقوام متحدہ کی امن فوج میں شامل دو نیپالی اہلکار ہلاک اور تقریباً 10 افراد زخمی ہوئے۔ شام نے حملے کی مذمت کرتے ہوئے اسے بین الاقوامی قانون کی خلاف ورزی قرار دیا ہے، جبکہ اسرائیل نے واقعے کی تحقیقات کا اعلان کیا ہے۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd8c/live/016b3270-f96d-11f1-aa4a-73337801dd7a.jpg",
+  "body": "اسرائیلی فوج کے مطابق جنوبی شام میں ایک کارروائی کے دوران توپ کا ایک گولہ غلطی سے اقوامِ متحدہ کے ایک کیمپ پر جا گرا، جس کے نتیجے میں اقوام متحدہ کی امن فوج میں شامل دو نیپالی اہلکار ہلاک اور تقریباً 10 افراد زخمی ہوئے۔ شام نے حملے کی مذمت کرتے ہوئے اسے بین الاقوامی قانون کی خلاف ورزی قرار دیا ہے، جبکہ اسرائیل نے واقعے کی تحقیقات کا اعلان کیا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "16 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c64gn14x53dxt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 132092105,
   "cat": "politics",
   "title": "Fauji Fertiliser not entirely govt-owned, cannot be taxed as public company, SC rules",
@@ -372,6 +402,21 @@
   "author": "ماخذ: Dawn",
   "time": "16 دسمبر 2026",
   "sourceUrl": "https://www.dawn.com/news/2051661/fauji-fertiliser-not-entirely-govt-owned-cannot-be-taxed-as-public-company-sc-rules",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 25218354,
+  "cat": "politics",
+  "title": "Israel PM Eisenkot vows crackdown after 'racist' anti-Arab riot",
+  "sum": "Israeli Prime Minister Gadi Eisenkot on Wednesday condemned “racist” violence against Arab citizens and vowed a crackdown, after repeated attacks during right-wing protests against his new government. In evening protests on Tuesday in Jerusalem and Saturday in Tel Aviv, far-right supporters of ousted prime minister Benjamin Netanyahu surrounded and assaulted motorists, chanting “Death to the…",
+  "img": "https://i.dawn.com/large/2026/12/061116585f23f13.webp",
+  "body": "Israeli Prime Minister Gadi Eisenkot on Wednesday condemned “racist” violence against Arab citizens and vowed a crackdown, after repeated attacks during right-wing protests against his new government. In evening protests on Tuesday in Jerusalem and Saturday in Tel Aviv, far-right supporters of ousted prime minister Benjamin Netanyahu surrounded and assaulted motorists, chanting “Death to the… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "16 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2051664/israel-pm-eisenkot-vows-crackdown-after-racist-anti-arab-riot",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
@@ -453,34 +498,34 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 267819710,
-  "cat": "politics",
-  "title": "DPM Dar departs for Berlin to attend R4, E4 ministerial meetings",
-  "sum": "Deputy Prime Minister and Foreign Minister Ishaq Dar departs for Amman, Jordan on August 4, 2026. — X/ForeignOfficePkR4 foreign ministers to hold coordination meeting.Talks to focus on evolving Middle East situation.Ministers to discuss strengthening diplomatic coordination.<p...",
-  "img": "https://www.geo.tv/assets/uploads/2026-12-16/695326_055824_updates.jpg",
-  "body": "Deputy Prime Minister and Foreign Minister Ishaq Dar departs for Amman, Jordan on August 4, 2026. — X/ForeignOfficePkR4 foreign ministers to hold coordination meeting.Talks to focus on evolving Middle East situation.Ministers to discuss strengthening diplomatic coordination.<p... |Read the full story at the original source →",
-  "author": "ماخذ: Geo News",
+  "id": 100978357,
+  "cat": "pakistan",
+  "title": "Israel ‘inadvertently’ kills two UN peacekeepers in strike in southern Syria",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Guardian",
   "time": "16 دسمبر 2026",
-  "sourceUrl": "https://www.geo.tv/latest/695326-dpm-dar-departs-for-berlin-to-attend-r4-r4e4-ministerial-meetings",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSWFYZHZSSE1vV21yMDB3emUyRWxSRHNLbVE5UmFoLXNic3NOajNkdENfTjNZc2FXRnlhaldpbzY3eUdwX21NX2NMcnRHVm9nVWJoSlltOXFXbHd1bVNzb29YMFp0Y1A1a2tNQUhaMFdIVzloamlEV0Rsb1VXMEJ2eHZ0TUtmRzhrTzYzWDJ3Z01TLUswZjlqSA?oc=5",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Geo News"
+  "sourceName": "The Guardian"
  },
  {
-  "id": 10597729,
+  "id": 36735065,
   "cat": "pakistan",
-  "title": "جنوبی شام میں اسرائیلی بمباری، اقوامِ متحدہ کی امن فوج میں شامل دو نیپالی اہلکار ہلاک",
-  "sum": "اسرائیلی فوج کے مطابق جنوبی شام میں ایک کارروائی کے دوران توپ کا ایک گولہ غلطی سے اقوامِ متحدہ کے ایک کیمپ پر جا گرا، جس کے نتیجے میں اقوام متحدہ کی امن فوج میں شامل دو نیپالی اہلکار ہلاک اور تقریباً 10 افراد زخمی ہوئے۔ شام نے حملے کی مذمت کرتے ہوئے اسے بین الاقوامی قانون کی خلاف ورزی قرار دیا ہے، جبکہ اسرائیل نے واقعے کی تحقیقات کا اعلان کیا ہے۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd8c/live/016b3270-f96d-11f1-aa4a-73337801dd7a.jpg",
-  "body": "اسرائیلی فوج کے مطابق جنوبی شام میں ایک کارروائی کے دوران توپ کا ایک گولہ غلطی سے اقوامِ متحدہ کے ایک کیمپ پر جا گرا، جس کے نتیجے میں اقوام متحدہ کی امن فوج میں شامل دو نیپالی اہلکار ہلاک اور تقریباً 10 افراد زخمی ہوئے۔ شام نے حملے کی مذمت کرتے ہوئے اسے بین الاقوامی قانون کی خلاف ورزی قرار دیا ہے، جبکہ اسرائیل نے واقعے کی تحقیقات کا اعلان کیا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
+  "title": "فلم ’کنگ‘ میں ابھیشیک بچن کے خطرناک ولن روپ نے مداحوں کی توجہ حاصل کرلی",
+  "sum": "فلم میں ابھیشیک کی بدلی ہوئی شخصیت اور منفی کردار کو دیکھ کر ان کے اہل خانہ بھی متاثر ہوئے",
+  "img": "",
+  "body": "فلم میں ابھیشیک کی بدلی ہوئی شخصیت اور منفی کردار کو دیکھ کر ان کے اہل خانہ بھی متاثر ہوئے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
   "time": "16 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c64gn14x53dxt?at_medium=RSS&at_campaign=rss",
+  "sourceUrl": "https://www.express.pk/story/2849810/abhishek-bachchan-villain-persona-in-the-film-king-has-captured-the-attention-of-fans-2849810",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 192104056,
@@ -496,6 +541,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 209022661,
+  "cat": "districts",
+  "title": "11 Indian-sponsored terrorists killed in North Waziristan IBO",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Pakistan Today",
+  "time": "16 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZXlvN0ZtQ1BUbVZrdm1yRlBKRGZkYTU1MUtFWm1sZlpoN2JKYXlqYzJpcmxCekZMbVpkQ2JKQ1c5MzFyeHYxcnBkWE9JMFR6YmpSTFNNak1QQVVDN1RGYmRaaUJ1bDBkejJuVldzS3FOcndXalpseWNLamx1MEZyeHFxMEpxMF94aXE0bUdVSXhtalNCcTlBV0RSVGdsRHZERlVWLUw5UTg?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Pakistan Today"
  },
  {
   "id": 113378850,
@@ -738,51 +798,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 219503276,
-  "cat": "pakistan",
-  "title": "سہیل خان نے سابق اہلیہ سیما کے ساتھ بیٹے کی 26 ویں سالگرہ منائی",
-  "sum": "علیحدگی کے باوجود دونوں اپنے بچوں سے متعلق اہم مواقع مناتے اور سوشل میڈیا پر خاندانی لمحات شیئر کرتے رہتے ہیں",
-  "img": "",
-  "body": "علیحدگی کے باوجود دونوں اپنے بچوں سے متعلق اہم مواقع مناتے اور سوشل میڈیا پر خاندانی لمحات شیئر کرتے رہتے ہیں |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "16 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2849795/after-the-separation-sohail-khan-celebrated-his-son-birthday-with-his-ex-wife-seema-2849795",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 124917784,
-  "cat": "sindh",
-  "title": "سعودی عرب، قطر اور ترکی کی پاکستان میں ’دہشت گرد‘ حملوں کی مذمت",
-  "sum": "سعودی عرب، ترکی اور قطر نے بدھ کو پاکستان کے صوبہ بلوچستان میں ہونے والے عسکریت پسندوں کے حالیہ حملے کی شدید الفاظ میں مذمت کرتے ہوئے متاثرہ خاندانوں سے تعزیت اور پاکستان کے ساتھ مکمل یکجہتی کا اظہار کیا ہے۔ سعودی وزارت خارجہ کی جانب سے جاری بیان میں کہا گیا ہے کہ مملکت سعودی عرب پاکستان کے صوبہ بلوچستان میں ہونے والے عسکریت پسندوں کے حملے اور صوبہ سندھ میں اکری پولیس سٹیشن کے قریب بم دھماکے کی…",
-  "img": "https://www.independenturdu.com/sites/default/files/article/main-image/2026/12/16/400764-276936257.jpg",
-  "body": "سعودی عرب، ترکی اور قطر نے بدھ کو پاکستان کے صوبہ بلوچستان میں ہونے والے عسکریت پسندوں کے حالیہ حملے کی شدید الفاظ میں مذمت کرتے ہوئے متاثرہ خاندانوں سے تعزیت اور پاکستان کے ساتھ مکمل یکجہتی کا اظہار کیا ہے۔ سعودی وزارت خارجہ کی جانب سے جاری بیان میں کہا گیا ہے کہ مملکت سعودی عرب پاکستان کے صوبہ بلوچستان میں ہونے والے عسکریت پسندوں کے حملے اور صوبہ سندھ میں اکری پولیس سٹیشن کے قریب بم دھماکے کی… |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: انڈیپنڈنٹ اردو",
-  "time": "16 دسمبر 2026",
-  "sourceUrl": "https://www.independenturdu.com/node/189225",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "انڈیپنڈنٹ اردو"
- },
- {
-  "id": 211090885,
-  "cat": "pakistan",
-  "title": "’’زندگی کی آخری سانس تک اداکاری کروں گا‘‘، پنکج ترپاٹھی کا عزم",
-  "sum": "پنکج ترپاٹھی کا کہنا تھا کہ وہ ہر سال پہلے کے مقابلے میں کم منصوبوں پر کام کرنا چاہتے ہیں",
-  "img": "",
-  "body": "پنکج ترپاٹھی کا کہنا تھا کہ وہ ہر سال پہلے کے مقابلے میں کم منصوبوں پر کام کرنا چاہتے ہیں |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "16 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2849793/i-will-act-until-my-last-breath-vows-pankaj-tripathi-2849793",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
   "id": 70741097,
   "cat": "districts",
   "title": "قائداعظم ٹرافی سلور: ایبٹ آباد نے پشاور وائٹس کو شکست دے کر ٹائٹل جیت لیا",
@@ -948,49 +963,34 @@
   "sourceName": "The Nation (Pakistan )"
  },
  {
-  "id": 171943134,
-  "cat": "districts",
-  "title": "11 terrorists killed in North Waziristan IBOs: ISPR",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: ARYnews.tv",
-  "time": "16 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiZjhZX1JBRGRHWWJFVUNCdk1wM2xCaUxfWTM1YXhVaEg3aVVhMTg5QUx4SXRXRzNrd09xbU1ueEg3ekF4S1hKY2F0Z1lYdWRzYnVQc21TOEJ3aDRxYktKc293UDRBZl9WZ0lEeVl0b0cxbFpYNDFGbQ?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "ARYnews.tv"
- },
- {
-  "id": 153482796,
-  "cat": "districts",
-  "title": "Security forces kill 11 militants in North Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Daily Times",
-  "time": "16 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZy1JUmo5UnYxODhwNnZVaWE2czFVWkN1OGVETTA5VFJqNFlOMUxXeldsZUtvNGlWaldnYkdLTTkzUWRXTEFiV3d0aHp1Znoyc1pSNlFZd1ZmSEIydzhtU1pUekFqVzd1RHFRREtNMkphOVVsb0M5RzNhdHRJU3k0MThlQTVORDc4QnM5QjNDSzJ5Zw?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Daily Times"
- },
- {
-  "id": 79175375,
+  "id": 45936922,
   "cat": "districts",
   "title": "11 terrorists killed in intelligence-based operation in North Waziristan: ISPR",
-  "sum": "ISPR says remaining terrorists on the run and attempting to evade security forces under mounting operational pressure",
+  "sum": "",
   "img": "",
-  "body": "ISPR says remaining terrorists on the run and attempting to evade security forces under mounting operational pressure |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
   "time": "16 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2645838/11-terrorists-killed-in-intelligence-based-operation-in-north-waziristan-ispr",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZmE3aW9lTFdsMU5RYk5va1ZJUktuOTdUSnBPYldWYXRDUUVVUGwydzdoU01iMTAtUVlPTjVUakNCV3NEWlk4WXNlSEVJZ1NDemQ2WE1FWnlDT0VIRHdyOWdjUzdmUlI0M2VDc2k3WWUyOUlhRHp1bEJ4d19ESmxzZ0ZyVHpseU1SbFRTQ0N6T3lpYnNZMG5YUTFNVXJwcTJBTlo0YktNcl91TWRjWE9idGhLMzHSAbwBQVVfeXFMUGtsbzVETkZWNFlvV3BCVC1hYi1TQjRadTgxbndNdmNpSHM0S1hSV0NfeTN4T2k5NEpaZGQ3c3N4NmJrY3hET0RCMEc3eVNwcGQ5Tm5WYXgzQkY0c25GeXFQSFZiMU1OOFRCUU9JN0hCVFJKczQxTXpRRDJtdVk0UF9Jem9zdFFUbFd6WGo0ajRGX0t1Vjl2TS0xbm1EbTZHN3g5TkFMTjZmcnlIUnBpZlRnT3U0bWMxcC04WWE?oc=5",
   "lang": "en",
   "district": "North Waziristan",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
+  "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 123602833,
+  "cat": "districts",
+  "title": "Militants kill 10 civilians in southwestern Pakistan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Anadolu Ajansı",
+  "time": "16 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDN1OGQ3dERXV0VlRlJwd0lpQ292LWdzeEFsQlhYeXFuWjVyQzJCajY5WXZrTURHWnFSclRnYndSUUpqRU1lYnpfQmtUenpQQkw3NlYydVNITk9vVWUyTHJPOVdBNG5OVndWM3lMY3FiWWJUSmljQ0FOX0hxUnM5dUdOdjlZV25fUkFiRXdVX1ZYZW1DOVUxLXBJRWh1Z2s?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Anadolu Ajansı"
  },
  {
   "id": 56612263,
@@ -1083,21 +1083,6 @@
   "sourceName": "The Express Tribune"
  },
  {
-  "id": 196945232,
-  "cat": "districts",
-  "title": "DI Khan flyover delay hits businesses",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "2 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYQzJlSzVKVmZsWjFlTTNFV2tvUnNaY3NwSjdUTmFIT2Jtb1VxdnFZdGk4eTE1Z0ppeHNYMmliZEFmY0txNFpZSjhFMzNEV0ViRGtvT01nazVCQ3ZPcHRjZF9GUHMxZ041NXk0djRLOFR0MDhhb2kxYlYyS0pUdjTSAYcBQVVfeXFMT1JxZE5DbjZLWUV4eG45WkdEbVlmNkR0Mm9OY1V2ZjlMUjhzVmxEcUpISEdVRnFrWnc4c05zd3UyQmloRldaRkRJUE01VTdlNTJYR2RNeERUWmdIZFQzbnJ5bmlSVGJRbmxsQi1XUkxkWjZHT2xhUnV2WGw3LXpFQ2RJVzl5ZWNn?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
   "id": 187228001,
   "cat": "districts",
   "title": "Governor Kundi announces relief for CRBC-affected farmers, new development projects in DI Khan",
@@ -1111,6 +1096,21 @@
   "district": "Dera Ismail Khan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "| Associated Press Of Pakistan"
+ },
+ {
+  "id": 103759021,
+  "cat": "districts",
+  "title": "Subsidized flour distributed at 12 points in Dera Ismail Khan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Nation (Pakistan )",
+  "time": "28 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzZ5ajVzNDJYM3BoYy1LYmx6NE1ldEVXZlN5QkN5T3RIV0dTb1l1N0ZLdjlmTFR1dlFwZUMwSHM2UmFqY0RZQmVXcDl1RE0yRkhoS1dwbzdRMGtZbGlqaG0tbzQwTmdLdUIxUmtDakJJaUw0VExRbzczbllqMjFneFE1akhWa09JSGtzOVlUeTZRZGZ2WUpvdw?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Nation (Pakistan )"
  },
  {
   "id": 238352704,
@@ -1128,6 +1128,36 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 259731245,
+  "cat": "districts",
+  "title": "Police SHO gunned down in DI Khan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Pakistan Today",
+  "time": "26 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0cUhvRnl2ZTQwTHg0Ql85c0w3MGVadGhHX1JQOWZzMUxuODAxVmlRajA5VjNPUTYxTmhEZWExblRPLXZxbFBIWWpvMnA4ODA1Zk1tbEJnUzVOTlJ6NnlON0pLQUFSSDc3dHFEdE82UUpJQ3BUcXo2dEx3?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Pakistan Today"
+ },
+ {
+  "id": 5491752,
+  "cat": "districts",
+  "title": "Forest officials seize government Acacia timber in Dera Ismail Khan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Nation (Pakistan )",
+  "time": "24 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSmdyd3NrWDdrQmdTU2htNWNfcXlzZ1RFT1BZcTc1N2lKUWtQaFhqeUxOaXFUOHJfRGVFcEhMSlZvTXVaU3l3ajNONmMtSldNWXAyV2w5N2JBd2NGaENQd0txdGZSdERHNDA0TU1PYUdXSFI2RVNFek02ZFpVREQ3VjVDTm1iZzR2eVU2QWhRM2NzSk8xcG4xVUV4V0RhYzc1aTFkbQ?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Nation (Pakistan )"
+ },
+ {
   "id": 25373655,
   "cat": "districts",
   "title": "22 terrorists killed in multiple K-P operations: ISPR",
@@ -1141,21 +1171,6 @@
   "district": "Tank",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 85900928,
-  "cat": "districts",
-  "title": "Exhumation confirms woman killed for ‘honour’ in Dera Ismail Khan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "19 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE05by1EVklPTU1Ya2lOZ2pqbTRNX003UlBzeW1JamtTaTg3aDNlajVVSVhUb2tCeFo4X2NuZEw5ZHJLZ1M4LVdxUg?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 88215714,
@@ -1173,19 +1188,19 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 224527440,
+  "id": 201398514,
   "cat": "districts",
-  "title": "Police kill wanted TTP commander in Khyber, foil attack in Dera Ismail Khan",
+  "title": "Authorities ban gatherings in five districts of KP for 30 days, citing law and order situation",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "12 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQclRfTzNSQkdnMzctZGpRd2pTc3VsNmRkc3U5Zm83WV8wcUs3bHF6TTVPdy12UkVUS0dIdEYxcElwODZpYXJ4RkdXT2Zxb2ZQWERNejN0VU5nNXVwaHBqRnpaR0hYZHlKbEFGbVpmRXR1WmVpUWFJeUNQN1VuSkJIaE10djBqbXNtUFBLVW54NzRQWTlGMFhwVlU5azJpcmp2SklZX0M5LWZHNVdIMzA3YtIBuAFBVV95cUxNOHVDdEhRU0YtUUl0S1NjbWYwLWZERFQ2UWFnRFM0MndnbDMxV1kySm8xTU1ZcmE5bDdqaTY4a0hZeDNzdVgtTzAyX3gwaVQzZmtjdUZraGlXa0RseklxU2JHamNPSi0wZGNNMW56d0ZBaGM4ckV6YlpOMHVJN21LdWNBdHNzMnk4M2JsMnIwVmVKRjBkaTlFQUxSVUJqWWtYQS1JNjFrSDVrNm9yRWdUOFZIY1RNWHla?oc=5",
+  "author": "ماخذ: Dawn",
+  "time": "15 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE04ZUNvak5VV190ZU5zVnpMWThqSENUNTl5MUZJeFQza1h1Mkd5c2ZJUENRVS0tbnhWVUFBSUlYLVEwcmhVTzlZUg?oc=5",
   "lang": "en",
-  "district": "Dera Ismail Khan",
+  "district": "Tank",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
+  "sourceName": "Dawn"
  },
  {
   "id": 144902916,
@@ -1458,21 +1473,6 @@
   "sourceName": "Dunya News"
  },
  {
-  "id": 132772516,
-  "cat": "districts",
-  "title": "K-P CM Afridi doubles down on PTI's October 4 long march",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "3 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUHdPVlJDdTZmcDBjVk0tWjNFYnNPMlVXSlF6QUhuX3BJTVRlVEVzV0FKU21NbTRDQTJ2a3pkNktjX0s4VWFRT2Jqb1RkcDV3bkt0dk0teXByRXFuMGhaaVl4Uk9SVVVvM2lZM21qaXk4NmQ1S051S1drSXJhZ0JRR3NXRVdCS3FPRXpFZGtFaC1WZm15UU1N?oc=5",
-  "lang": "en",
-  "district": "Tank",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
   "id": 50793399,
   "cat": "districts",
   "title": "Rally held against curfew restrictions in South Waziristan",
@@ -1563,6 +1563,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 92673298,
+  "cat": "districts",
+  "title": "PHC seeks explanation over lack of healthcare facilities in Upper South Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: | Associated Press Of Pakistan",
+  "time": "4 جون 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTTk3NVNuUGpmV3gtaVdtTlVxaTBLS2tzQ3lqOWtxc0t0QUVpWXpWeHdrdjZKR1VXVUtPeHFaZVR0N0lJVm9MZi1EUHI5REpIX0VTUVFTZ1ktdm5uTXlyNTJtSFhULUs5VWczYnJUMWRpcnpyODQ5a25nMmxXRFRybU9kamN5N05XRGNTTElrU0NlbU1icnRSN2xuVXg4LWlzeXNhNTRxS1I1N1dYNmc?oc=5",
+  "lang": "en",
+  "district": "Upper South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "| Associated Press Of Pakistan"
+ },
+ {
   "id": 76320205,
   "cat": "districts",
   "title": "PHC seeks reply on Upper South Waziristan health plea",
@@ -1576,21 +1591,6 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Pakistan Today"
- },
- {
-  "id": 116623520,
-  "cat": "districts",
-  "title": "KSrelief completes distribution of 3,500 shelter NFI kits across merged districts of KP",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: RADIO PAKISTAN",
-  "time": "3 جون 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXJEZ2NOVENMdDlKM0szZVpmbnItZktJd1Zjb0RHaXdfc0RwRnlpMTlEekJCVDEwdkNJekZNaldCMzZIdkJqdzJGMkVIcjVxYWRfaVBvWjRpRWktcFpnQWNEcmJDaUl5Y29rdTZYSzJzZWxSUGJWMnpDMGttRXBycTloMDFEOG9ha0J5Xy1qTGRrM2RxVktIQjNLX3lROS1mcmJjZ2hsSHJaSlEtdWRZTlRIZw?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "RADIO PAKISTAN"
  }
 ];
 })();
