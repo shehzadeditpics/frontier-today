@@ -2,6 +2,22 @@
 (function () {
   window.NEWS = [
  {
+  "id": 129360028,
+  "cat": "breaking",
+  "title": "Oil prices up more than $3 as Middle East tanker attacks fan supply concerns",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Reuters",
+  "time": "18 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Reuters",
+  "hero": true
+ },
+ {
   "id": 207777632,
   "cat": "breaking",
   "title": "Security forces kill three terrorists in Peshawar intelligence-based operation",
@@ -14,8 +30,7 @@
   "lang": "en",
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Pakistan Today",
-  "hero": true
+  "sourceName": "Pakistan Today"
  },
  {
   "id": 187802124,
@@ -31,21 +46,6 @@
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 165210097,
-  "cat": "breaking",
-  "title": "CTD foils planned attacks on police posts in Peshawar, three terrorists killed",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: ARYnews.tv",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSGdVUkhGNzJQbUNfSDRQOGZMNkJPY1hFeWdNS1IteGhFeDNjMTdORXZ0c0l3a1ZkMU9XLVJlY2NQQ1ZVVXU5WDVudUdvZXlCSjhrWkVwV29iUWxPMVJCVF9wUm14cmZVMWtnaDQ1RlRvRkhLd2tsUXRqQjVieXhmc3NsZGQ1ZVc2QjBsQnJQTXNwb2s3QkxzMGpzeGo?oc=5",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "ARYnews.tv"
  },
  {
   "id": 205104960,
@@ -303,6 +303,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 10597729,
+  "cat": "pakistan",
+  "title": "ایپسٹین فائلز بل: امریکی کانگریس میں ٹرمپ کا ویٹو مسترد، وائٹ ہاؤس نے نیا قانون ’غیر آئینی‘ قرار دے دیا",
+  "sum": "رپبلکنز کی اکثریت والی کانگریس نے بھاری اکثریت سے ڈونلڈ ٹرمپ کی مخالفت کرتے ہوئے ایپسٹین فائلز ٹرانسپیرنسی ایکٹ کے دوسرے قانون پر ان کا ویٹو مسترد کرنے کے حق میں ووٹ دیا ہے۔ 200 سے زیادہ رپبلکن ارکان نے صدر کے خلاف ووٹ دیا، جن میں ایوانِ نمائندگان کے سربراہ مائیک جانسن بھی شامل ہیں۔ انھیں عام طور پر ٹرمپ کا مضبوط اتحادی سمجھا جاتا ہے، لیکن آج انھوں نے بھی ٹرمپ کی مخالفت کی۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9588/live/c71d8e90-fa40-11f1-9bf3-3358e77b22d3.jpg",
+  "body": "رپبلکنز کی اکثریت والی کانگریس نے بھاری اکثریت سے ڈونلڈ ٹرمپ کی مخالفت کرتے ہوئے ایپسٹین فائلز ٹرانسپیرنسی ایکٹ کے دوسرے قانون پر ان کا ویٹو مسترد کرنے کے حق میں ووٹ دیا ہے۔ 200 سے زیادہ رپبلکن ارکان نے صدر کے خلاف ووٹ دیا، جن میں ایوانِ نمائندگان کے سربراہ مائیک جانسن بھی شامل ہیں۔ انھیں عام طور پر ٹرمپ کا مضبوط اتحادی سمجھا جاتا ہے، لیکن آج انھوں نے بھی ٹرمپ کی مخالفت کی۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "18 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c64gn14x53dxt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 137671762,
   "cat": "politics",
   "title": "Interior minister envisions shifting Nadra services in Pakistan online",
@@ -423,19 +438,19 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 10597729,
+  "id": 8709557,
   "cat": "pakistan",
-  "title": "ایپسٹین فائلز بل: امریکی کانگریس نے ٹرمپ کا ویٹو مسترد، وائٹ ہاؤس نے نیا قانون ’غیر آئینی‘ قرار دے دیا",
-  "sum": "رپبلکنز کی اکثریت والی کانگریس نے بھاری اکثریت سے ڈونلڈ ٹرمپ کی مخالفت کرتے ہوئے ایپسٹین فائلز ٹرانسپیرنسی ایکٹ کے دوسرے قانون پر ان کا ویٹو مسترد کرنے کے حق میں ووٹ دیا ہے۔ 200 سے زیادہ رپبلکن ارکان نے صدر کے خلاف ووٹ دیا، جن میں ایوانِ نمائندگان کے سربراہ مائیک جانسن بھی شامل ہیں۔ انھیں عام طور پر ٹرمپ کا مضبوط اتحادی سمجھا جاتا ہے، لیکن آج انھوں نے بھی ٹرمپ کی مخالفت کی۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9588/live/c71d8e90-fa40-11f1-9bf3-3358e77b22d3.jpg",
-  "body": "رپبلکنز کی اکثریت والی کانگریس نے بھاری اکثریت سے ڈونلڈ ٹرمپ کی مخالفت کرتے ہوئے ایپسٹین فائلز ٹرانسپیرنسی ایکٹ کے دوسرے قانون پر ان کا ویٹو مسترد کرنے کے حق میں ووٹ دیا ہے۔ 200 سے زیادہ رپبلکن ارکان نے صدر کے خلاف ووٹ دیا، جن میں ایوانِ نمائندگان کے سربراہ مائیک جانسن بھی شامل ہیں۔ انھیں عام طور پر ٹرمپ کا مضبوط اتحادی سمجھا جاتا ہے، لیکن آج انھوں نے بھی ٹرمپ کی مخالفت کی۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c64gn14x53dxt?at_medium=RSS&at_campaign=rss",
+  "title": "ویرات کوہلی کو 100 سنچریاں مکمل نہ کرنے دینا ظلم ہوگا، شعیب اختر",
+  "sum": "انہوں نے کہا کہ کوہلی ہر حال میں 100 سنچریوں کے مستحق ہیں",
+  "img": "",
+  "body": "انہوں نے کہا کہ کوہلی ہر حال میں 100 سنچریوں کے مستحق ہیں |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2849993/virat-kohli-should-complete-100-centuries-shoaib-akhtar-2849993",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 265993084,
@@ -526,21 +541,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 170893884,
-  "cat": "pakistan",
-  "title": "TikTok fined record $2 billion by EU over harmful addictive designs",
-  "sum": "EU regulators fined ​TikTok a record €1.91 billion ($2.04bn) on Thursday and ordered changes to what they said were harmful addictive designs, mirroring a global ‌drive to protect children online and curb addiction to social media platforms. TikTok said it strongly disagreed with the European Commission’s move and that it had sought to address the concerns, but the European Union tech enforcer…",
-  "img": "https://i.dawn.com/large/2026/12/171841109c5557b.webp",
-  "body": "EU regulators fined ​TikTok a record €1.91 billion ($2.04bn) on Thursday and ordered changes to what they said were harmful addictive designs, mirroring a global ‌drive to protect children online and curb addiction to social media platforms. TikTok said it strongly disagreed with the European Commission’s move and that it had sought to address the concerns, but the European Union tech enforcer… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2051895/tiktok-fined-record-2-billion-by-eu-over-harmful-addictive-designs",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 247146369,
@@ -678,6 +678,21 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
+  "id": 165210097,
+  "cat": "districts",
+  "title": "CTD foils planned attacks on police posts in Peshawar, three terrorists killed",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: ARYnews.tv",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSGdVUkhGNzJQbUNfSDRQOGZMNkJPY1hFeWdNS1IteGhFeDNjMTdORXZ0c0l3a1ZkMU9XLVJlY2NQQ1ZVVXU5WDVudUdvZXlCSjhrWkVwV29iUWxPMVJCVF9wUm14cmZVMWtnaDQ1RlRvRkhLd2tsUXRqQjVieXhmc3NsZGQ1ZVc2QjBsQnJQTXNwb2s3QkxzMGpzeGo?oc=5",
+  "lang": "en",
+  "district": "Peshawar",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "ARYnews.tv"
+ },
+ {
   "id": 133567405,
   "cat": "pakistan",
   "title": "ٹک ٹاک کی لت چھڑانے کا حکم؛ یورپی یونین نے 1.91 ارب یورو جرمانہ کردیا",
@@ -783,21 +798,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 192717531,
-  "cat": "sindh",
-  "title": "فیملی کو ہراساں کرنے کا واقعہ، وزیراعلیٰ کا ملوث اہلکاروں کو معطل کرنے کا حکم",
-  "sum": "فائل فوٹو۔جامشورو ٹول پلازا پر فیملی کو ہراساں کرنے کے واقعہ پر وزیراعلیٰ سندھ نے آئی جی کو واقعے میں ملوث اہلکاروں کو معطل کرنے کا...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-17/b_1642846_060316_updates.jpg",
-  "body": "فائل فوٹو۔جامشورو ٹول پلازا پر فیملی کو ہراساں کرنے کے واقعہ پر وزیراعلیٰ سندھ نے آئی جی کو واقعے میں ملوث اہلکاروں کو معطل کرنے کا... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1642846",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
   "id": 161790809,
   "cat": "districts",
   "title": "Peshawar court questions government over Sohail Afridi’s whe",
@@ -813,6 +813,21 @@
   "sourceName": "Pakistan Today"
  },
  {
+  "id": 52835009,
+  "cat": "districts",
+  "title": "CTD, Pakistan Army kill three terrorists in Peshawar operation",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: RADIO PAKISTAN",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdVlpWXVPdWQ4alJOVjZzM3VOWkQ4bGpSMFk0YUNQN0Q5NU9odno0eDJSa1dNM0NscXFzcWJjejR2dzh4bmxqa3g5cldRb3RlY0hYUHB0LVdpamJ1ZG5YNGpnODB3elV6Rm9RZU9xX1NlQ0VDeTBKMHVNYjZhdHJ2RmluRnpmOHRm?oc=5",
+  "lang": "en",
+  "district": "Peshawar",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "RADIO PAKISTAN"
+ },
+ {
   "id": 248578094,
   "cat": "districts",
   "title": "Peshawar ATC seeks clarification on Sohail Afridi’s custody in Radio Pakistan attack case",
@@ -826,21 +841,6 @@
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 12385391,
-  "cat": "districts",
-  "title": "Traditional Desi Gur Making | From Sugarcane Juice to Jaggery in Dera Ismail Khan | Aaj News",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Aaj TV",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NOVFWT1NtTWdnN3ZKZ0ZNdXpOVWVuZ25zb0FiZ3UtMjlQN1dKUzI5aG5hSDdmRlNSb0QxUFFfajhHNGdNcGJNWFNpaHfSAUxBVV95cUxOTTlRVk9TbU1nZzd2SmdGTXV6TlVlbmduc29BYmd1LTI5UDdXSlMyOWhuYUg3ZkZTUm9EMVBRX2o4RzRnTXBiTVhTaWh3?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Aaj TV"
  },
  {
   "id": 135202860,
@@ -873,21 +873,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 115229723,
-  "cat": "districts",
-  "title": "12 years on, families of APS attack victims await justice",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTWRCTFRaeVROVHJvaXVLWUJyZzZDWnFvQl9KVTViNGhyVjlCUU9ZeElWd0UxeVd4YmJwSFZCeDBDWFBJdTU0a2hIdV9TWmR1bGxyNUd1ZUdVak5VR3VWc0xINW9uODhaRGFHOGY4SmxIS0hxQWdOaG9fdFBhN1RycXQ2UzB2YklqTnlZMGpDVEhBbzBo?oc=5",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 206734450,
   "cat": "districts",
   "title": "Retired headmaster gets life until death",
@@ -918,6 +903,36 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 101267736,
+  "cat": "districts",
+  "title": "11 terrorists killed in Waziristan IBO",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMmw4eFNreU9YMmZZcVZ6aFFmal9LT2pNdnVkMFhyRmJuQ0Q5aEJINld4X0U5RjQ5RGlJa2cwVXhhcHV1aGM3OU1RcmQ0NlJ0cGZSSVAzY0dMdUZXVWxDVjRlSlRxRVBxU1pZb0ZnbUdwOXpfVzdjWUFwVWhLRVp1M9IBiAFBVV95cUxORHY5eWNVai04MjlmYUR4cVJ0LWpBLXNkX1RDLXJ2REJUVDdKVzgzeThFQXNPeGkxRUxoVDFiYUl2VF9LdHN3QWt0Q3oxSHBHN0RBZmR4SGZUcmIzSXZaY1oyWGtVX2lDSVlUa2Y1d2hIejB6VlZKRHk4SWQtSS1xT0ZTTVU3ZkI4?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 198817636,
+  "cat": "districts",
+  "title": "11 terrorists killed in N Waziristan IBO",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Business Recorder",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zMnFfbXRtT2ZuWnRTbW80emduYXNzWTQxR1hidVN5UGxFeVd0QzJWazRPYkVCd3dUeXFqbzNoOTVYbExjaEVMUkdRSDlabENJ0gFWQVVfeXFMT1dhVU12M3ByRG5Sd1hxRW9LeENNeXlIQ0VoOHVoQXlWTmRPRHVYbjVvZk50dy15QmNWM3ZsZUxmbUFqRGxBTHlkcE9qU2xQTnVlVGNfVnc?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Business Recorder"
+ },
+ {
   "id": 209022661,
   "cat": "districts",
   "title": "11 Indian-sponsored terrorists killed in North Waziristan IBO",
@@ -931,6 +946,21 @@
   "district": "North Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Pakistan Today"
+ },
+ {
+  "id": 217414862,
+  "cat": "districts",
+  "title": "11 Militants Reportedly Neutralized in Security Operations in North Waziristan - Aaj News",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Aaj TV",
+  "time": "16 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pTmwyQTlnZjFRWktfWDdzRU5kdk1oWEYtZnZDaDFCRWt1VnNsUWhsQjdKRlhmZllYdjVCTnB6Y2dtQmxNcy1HVkhGQlLSAUxBVV95cUxOaU5sMkE5Z2YxUVpLX1g3c0VOZHZNaFhGLWZ2Q2gxQkVrdVZzbFFobEI3SkZYZmZZWHY1Qk5wemNnbUJsTXMtR1ZIRkJS?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Aaj TV"
  },
  {
   "id": 180431825,
@@ -963,6 +993,21 @@
   "sourceName": "thekabultribune.com"
  },
  {
+  "id": 28318457,
+  "cat": "districts",
+  "title": "11 terrorists killed in North Waziristan operation: ISPR",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Business Recorder",
+  "time": "16 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wWXNmQ3RST2hoV1NMQVhMajBXSV8ycncydVBnSGJlUHRMVWxMdG5XNkZfVEVJQTh5MzQwazF5cW5uTEU4OWp3c2ZFNE92dEZt0gFWQVVfeXFMT0YtMW9BVmlkM1hXVnNOaERVd3c4enUtWWN3Y0xtTUVvbk1HYVY5ODZjVGV3N2VHVjJGRmJpZzV6VWhLQjBlaGs4eUpzR3lVMm0zeURHWXc?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Business Recorder"
+ },
+ {
   "id": 169931630,
   "cat": "districts",
   "title": "Security forces kill 11 terrorists in North Waziristan, 'dislodge prevailing threat': ISPR",
@@ -976,21 +1021,6 @@
   "district": "North Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 123602833,
-  "cat": "districts",
-  "title": "Militants kill 10 civilians in southwestern Pakistan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Anadolu Ajansı",
-  "time": "16 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDN1OGQ3dERXV0VlRlJwd0lpQ292LWdzeEFsQlhYeXFuWjVyQzJCajY5WXZrTURHWnFSclRnYndSUUpqRU1lYnpfQmtUenpQQkw3NlYydVNITk9vVWUyTHJPOVdBNG5OVndWM3lMY3FiWWJUSmljQ0FOX0hxUnM5dUdOdjlZV25fUkFiRXdVX1ZYZW1DOVUxLXBJRWh1Z2s?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Anadolu Ajansı"
  },
  {
   "id": 56612263,
@@ -1053,36 +1083,6 @@
   "sourceName": "Aaj English TV"
  },
  {
-  "id": 35949912,
-  "cat": "districts",
-  "title": "Four children killed, two injured in North Waziristan house collapse",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Pakistan Today",
-  "time": "14 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTVEzMzYwV29LWk5Od2JEUE5nZWJLYUE2RVdBQ19sU002aWFteDNRdGhtcHJ3djV2MkRDMXh0WE1rbXdzdXJHQUozRlBUdWlYcUlfVkRDRnNadE1vMGNfcG85MkRFQUQzeFF0T2M0T0FvYnlPRDhfV052ZG5lY1JkTjRiUUcxdWRjVlQxaE5fS0E2UFY3Z1pJMEhCS0NDOVk1WnhlcjEtTGkwd1NmX19OSg?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Pakistan Today"
- },
- {
-  "id": 117495713,
-  "cat": "districts",
-  "title": "Four children killed as rain causes house collapse in North Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "13 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSWw2d0ZVNkJQZmExa3pRZklrbzk0RU9KR0k5bXVZV3RUa1RmUjFIN3JvbFl0RzZxR1FaMmtPV2lQbkRHTHFLaXVKRDdKcG5uU1l0REtidXJaUGZoYVlXMTVncndfNi0wbG5vbnppeWlkaXY0cHBCaFhfZlVRS2RKbnczMDV0eXB4TFBGQTlQVzdlTmlYa0tvdGpiaTFkRlhIbHdJZHNESVduVTQ?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
   "id": 263912125,
   "cat": "districts",
   "title": "Mehsud tribal elders oppose relocation of Upper South Waziristan district headquarters",
@@ -1128,21 +1128,6 @@
   "sourceName": "The Express Tribune"
  },
  {
-  "id": 183897198,
-  "cat": "districts",
-  "title": "3 children killed in IED blast in northwestern Pakistan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Anadolu Ajansı",
-  "time": "2 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLVh6WXFQRWw2cjNpVVJTREV5aEJNX1RXVS0zbG9lYzhBRm5pTzZhcXR2el9uaGFjRWZjeGx6bzMtWV9jNU1aak1MaDFPZkR5b000b2RUU2JkdlZSdG51X3FLdUl1YlFhV0c4NkNpUjBPNjBFRUlMbGJSUjRvc1ZnNW9pNzh2bGVja2VSRm1abjRtRHhCSWNaNmpDT0pXVXNCRmgw?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Anadolu Ajansı"
- },
- {
   "id": 187228001,
   "cat": "districts",
   "title": "Governor Kundi announces relief for CRBC-affected farmers, new development projects in DI Khan",
@@ -1173,19 +1158,19 @@
   "sourceName": "The Nation (Pakistan )"
  },
  {
-  "id": 25373655,
+  "id": 259731245,
   "cat": "districts",
-  "title": "22 terrorists killed in multiple K-P operations: ISPR",
+  "title": "Police SHO gunned down in DI Khan",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "19 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcWdUYmNjTXRWR1ItZkVlbUw4XzZtd0Z4RERrLXE3M1JJb3BoV05CNVRCbjFRSEx6R0pwRkhDeGwwRVk2V0pHbzlpelpoR19XS1E2UmRMMzFhdUVzMnpqNlJ4dTA4cnRZdHNwZ0VTaXUxVE9iWExOZUQzaTdiMWgtcnhRdVBEOXBDbnNENFlHTkZ1Vlk?oc=5",
+  "author": "ماخذ: Pakistan Today",
+  "time": "26 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0cUhvRnl2ZTQwTHg0Ql85c0w3MGVadGhHX1JQOWZzMUxuODAxVmlRajA5VjNPUTYxTmhEZWExblRPLXZxbFBIWWpvMnA4ODA1Zk1tbEJnUzVOTlJ6NnlON0pLQUFSSDc3dHFEdE82UUpJQ3BUcXo2dEx3?oc=5",
   "lang": "en",
-  "district": "Tank",
+  "district": "Dera Ismail Khan",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
+  "sourceName": "Pakistan Today"
  },
  {
   "id": 88215714,
@@ -1231,21 +1216,6 @@
   "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 139260666,
-  "cat": "districts",
-  "title": "Bomb Disposal Squad official martyred as IED goes off in KP's South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "8 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5peUp0bkFlam9BMmJ5d0ZXbEMtZWJMMnd4TWNJTTd4X2NoTjBEbEFWRG5lLUVfejA2YlpTSWFaSDFoSl9ZbFVpVg?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 33080028,
@@ -1308,21 +1278,6 @@
   "sourceName": "thekabultribune.com"
  },
  {
-  "id": 93046681,
-  "cat": "districts",
-  "title": "Security forces respond to unprovoked firing from Afghan border posts: DC South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "1 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWZXa1FpX2ZjUDE3Y2hiS2ZYMEtoTE1hSHNDeGR6dE03Y0FXbklwQ2JHZVRCeUhqQUFobWUxeUhqQ0lXVmJLdTJ4eW93ZnQyNXhYc3ZWbzA0UE1yajJxNnY2TEVjTy04ZUd3Z1NiZlFmY0RORWpBWm1tVVMzbkFTeTBZQ0FNTTd0YTNFa2FUMUxNc2tTQ1RfczYzelZIS2tYMjQxb1A3MGZlbU5tU2tHSFA5c2ltdw?oc=5",
-  "lang": "en",
-  "district": "South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
   "id": 79485057,
   "cat": "districts",
   "title": "Security forces target Afghan Taliban posts after unprovoked firing in South Waziristan: DC",
@@ -1336,6 +1291,21 @@
   "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Geo News"
+ },
+ {
+  "id": 93046681,
+  "cat": "districts",
+  "title": "Security forces respond to unprovoked firing from Afghan border posts: DC South Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "1 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWZXa1FpX2ZjUDE3Y2hiS2ZYMEtoTE1hSHNDeGR6dE03Y0FXbklwQ2JHZVRCeUhqQUFobWUxeUhqQ0lXVmJLdTJ4eW93ZnQyNXhYc3ZWbzA0UE1yajJxNnY2TEVjTy04ZUd3Z1NiZlFmY0RORWpBWm1tVVMzbkFTeTBZQ0FNTTd0YTNFa2FUMUxNc2tTQ1RfczYzelZIS2tYMjQxb1A3MGZlbU5tU2tHSFA5c2ltdw?oc=5",
+  "lang": "en",
+  "district": "South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
  },
  {
   "id": 207985137,
@@ -1383,21 +1353,6 @@
   "sourceName": "ARYnews.tv"
  },
  {
-  "id": 177440590,
-  "cat": "districts",
-  "title": "Pakistan will never tolerate attacks on its people, KP governor warns Afghan Taliban",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dunya News",
-  "time": "28 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaE1BQ19xWl9sdTJQZlpmVUNJUHRWd0lMalQ4V0JoR3k4alpmNHMwSXEtaFhRdGdXNG5fYnlySjhfMWpTQTFlUHFNaHc4NkpSLWIybVRNcXB1Zlo1R1E5dEd5dnhaS3l1MlpuZHE4dHZoRHh6RmVwa2xDeXBkT00wYThKUHUxVFdJNVYzVk1mTlNwU3NsdFo5VkNZbGhTel9kWGI5eU45M0tsMnBUQ0HSAVZBVV95cUxOR0RzaHhZUkI2Q1p1UEE0dDZxbnBGbmh5UWJpbTF3dDE3NDgxZ0tkR0dEd21iSWtCWjNGeVFWV3Q2TkdIQkJVUzRsTFJ0M2pkdlR1aHZqUQ?oc=5",
-  "lang": "en",
-  "district": "Lower South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dunya News"
- },
- {
   "id": 218089568,
   "cat": "districts",
   "title": "Govt notifies 48-member Area Representative and Development Council for 12 K-P districts",
@@ -1408,7 +1363,7 @@
   "time": "17 اکتوبر 2026",
   "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcG95eVlYRjdHcU1xUEZ3QmY3WURiaWwtR1dVNDRyX1FvUDNyYmZoaWIwS1lJWFJ4dTJVd21ZR3QyWDlGU1RzUlJhTmpMN0FKT2ozZ0V0RmYwalNmSjNLLWJJYThKT0hRSF90WldkSXVySS1MMGpYQ0hhamZUZmFaN0xXOEhiLWxMZHNzbEdxa09nc1dNYXpaODVkMkQ0WEp6VE5qU0lxV3Faemx1LWhPdDVrakpwSUJCLW82MVh3b19MWTg?oc=5",
   "lang": "en",
-  "district": "Upper South Waziristan",
+  "district": "Lower South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
  },
@@ -1458,6 +1413,21 @@
   "sourceName": "Dunya News"
  },
  {
+  "id": 221199855,
+  "cat": "districts",
+  "title": "Cop martyred, another injured in attack on police in KP’s Tank district",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "2 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE80bEZ6YURUaWdLY3AtQ2pxd25FWHNPQjdGNU1kNkZUREFSa1RkNGtoblZQRGNaOWhrLUxjUWl5N2JfWGxiWWpTRA?oc=5",
+  "lang": "en",
+  "district": "Tank",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
   "id": 50793399,
   "cat": "districts",
   "title": "Rally held against curfew restrictions in South Waziristan",
@@ -1469,21 +1439,6 @@
   "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE11c2YxVUFhbTU5XzhTWU5NNkFvNWtZOUFyUFdaMGhLOV9CZmttSm1IZGw0RkY1XzQ4UGtOWHlTZHE1RElTVmR6Qw?oc=5",
   "lang": "en",
   "district": "Lower South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 267832521,
-  "cat": "districts",
-  "title": "Peace committee member killed, 8 injured in IED blast in Upper South Waziristan market",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "28 اگست 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5aS2RjV1cteTVuMUZaZTZDNzFaVDlIRmdYeUlLTmZBalJoR0Jtc1VLdHBLVENMNHkxdG9UYnJ6dkpsUUdfcWs1eA?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
  },
@@ -1503,21 +1458,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 102842883,
-  "cat": "districts",
-  "title": "Policeman martyred in S. Waziristan attack",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "23 جولائی 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA4TGpCbC0tTlJTN1NiYWFPNk1YY1c0cW12bkRyRnJjYWJfd3NTRW9SS1VNRkE2cDRoREJNTnh4TGhIUU1rUzVPMw?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 239608703,
   "cat": "districts",
   "title": "Terrorist killed as security forces destroy explosive-laden vehicle intended for suicide attack in Wana: state media",
@@ -1531,66 +1471,6 @@
   "district": "Lower South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 604876,
-  "cat": "districts",
-  "title": "Tribal district breaks new ground as first woman joins Dispute Resolution Council in K-P's South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "7 جولائی 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR0Q5d2hpT1JaYnpWTjdlazJUeU5YSkk3TThWQU5MR1drRC1nb0o2eUJvTzhoVUE4alJodWxMV0wxZDBVWkQ3WjM2ZmthMXRYb1FtVHFGWlhCZUNUbFhUX0NiN3g3R2xYRUlEV1NOX3VZUzhnV3VxN1gzRER4czFWV0NlUkhubVRaTmdMVGVBaEo2VzN6UzVkWExwclJFWDZBR2Rua19oSnRvNndXemlXZGNkNWZmN2RNSEHSAcIBQVVfeXFMUDFEbGxWTGNacXl1c1Z3ZEswV2xmRkt6NFRVMGlXbmNjRXVxN0dWOGZQR2RhdkVrUy03MUVxWkJQLUpfMElGR1Zfc3RUWWtxUTVrcUhpdkFJeEpncUY1WGhKQ0RZcDdPaGpMVmJQODlqOEVZYzMycmlrZ0ZGWldMSHpOTzcweHY5WGRpai1aMkZEeVVrOHgyTERTLWVGeFVfeWpaYkh3b3B1b013N25rdzZGNzBXWHFnbWdRNjlqbW94OUE?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
-  "id": 21235342,
-  "cat": "districts",
-  "title": "PHC orders ‘fair policy’ for ex-Fata reserved seats in medical and dental colleges",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "5 جولائی 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9GNHFDaDlBOUxVVTlzeE95RUd3Y244TUtKc1ZLZDlDX0M1aW5sZ3owcDhQV0xlbklyYm1kM0NkdlJWaXVhUU55eQ?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 76320205,
-  "cat": "districts",
-  "title": "PHC seeks reply on Upper South Waziristan health plea",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Pakistan Today",
-  "time": "4 جون 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOUV4dnVKei1tNHdObVRvU2x3OFJ1Uk1OT2pLVjNEcHpUV1Y2aHVoa3M4UzhzSHRmQmV5dE1lN2ZPa1lCLWlLV0lCd1JaWFVaMUR2RGNLNk4ydXlYSjJRVVgzczhLUHdkek1ab3E5WUhEblF4ZHdMSW5zS3VnaDZJNHFZVHVaWGFEUjc3YXNUUnhnRHphU2w2ZVlWaUpnR1pBLVNlOTFDZjFtTVhCSVFHc21ZOXZJblpZaVJRVG1aU2lxY2c5?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Pakistan Today"
- },
- {
-  "id": 116623520,
-  "cat": "districts",
-  "title": "KSrelief completes distribution of 3,500 shelter NFI kits across merged districts of KP",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: RADIO PAKISTAN",
-  "time": "3 جون 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXJEZ2NOVENMdDlKM0szZVpmbnItZktJd1Zjb0RHaXdfc0RwRnlpMTlEekJCVDEwdkNJekZNaldCMzZIdkJqdzJGMkVIcjVxYWRfaVBvWjRpRWktcFpnQWNEcmJDaUl5Y29rdTZYSzJzZWxSUGJWMnpDMGttRXBycTloMDFEOG9ha0J5Xy1qTGRrM2RxVktIQjNLX3lROS1mcmJjZ2hsSHJaSlEtdWRZTlRIZw?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "RADIO PAKISTAN"
  }
 ];
 })();
