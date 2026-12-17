@@ -33,19 +33,34 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 138519302,
+  "id": 186927977,
   "cat": "breaking",
-  "title": "سعودی عرب کے جازان صوبے میں حوثیوں کا پاور پلانٹ پر حملہ",
-  "sum": "واقعے میں کسی جانی نقصان کی اطلاع نہیں ملی",
+  "title": "Saudi Arabia, Qatar, UAE condemn deadly Israeli attack on UNDOF facility in southern Syria",
+  "sum": "Riyadh, Doha and Abu Dhabi condemn the attack, which killed four Nepalese peacekeepers and wounded several others",
   "img": "",
-  "body": "واقعے میں کسی جانی نقصان کی اطلاع نہیں ملی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
+  "body": "Riyadh, Doha and Abu Dhabi condemn the attack, which killed four Nepalese peacekeepers and wounded several others |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
   "time": "17 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2849902/saudi-authorities-say-houthi-projectile-struck-power-plant-in-jazan-province-2849902",
-  "lang": "ur",
+  "sourceUrl": "https://tribune.com.pk/story/2646037/saudi-arabia-qatar-uae-condemn-deadly-israeli-attack-on-undof-facility-in-southern-syria",
+  "lang": "en",
   "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
+ },
+ {
+  "id": 52085100,
+  "cat": "politics",
+  "title": "UNGA adopts Pakistan-led resolution on peoples’ right to self-determination, including those under foreign occupation",
+  "sum": "The United Nations General Assembly (UNGA) has adopted by consensus a Pakistan-sponsored resolution reaffirming the “inalienable” right to self-determination, including for people subjected to colonial, foreign and alien occupation, the Foreign Office (FO) said on Thursday. In a statement, the FO said the resolution was titled “Universal Realisation of the Right of Peoples to Self-Determination”…",
+  "img": "https://i.dawn.com/large/2021/12/61bcc439eeff9.jpg",
+  "body": "The United Nations General Assembly (UNGA) has adopted by consensus a Pakistan-sponsored resolution reaffirming the “inalienable” right to self-determination, including for people subjected to colonial, foreign and alien occupation, the Foreign Office (FO) said on Thursday. In a statement, the FO said the resolution was titled “Universal Realisation of the Right of Peoples to Self-Determination”… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2051877/unga-adopts-pakistan-led-resolution-on-peoples-right-to-self-determination-including-those-under-foreign-occupation",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  },
  {
   "id": 169988462,
@@ -132,21 +147,6 @@
   "author": "ماخذ: Dawn",
   "time": "17 دسمبر 2026",
   "sourceUrl": "https://www.dawn.com/news/2051862/airspace-ban-on-indian-aircraft-extended-till-jan-24",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 211214831,
-  "cat": "weather",
-  "title": "Five global events that will shape politics, climate and sport in 2027",
-  "sum": "Things are set to heat up in 2027. From rising temperatures to Democratic control of the US Congress to another total solar eclipse, here are five events to look out for in the coming year. El Nino in a hotter world The current El Nino warming pattern is the strongest ever observed, according to the World Meteorological Organisation, and is expected to push temperatures to new record highs next…",
-  "img": "https://i.dawn.com/large/2026/12/17104746d80f754.webp",
-  "body": "Things are set to heat up in 2027. From rising temperatures to Democratic control of the US Congress to another total solar eclipse, here are five events to look out for in the coming year. El Nino in a hotter world The current El Nino warming pattern is the strongest ever observed, according to the World Meteorological Organisation, and is expected to push temperatures to new record highs next… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2051845/five-global-events-that-will-shape-politics-climate-and-sport-in-2027",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
@@ -333,6 +333,51 @@
   "sourceName": "Geo News"
  },
  {
+  "id": 10597729,
+  "cat": "pakistan",
+  "title": "ٹرمپ نے ایپسٹین فائلز سے متعلق بل کو قانون بننے سے 20 منٹ قبل ویٹو کر دیا",
+  "sum": "امریکی صدر ڈونلڈ ٹرمپ نے جیفری ایپسٹین سے متعلق مزید دستاویزات جاری کرنے کا بل قانون بننے سے صرف 20 منٹ قبل ویٹو کر دیا ہے۔ ٹرمپ کا کہنا ہے کہ یہ بل غیر آئینی ہے اور اس سے متاثرین اور گواہوں کی شناخت ظاہر ہونے کا خطرہ ہے۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21f4/live/ed501d20-fa0f-11f1-9bd3-41cc38a77406.jpg",
+  "body": "امریکی صدر ڈونلڈ ٹرمپ نے جیفری ایپسٹین سے متعلق مزید دستاویزات جاری کرنے کا بل قانون بننے سے صرف 20 منٹ قبل ویٹو کر دیا ہے۔ ٹرمپ کا کہنا ہے کہ یہ بل غیر آئینی ہے اور اس سے متاثرین اور گواہوں کی شناخت ظاہر ہونے کا خطرہ ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c64gn14x53dxt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
+  "id": 220642751,
+  "cat": "punjab",
+  "title": "حافظ نعیم کا پنجاب میں بلدیاتی انتخابات ملتوی کرنے کے فیصلے کو چیلنج کرنے کا اعلان",
+  "sum": "انتخابات ملتوی ہونا مریم نواز حکومت کی عوام دشمنی ہے، یہ لوگ عدالتوں کے پیچھے چھپ کر جمہوریت پر ڈاکا ڈالتے ہیں، حافظ نعیم",
+  "img": "",
+  "body": "انتخابات ملتوی ہونا مریم نواز حکومت کی عوام دشمنی ہے، یہ لوگ عدالتوں کے پیچھے چھپ کر جمہوریت پر ڈاکا ڈالتے ہیں، حافظ نعیم |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2849937/hafiz-naeem-announces-challenge-to-the-decision-to-postpone-local-government-elections-in-punjab-2849937",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 72436923,
+  "cat": "politics",
+  "title": "اسرائیل کے خلاف نسل کشی کا مقدمہ دائر کرنے پر امریکا نے ہمیں جی20 اجلاس سے خارج کیا، جنوبی افریقہ",
+  "sum": "امریکا کو جنوبی افریقہ کا عالمی عدالتِ انصاف میں اسرائیل کے خلاف مقدمہ دائر کرنا پسند نہیں آیا، وزیر خارجہ",
+  "img": "",
+  "body": "امریکا کو جنوبی افریقہ کا عالمی عدالتِ انصاف میں اسرائیل کے خلاف مقدمہ دائر کرنا پسند نہیں آیا، وزیر خارجہ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2849933/south-africa-says-genocide-case-against-israel-behind-its-exclusion-from-g20-summit-2849933",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
   "id": 144876522,
   "cat": "pakistan",
   "title": "PADEL: THE STRATEGY BEHIND PADEL",
@@ -348,21 +393,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 10597729,
-  "cat": "pakistan",
-  "title": "فیروز پور سیکٹر میں مبینہ دراندازی کی کوشش کے دوران ہلاک ہونے والے شخص سے پاکستانی شناختی کارڈ ، کرنسی برآمد ہوئے: انڈین بی ایس ایف",
-  "sum": "انڈیا کی بارڈر سکیورٹی فورس (بی ایس ایف) نے پاکستان، انڈیا سرحد کے فیروزپور سیکٹر سے مبینہ دراندازی کی کوشش ناکام بنانے اور ایک مشتبہ شخص کو ہلاک کرنے کا دعویٰ کیا ہے۔ بی ایس ایف کے مطابق ہلاک ہونے والے شخص سے پاکستانی شناختی کارڈ اور کرنسی برآمد ہوئی ہے۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e20a/live/9d17b380-fa06-11f1-9bd3-41cc38a77406.jpg",
-  "body": "انڈیا کی بارڈر سکیورٹی فورس (بی ایس ایف) نے پاکستان، انڈیا سرحد کے فیروزپور سیکٹر سے مبینہ دراندازی کی کوشش ناکام بنانے اور ایک مشتبہ شخص کو ہلاک کرنے کا دعویٰ کیا ہے۔ بی ایس ایف کے مطابق ہلاک ہونے والے شخص سے پاکستانی شناختی کارڈ اور کرنسی برآمد ہوئی ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c64gn14x53dxt?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
- },
- {
   "id": 82459720,
   "cat": "pakistan",
   "title": "پاکستانی فوج کے ہتھیار ڈالنے کی تقریب سے مکتی باہنی کے سربراہ جنرل عثمانی کی عدم موجودگی کا معمہ اور سازشی نظریات",
@@ -376,6 +406,36 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "BBC اردو"
+ },
+ {
+  "id": 6787876,
+  "cat": "punjab",
+  "title": "فیفا ورلڈ کپ 2030: چھ میزبان ممالک کو براہ راست رسائی مل گئی",
+  "sum": "اس فیصلے کے بعد جنوبی امریکا سے ورلڈ کپ میں آٹھ ٹیموں کی شرکت کا امکان پیدا ہوگیا ہے",
+  "img": "",
+  "body": "اس فیصلے کے بعد جنوبی امریکا سے ورلڈ کپ میں آٹھ ٹیموں کی شرکت کا امکان پیدا ہوگیا ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2849931/fifa-confirms-all-six-2030-world-cup-host-nations-will-qualify-automatically-2849931",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 56403112,
+  "cat": "pakistan",
+  "title": "حماس کا امن کونسل پر اسرائیلی خلاف ورزیوں کو نظر انداز کرکے غزہ پر دباؤ ڈالنے کا الزام",
+  "sum": "جنگ بندی معاہدے پر دستخط کے بعد سے اسرائیلی کارروائیوں میں غزہ کے 1,750 سے زائد فلسطینی جاں بحق ہوچکے ہیں",
+  "img": "",
+  "body": "جنگ بندی معاہدے پر دستخط کے بعد سے اسرائیلی کارروائیوں میں غزہ کے 1,750 سے زائد فلسطینی جاں بحق ہوچکے ہیں |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2849930/hamas-accuses-peace-council-of-pressuring-gaza-while-ignoring-israeli-ceasefire-violations-2849930",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 99074820,
@@ -451,21 +511,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 62921450,
-  "cat": "pakistan",
-  "title": "Trump vetoes Epstein files transparency bill minutes before deadline",
-  "sum": "United States President Donald Trump vetoed a bill on Wednesday night which would have forced the release of more files on sex offender Jeffrey Epstein minutes before a midnight deadline in which it would become law. The Epstein Files Transparency Act II would have automatically passed into law early on Thursday if Trump took no action, but the president’s veto now poses a potentially damaging…",
-  "img": "https://i.dawn.com/large/2026/12/171050358232761.webp",
-  "body": "United States President Donald Trump vetoed a bill on Wednesday night which would have forced the release of more files on sex offender Jeffrey Epstein minutes before a midnight deadline in which it would become law. The Epstein Files Transparency Act II would have automatically passed into law early on Thursday if Trump took no action, but the president’s veto now poses a potentially damaging… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2051846/trump-vetoes-epstein-files-transparency-bill-minutes-before-deadline",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 190783082,
@@ -556,21 +601,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 120927063,
-  "cat": "districts",
-  "title": "National T20 Cup Silver to begin from tomorrow",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3VhMW9IX1RVRDZkaGRuZURrdmY0ZElTMnNWZ2VDZ1FDSGl2ZXB2T0RweXQwdU55RjMzN01Zd0M3elROM0JfSktRZi1hN1FyR0FNRjhNb0NZSXJtblFRTzBXRXJmbFdxQXFkNHlBUkJfVl8zRFpVSTY3bWlfc0ZrSExqVnZhUjcy0gGQAUFVX3lxTFBZVHdPM25RQjAyVDFKZkpVODhodUV2OWxnTVFaeFktMGJzcm0wYUEtZHBNZUxiT3hoN2Jibl9TWC1BcFJIVVQ2SWRrQ0tLS0xtQjMwaGxMRWlYYmVyVTkyaV9WU2VKT1IyejRoeXJSNENsX3ZGMzd0cHdtVVpHb3h6SEJyNV9abTZOR1JJcHp0dw?oc=5",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
  },
  {
   "id": 10774417,
@@ -693,6 +723,21 @@
   "sourceName": "انڈیپنڈنٹ اردو"
  },
  {
+  "id": 138519302,
+  "cat": "pakistan",
+  "title": "سعودی عرب کے جازان صوبے میں حوثیوں کا پاور پلانٹ پر حملہ",
+  "sum": "واقعے میں کسی جانی نقصان کی اطلاع نہیں ملی",
+  "img": "",
+  "body": "واقعے میں کسی جانی نقصان کی اطلاع نہیں ملی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2849902/saudi-authorities-say-houthi-projectile-struck-power-plant-in-jazan-province-2849902",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
   "id": 108113582,
   "cat": "pakistan",
   "title": "کنگ چارلز کا سر قلم کرنے کی دھمکی دینے والے نوجوان کو 20 سال قید کی سزا",
@@ -721,66 +766,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "انڈیپنڈنٹ اردو"
- },
- {
-  "id": 256763737,
-  "cat": "politics",
-  "title": "مومنہ اقبال ہراسگی کیس، ثاقب چڈھر اور اہلیہ چالان میں بے گناہ قرار",
-  "sum": "جوڈیشل مجسٹریٹ نعیم وٹو نے مومنہ اقبال کو 18 دسمبر کو ذاتی حیثیت میں عدالت طلب کر لیا۔",
-  "img": "",
-  "body": "جوڈیشل مجسٹریٹ نعیم وٹو نے مومنہ اقبال کو 18 دسمبر کو ذاتی حیثیت میں عدالت طلب کر لیا۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2849897/momina-iqbal-harassment-case-saqib-chadhar-and-wife-declared-innocent-in-challan-2849897",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 162644271,
-  "cat": "pakistan",
-  "title": "رونالڈو پر نوجوان اسٹیورڈ کا مذاق اڑانے کا الزام، نوجوان نے خاموشی توڑ دی",
-  "sum": "رپورٹس کے مطابق مہند نامی نوجوان اسٹیورڈ نے اس واقعے پر مایوسی کا اظہار کیا ہے",
-  "img": "",
-  "body": "رپورٹس کے مطابق مہند نامی نوجوان اسٹیورڈ نے اس واقعے پر مایوسی کا اظہار کیا ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2849894/cristiano-ronaldo-accused-of-body-shaming-over-joke-about-steward-hes-short-and-fat-2849894",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 173034534,
-  "cat": "pakistan",
-  "title": "بلی آئلش کا نیا ہیئر اسٹائل توجہ کا مرکز، 2027 کا فیشن ٹرینڈ بننے کا امکان",
-  "sum": "گلوکارہ نے انسٹاگرام پر اپنے نئے ہیئر اسٹائل کی تصاویر شیئر کیں جن میں وہ چھوٹے اور لیئرڈ بالوں کے ساتھ نظر آئیں۔",
-  "img": "",
-  "body": "گلوکارہ نے انسٹاگرام پر اپنے نئے ہیئر اسٹائل کی تصاویر شیئر کیں جن میں وہ چھوٹے اور لیئرڈ بالوں کے ساتھ نظر آئیں۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2849892/billie-eilishs-new-hairstyle-becomes-the-center-of-attention-likely-to-become-a-2027-fashion-trend-2849892",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 234064747,
-  "cat": "sports",
-  "title": "’گولڈ فارمنگ‘: چینی کمپنیاں جو ویڈیو گیم کھیلنے کے لیے نوجوانوں کو بھاری معاوضے دے رہی ہیں",
-  "sum": "حالیہ برسوں میں آن لائن ویڈیو گیمز کی مقبولیت میں ایک جانب جہاں بے پناہ اضافہ ہوا ہے وہیں اب یہ پیسے کمانے کا ذریعہ بھی بن رہا ہے۔ گولڈ فارمنگ کا کاروبار ہے کیا اور ویڈیو گیمز کھیلنے والے کتنا کما رہے ہیں؟",
-  "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de30/live/0b4bd940-f42a-11f1-a177-cdd300155b36.png",
-  "body": "حالیہ برسوں میں آن لائن ویڈیو گیمز کی مقبولیت میں ایک جانب جہاں بے پناہ اضافہ ہوا ہے وہیں اب یہ پیسے کمانے کا ذریعہ بھی بن رہا ہے۔ گولڈ فارمنگ کا کاروبار ہے کیا اور ویڈیو گیمز کھیلنے والے کتنا کما رہے ہیں؟ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.com/urdu/articles/cw0533mp5136o?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
  },
  {
   "id": 115229723,
@@ -903,22 +888,22 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 101267736,
+  "id": 58243284,
   "cat": "districts",
-  "title": "11 terrorists killed in Waziristan IBO",
+  "title": "Cop hurt in Peshawar polio team attack",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
+  "author": "ماخذ: Dawn",
   "time": "17 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMmw4eFNreU9YMmZZcVZ6aFFmal9LT2pNdnVkMFhyRmJuQ0Q5aEJINld4X0U5RjQ5RGlJa2cwVXhhcHV1aGM3OU1RcmQ0NlJ0cGZSSVAzY0dMdUZXVWxDVjRlSlRxRVBxU1pZb0ZnbUdwOXpfVzdjWUFwVWhLRVp1M9IBiAFBVV95cUxORHY5eWNVai04MjlmYUR4cVJ0LWpBLXNkX1RDLXJ2REJUVDdKVzgzeThFQXNPeGkxRUxoVDFiYUl2VF9LdHN3QWt0Q3oxSHBHN0RBZmR4SGZUcmIzSXZaY1oyWGtVX2lDSVlUa2Y1d2hIejB6VlZKRHk4SWQtSS1xT0ZTTVU3ZkI4?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfMFo5NU5iTWNFWUJYVXdNM0hJcm5PNlgyVTNyei1qWkNSV3d2OFJ3QkNXaTFzbU90a2tzeC04NWltRDdXbk92YU9JZDRJbWR5U0FqVmMzV2liQm42eXo4aUNwaXhBTzJ4dVd2NHZJbnp0bkRkZUhRWFBGTlU?oc=5",
   "lang": "en",
-  "district": "North Waziristan",
+  "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
+  "sourceName": "Dawn"
  },
  {
-  "id": 191187549,
+  "id": 198817636,
   "cat": "districts",
   "title": "11 terrorists killed in N Waziristan IBO",
   "sum": "",
@@ -926,7 +911,7 @@
   "body": "Read the full story at the original source →",
   "author": "ماخذ: Business Recorder",
   "time": "17 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeXlkRlo5VHp2TVV2VjdfOEwwdVdSTXRqMGFVUTJwdnBEdHFlRzFQRkU5N3o4UlcyTTBoeUpUaTVidWpPRllTVFltYkJpaTZtQ1FmT0YxVWJaLWdXbXhFNXhHY1I0Vm1OZmxsclhPM0ZsQWJlZ1NWVDhwZDc0a09EdENnSHk1eGPSAVZBVV95cUxPV2FVTXYzcHJEblJ3WHFFb0t4Q015eUhDRWg4dWhBeVZOZE9EdVhuNW9mTnR3LXlCY1YzdmxlTGZtQWpEbEFMeWRwT2pTbFBOdWVUY19Wdw?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zMnFfbXRtT2ZuWnRTbW80emduYXNzWTQxR1hidVN5UGxFeVd0QzJWazRPYkVCd3dUeXFqbzNoOTVYbExjaEVMUkdRSDlabENJ0gFWQVVfeXFMT1dhVU12M3ByRG5Sd1hxRW9LeENNeXlIQ0VoOHVoQXlWTmRPRHVYbjVvZk50dy15QmNWM3ZsZUxmbUFqRGxBTHlkcE9qU2xQTnVlVGNfVnc?oc=5",
   "lang": "en",
   "district": "North Waziristan",
   "linkText": "Read the full story at the original source →",
@@ -1023,6 +1008,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 123602833,
+  "cat": "districts",
+  "title": "Militants kill 10 civilians in southwestern Pakistan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Anadolu Ajansı",
+  "time": "16 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDN1OGQ3dERXV0VlRlJwd0lpQ292LWdzeEFsQlhYeXFuWjVyQzJCajY5WXZrTURHWnFSclRnYndSUUpqRU1lYnpfQmtUenpQQkw3NlYydVNITk9vVWUyTHJPOVdBNG5OVndWM3lMY3FiWWJUSmljQ0FOX0hxUnM5dUdOdjlZV25fUkFiRXdVX1ZYZW1DOVUxLXBJRWh1Z2s?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Anadolu Ajansı"
+ },
+ {
   "id": 56612263,
   "cat": "districts",
   "title": "Police official among three killed in Dera attack",
@@ -1068,6 +1068,21 @@
   "sourceName": "The Nation (Pakistan )"
  },
  {
+  "id": 117232034,
+  "cat": "districts",
+  "title": "Three terrorists killed in Bajaur, Tank operations; CTD official martyred",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Aaj English TV",
+  "time": "14 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdVo1YnJUY3pEYkd1VnZUeGU4S2RzTTN1SE1kWEFxbkVhTGFpU21xVl93WEFpelBralZfVFhwY2pqLVRkMnItSmhzZ2NEVHo1Y1Y3cGJKWUNMOXVsb3IxS3N2WlNlNGx2MTNiNmVZbWhvWGtmb2ZPUWc5M1NmUGNncmcwQ1VYX0czUG8yUkJqYjFHTlZXcWJuV0xxRHRSMjJkWTk0U1Q0dkdPZjZMYlHSAVNBVV95cUxPVnVKRm1mYWN3NTRLVlZ4bUZVTXRvNmZWc1dzVE1qZFlLVVJIYTVHR29kT1FhV3RiVEpmZVEta01tWW1oU2RJY2tWWlJvTzFDa3hDUQ?oc=5",
+  "lang": "en",
+  "district": "Tank",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Aaj English TV"
+ },
+ {
   "id": 263912125,
   "cat": "districts",
   "title": "Mehsud tribal elders oppose relocation of Upper South Waziristan district headquarters",
@@ -1096,6 +1111,21 @@
   "district": "Dera Ismail Khan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "HUM News English"
+ },
+ {
+  "id": 187524318,
+  "cat": "districts",
+  "title": "Policeman injured in terrorist drone attack on police post in K-P's Tank",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "7 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY3lnTFhJdXVRMThPTTFJaENQcFhGM3J5NzI5V3huTVp5THdqcmZKeEpoSU14eGo4UlZ6M1VJMXlqaVdQOHdqTklBRGdGN2tBUGJYYVM0ZndhTlZ4NzRHSWdXZUpwem9ZQlFrcklER0szY2ZoWnBjYnQ5SG52N3c2aXFYNk5veTFGX1pndXB4RGE3TUZZR2lXRlgzQ2ZwSVFPYW9vQ2tvXzB2Uk510gG0AUFVX3lxTE9FSUs3MXdPVWFjUWxlcEJvX2tDQ1hRR3hkUW8wS3g3NjJIOVlMZzc3OGVaQmVabE9sNkl5amhWaHlyMUlrYkRGS2RTUnpWcUszd1FFNjNBYkR1WmJQLWp4bkFWUk1SVXlqTHh0VU5yZV9RWndpZDlyRUYxMnJzUmJRQnNMTWF3bG1HWGIwSkFPUjhENmNaVmpKS2FoOVpnb1NlRHUtWDMzWmNZWHlaMnJrSGYzaA?oc=5",
+  "lang": "en",
+  "district": "Tank",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
  },
  {
   "id": 196945232,
@@ -1153,7 +1183,7 @@
   "time": "19 نومبر 2026",
   "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcWdUYmNjTXRWR1ItZkVlbUw4XzZtd0Z4RERrLXE3M1JJb3BoV05CNVRCbjFRSEx6R0pwRkhDeGwwRVk2V0pHbzlpelpoR19XS1E2UmRMMzFhdUVzMnpqNlJ4dTA4cnRZdHNwZ0VTaXUxVE9iWExOZUQzaTdiMWgtcnhRdVBEOXBDbnNENFlHTkZ1Vlk?oc=5",
   "lang": "en",
-  "district": "South Waziristan",
+  "district": "Tank",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
  },
@@ -1169,6 +1199,21 @@
   "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBneHUxZ09jWXlJU3dBQ3B6VENNeW5ralNSeWRHSlo4NDJEdFVzZ0lkc3NGakxaMVFKSVhfWV9pNHJ0QmhHU1FBZQ?oc=5",
   "lang": "en",
   "district": "Lower South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 201398514,
+  "cat": "districts",
+  "title": "Authorities ban gatherings in five districts of KP for 30 days, citing law and order situation",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "15 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE04ZUNvak5VV190ZU5zVnpMWThqSENUNTl5MUZJeFQza1h1Mkd5c2ZJUENRVS0tbnhWVUFBSUlYLVEwcmhVTzlZUg?oc=5",
+  "lang": "en",
+  "district": "Tank",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
  },
@@ -1218,6 +1263,36 @@
   "sourceName": "The Express Tribune"
  },
  {
+  "id": 157619391,
+  "cat": "districts",
+  "title": "Army foils TTP infiltration attempt in Kurram, retaliates to 'unprovoked' Afghan firing: state media",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "5 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcmx1TE9IRldMRnRDM2lKa1VHa2thMm5uNXljb2xheFBrdFlBdUtpR1hkWFg4cEx0TThabUlVQVUtS01VV18wNHVpZEtIQTNZRUNoU2hOX2cxWHExUF9Pb3NSMXBENE1fMHRpVVNmOFIwOHpRTmQ1TGo0LVFQbi1TWFdLVmpPQnF6ZmktUlZab2NGSW9ZRDhMeEp6cDl4Mk9ZV1ZUNjNmZ2dSeFE5eW9jYl9qNHMxbmVabkVLUDVjV0JOSWZNTFRPVHJ0alFCZw?oc=5",
+  "lang": "en",
+  "district": "Lower South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 187710951,
+  "cat": "districts",
+  "title": "Four polio workers abducted in KP’s Tank district",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Pakistan Today",
+  "time": "3 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNEJrWUdWMzhYd1V0TWp3NmRBaklRaTd5STNkbTc3SlA3dllXY2U0M0c0V0NqSzRMOHRzWWdiLUFqejVRUmd2WWZvX3Z6d3d2cFFySDlGZzU4OEw5MmExM1Zjb3liMEpmdmdod2lvVzM1N1pQQ05oUWFsVWFCbFB4cEpoY002cHZybnhUaE9zc0ZYU2xpcHJB?oc=5",
+  "lang": "en",
+  "district": "Tank",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Pakistan Today"
+ },
+ {
   "id": 177682623,
   "cat": "districts",
   "title": "Pakistan retaliates after Afghan Taliban open fire on border posts in South Waziristan",
@@ -1261,6 +1336,21 @@
   "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 79485057,
+  "cat": "districts",
+  "title": "Security forces target Afghan Taliban posts after unprovoked firing in South Waziristan: DC",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Geo News",
+  "time": "1 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTTVjOUNtVGxWb05yV29BYTEyMGNsODRBekk3UDctQWMzb0ZDdjZFN2d5SkdPa2ZiNjhrT1hiSEZ1TUdNSXQwVmdoQzAzU09iT0JfYkVmM3Rlbjd3bHNUcFVnYTQ5NWhDMnV3aEo3cjBIR0poNlFOcV9UT0piUm0zcGFETndBa3N5Z21mcWJIX050WC1fb0oyc2hJLVJvbUVBeWdZcVRnOWl0VDR5cmluSVNldkwwd3RMT194d1FmNDFmZw?oc=5",
+  "lang": "en",
+  "district": "South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Geo News"
  },
  {
   "id": 207985137,
@@ -1338,6 +1428,36 @@
   "sourceName": "The Express Tribune"
  },
  {
+  "id": 235185738,
+  "cat": "districts",
+  "title": "Khyber Pakhtunkhwa in governor’s hands after Centre slaps emergency",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "12 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE41V3MxZFNFbWVPYjY4RURhMGNRaDNYLUpnZ3hOOGl1Rm5ja2RFNnp1SUxKTGZIeHNMRXF5cmNOd080QVF1SFJmbQ?oc=5",
+  "lang": "en",
+  "district": "Tank",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 91723914,
+  "cat": "districts",
+  "title": "ECP director general martyred in K-P’s Tank after gun attack",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "10 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZnRtMVZ3R2t3WThoclNKaEJUa080NW5Ea21CTXJEeW5YaVdMSnlCLXA5OTdfeDd5UG92cjBya2c1cjdfeGZXd0NNeUNpRFR4SXRiTG0wQzBUYXgxQzRVNmNpQ3RnRm9XUGZpSnJxc2NXcVN2d1pPYUtCVTRUYVA1UWV3TDJ4bGswOTJtMldkYnpUU1J3VndLMUhjVF8?oc=5",
+  "lang": "en",
+  "district": "Tank",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
   "id": 135867059,
   "cat": "districts",
   "title": "Section 144 imposed in parts of KP amid security concerns",
@@ -1348,7 +1468,7 @@
   "time": "4 اکتوبر 2026",
   "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSzJ3OERzdGQtYkxzLVRTVlJSM1F1aGQydk1HNm0zVmJVSnNZMmp5Rk9UamxUdldJR0pVaDNDYkdvSHhyMXo0Qkl2Z2pnS1pyRno5WmlTcWdyZUNwNjlUZFl4SU9JbU4wMi14WV9ZNEMtUmhGOEdHZUpPY2V1TkRwM2lYdGlEY1ZnVEVpY0hFMTc4MElGWThZN3RMbkMxUdIBVkFVX3lxTE5DSnlLaE9NbDZ3eWNwWlZnZWVfOGRUWmxBcVBUQm4tLWZMSG5jRWM4aEgtd1NaandUTGt3QTN0ak9TdVBkRG9PNnZGUzlRU09RY0RpQkx3?oc=5",
   "lang": "en",
-  "district": "Upper South Waziristan",
+  "district": "Tank",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dunya News"
  },
@@ -1396,21 +1516,6 @@
   "district": "Lower South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 253866262,
-  "cat": "districts",
-  "title": "Cleric dies in suspected Wana bomb attack",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Pakistan Today",
-  "time": "3 اگست 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNejJyRzR5eE00bWVLNklETnVMRjIwbFZJS2tybzdHQUxTQmM3Q0Z1blBiZEdJZEdXR2hQZEdqSU5yUHpHcERGbURpQ3plckZVYWlRXzZlcUFhenBUTTYteFpreEdmbGlJQXllcHZLb19zemNqWkFYaUVmYWhKUWhVU0dQRFFoelhrRTZjMS1xQUZUUnlZN1lMS3NZQ3JVQzFMT2YzOQ?oc=5",
-  "lang": "en",
-  "district": "Lower South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Pakistan Today"
  },
  {
   "id": 102842883,
@@ -1471,6 +1576,21 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Pakistan Today"
+ },
+ {
+  "id": 116623520,
+  "cat": "districts",
+  "title": "KSrelief completes distribution of 3,500 shelter NFI kits across merged districts of KP",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: RADIO PAKISTAN",
+  "time": "3 جون 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXJEZ2NOVENMdDlKM0szZVpmbnItZktJd1Zjb0RHaXdfc0RwRnlpMTlEekJCVDEwdkNJekZNaldCMzZIdkJqdzJGMkVIcjVxYWRfaVBvWjRpRWktcFpnQWNEcmJDaUl5Y29rdTZYSzJzZWxSUGJWMnpDMGttRXBycTloMDFEOG9ha0J5Xy1qTGRrM2RxVktIQjNLX3lROS1mcmJjZ2hsSHJaSlEtdWRZTlRIZw?oc=5",
+  "lang": "en",
+  "district": "Upper South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "RADIO PAKISTAN"
  }
 ];
 })();
