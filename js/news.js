@@ -2,6 +2,22 @@
 (function () {
   window.NEWS = [
  {
+  "id": 231372007,
+  "cat": "breaking",
+  "title": "کراچی، گودام میں کام کے دوران سر پر پنکھا لگنے سے نوجوان جاں بحق",
+  "sum": "متوفی کی شناخت 22 سالہ زوہیب کے نام سے کی گئی",
+  "img": "",
+  "body": "متوفی کی شناخت 22 سالہ زوہیب کے نام سے کی گئی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850012/karachi-youth-dies-after-being-hit-on-the-head-by-a-fan-while-working-in-a-warehouse-2850012",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو",
+  "hero": true
+ },
+ {
   "id": 115788497,
   "cat": "breaking",
   "title": "کراچی، بن قاسم شاہ ٹاؤن میں فائرنگ سے شدید زخمی شخص دوران علاج زندگی کی بازی ہار گیا",
@@ -14,8 +30,7 @@
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو",
-  "hero": true
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 207777632,
@@ -33,19 +48,34 @@
   "sourceName": "Pakistan Today"
  },
  {
-  "id": 187802124,
-  "cat": "breaking",
-  "title": "Three terrorists killed in joint CTD, army operation in Peshawar",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
+  "id": 141445916,
+  "cat": "politics",
+  "title": "ارکان اسمبلی کو گرفتاری سے استثنیٰ دینے والا 2026 کا قانون منسوخ",
+  "sum": "ارکان اسمبلی کو گرفتاری سے استثنیٰ دینے والا 2026 کا قانون منسوخ، اسپیکر اور ڈپٹی اسپیکر کی خصوصی مراعات سے متعلق ایکٹ بھی ختم کردیا...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-18/b_1642986_041300_updates.jpg",
+  "body": "ارکان اسمبلی کو گرفتاری سے استثنیٰ دینے والا 2026 کا قانون منسوخ، اسپیکر اور ڈپٹی اسپیکر کی خصوصی مراعات سے متعلق ایکٹ بھی ختم کردیا... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
   "time": "18 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT0REY09mRkdtYVk5TEQ2MVVqdHRJSTRNTEJkbDdqUy1kVElYUl9jWTVoV1VqZ0xEN3RCVzV3LTRWcUpISkhQMVdXV1lhX3pOekxEOGdEQW5ldHNmS0tYUEJkTk5fdXYya0d0dHBMSlZtcVpuTFNqZ3BXU3hBbVZGZFhBMDJFeFJZenhEMnZzNTZnZFg4SEUzOGJVXzEzTWxBZ0E?oc=5",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
+  "sourceUrl": "https://jang.com.pk/news/1642986",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
+ },
+ {
+  "id": 187926141,
+  "cat": "pakistan",
+  "title": "اسرائیلی آباد کاریاں بین الاقوامی قانون کی صریح خلاف ورزی ہیں، پاکستان",
+  "sum": "اقوامِ متحدہ میں پاکستان کے مستقل مندوب سید حیدر شاہ نے کہا ہے کہ اسرائیلی آباد کاریاں بین الاقوامی قانون کی صریح خلاف ورزی اور دو...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-18/b_1642948_035129_updates.jpg",
+  "body": "اقوامِ متحدہ میں پاکستان کے مستقل مندوب سید حیدر شاہ نے کہا ہے کہ اسرائیلی آباد کاریاں بین الاقوامی قانون کی صریح خلاف ورزی اور دو... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "18 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1642948",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
  },
  {
   "id": 86919612,
@@ -108,21 +138,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 205104960,
-  "cat": "sindh",
-  "title": "Police say sister-in-law of former chief justice Gulzar Ahmed found dead in Karachi",
-  "sum": "KARACHI: A sister-in-law of a former chief justice of Pakistan was found dead in Karachi’s Delhi Colony on Thursday, according to the deputy inspector general (DIG) for District South, Syed Asad Raza. He said the body of a 62-year-old woman was recovered from an apartment on the third floor near Shamim Masjid with a dupatta around her neck. He identified the deceased as Shabana Yunus, the…",
-  "img": "https://i.dawn.com/large/2021/01/5ff3ef90ae1e3.jpg",
-  "body": "KARACHI: A sister-in-law of a former chief justice of Pakistan was found dead in Karachi’s Delhi Colony on Thursday, according to the deputy inspector general (DIG) for District South, Syed Asad Raza. He said the body of a 62-year-old woman was recovered from an apartment on the third floor near Shamim Masjid with a dupatta around her neck. He identified the deceased as Shabana Yunus, the… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2051924/police-say-sister-in-law-of-former-chief-justice-gulzar-ahmed-found-dead-in-karachi",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 10597729,
   "cat": "pakistan",
   "title": "ایپسٹین فائلز بل: امریکی کانگریس میں ٹرمپ کا ویٹو مسترد، وائٹ ہاؤس نے نیا قانون ’غیر آئینی‘ قرار دے دیا",
@@ -138,19 +153,19 @@
   "sourceName": "BBC اردو"
  },
  {
-  "id": 115871624,
-  "cat": "politics",
-  "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Washington Post",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUE90aXplcjRMNUJHZVFVZVpQTGd5TjV2aG12Q0xqVnlKbkJ0UUxwU3phX2JPZlN2OW5NakRIeXo3bUJiNW5SSlBaTkZUTUNQV3BMRENxWlpGM1RUMFNnWU5GUVRBampEUGtkMG9FdUhobG53c19oWS1YaUJyTTh3cmZ2VWxSZS10SHJfWlRMUUxrbm42S3J3VUJkOC1reWNTVXR3T3J1SW8xeHM5Z2lyLW0zeWtWYkJpbXFqeW5WcW9mZw?oc=5",
+  "id": 205104960,
+  "cat": "sindh",
+  "title": "Police say sister-in-law of former chief justice Gulzar Ahmed found dead in Karachi",
+  "sum": "KARACHI: A sister-in-law of a former chief justice of Pakistan was found dead in Karachi’s Delhi Colony on Thursday, according to the deputy inspector general (DIG) for District South, Syed Asad Raza. He said the body of a 62-year-old woman was recovered from an apartment on the third floor near Shamim Masjid with a dupatta around her neck. He identified the deceased as Shabana Yunus, the…",
+  "img": "https://i.dawn.com/large/2021/01/5ff3ef90ae1e3.jpg",
+  "body": "KARACHI: A sister-in-law of a former chief justice of Pakistan was found dead in Karachi’s Delhi Colony on Thursday, according to the deputy inspector general (DIG) for District South, Syed Asad Raza. He said the body of a 62-year-old woman was recovered from an apartment on the third floor near Shamim Masjid with a dupatta around her neck. He identified the deceased as Shabana Yunus, the… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2051924/police-say-sister-in-law-of-former-chief-justice-gulzar-ahmed-found-dead-in-karachi",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "The Washington Post"
+  "sourceName": "Dawn"
  },
  {
   "id": 237662178,
@@ -183,6 +198,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 161163815,
+  "cat": "pakistan",
+  "title": "French Envoy to Pakistan Jean-Noel Poirier calls on Aurangzeb",
+  "sum": "French Envoy to Pakistan Jean-Noel Poirier calls on Aurangzeb",
+  "img": "",
+  "body": "French Envoy to Pakistan Jean-Noel Poirier calls on Aurangzeb |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2646108/french-envoy-to-pakistan-jean-noel-poirier-calls-on-aurangzeb",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
+ },
+ {
   "id": 215886078,
   "cat": "politics",
   "title": "Over 1,000 foreign nationals arrested in cybercrime cases, Tallal Chaudry tells NA",
@@ -196,21 +226,6 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 188435077,
-  "cat": "pakistan",
-  "title": "A day of Republican defiance exposes the limits of Trump's power",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Reuters",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVjhWM3NZYktldU5kN1QzQlh2X05YSmhEcGlhTldXdWYxWmN1cUw1X0dVRlN4MWE4YVNQd3BzNDdYblZQS2tfT2RPcV9nbHBFQkJjODExZWliQWJnVkRXYTdfY21TX21NUkNtY1p4QlJqRDhFY1JxOXdvLWRTSnluV0ZkeHJ6SC1RZjF1ejk3cmxTeHROZ2VVZkkyeDJGck1yMmozYzdBVQ?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Reuters"
  },
  {
   "id": 181317212,
@@ -382,7 +397,7 @@
   "cat": "politics",
   "title": "فیول سبسڈی ختم نہیں ہوئی ہے، رانا ثناء",
   "sum": "فائل فوٹو وزیراعظم کے مشیر برائے سیاسی امور سینیٹر رانا ثناء اللہ نے کہا ہے کہ فیول سبسڈی ختم نہیں ہوئی ہے۔ جیو نیوز کے پروگرام...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-17/b_1642877_092901_updates.jpg",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-17/b_1642877_035926_updates.jpg",
   "body": "فائل فوٹو وزیراعظم کے مشیر برائے سیاسی امور سینیٹر رانا ثناء اللہ نے کہا ہے کہ فیول سبسڈی ختم نہیں ہوئی ہے۔ جیو نیوز کے پروگرام... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "author": "ماخذ: جنگ",
   "time": "17 دسمبر 2026",
@@ -498,21 +513,6 @@
   "sourceName": "Express Tribune"
  },
  {
-  "id": 102245615,
-  "cat": "pakistan",
-  "title": "C/A records $982m deficit despite remittances",
-  "sum": "Import surge pushes current account back into negative zone",
-  "img": "",
-  "body": "Import surge pushes current account back into negative zone |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2646100/ca-records-982m-deficit-despite-remittances",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
- },
- {
   "id": 80139813,
   "cat": "kpk",
   "title": "PTI seeks proof of life for detained leaders in KP, moves adjournment motion in NA",
@@ -618,19 +618,19 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 151802831,
-  "cat": "pakistan",
-  "title": "Celebrate the holidays with this nanoscale Christmas tree",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Ars Technica",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeXhSQjRnekJIckpicTdfOUdCQnhOc1c1elRRX2wtdlRDTHU2NlRsbGwyUnhIcWFpRWVma21MNlZ1cHVjRF95bVE0YTFHM2JSRDJSWjNzWWpsZ0dmTmZnSkktZjFuX0JVYWRJRnBSbDFtY0E0NTliRHFDUFR6WTM4TUVPTzVyREllOXJYRlVDWF9tZ05FRnNFMmxyaGlVNlE?oc=5",
+  "id": 71135191,
+  "cat": "education",
+  "title": "US Air Force officer receives first conscientious objector discharge amid Iran war",
+  "sum": "A US Air Force officer has become the first known service member to secure a discharge as a conscientious objector after applying during the Iran war, an advocacy group said on Wednesday. Former 2nd Lieutenant Alejandro Muniz said the Feb 28 strike on an elementary school in Minab, southern Iran, prompted him to reconsider his military service. “That was the moment for me; I was like, you know…",
+  "img": "https://i.dawn.com/large/2026/12/17203000cc3f55b.webp",
+  "body": "A US Air Force officer has become the first known service member to secure a discharge as a conscientious objector after applying during the Iran war, an advocacy group said on Wednesday. Former 2nd Lieutenant Alejandro Muniz said the Feb 28 strike on an elementary school in Minab, southern Iran, prompted him to reconsider his military service. “That was the moment for me; I was like, you know… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2051910/us-air-force-officer-receives-first-conscientious-objector-discharge-amid-iran-war",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Ars Technica"
+  "sourceName": "Dawn"
  },
  {
   "id": 28391863,
@@ -646,6 +646,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 137671762,
+  "cat": "politics",
+  "title": "Interior minister envisions shifting Nadra services in Pakistan online",
+  "sum": "Interior Minister Mohsin Naqvi on Thursday indicated that authorities planned to shift National Database and Registration Authority (Nadra) and passport services online within Pakistan, similar to those available to overseas Pakistanis. Addressing a ceremony at Parliament House in Islamabad to mark the launch of digital passport services, he spoke about a recent initiative under which Nadra and…",
+  "img": "https://i.dawn.com/large/2026/12/1721233961a43e6.webp",
+  "body": "Interior Minister Mohsin Naqvi on Thursday indicated that authorities planned to shift National Database and Registration Authority (Nadra) and passport services online within Pakistan, similar to those available to overseas Pakistanis. Addressing a ceremony at Parliament House in Islamabad to mark the launch of digital passport services, he spoke about a recent initiative under which Nadra and… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2051893/interior-minister-envisions-shifting-nadra-services-in-pakistan-online",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  },
  {
   "id": 133094895,
@@ -708,6 +723,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 205757699,
+  "cat": "politics",
+  "title": "PPP, PML-N agree to resolve key national issues, PM Shehbaz says after meeting Bilawal",
+  "sum": "Prime Minister Shehbaz Sharif addresses the event in Islamabad on December 17, 2026. — Radio Pakistan PM Shehbaz launches digital passport services. PM calls meeting with Bilawal \"highly productive\".Bilawal, Nasir Abbas discuss country’s prevailing situation.<p...",
+  "img": "https://www.geo.tv/assets/uploads/2026-12-17/695474_074617_updates.jpg",
+  "body": "Prime Minister Shehbaz Sharif addresses the event in Islamabad on December 17, 2026. — Radio Pakistan PM Shehbaz launches digital passport services. PM calls meeting with Bilawal \"highly productive\".Bilawal, Nasir Abbas discuss country’s prevailing situation.<p... |Read the full story at the original source →",
+  "author": "ماخذ: Geo News",
+  "time": "18 دسمبر 2026",
+  "sourceUrl": "https://www.geo.tv/latest/695474-ppp-pml-n-agree-to-resolve-key-national-issues-pm-shehbaz-says-after-meeting-bilawal",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Geo News"
+ },
+ {
   "id": 8709557,
   "cat": "pakistan",
   "title": "ویرات کوہلی کو 100 سنچریاں مکمل نہ کرنے دینا ظلم ہوگا، شعیب اختر",
@@ -738,49 +768,19 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 52906000,
-  "cat": "politics",
-  "title": "نئے صوبوں سے متعلق آئی ایم ایف سے کوئی بات نہیں ہوئی، احسن اقبال",
-  "sum": "احسن اقبال : فوٹو ایکس وفاقی وزیر منصوبہ بندی احسن اقبال کا کہنا ہے کہ نئے صوبوں اور این ایف سی ایوارڈ سے متعلق آئی ایم ایف سے کوئی...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-17/b_1642861_075626_updates.jpg",
-  "body": "احسن اقبال : فوٹو ایکس وفاقی وزیر منصوبہ بندی احسن اقبال کا کہنا ہے کہ نئے صوبوں اور این ایف سی ایوارڈ سے متعلق آئی ایم ایف سے کوئی... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1642861",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 80822453,
-  "cat": "politics",
-  "title": "حکومتی وفد کی بلاول بھٹو سے ان کے چیمبر میں ملاقات",
-  "sum": "حکومتی وفد نے پاکستان پیپلز پارٹی کے چیئرمین بلاول بھٹو زرداری سے ان کے چیمبر میں ملاقات کی۔اسپیکر قومی اسمبلی سردار ایاز...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-17/b_1642866_083032_updates.jpg",
-  "body": "حکومتی وفد نے پاکستان پیپلز پارٹی کے چیئرمین بلاول بھٹو زرداری سے ان کے چیمبر میں ملاقات کی۔اسپیکر قومی اسمبلی سردار ایاز... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1642866",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 156188949,
-  "cat": "sindh",
-  "title": "ایف پی سی سی آئی کے انتخابی نتائج ملک میں نئے صوبے کا ریفرنڈم ہیں، نومنتخب صدر",
-  "sum": "مخالفین یہ کہتے رہے کہ میں کراچی کا نہیں لیکن آج 319 شہروں نے ریفرنڈم کرکے اپنا فیصلہ دے دیا ہے، ایس ایم تنویر",
+  "id": 187802124,
+  "cat": "districts",
+  "title": "Three terrorists killed in joint CTD, army operation in Peshawar",
+  "sum": "",
   "img": "",
-  "body": "مخالفین یہ کہتے رہے کہ میں کراچی کا نہیں لیکن آج 319 شہروں نے ریفرنڈم کرکے اپنا فیصلہ دے دیا ہے، ایس ایم تنویر |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2849991/fpcci-election-results-are-a-referendum-on-creating-new-provinces-in-the-country-newly-elected-president-2849991",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "18 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT0REY09mRkdtYVk5TEQ2MVVqdHRJSTRNTEJkbDdqUy1kVElYUl9jWTVoV1VqZ0xEN3RCVzV3LTRWcUpISkhQMVdXV1lhX3pOekxEOGdEQW5ldHNmS0tYUEJkTk5fdXYya0d0dHBMSlZtcVpuTFNqZ3BXU3hBbVZGZFhBMDJFeFJZenhEMnZzNTZnZFg4SEUzOGJVXzEzTWxBZ0E?oc=5",
+  "lang": "en",
+  "district": "Peshawar",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
  },
  {
   "id": 165210097,
@@ -813,21 +813,6 @@
   "sourceName": "Pakistan Today"
  },
  {
-  "id": 52835009,
-  "cat": "districts",
-  "title": "CTD, Pakistan Army kill three terrorists in Peshawar operation",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: RADIO PAKISTAN",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdVlpWXVPdWQ4alJOVjZzM3VOWkQ4bGpSMFk0YUNQN0Q5NU9odno0eDJSa1dNM0NscXFzcWJjejR2dzh4bmxqa3g5cldRb3RlY0hYUHB0LVdpamJ1ZG5YNGpnODB3elV6Rm9RZU9xX1NlQ0VDeTBKMHVNYjZhdHJ2RmluRnpmOHRm?oc=5",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "RADIO PAKISTAN"
- },
- {
   "id": 248578094,
   "cat": "districts",
   "title": "Peshawar ATC seeks clarification on Sohail Afridi’s custody in Radio Pakistan attack case",
@@ -841,21 +826,6 @@
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 12385391,
-  "cat": "districts",
-  "title": "Traditional Desi Gur Making | From Sugarcane Juice to Jaggery in Dera Ismail Khan | Aaj News",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Aaj TV",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NOVFWT1NtTWdnN3ZKZ0ZNdXpOVWVuZ25zb0FiZ3UtMjlQN1dKUzI5aG5hSDdmRlNSb0QxUFFfajhHNGdNcGJNWFNpaHfSAUxBVV95cUxOTTlRVk9TbU1nZzd2SmdGTXV6TlVlbmduc29BYmd1LTI5UDdXSlMyOWhuYUg3ZkZTUm9EMVBRX2o4RzRnTXBiTVhTaWh3?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Aaj TV"
  },
  {
   "id": 135202860,
@@ -903,6 +873,21 @@
   "sourceName": "The Express Tribune"
  },
  {
+  "id": 221907924,
+  "cat": "districts",
+  "title": "Special online courts for overseas Pakistanis",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT2toemlsODJlVFdFdk42TzktbC1vd09CR01RM1VnUS1TQl9TeWtZZ1RFck5WLUdOYnJPRVQzZkhGM1VlQmVYem9XLXZOanR6akZzeGZpRjRiYjk4Q0dXZnpWb0tuSXZYWXpWQWdRR1l1T1RxeDlfdkh0NFliWjJ6UXdlOVA0QUp4eFHSAZIBQVVfeXFMTXlUV1FNT1pZd1RKazQyOF9WMk81U2lmSUJ2MC1ndldQYTlhbXd0WGs5NFBVUVdtVktZY0xXV1JLQTJDSzhpUzEyRy1rSHBXUTB4M1BGWG9lOU1lTEozcDZ6VHozZ19tcV9lQklGZ3E5dzl2V1d4VzkzTnd1WFZ5V3FFWTBiSHd1WFJBQWxpVWFvVmc?oc=5",
+  "lang": "en",
+  "district": "Peshawar",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
   "id": 202799218,
   "cat": "districts",
   "title": "Employees close hospital in South Waziristan over unpaid salaries",
@@ -916,6 +901,21 @@
   "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 101267736,
+  "cat": "districts",
+  "title": "11 terrorists killed in Waziristan IBO",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMmw4eFNreU9YMmZZcVZ6aFFmal9LT2pNdnVkMFhyRmJuQ0Q5aEJINld4X0U5RjQ5RGlJa2cwVXhhcHV1aGM3OU1RcmQ0NlJ0cGZSSVAzY0dMdUZXVWxDVjRlSlRxRVBxU1pZb0ZnbUdwOXpfVzdjWUFwVWhLRVp1M9IBiAFBVV95cUxORHY5eWNVai04MjlmYUR4cVJ0LWpBLXNkX1RDLXJ2REJUVDdKVzgzeThFQXNPeGkxRUxoVDFiYUl2VF9LdHN3QWt0Q3oxSHBHN0RBZmR4SGZUcmIzSXZaY1oyWGtVX2lDSVlUa2Y1d2hIejB6VlZKRHk4SWQtSS1xT0ZTTVU3ZkI4?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
  },
  {
   "id": 198817636,
@@ -946,6 +946,21 @@
   "district": "North Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Pakistan Today"
+ },
+ {
+  "id": 217414862,
+  "cat": "districts",
+  "title": "11 Militants Reportedly Neutralized in Security Operations in North Waziristan - Aaj News",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Aaj TV",
+  "time": "16 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pTmwyQTlnZjFRWktfWDdzRU5kdk1oWEYtZnZDaDFCRWt1VnNsUWhsQjdKRlhmZllYdjVCTnB6Y2dtQmxNcy1HVkhGQlLSAUxBVV95cUxOaU5sMkE5Z2YxUVpLX1g3c0VOZHZNaFhGLWZ2Q2gxQkVrdVZzbFFobEI3SkZYZmZZWHY1Qk5wemNnbUJsTXMtR1ZIRkJS?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Aaj TV"
  },
  {
   "id": 180431825,
@@ -1008,21 +1023,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 123602833,
-  "cat": "districts",
-  "title": "Militants kill 10 civilians in southwestern Pakistan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Anadolu Ajansı",
-  "time": "16 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDN1OGQ3dERXV0VlRlJwd0lpQ292LWdzeEFsQlhYeXFuWjVyQzJCajY5WXZrTURHWnFSclRnYndSUUpqRU1lYnpfQmtUenpQQkw3NlYydVNITk9vVWUyTHJPOVdBNG5OVndWM3lMY3FiWWJUSmljQ0FOX0hxUnM5dUdOdjlZV25fUkFiRXdVX1ZYZW1DOVUxLXBJRWh1Z2s?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Anadolu Ajansı"
- },
- {
   "id": 56612263,
   "cat": "districts",
   "title": "Police official among three killed in Dera attack",
@@ -1066,21 +1066,6 @@
   "district": "Tank",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Aaj English TV"
- },
- {
-  "id": 35949912,
-  "cat": "districts",
-  "title": "Four children killed, two injured in North Waziristan house collapse",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Pakistan Today",
-  "time": "14 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTVEzMzYwV29LWk5Od2JEUE5nZWJLYUE2RVdBQ19sU002aWFteDNRdGhtcHJ3djV2MkRDMXh0WE1rbXdzdXJHQUozRlBUdWlYcUlfVkRDRnNadE1vMGNfcG85MkRFQUQzeFF0T2M0T0FvYnlPRDhfV052ZG5lY1JkTjRiUUcxdWRjVlQxaE5fS0E2UFY3Z1pJMEhCS0NDOVk1WnhlcjEtTGkwd1NmX19OSg?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Pakistan Today"
  },
  {
   "id": 263912125,
@@ -1171,6 +1156,21 @@
   "district": "Dera Ismail Khan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "| Associated Press Of Pakistan"
+ },
+ {
+  "id": 103759021,
+  "cat": "districts",
+  "title": "Subsidized flour distributed at 12 points in Dera Ismail Khan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Nation (Pakistan )",
+  "time": "28 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzZ5ajVzNDJYM3BoYy1LYmx6NE1ldEVXZlN5QkN5T3RIV0dTb1l1N0ZLdjlmTFR1dlFwZUMwSHM2UmFqY0RZQmVXcDl1RE0yRkhoS1dwbzdRMGtZbGlqaG0tbzQwTmdLdUIxUmtDakJJaUw0VExRbzczbllqMjFneFE1akhWa09JSGtzOVlUeTZRZGZ2WUpvdw?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Nation (Pakistan )"
  },
  {
   "id": 25373655,
@@ -1293,6 +1293,21 @@
   "sourceName": "Pakistan Today"
  },
  {
+  "id": 177682623,
+  "cat": "districts",
+  "title": "Pakistan retaliates after Afghan Taliban open fire on border posts in South Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The News Pakistan",
+  "time": "2 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWDdRWmxHUGJPelNNUjBDekkyVzZKRmtWbklnMzNfcVQ3SGt6ZkRvOUlsWVRaLWNqRTltUmlsVTA3ZElROS1NdnRzdnpEbEJTSXd4Z3kyci1pM2FKSHA3SjZzY3Qtd2ZUX01HRmhyU24wRkxYeVlTYTNyY1dHZ3dmUkItWklEQlRzNUdQU2ZEREt2VHhnelNEVzVaM1B5VmlxSl9wQWhMOGdkRWl3aTFIcVdsVnJJTDVnUTY4TXZMNGo?oc=5",
+  "lang": "en",
+  "district": "South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The News Pakistan"
+ },
+ {
   "id": 147957064,
   "cat": "districts",
   "title": "Pakistan Says Its Forces Responded to Afghan Taliban Firing in South Waziristan",
@@ -1349,21 +1364,6 @@
   "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9qVjFna053OEp2bnVMQlVlTjJkOVZiRHZ5NUZQWGRmZGNiNm9pdnlqcVFOSjkwMkxNM3Zkb09tY2UyUmNIMHNYcQ?oc=5",
   "lang": "en",
   "district": "Lower South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 265969271,
-  "cat": "districts",
-  "title": "PHC again seeks govt response over health facilities in South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "30 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MRDhBRW9jZE82Z0gxNG5ZcDVrV0FrS29FYURPWlBvNGJsRC03TXEwQjRDblU1VWhzNE9rTzRIa0FtR1pITzJLTA?oc=5",
-  "lang": "en",
-  "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
  },
