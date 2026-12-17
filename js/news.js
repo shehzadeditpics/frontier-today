@@ -123,6 +123,36 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 10597729,
+  "cat": "pakistan",
+  "title": "ایپسٹین فائلز بل: امریکی کانگریس میں ٹرمپ کا ویٹو مسترد، وائٹ ہاؤس نے نیا قانون ’غیر آئینی‘ قرار دے دیا",
+  "sum": "رپبلکنز کی اکثریت والی کانگریس نے بھاری اکثریت سے ڈونلڈ ٹرمپ کی مخالفت کرتے ہوئے ایپسٹین فائلز ٹرانسپیرنسی ایکٹ کے دوسرے قانون پر ان کا ویٹو مسترد کرنے کے حق میں ووٹ دیا ہے۔ 200 سے زیادہ رپبلکن ارکان نے صدر کے خلاف ووٹ دیا، جن میں ایوانِ نمائندگان کے سربراہ مائیک جانسن بھی شامل ہیں۔ انھیں عام طور پر ٹرمپ کا مضبوط اتحادی سمجھا جاتا ہے، لیکن آج انھوں نے بھی ٹرمپ کی مخالفت کی۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9588/live/c71d8e90-fa40-11f1-9bf3-3358e77b22d3.jpg",
+  "body": "رپبلکنز کی اکثریت والی کانگریس نے بھاری اکثریت سے ڈونلڈ ٹرمپ کی مخالفت کرتے ہوئے ایپسٹین فائلز ٹرانسپیرنسی ایکٹ کے دوسرے قانون پر ان کا ویٹو مسترد کرنے کے حق میں ووٹ دیا ہے۔ 200 سے زیادہ رپبلکن ارکان نے صدر کے خلاف ووٹ دیا، جن میں ایوانِ نمائندگان کے سربراہ مائیک جانسن بھی شامل ہیں۔ انھیں عام طور پر ٹرمپ کا مضبوط اتحادی سمجھا جاتا ہے، لیکن آج انھوں نے بھی ٹرمپ کی مخالفت کی۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "18 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c64gn14x53dxt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
+  "id": 115871624,
+  "cat": "politics",
+  "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Washington Post",
+  "time": "18 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUE90aXplcjRMNUJHZVFVZVpQTGd5TjV2aG12Q0xqVnlKbkJ0UUxwU3phX2JPZlN2OW5NakRIeXo3bUJiNW5SSlBaTkZUTUNQV3BMRENxWlpGM1RUMFNnWU5GUVRBampEUGtkMG9FdUhobG53c19oWS1YaUJyTTh3cmZ2VWxSZS10SHJfWlRMUUxrbm42S3J3VUJkOC1reWNTVXR3T3J1SW8xeHM5Z2lyLW0zeWtWYkJpbXFqeW5WcW9mZw?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Washington Post"
+ },
+ {
   "id": 237662178,
   "cat": "sports",
   "title": "Hyderabad Kingsmen owner Fawad Sarwar confirms Mitchell Marsh’s $8.4m deal, says contract paid in full",
@@ -153,21 +183,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 10597729,
-  "cat": "pakistan",
-  "title": "ایپسٹین فائلز بل: امریکی کانگریس میں ٹرمپ کا ویٹو مسترد، وائٹ ہاؤس نے نیا قانون ’غیر آئینی‘ قرار دے دیا",
-  "sum": "رپبلکنز کی اکثریت والی کانگریس نے بھاری اکثریت سے ڈونلڈ ٹرمپ کی مخالفت کرتے ہوئے ایپسٹین فائلز ٹرانسپیرنسی ایکٹ کے دوسرے قانون پر ان کا ویٹو مسترد کرنے کے حق میں ووٹ دیا ہے۔ 200 سے زیادہ رپبلکن ارکان نے صدر کے خلاف ووٹ دیا، جن میں ایوانِ نمائندگان کے سربراہ مائیک جانسن بھی شامل ہیں۔ انھیں عام طور پر ٹرمپ کا مضبوط اتحادی سمجھا جاتا ہے، لیکن آج انھوں نے بھی ٹرمپ کی مخالفت کی۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9588/live/c71d8e90-fa40-11f1-9bf3-3358e77b22d3.jpg",
-  "body": "رپبلکنز کی اکثریت والی کانگریس نے بھاری اکثریت سے ڈونلڈ ٹرمپ کی مخالفت کرتے ہوئے ایپسٹین فائلز ٹرانسپیرنسی ایکٹ کے دوسرے قانون پر ان کا ویٹو مسترد کرنے کے حق میں ووٹ دیا ہے۔ 200 سے زیادہ رپبلکن ارکان نے صدر کے خلاف ووٹ دیا، جن میں ایوانِ نمائندگان کے سربراہ مائیک جانسن بھی شامل ہیں۔ انھیں عام طور پر ٹرمپ کا مضبوط اتحادی سمجھا جاتا ہے، لیکن آج انھوں نے بھی ٹرمپ کی مخالفت کی۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/c64gn14x53dxt?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
- },
- {
   "id": 215886078,
   "cat": "politics",
   "title": "Over 1,000 foreign nationals arrested in cybercrime cases, Tallal Chaudry tells NA",
@@ -181,6 +196,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 188435077,
+  "cat": "pakistan",
+  "title": "A day of Republican defiance exposes the limits of Trump's power",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Reuters",
+  "time": "18 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVjhWM3NZYktldU5kN1QzQlh2X05YSmhEcGlhTldXdWYxWmN1cUw1X0dVRlN4MWE4YVNQd3BzNDdYblZQS2tfT2RPcV9nbHBFQkJjODExZWliQWJnVkRXYTdfY21TX21NUkNtY1p4QlJqRDhFY1JxOXdvLWRTSnluV0ZkeHJ6SC1RZjF1ejk3cmxTeHROZ2VVZkkyeDJGck1yMmozYzdBVQ?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Reuters"
  },
  {
   "id": 181317212,
@@ -603,21 +633,6 @@
   "sourceName": "Ars Technica"
  },
  {
-  "id": 71135191,
-  "cat": "education",
-  "title": "US Air Force officer receives first conscientious objector discharge amid Iran war",
-  "sum": "A US Air Force officer has become the first known service member to secure a discharge as a conscientious objector after applying during the Iran war, an advocacy group said on Wednesday. Former 2nd Lieutenant Alejandro Muniz said the Feb 28 strike on an elementary school in Minab, southern Iran, prompted him to reconsider his military service. “That was the moment for me; I was like, you know…",
-  "img": "https://i.dawn.com/large/2026/12/17203000cc3f55b.webp",
-  "body": "A US Air Force officer has become the first known service member to secure a discharge as a conscientious objector after applying during the Iran war, an advocacy group said on Wednesday. Former 2nd Lieutenant Alejandro Muniz said the Feb 28 strike on an elementary school in Minab, southern Iran, prompted him to reconsider his military service. “That was the moment for me; I was like, you know… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2051910/us-air-force-officer-receives-first-conscientious-objector-discharge-amid-iran-war",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 28391863,
   "cat": "pakistan",
   "title": "جی 20 سربراہی اجلاس",
@@ -631,21 +646,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 118701259,
-  "cat": "pakistan",
-  "title": "Google is fixing a major issue with Pixel 11 Magic Capture",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Mashable",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcmlBUUx5aC0ydkhiazVlZnFWN2dSZ0lxU0tORjE4WEg1alVCOWVZWXFKQllCRlR6eWd5X0dMdmhZbnRjMkJBUXpUdGh0ZVdENElSS1k3dWU5U3RlM2xyM09CN1RhU09IYVlaUTlMSGRTeW9OOHd5Zkhvd1JIemU0QzNPN1k?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Mashable"
  },
  {
   "id": 133094895,
@@ -768,15 +768,15 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 247146369,
-  "cat": "pakistan",
-  "title": "ایوان نمائندگان نے بدنام زمانہ جنسی اسکینڈل ایپسٹین فائلز پر ٹرمپ کا ویٹو مسترد کردیا",
-  "sum": "جنسی اسکینڈل ایپسٹین فائلز کے معاملے پر ٹرمپ کی جماعت کے ارکان نے بھی اپنے صدر کے ویٹو کی مخالفت کی",
+  "id": 156188949,
+  "cat": "sindh",
+  "title": "ایف پی سی سی آئی کے انتخابی نتائج ملک میں نئے صوبے کا ریفرنڈم ہیں، نومنتخب صدر",
+  "sum": "مخالفین یہ کہتے رہے کہ میں کراچی کا نہیں لیکن آج 319 شہروں نے ریفرنڈم کرکے اپنا فیصلہ دے دیا ہے، ایس ایم تنویر",
   "img": "",
-  "body": "جنسی اسکینڈل ایپسٹین فائلز کے معاملے پر ٹرمپ کی جماعت کے ارکان نے بھی اپنے صدر کے ویٹو کی مخالفت کی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "body": "مخالفین یہ کہتے رہے کہ میں کراچی کا نہیں لیکن آج 319 شہروں نے ریفرنڈم کرکے اپنا فیصلہ دے دیا ہے، ایس ایم تنویر |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "author": "ماخذ: ایکسپریس اردو",
   "time": "17 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2849989/us-house-overrides-trump-veto-epstein-files-bill-2849989",
+  "sourceUrl": "https://www.express.pk/story/2849991/fpcci-election-results-are-a-referendum-on-creating-new-provinces-in-the-country-newly-elected-president-2849991",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
@@ -843,6 +843,21 @@
   "sourceName": "The Express Tribune"
  },
  {
+  "id": 12385391,
+  "cat": "districts",
+  "title": "Traditional Desi Gur Making | From Sugarcane Juice to Jaggery in Dera Ismail Khan | Aaj News",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Aaj TV",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NOVFWT1NtTWdnN3ZKZ0ZNdXpOVWVuZ25zb0FiZ3UtMjlQN1dKUzI5aG5hSDdmRlNSb0QxUFFfajhHNGdNcGJNWFNpaHfSAUxBVV95cUxOTTlRVk9TbU1nZzd2SmdGTXV6TlVlbmduc29BYmd1LTI5UDdXSlMyOWhuYUg3ZkZTUm9EMVBRX2o4RzRnTXBiTVhTaWh3?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Aaj TV"
+ },
+ {
   "id": 135202860,
   "cat": "districts",
   "title": "پشاور میں فوج اور سی ٹی ڈی کی کارروائی، تین دہشت گرد ہلاک، خوارجی کمانڈر فرار",
@@ -901,21 +916,6 @@
   "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 101267736,
-  "cat": "districts",
-  "title": "11 terrorists killed in Waziristan IBO",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMmw4eFNreU9YMmZZcVZ6aFFmal9LT2pNdnVkMFhyRmJuQ0Q5aEJINld4X0U5RjQ5RGlJa2cwVXhhcHV1aGM3OU1RcmQ0NlJ0cGZSSVAzY0dMdUZXVWxDVjRlSlRxRVBxU1pZb0ZnbUdwOXpfVzdjWUFwVWhLRVp1M9IBiAFBVV95cUxORHY5eWNVai04MjlmYUR4cVJ0LWpBLXNkX1RDLXJ2REJUVDdKVzgzeThFQXNPeGkxRUxoVDFiYUl2VF9LdHN3QWt0Q3oxSHBHN0RBZmR4SGZUcmIzSXZaY1oyWGtVX2lDSVlUa2Y1d2hIejB6VlZKRHk4SWQtSS1xT0ZTTVU3ZkI4?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
  },
  {
   "id": 198817636,
@@ -1008,19 +1008,19 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 171943134,
+  "id": 123602833,
   "cat": "districts",
-  "title": "11 terrorists killed in North Waziristan IBOs: ISPR",
+  "title": "Militants kill 10 civilians in southwestern Pakistan",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
-  "author": "ماخذ: ARYnews.tv",
+  "author": "ماخذ: Anadolu Ajansı",
   "time": "16 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiZjhZX1JBRGRHWWJFVUNCdk1wM2xCaUxfWTM1YXhVaEg3aVVhMTg5QUx4SXRXRzNrd09xbU1ueEg3ekF4S1hKY2F0Z1lYdWRzYnVQc21TOEJ3aDRxYktKc293UDRBZl9WZ0lEeVl0b0cxbFpYNDFGbQ?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDN1OGQ3dERXV0VlRlJwd0lpQ292LWdzeEFsQlhYeXFuWjVyQzJCajY5WXZrTURHWnFSclRnYndSUUpqRU1lYnpfQmtUenpQQkw3NlYydVNITk9vVWUyTHJPOVdBNG5OVndWM3lMY3FiWWJUSmljQ0FOX0hxUnM5dUdOdjlZV25fUkFiRXdVX1ZYZW1DOVUxLXBJRWh1Z2s?oc=5",
   "lang": "en",
   "district": "North Waziristan",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "ARYnews.tv"
+  "sourceName": "Anadolu Ajansı"
  },
  {
   "id": 56612263,
@@ -1053,22 +1053,7 @@
   "sourceName": "Aaj TV"
  },
  {
-  "id": 111032195,
-  "cat": "districts",
-  "title": "HEC releases Rs45m for three universities of KP’s southern districts",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Nation (Pakistan )",
-  "time": "15 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTk4zc3JPc0xSZno2dU9ZNWVucUtRRFJmU2VFbEhhbUJLTzNCRkhYX1RkdksxZDIxQk9xZnpfSlgzaE9hanJhT1ppdUdid0lkMWpuX3Etb20yaXVfaVVLUjBXWHhORDFUclVONmxLQ3hpWXZ3R1Nwa0tNWFFwNlhnb1NZQl9ETWUtNTZKRDZvYlFJalZYVFd5U1k5RnNIODF0?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Nation (Pakistan )"
- },
- {
-  "id": 50516902,
+  "id": 117232034,
   "cat": "districts",
   "title": "Three terrorists killed in Bajaur, Tank operations; CTD official martyred",
   "sum": "",
@@ -1076,11 +1061,26 @@
   "body": "Read the full story at the original source →",
   "author": "ماخذ: Aaj English TV",
   "time": "14 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4MlB5eDNpXzE2RE1UNE1WZElUeGp2RzRYMlNlQVp1TlRkRUVaWm5MTUI2ejN2NGQ1OHhUTzBFRlFMaW5uSTc3ZzBwNFFfQdIBU0FVX3lxTE9WdUpGbWZhY3c1NEtWVnhtRlVNdG82ZlZzV3NUTWpkWUtVUkhhNUdHb2RPUWFXdGJUSmZlUS1rTW1ZbWhTZElja1ZaUm9PMUNreENR?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdVo1YnJUY3pEYkd1VnZUeGU4S2RzTTN1SE1kWEFxbkVhTGFpU21xVl93WEFpelBralZfVFhwY2pqLVRkMnItSmhzZ2NEVHo1Y1Y3cGJKWUNMOXVsb3IxS3N2WlNlNGx2MTNiNmVZbWhvWGtmb2ZPUWc5M1NmUGNncmcwQ1VYX0czUG8yUkJqYjFHTlZXcWJuV0xxRHRSMjJkWTk0U1Q0dkdPZjZMYlHSAVNBVV95cUxPVnVKRm1mYWN3NTRLVlZ4bUZVTXRvNmZWc1dzVE1qZFlLVVJIYTVHR29kT1FhV3RiVEpmZVEta01tWW1oU2RJY2tWWlJvTzFDa3hDUQ?oc=5",
   "lang": "en",
   "district": "Tank",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Aaj English TV"
+ },
+ {
+  "id": 35949912,
+  "cat": "districts",
+  "title": "Four children killed, two injured in North Waziristan house collapse",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Pakistan Today",
+  "time": "14 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTVEzMzYwV29LWk5Od2JEUE5nZWJLYUE2RVdBQ19sU002aWFteDNRdGhtcHJ3djV2MkRDMXh0WE1rbXdzdXJHQUozRlBUdWlYcUlfVkRDRnNadE1vMGNfcG85MkRFQUQzeFF0T2M0T0FvYnlPRDhfV052ZG5lY1JkTjRiUUcxdWRjVlQxaE5fS0E2UFY3Z1pJMEhCS0NDOVk1WnhlcjEtTGkwd1NmX19OSg?oc=5",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Pakistan Today"
  },
  {
   "id": 263912125,
@@ -1093,7 +1093,7 @@
   "time": "9 دسمبر 2026",
   "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3ZVQ0bWp0MFNuaVFMWE9jRk1FNWFEd3MzWVJQSS1jYnh4WGZScUJqcUhpeXJWRVVJeGEzdlZSc2ZCZHRxWHFCYQ?oc=5",
   "lang": "en",
-  "district": "South Waziristan",
+  "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
  },
@@ -1353,6 +1353,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 265969271,
+  "cat": "districts",
+  "title": "PHC again seeks govt response over health facilities in South Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "30 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MRDhBRW9jZE82Z0gxNG5ZcDVrV0FrS29FYURPWlBvNGJsRC03TXEwQjRDblU1VWhzNE9rTzRIa0FtR1pITzJLTA?oc=5",
+  "lang": "en",
+  "district": "South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
   "id": 49934641,
   "cat": "districts",
   "title": "Pakistan strikes Afghan Taliban posts after deadly cross-border attack martyrs one, injures five",
@@ -1576,21 +1591,6 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "RADIO PAKISTAN"
- },
- {
-  "id": 165978960,
-  "cat": "districts",
-  "title": "Constable killed by gunmen near his home in Lakki Marwat",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "3 مئی 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdGpjRy1LMlNnbUVfcEtkaHR0aF9OeVFZSHNmXzJxRGg1Y0E3VWRXRzlDeXVlTEZ2aU9iSVBtT0doTFd6eG5oWWJjZHpraE9Yajd6dUQ2MC1pNXNxekt5Nm91R0FTaFlmV3BycXFEazdwbVA4bkQ2UU9JMm1oN2xGZDI4SXhEd3B4enI5WmoxMUk1Nkh1d1JGSjVYN2lRdWJrblhMMlpGSzJoYlNRRnfSAbYBQVVfeXFMUFBWTVZBam84WVNXNEpjNHpkdDFyS1JDdHA1Vk56WndRUFVfTnZ5U0dldllWcTBxdTEwZ29Pa0JnWFFHME9QWTR5cWxpbkJvUzBLWjNOZzhoQkh2WHdLdkdqVWRaN2lzbEpEc1V1aW1ZN3ZRbkZJTkJwdWllYnJfOXFpWUdZMnhfYlE1c210b3pTNGpEZnJtR2FrbjAxTkFxOGRLa2FsTDM4cG1vY1lQSTZnN2hjNXc?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
  }
 ];
 })();
