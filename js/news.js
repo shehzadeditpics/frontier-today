@@ -2,6 +2,22 @@
 (function () {
   window.NEWS = [
  {
+  "id": 151752815,
+  "cat": "breaking",
+  "title": "کراچی: ناظم آباد میں ٹریلر کی ٹکر سے 2 نوجوان جاں بحق",
+  "sum": "کراچی کے علاقے ناظم آباد نمبر دو عید گاہ گراؤنڈ کے قریب ٹریلر کی ٹکر سے دو نوجوان لڑکے جاں بحق ہوگئے۔حادثے کے بعد دونوں موٹرسائیکل...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-19/b_1643175_022725_updates.jpg",
+  "body": "کراچی کے علاقے ناظم آباد نمبر دو عید گاہ گراؤنڈ کے قریب ٹریلر کی ٹکر سے دو نوجوان لڑکے جاں بحق ہوگئے۔حادثے کے بعد دونوں موٹرسائیکل... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1643175",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ",
+  "hero": true
+ },
+ {
   "id": 169657167,
   "cat": "breaking",
   "title": "R4 bloc, European powers call for end to attacks on commercial shipping in Berlin talks",
@@ -14,8 +30,7 @@
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn",
-  "hero": true
+  "sourceName": "Dawn"
  },
  {
   "id": 7153726,
@@ -33,19 +48,19 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 144172323,
-  "cat": "breaking",
-  "title": "Pakistan can't indefinitely bear consequences of Afghan Taliban regime's counter-terrorism failure: FO",
-  "sum": "Foreign Office Spokesperson Sajjad Haider Khan addresses weekly press briefing in Islamabad on December 18, 2026. — X@ForeignOfficePkFO says UN report estimates TTP strength around 7,000 fighters.Afghan Taliban regime continues supporting TTP: Sajjad Khan.Pakistan reserves right to...",
-  "img": "https://www.geo.tv/assets/uploads/2026-12-18/695598_072046_updates.jpg",
-  "body": "Foreign Office Spokesperson Sajjad Haider Khan addresses weekly press briefing in Islamabad on December 18, 2026. — X@ForeignOfficePkFO says UN report estimates TTP strength around 7,000 fighters.Afghan Taliban regime continues supporting TTP: Sajjad Khan.Pakistan reserves right to... |Read the full story at the original source →",
-  "author": "ماخذ: Geo News",
+  "id": 110691187,
+  "cat": "politics",
+  "title": "صوبوں کی بحث کا نتیجہ نکلنا چاہیے، طارق فضل",
+  "sum": "وفاقی وزیر پارلیمانی امور طارق فضل چودھری کا کہنا ہے کہ نئے صوبوں کے قیام پر بحث کو کسی نہ کسی نتیجے تک پہنچنا چاہیے۔ عوامی رائے لینے...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-19/b_1643176_022745_updates.jpg",
+  "body": "وفاقی وزیر پارلیمانی امور طارق فضل چودھری کا کہنا ہے کہ نئے صوبوں کے قیام پر بحث کو کسی نہ کسی نتیجے تک پہنچنا چاہیے۔ عوامی رائے لینے... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
   "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.geo.tv/latest/695598-pakistan-cant-indefinitely-bear-consequences-of-afghan-talibans-counter-terrorism-failure-fo",
-  "lang": "en",
+  "sourceUrl": "https://jang.com.pk/news/1643176",
+  "lang": "ur",
   "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Geo News"
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
  },
  {
   "id": 128153918,
@@ -183,6 +198,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 168019634,
+  "cat": "politics",
+  "title": "بجلی کے شعبے کے نقصانات میں 45 فیصد کمی، آئی پی پیز سے مذاکرات کے نتیجے میں 4500 ارب روپے سے زائد کا مالی فائدہ ہوا: وزیر توانائی کا دعویٰ",
+  "sum": "وزیر توانائی اویس لغاری نے دعویٰ کیا ہے کہ بجلی کی تقسیم کار کمپنیوں کے سالانہ نقصانات 45 فیصد کمی کے بعد 591 ارب سے 326 ارب روپے رہ گئے ہیں، جبکہ آئی پی پیز سے مذاکرات کے نتیجے میں 4500 ارب روپے سے زائد کا مالی فائدہ ہوا اور گردشی قرضے میں 781 ارب روپے کی کمی آئی۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d927/live/def4e310-fb12-11f1-a65e-c357c97eeb8b.jpg",
+  "body": "وزیر توانائی اویس لغاری نے دعویٰ کیا ہے کہ بجلی کی تقسیم کار کمپنیوں کے سالانہ نقصانات 45 فیصد کمی کے بعد 591 ارب سے 326 ارب روپے رہ گئے ہیں، جبکہ آئی پی پیز سے مذاکرات کے نتیجے میں 4500 ارب روپے سے زائد کا مالی فائدہ ہوا اور گردشی قرضے میں 781 ارب روپے کی کمی آئی۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 59327307,
   "cat": "punjab",
   "title": "Senate erupts over Fazl's alleged detention as JUI-F seeks report from govt",
@@ -196,6 +226,66 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 35385684,
+  "cat": "pakistan",
+  "title": "PM panel to review cane price",
+  "sum": "Farmers get Rs300-375 per 40kg despite 924,000 tonnes export approval",
+  "img": "",
+  "body": "Farmers get Rs300-375 per 40kg despite 924,000 tonnes export approval |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "18 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2646272/pm-panel-to-review-cane-price",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
+ },
+ {
+  "id": 241506383,
+  "cat": "pakistan",
+  "title": "LPG, flour drive 8.8% annual rise in SPI",
+  "sum": "Short-term inflation stays high despite weekly decline of 0.67%",
+  "img": "",
+  "body": "Short-term inflation stays high despite weekly decline of 0.67% |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "18 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2646275/lpg-flour-drive-88-annual-rise-in-spi",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
+ },
+ {
+  "id": 67005894,
+  "cat": "pakistan",
+  "title": "Businessmen demand PQA plots allocation",
+  "sum": "Argue industrial projects cannot be launched in absence of map approval",
+  "img": "",
+  "body": "Argue industrial projects cannot be launched in absence of map approval |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "18 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2646274/businessmen-demand-pqa-plots-allocation",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
+ },
+ {
+  "id": 30074810,
+  "cat": "politics",
+  "title": "Pakistan, ADB sign $750m reform loans",
+  "sum": "Pension programme gets $500m; PPP programme $250m",
+  "img": "",
+  "body": "Pension programme gets $500m; PPP programme $250m |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "18 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2646273/pakistan-adb-sign-750m-reform-loans",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
  },
  {
   "id": 213501868,
@@ -243,19 +333,19 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 168019634,
-  "cat": "politics",
-  "title": "بجلی کے شعبے کے نقصانات میں 45 فیصد کمی، آئی پی پیز سے مذاکرات کے نتیجے میں 4500 ارب روپے سے زائد کا مالی فائدہ ہوا: وزیر توانائی کا دعویٰ",
-  "sum": "وزیر توانائی اویس لغاری نے دعویٰ کیا ہے کہ بجلی کی تقسیم کار کمپنیوں کے سالانہ نقصانات 45 فیصد کمی کے بعد 591 ارب سے 326 ارب روپے رہ گئے ہیں، جبکہ آئی پی پیز سے مذاکرات کے نتیجے میں 4500 ارب روپے سے زائد کا مالی فائدہ ہوا اور گردشی قرضے میں 781 ارب روپے کی کمی آئی۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d927/live/def4e310-fb12-11f1-a65e-c357c97eeb8b.jpg",
-  "body": "وزیر توانائی اویس لغاری نے دعویٰ کیا ہے کہ بجلی کی تقسیم کار کمپنیوں کے سالانہ نقصانات 45 فیصد کمی کے بعد 591 ارب سے 326 ارب روپے رہ گئے ہیں، جبکہ آئی پی پیز سے مذاکرات کے نتیجے میں 4500 ارب روپے سے زائد کا مالی فائدہ ہوا اور گردشی قرضے میں 781 ارب روپے کی کمی آئی۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
+  "id": 123429716,
+  "cat": "sindh",
+  "title": "کراچی: رینجرز کی کارروائی، پولیس افسر منشیات سمیت گرفتار، 3 کلو سے زائد چرس برآمد",
+  "sum": "زیر حراست پولیس افسر موچکو تھانے میں تعینات ہے جس کے خلاف موچکو پولیس نے مقدمہ درج کرلیا",
+  "img": "",
+  "body": "زیر حراست پولیس افسر موچکو تھانے میں تعینات ہے جس کے خلاف موچکو پولیس نے مقدمہ درج کرلیا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "18 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850147/karachi-rangers-operation-police-officer-arrested-with-narcotics-over-3-kg-of-hashish-seized-2850147",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 177479000,
@@ -363,6 +453,21 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
+  "id": 144172323,
+  "cat": "pakistan",
+  "title": "Pakistan can't indefinitely bear consequences of Afghan Taliban regime's counter-terrorism failure: FO",
+  "sum": "Foreign Office Spokesperson Sajjad Haider Khan addresses weekly press briefing in Islamabad on December 18, 2026. — X@ForeignOfficePkFO says UN report estimates TTP strength around 7,000 fighters.Afghan Taliban regime continues supporting TTP: Sajjad Khan.Pakistan reserves right to...",
+  "img": "https://www.geo.tv/assets/uploads/2026-12-18/695598_072046_updates.jpg",
+  "body": "Foreign Office Spokesperson Sajjad Haider Khan addresses weekly press briefing in Islamabad on December 18, 2026. — X@ForeignOfficePkFO says UN report estimates TTP strength around 7,000 fighters.Afghan Taliban regime continues supporting TTP: Sajjad Khan.Pakistan reserves right to... |Read the full story at the original source →",
+  "author": "ماخذ: Geo News",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://www.geo.tv/latest/695598-pakistan-cant-indefinitely-bear-consequences-of-afghan-talibans-counter-terrorism-failure-fo",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Geo News"
+ },
+ {
   "id": 79602799,
   "cat": "education",
   "title": "تعلیمی بحران اور ریاستی ذمے داری",
@@ -453,6 +558,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 165773077,
+  "cat": "pakistan",
+  "title": "Pakistan seeks role as global dialogue hub, says Ahsan Iqbal",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Nation (Pakistan )",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPblE3Rko3Z1FyeXAtT1U1QjREOGRYUHUyX3Fwc2FrZ2pPbUwyWkh5NDJHbWpEcUxiQ2xiZ3JrV3RxaUpyNUVyVkJxQTZXMXJoTDhlYXhZOGl2dGdZRHFSb0E4emVseXMyMWNqMFZpOFVHNEZ6T0paYVNqdlZFYlNHSDZhVC1JNHgySHY4ZVVzY1R1WGNHTmRqeTdR?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Nation (Pakistan )"
+ },
+ {
   "id": 181937233,
   "cat": "pakistan",
   "title": "امریکا: کم عمر طالب علم کیساتھ نامناسب تعلقات، شادی شدہ خاتون ٹیچر گرفتار",
@@ -498,51 +618,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 134873834,
-  "cat": "pakistan",
-  "title": "Japan's biggest postwar military buildup reaches factories and homes",
-  "sum": "Tokyo has unveiled a record 66.3 trillion yen ($410 billion) five-year military budget to fund the new initiatives",
-  "img": "",
-  "body": "Tokyo has unveiled a record 66.3 trillion yen ($410 billion) five-year military budget to fund the new initiatives |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2646259/japans-biggest-postwar-military-buildup-reaches-factories-and-homes",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
- },
- {
-  "id": 163122426,
-  "cat": "pakistan",
-  "title": "The human cost of India’s growing coal industry",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: France 24",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTjg4MVBUTDNQcHhKRlFWV2hKVkpINC1oRTJGYllVMzdnY1lRaEtiTG44Z0JoMnQzcjJwaTdNclFsSS1qQTczbngxLXRlREJ3X0duZzUxZ2xvZDZ1ODU0bjBBZ3ZEQjBGS3FnMC0wQlVLdmpHX1RtNTMyamFMNEF4a05NR09OMmpJWnlueUdqMnQtalcwVGVJb1NPNEJGZw?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "France 24"
- },
- {
-  "id": 230652527,
-  "cat": "politics",
-  "title": "Pakistan, ADB sign two programme loan agreements worth $750 million",
-  "sum": "ISLAMABAD: Pakistan and the Asian Development Bank (ADB) on Friday signed two programme loan agreements worth $750 million for public sector pension reforms and public-private partnership (PPP). The loans are a combination of ordinary capital resources (OCR) and concessional OCR loans (COL). These include the Transforming Public Sector Pension Programme, amounting to $500m (OCR) and the Promoting…",
-  "img": "https://i.dawn.com/large/2026/12/181907314f23004.webp",
-  "body": "ISLAMABAD: Pakistan and the Asian Development Bank (ADB) on Friday signed two programme loan agreements worth $750 million for public sector pension reforms and public-private partnership (PPP). The loans are a combination of ordinary capital resources (OCR) and concessional OCR loans (COL). These include the Transforming Public Sector Pension Programme, amounting to $500m (OCR) and the Promoting… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052159/pakistan-adb-sign-two-programme-loan-agreements-worth-750-million",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 51759540,
   "cat": "punjab",
   "title": "نئے صوبوں سے متعلق فیصلہ پارلیمنٹ کرے گی، طلال چوہدری",
@@ -573,21 +648,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 43837314,
-  "cat": "kpk",
-  "title": "Ordinances stripping KP Assembly speaker of privileges, including immunity from arrest, tabled in Senate",
-  "sum": "ISLAMABAD: An ordinance stripping the Khyber Pakhtunkhwa assembly speaker and deputy speaker of immunity from arrest was among three ordinances laid before the Senate on Friday amid an opposition outcry. Law Minister Azam Nazeer Tarar laid the Speaker and Deputy Speaker (Salaries, Allowances and Privileges) Ordinance, 2026, along with the KP Societies (Registration) (Amendment) Ordinance, 2026,…",
-  "img": "https://i.dawn.com/large/2026/12/18173732cf22349.webp",
-  "body": "ISLAMABAD: An ordinance stripping the Khyber Pakhtunkhwa assembly speaker and deputy speaker of immunity from arrest was among three ordinances laid before the Senate on Friday amid an opposition outcry. Law Minister Azam Nazeer Tarar laid the Speaker and Deputy Speaker (Salaries, Allowances and Privileges) Ordinance, 2026, along with the KP Societies (Registration) (Amendment) Ordinance, 2026,… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052140/ordinances-stripping-kp-assembly-speaker-of-privileges-including-immunity-from-arrest-tabled-in-senate",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 127271309,
   "cat": "sports",
   "title": "پی ایس ایل سے جڑنے والے کھلاڑی بھارتی کرکٹ بورڈ کی بد معاشی ختم کررہے ہیں، کامران اکمل",
@@ -601,21 +661,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 221873557,
-  "cat": "pakistan",
-  "title": "‘They’re going to duke it out’: Dunesday on track for huge box office returns",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Guardian",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeWFoRWV1VTk1MlpVUVhaNGRYUzAzMW14OTRfX0hMT0N2NHVsRk1MajlWYmpHX29TNml5aElVU3dqMFIwVnNMTDlhcjFyRFV0R2NRcEF3UzdxWm5NTHM4UUxPT1ByaXF0YnRueUwwb1doZmZqQnYwMlRJUzROZmpQUDJRXzQ0SmRwaldlaXZ1TDJ1MlkyeS0yNi15U050TFlkZ2Y3dg?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Guardian"
  },
  {
   "id": 218066179,
@@ -708,51 +753,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 31180737,
-  "cat": "politics",
-  "title": "نئے صوبوں پر قومی سطح پر بحث ہو رہی ہے، تین صوبوں کی آواز شامل نہیں، اسد عمر",
-  "sum": "سابق وزیر خزانہ اسد عمر نے کہا ہے کہ نئے صوبوں کے قیام پر قومی سطح پر بحث ہو رہی ہے، لیکن تین صوبوں کی آواز اس مکالمے میں شامل...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-18/b_1643104_082205_updates.jpg",
-  "body": "سابق وزیر خزانہ اسد عمر نے کہا ہے کہ نئے صوبوں کے قیام پر قومی سطح پر بحث ہو رہی ہے، لیکن تین صوبوں کی آواز اس مکالمے میں شامل... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1643104",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 24349757,
-  "cat": "education",
-  "title": "وزیر داخلہ نے قائداعظم یونیورسٹی میں پروفیسر کو محصور کرنے، گاڑی کی توڑ پھوڑ کا نوٹس لے لیا",
-  "sum": "وزیر داخلہ محسن نقوی۔قائد اعظم یونیورسٹی اسلام آباد میں پروفیسر کو مبینہ طور پر محصور کرنے اور گاڑی کی توڑ پھوڑ کے واقعے کا وزیر...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-18/b_1643105_055755_updates.jpg",
-  "body": "وزیر داخلہ محسن نقوی۔قائد اعظم یونیورسٹی اسلام آباد میں پروفیسر کو مبینہ طور پر محصور کرنے اور گاڑی کی توڑ پھوڑ کے واقعے کا وزیر... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1643105",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 21420361,
-  "cat": "pakistan",
-  "title": "حکومت نے پہلی مرتبہ تسلیم کیا کہ 6 مہینے بعد بھی کے پی حکومت بحال نہیں ہوگی، بیرسٹر گوہر",
-  "sum": "بیرسٹر گوہر : فائل فوٹو پاکستان تحریک انصاف کے چیئرمین بیرسٹر گوہر کا کہنا ہے کہ حکومت نے پہلی مرتبہ تسلیم کیا کہ 6 مہینے بعد بھی کے...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-18/b_1643102_053203_updates.jpg",
-  "body": "بیرسٹر گوہر : فائل فوٹو پاکستان تحریک انصاف کے چیئرمین بیرسٹر گوہر کا کہنا ہے کہ حکومت نے پہلی مرتبہ تسلیم کیا کہ 6 مہینے بعد بھی کے... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1643102",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
   "id": 203989709,
   "cat": "districts",
   "title": "خیبر پختونخوا میں غیر محفوظ قرار دیے گئے سکول بند، طلبہ کی حاضری متاثر",
@@ -796,6 +796,21 @@
   "district": "North Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Nation (Pakistan )"
+ },
+ {
+  "id": 179469086,
+  "cat": "districts",
+  "title": "Two Police Officers Killed in Attack on Polio Security Team in Khyber-Pakhtunkhwa's Mohmand District",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: thekabultribune.com",
+  "time": "18 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yZ3BGR0VEQlBndzhyLVY4R2xHM2E1NEV6QXRrY0g0QzM4M1JNSC0yWjZCWmtPU2hXYlFFazhqSUVNUUJlQ0VIMXNHTEZYRHM?oc=5",
+  "lang": "en",
+  "district": "Tank",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "thekabultribune.com"
  },
  {
   "id": 239773996,
@@ -1413,21 +1428,6 @@
   "sourceName": "The Express Tribune"
  },
  {
-  "id": 135867059,
-  "cat": "districts",
-  "title": "Section 144 imposed in parts of KP amid security concerns",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dunya News",
-  "time": "4 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSzJ3OERzdGQtYkxzLVRTVlJSM1F1aGQydk1HNm0zVmJVSnNZMmp5Rk9UamxUdldJR0pVaDNDYkdvSHhyMXo0Qkl2Z2pnS1pyRno5WmlTcWdyZUNwNjlUZFl4SU9JbU4wMi14WV9ZNEMtUmhGOEdHZUpPY2V1TkRwM2lYdGlEY1ZnVEVpY0hFMTc4MElGWThZN3RMbkMxUdIBVkFVX3lxTE5DSnlLaE9NbDZ3eWNwWlZnZWVfOGRUWmxBcVBUQm4tLWZMSG5jRWM4aEgtd1NaandUTGt3QTN0ak9TdVBkRG9PNnZGUzlRU09RY0RpQkx3?oc=5",
-  "lang": "en",
-  "district": "Tank",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dunya News"
- },
- {
   "id": 50793399,
   "cat": "districts",
   "title": "Rally held against curfew restrictions in South Waziristan",
@@ -1456,6 +1456,21 @@
   "district": "Lower South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 29262238,
+  "cat": "districts",
+  "title": "Pak: Security collapse leads to gunning down of two tribal elders in KPs Lower South Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Tribune",
+  "time": "9 اگست 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONjdsQTllR25sM3ZHMXBKcFZnRl9QT2F3UXFrQ1RTcmxwbm5vRGM3NlFnN1ZZZVVOMHBMa0ZBdEJHLWlqY1lHejVPR3ZJZUt6S1JPYkVRUnN4Qmo1dmRnbzhlc0xFRFJfQnlCX3JwUEZXNmlUTjNEbjh0eU1ZZldfb1UyZnVNNm5NUXo2ODVSMTQ2dlZpS3pnVTI2bE1ic1hSTjR0bzlzdmFWMWNBemVpa0xpaGhyRF9QWUZ0Q25pb2xHUFNpTHdydTZ6NXFZU1hT0gHUAUFVX3lxTE1VbTIzeGxHNC1ZSkw1aFJQZ3hhZlY2Zy1COW9IUTBvZFBlOU9zbjBGWnE4bENMMG9XSVhaZXhUWXhKN1hkT19hVHV2ZGI2UE1lWWdKWm5IQzV1U1dFOWVKSzBVLVBoY2F0UlpyMEUzTGpHekxzOFNXN1BUN3NrV0ItV3RnOGlUV2tCN3BvOGtpbjQ0RHp2VWlUNXdkbHNCb2x0b0h1YVJPdG9qRlVfSWdlVU4tWHp6QVozSm9jNVJmWDJ2dktmVGVURWVqWWxsaXc5YnBa?oc=5",
+  "lang": "en",
+  "district": "Lower South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Tribune"
  },
  {
   "id": 102842883,
@@ -1501,36 +1516,6 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 230681956,
-  "cat": "districts",
-  "title": "3 girls killed, 4 injured in suspected quadcopter attack in Lower South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "5 جولائی 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GWkpkdTBLV3JCSnpLcmY1dmljTjB2M3lYYjQtaUdTX3FDTDByRHZkLTdCc1Uwb3Q2aHl3UXdJeXFDRjFmYzRWSQ?oc=5",
-  "lang": "en",
-  "district": "Lower South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 32944636,
-  "cat": "districts",
-  "title": "SHO and BDU Members Kidnapped After UXO Mission in S. Waziri",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Pakistan Today",
-  "time": "24 جون 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOal82dFQwVU1ZMk1PblUwaFNrNVZkWk9nbEo4LXVHVWFIY09KOFdfYnA2WkxEZUZqVHZoVlNqZTJYajA2N3lLUzN5aVhfYW9xdlBCZ2Q3RnJJaXhJNHFXdzhhT0RUVlZmWlpYcFJOdFU4RUNFMmVPQS1DOEl2dU4tRDd1YlNFX25kY2tGU21ySldETjVzU3RqMzRVdV9zRng0QXA5cHl1SkQ1X09YX2NHQ21QTVAtZTJpNGxueVFlUU1OVy02RzVVaDF5VQ?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Pakistan Today"
  },
  {
   "id": 76320205,
@@ -1591,6 +1576,21 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 75553457,
+  "cat": "districts",
+  "title": "Garlic cultivation brings new hope for farmers in S. Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "9 نومبر 2025",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nazNiVGxOTndiaWFacWJwVXNkYURwZHFuZkhpa0gycDhSek9MUnM0ZzdTYWVmQm5LOThlQWpYTGhObUVTdk15Mw?oc=5",
+  "lang": "en",
+  "district": "Upper South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  }
 ];
 })();
