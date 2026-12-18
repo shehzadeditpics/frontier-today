@@ -63,6 +63,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 46301529,
+  "cat": "politics",
+  "title": "پاکستان میں 28.9 فیصد افراد خط غربت سے نیچے زندگی گزار رہے ہیں، قومی اسمبلی میں جواب",
+  "sum": "پاکستان میں غربت کی شرح میں ایک بار پھر نمایاں اضافہ ریکارڈ کیا گیا ہے۔مالی سال 25-2024 کے اعداد و شمار کے مطابق ملک کی مجموعی آبادی...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-18/b_1643138_105641_updates.jpg",
+  "body": "پاکستان میں غربت کی شرح میں ایک بار پھر نمایاں اضافہ ریکارڈ کیا گیا ہے۔مالی سال 25-2024 کے اعداد و شمار کے مطابق ملک کی مجموعی آبادی... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "18 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1643138",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
+ },
+ {
   "id": 34514310,
   "cat": "politics",
   "title": "سینیٹ نے پاکستان جنرل کاسمیٹکس ریگولیٹری اتھارٹی بل منظور کرلیا",
@@ -243,6 +258,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 168019634,
+  "cat": "politics",
+  "title": "بجلی کے شعبے کے نقصانات میں 45 فیصد کمی، آئی پی پیز سے مذاکرات کے نتیجے میں 4500 ارب روپے سے زائد کا مالی فائدہ ہوا: وزیر توانائی کا دعویٰ",
+  "sum": "وزیر توانائی اویس لغاری نے دعویٰ کیا ہے کہ بجلی کی تقسیم کار کمپنیوں کے سالانہ نقصانات 45 فیصد کمی کے بعد 591 ارب سے 326 ارب روپے رہ گئے ہیں، جبکہ آئی پی پیز سے مذاکرات کے نتیجے میں 4500 ارب روپے سے زائد کا مالی فائدہ ہوا اور گردشی قرضے میں 781 ارب روپے کی کمی آئی۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d927/live/def4e310-fb12-11f1-a65e-c357c97eeb8b.jpg",
+  "body": "وزیر توانائی اویس لغاری نے دعویٰ کیا ہے کہ بجلی کی تقسیم کار کمپنیوں کے سالانہ نقصانات 45 فیصد کمی کے بعد 591 ارب سے 326 ارب روپے رہ گئے ہیں، جبکہ آئی پی پیز سے مذاکرات کے نتیجے میں 4500 ارب روپے سے زائد کا مالی فائدہ ہوا اور گردشی قرضے میں 781 ارب روپے کی کمی آئی۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 100193237,
   "cat": "politics",
   "title": "Bilawal phones Achakzai to discuss parliamentary matters as PPP's opposition outreach continues",
@@ -318,6 +348,36 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 127271309,
+  "cat": "sports",
+  "title": "پی ایس ایل سے جڑنے والے کھلاڑی بھارتی کرکٹ بورڈ کی بد معاشی ختم کررہے ہیں، کامران اکمل",
+  "sum": "محسن نقوی اور پی سی بی نے اتنے اچھے اقدامات کیے کہ اب غیر ملکی کرکٹرز پی ایس ایل میں آرہے ہیں، گفتگو",
+  "img": "",
+  "body": "محسن نقوی اور پی سی بی نے اتنے اچھے اقدامات کیے کہ اب غیر ملکی کرکٹرز پی ایس ایل میں آرہے ہیں، گفتگو |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "18 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850136/players-joining-the-psl-are-ending-the-bad-finances-of-the-indian-cricket-board-kamran-akmal-2850136",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 231997874,
+  "cat": "pakistan",
+  "title": "ECB criticised over block on Harry Brook’s Pakistan Super League move",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Guardian",
+  "time": "18 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaF9YdDAwOTZtS0cyQW1yQ0t2RWZkS0hmbENhc2EtU1pZV3hsYzBiWGJselZxRjJrXy1lUUVmNWw1SHA5ZTFGcVZTUDU1S1ZpVlNZVU1KaWNxdEZTQ0kzTFp2dV9ObFpPX1lrQlh6cFVGQ2hZd2ZTZm9obXQ3TzRrcFlidlRhTnNwYWp4OWhlWVE1bFlVbzh1UnJwZTZFWmJpcmhxQTFadkstSXJLM2xIQw?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Guardian"
+ },
+ {
   "id": 169818059,
   "cat": "pakistan",
   "title": "Children & society’s moral health",
@@ -331,21 +391,6 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 168019634,
-  "cat": "politics",
-  "title": "ایران کے ساتھ جنگ نئے سال کے آغاز پر ختم ہونی چاہیے: برطانیہ",
-  "sum": "برطانوی وزیرِ خارجہ ایڈ ملی بینڈ نے کہا ہے کہ ایران کے ساتھ جنگ 2027 کے آغاز پر ختم ہونی چاہیے کیونکہ اس کے جاری رہنے سے برطانیہ اور دنیا کے دیگر حصوں میں لوگوں کے لیے توانائی کی قیمتوں میں اضافہ ہوا ہے۔ انھوں نے کہا تنازع کا ’سفارتی حل تلاش کرنا دنیا اور خود ایران، دونوں کے مفاد میں ہے۔‘",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0627/live/a73f7520-fb08-11f1-a65e-c357c97eeb8b.jpg",
-  "body": "برطانوی وزیرِ خارجہ ایڈ ملی بینڈ نے کہا ہے کہ ایران کے ساتھ جنگ 2027 کے آغاز پر ختم ہونی چاہیے کیونکہ اس کے جاری رہنے سے برطانیہ اور دنیا کے دیگر حصوں میں لوگوں کے لیے توانائی کی قیمتوں میں اضافہ ہوا ہے۔ انھوں نے کہا تنازع کا ’سفارتی حل تلاش کرنا دنیا اور خود ایران، دونوں کے مفاد میں ہے۔‘ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
  },
  {
   "id": 199819784,
@@ -363,34 +408,19 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 218602628,
-  "cat": "punjab",
-  "title": "SC suggests setting up 'forward-thinking' cybercrime courts to ensure timely redress in harassment cases",
-  "sum": "ISLAMABAD: The Supreme Court (SC) on Friday suggested establishing specialised “forward-thinking” and fast-track cybercrime courts to ensure the timely redressal of complaints relating to the harassment of women, blackmailing, defamation, threats, extortion and sharing of explicit material. The court, hearing an appeal against a Lahore High Court (LHC) decision in a Prevention of Electronic…",
-  "img": "https://i.dawn.com/large/2026/06/300806515fc49a4.webp",
-  "body": "ISLAMABAD: The Supreme Court (SC) on Friday suggested establishing specialised “forward-thinking” and fast-track cybercrime courts to ensure the timely redressal of complaints relating to the harassment of women, blackmailing, defamation, threats, extortion and sharing of explicit material. The court, hearing an appeal against a Lahore High Court (LHC) decision in a Prevention of Electronic… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052148/sc-suggests-setting-up-forward-thinking-cybercrime-courts-to-ensure-timely-redress-in-harassment-cases",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 58770031,
-  "cat": "sports",
-  "title": "Petty behaviour",
-  "sum": "THE Indian Premier League is feeling the heat from the Pakistan Super League. And it’s more obvious than ever, with the Board of Control for Cricket in India threatening life bans for those withdrawing from the IPL in favour of the PSL. That shift, with stars like Australia’s Mitchell Marsh and England’s Liam Livingstone breaking away from IPL franchises Lucknow Super Giants and Chennai Super…",
+  "id": 7882242,
+  "cat": "pakistan",
+  "title": "Brazil's data centers face $15 billion in lost investments over tax incentive delays",
+  "sum": "Brazil has lost $5b in data centre investments and risks losing another $10bn over delays in tax incentives",
   "img": "",
-  "body": "THE Indian Premier League is feeling the heat from the Pakistan Super League. And it’s more obvious than ever, with the Board of Control for Cricket in India threatening life bans for those withdrawing from the IPL in favour of the PSL. That shift, with stars like Australia’s Mitchell Marsh and England’s Liam Livingstone breaking away from IPL franchises Lucknow Super Giants and Chennai Super… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
+  "body": "Brazil has lost $5b in data centre investments and risks losing another $10bn over delays in tax incentives |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
   "time": "18 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052035/petty-behaviour",
+  "sourceUrl": "https://tribune.com.pk/story/2646255/brazils-data-centers-face-15-billion-in-lost-investments-over-tax-incentive-delays",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
+  "sourceName": "Express Tribune"
  },
  {
   "id": 218066179,
@@ -738,34 +768,19 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 112350004,
-  "cat": "sports",
-  "title": "قطر اور متحدہ عرب امارات کرکٹ بورڈز کے وفود کا قذافی اسٹیڈیم کا دورہ",
-  "sum": "قطر اور یو اے ای کے کرکٹ عہدیداران کو پاکستان آمد پر دل کی اتھاہ گہرائیوں سے خوش آمدید کہتے ہیں، محسن نقوی",
+  "id": 221353653,
+  "cat": "districts",
+  "title": "پشاور؛ نامعلوم افراد کی فائرنگ سے پولیس اہلکار شہید",
+  "sum": "شہید پولیس اہلکار گھر سے ڈیوٹی کے لیے پولیس ڈی آر سی آفس جا رہے تھے",
   "img": "",
-  "body": "قطر اور یو اے ای کے کرکٹ عہدیداران کو پاکستان آمد پر دل کی اتھاہ گہرائیوں سے خوش آمدید کہتے ہیں، محسن نقوی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "body": "شہید پولیس اہلکار گھر سے ڈیوٹی کے لیے پولیس ڈی آر سی آفس جا رہے تھے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "author": "ماخذ: ایکسپریس اردو",
   "time": "18 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850119/qatar-and-uae-cricket-boards-delegations-visit-qaddafi-stadium-2850119",
+  "sourceUrl": "https://www.express.pk/story/2850084/police-officer-martyred-in-firing-by-unknown-gunmen-in-peshawar-2850084",
   "lang": "ur",
-  "district": "",
+  "district": "Peshawar",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 245815344,
-  "cat": "punjab",
-  "title": "متعدد اضلاع میں جرائم کی شرح میں 50 فیصد کمی آئی ہے: وزیرِ اعلیٰ پنجاب",
-  "sum": "وزیرِ اعلیٰ پنجاب مریم نواز---فائل فوٹووزیرِ اعلیٰ پنجاب مریم نواز کی زیرِ صدارت امن و امان سے متعلق اجلاس ہوا، جس میں صوبے میں جرائم...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-18/b_1643088_025352_updates.jpg",
-  "body": "وزیرِ اعلیٰ پنجاب مریم نواز---فائل فوٹووزیرِ اعلیٰ پنجاب مریم نواز کی زیرِ صدارت امن و امان سے متعلق اجلاس ہوا، جس میں صوبے میں جرائم... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1643088",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
  },
  {
   "id": 1454146,
@@ -798,21 +813,6 @@
   "sourceName": "The Nation (Pakistan )"
  },
  {
-  "id": 221353653,
-  "cat": "districts",
-  "title": "پشاور؛ نامعلوم افراد کی فائرنگ سے پولیس اہلکار شہید",
-  "sum": "شہید پولیس اہلکار گھر سے ڈیوٹی کے لیے پولیس ڈی آر سی آفس جا رہے تھے",
-  "img": "",
-  "body": "شہید پولیس اہلکار گھر سے ڈیوٹی کے لیے پولیس ڈی آر سی آفس جا رہے تھے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850084/police-officer-martyred-in-firing-by-unknown-gunmen-in-peshawar-2850084",
-  "lang": "ur",
-  "district": "Peshawar",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
   "id": 239773996,
   "cat": "districts",
   "title": "Mohmand Dam water supply scheme for Peshawar needs timely funding",
@@ -822,21 +822,6 @@
   "author": "ماخذ: The Nation (Pakistan )",
   "time": "18 دسمبر 2026",
   "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRUk2SzRrdXJBcjJLSE4xZmJIRGN1eHpVcm00Rm5aV3FmLVY1c0xZTng0OHdiVzFtdWJXSUczRmRmbVM2M3BoRGVvcFpreVAzN1MxRmRBWnp0N2ZpaktWemlndWhZTzFMOEV5UVhNU1ZJVEkzc1IxNzU5NUNnc1ZuWWFIYjdtckxLNDlUQ0pkSC1mNjlPX2tRc1B5Nkd3MGZk?oc=5",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Nation (Pakistan )"
- },
- {
-  "id": 92877149,
-  "cat": "districts",
-  "title": "National T20 Cup Silver begins today with star-studded line-up",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Nation (Pakistan )",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN3QydHlYTGhsbUpIUE93U2FMQmU1VXhwSk5DVXBKejUyS1RXc2IyZTkyNDkwMmRmbUs2OGRiUW1YSzVlWjcteUI1ZndaRzUyd1lkUEc5bnR1RUpIdVhaaWNmVjdhckgzTFJxdDdUNkxVeTlNNnByWFk4cUhDOUozMnZyX1JCZFVUbkduMHVsaDN2bkROME5tckt1dw?oc=5",
   "lang": "en",
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
@@ -886,6 +871,21 @@
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "ARYnews.tv"
+ },
+ {
+  "id": 161790809,
+  "cat": "districts",
+  "title": "Peshawar court questions government over Sohail Afridi’s whereabouts",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Pakistan Today",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWjR0akpqOHJRYnJXV2dvMURIWWxrYURveG1yeC1iclJqOF9IdzJ5aHozS2FOVEVDbmpiazhjR0dRaExLSl9EUDY0MU1iRFQ5dW90YzN2UV9ZN1ZXRGNWMzZTX1gzbEo2Z0lNUjZnVGtuZWltWmRkaU9PSzZPdG11eVV5TVl1RF9henF0TnpuOWMxWnF1cmhVSHJUeWNyRVNwSm53MjMyQVNHb2hkQzBGZQ?oc=5",
+  "lang": "en",
+  "district": "Peshawar",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Pakistan Today"
  },
  {
   "id": 12385391,
