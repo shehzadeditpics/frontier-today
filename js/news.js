@@ -48,6 +48,51 @@
   "sourceName": "Geo News"
  },
  {
+  "id": 40434573,
+  "cat": "pakistan",
+  "title": "پاکستان فلائٹ آپریشن کی بلندی، ایک دن میں ریکارڈ 529 پروازیں آپریٹ",
+  "sum": "پاکستانی فلائٹ آپریشن مسلسل بلندی کی جانب گامزن ہے، جمعہ کو ملک بھر کے تمام ایئرپورٹ سے 529 پروازیں آپریٹ کی گئیں 99 منسوخ ہوئیں جبکہ...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-19/b_1643145_123942_updates.jpg",
+  "body": "پاکستانی فلائٹ آپریشن مسلسل بلندی کی جانب گامزن ہے، جمعہ کو ملک بھر کے تمام ایئرپورٹ سے 529 پروازیں آپریٹ کی گئیں 99 منسوخ ہوئیں جبکہ... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1643145",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
+ },
+ {
+  "id": 131346871,
+  "cat": "pakistan",
+  "title": "اوگرا نے سوئی ناردرن اور سدرن کی گیس مہنگی کرنے کی درخواستیں مسترد کردیں",
+  "sum": "اوگرا نے سوئی ناردرن اور سوئی سدرن کی گیس مہنگی کرنے کی درخواستیں مسترد کردیں۔مالی سال 2026-27 کے لیے گیس کی موجودہ قیمتیں برقرار رکھنے...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-19/b_1643144_123023_updates.jpg",
+  "body": "اوگرا نے سوئی ناردرن اور سوئی سدرن کی گیس مہنگی کرنے کی درخواستیں مسترد کردیں۔مالی سال 2026-27 کے لیے گیس کی موجودہ قیمتیں برقرار رکھنے... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1643144",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
+ },
+ {
+  "id": 13203797,
+  "cat": "punjab",
+  "title": "پیٹرول اور ڈیزل کی قیمتیں برقرار رکھنے کا فیصلہ",
+  "sum": "حکومت کی جانب سے پیٹرول اور ڈیزل کی قیمتیں برقرار رکھنے کا فیصلہ کیا گیا ہے۔اوگرا کی جانب سے جاری نوٹیفکیشن کے مطابق پیٹرول کی قیمت 301...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-19/b_1643149_125355_updates.jpg",
+  "body": "حکومت کی جانب سے پیٹرول اور ڈیزل کی قیمتیں برقرار رکھنے کا فیصلہ کیا گیا ہے۔اوگرا کی جانب سے جاری نوٹیفکیشن کے مطابق پیٹرول کی قیمت 301... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1643149",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
+ },
+ {
   "id": 252626826,
   "cat": "politics",
   "title": "Eisenkot says Israel will not leave Gaza for 'foreseeable future'",
@@ -198,6 +243,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 168019634,
+  "cat": "politics",
+  "title": "بجلی کے شعبے کے نقصانات میں 45 فیصد کمی، آئی پی پیز سے مذاکرات کے نتیجے میں 4500 ارب روپے سے زائد کا مالی فائدہ ہوا: وزیر توانائی کا دعویٰ",
+  "sum": "وزیر توانائی اویس لغاری نے دعویٰ کیا ہے کہ بجلی کی تقسیم کار کمپنیوں کے سالانہ نقصانات 45 فیصد کمی کے بعد 591 ارب سے 326 ارب روپے رہ گئے ہیں، جبکہ آئی پی پیز سے مذاکرات کے نتیجے میں 4500 ارب روپے سے زائد کا مالی فائدہ ہوا اور گردشی قرضے میں 781 ارب روپے کی کمی آئی۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d927/live/def4e310-fb12-11f1-a65e-c357c97eeb8b.jpg",
+  "body": "وزیر توانائی اویس لغاری نے دعویٰ کیا ہے کہ بجلی کی تقسیم کار کمپنیوں کے سالانہ نقصانات 45 فیصد کمی کے بعد 591 ارب سے 326 ارب روپے رہ گئے ہیں، جبکہ آئی پی پیز سے مذاکرات کے نتیجے میں 4500 ارب روپے سے زائد کا مالی فائدہ ہوا اور گردشی قرضے میں 781 ارب روپے کی کمی آئی۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 227771058,
   "cat": "politics",
   "title": "وزیر پیٹرولیم علی پرویز ملک سے امریکی ناظم الامور نیٹلی بیکر کی ملاقات",
@@ -243,6 +303,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 181937233,
+  "cat": "pakistan",
+  "title": "امریکا: کم عمر طالبعلم کے ساتھ نامناسب تعلقات، شادی شدہ خاتون ٹیچر گرفتار",
+  "sum": "ملزمہ پر الزام ہے کہ وہ اسکول سے استعفیٰ دینے کے بعد بھی طالب علم کے ساتھ تعلقات برقرار رکھے ہوئے تھی",
+  "img": "",
+  "body": "ملزمہ پر الزام ہے کہ وہ اسکول سے استعفیٰ دینے کے بعد بھی طالب علم کے ساتھ تعلقات برقرار رکھے ہوئے تھی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "18 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850137/married-teacher-caught-2850137",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
   "id": 101073807,
   "cat": "politics",
   "title": "Minister says Islamabad will become an 'independent' administrative unit 'very soon'",
@@ -258,21 +333,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 168019634,
-  "cat": "politics",
-  "title": "بجلی کے شعبے کے نقصانات میں 45 فیصد کمی، آئی پی پیز سے مذاکرات کے نتیجے میں 4500 ارب روپے سے زائد کا مالی فائدہ ہوا: وزیر توانائی کا دعویٰ",
-  "sum": "وزیر توانائی اویس لغاری نے دعویٰ کیا ہے کہ بجلی کی تقسیم کار کمپنیوں کے سالانہ نقصانات 45 فیصد کمی کے بعد 591 ارب سے 326 ارب روپے رہ گئے ہیں، جبکہ آئی پی پیز سے مذاکرات کے نتیجے میں 4500 ارب روپے سے زائد کا مالی فائدہ ہوا اور گردشی قرضے میں 781 ارب روپے کی کمی آئی۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d927/live/def4e310-fb12-11f1-a65e-c357c97eeb8b.jpg",
-  "body": "وزیر توانائی اویس لغاری نے دعویٰ کیا ہے کہ بجلی کی تقسیم کار کمپنیوں کے سالانہ نقصانات 45 فیصد کمی کے بعد 591 ارب سے 326 ارب روپے رہ گئے ہیں، جبکہ آئی پی پیز سے مذاکرات کے نتیجے میں 4500 ارب روپے سے زائد کا مالی فائدہ ہوا اور گردشی قرضے میں 781 ارب روپے کی کمی آئی۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
- },
- {
   "id": 100193237,
   "cat": "politics",
   "title": "Bilawal phones Achakzai to discuss parliamentary matters as PPP's opposition outreach continues",
@@ -286,6 +346,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 134873834,
+  "cat": "pakistan",
+  "title": "Japan's biggest postwar military buildup reaches factories and homes",
+  "sum": "Tokyo has unveiled a record 66.3 trillion yen ($410 billion) five-year military budget to fund the new initiatives",
+  "img": "",
+  "body": "Tokyo has unveiled a record 66.3 trillion yen ($410 billion) five-year military budget to fund the new initiatives |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "18 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2646259/japans-biggest-postwar-military-buildup-reaches-factories-and-homes",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
  },
  {
   "id": 230652527,
@@ -363,19 +438,34 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 231997874,
+  "id": 221873557,
   "cat": "pakistan",
-  "title": "ECB criticised over block on Harry Brook’s Pakistan Super League move",
+  "title": "‘They’re going to duke it out’: Dunesday on track for huge box office returns",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
   "author": "ماخذ: The Guardian",
   "time": "18 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaF9YdDAwOTZtS0cyQW1yQ0t2RWZkS0hmbENhc2EtU1pZV3hsYzBiWGJselZxRjJrXy1lUUVmNWw1SHA5ZTFGcVZTUDU1S1ZpVlNZVU1KaWNxdEZTQ0kzTFp2dV9ObFpPX1lrQlh6cFVGQ2hZd2ZTZm9obXQ3TzRrcFlidlRhTnNwYWp4OWhlWVE1bFlVbzh1UnJwZTZFWmJpcmhxQTFadkstSXJLM2xIQw?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeWFoRWV1VTk1MlpVUVhaNGRYUzAzMW14OTRfX0hMT0N2NHVsRk1MajlWYmpHX29TNml5aElVU3dqMFIwVnNMTDlhcjFyRFV0R2NRcEF3UzdxWm5NTHM4UUxPT1ByaXF0YnRueUwwb1doZmZqQnYwMlRJUzROZmpQUDJRXzQ0SmRwaldlaXZ1TDJ1MlkyeS0yNi15U050TFlkZ2Y3dg?oc=5",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Guardian"
+ },
+ {
+  "id": 249477205,
+  "cat": "politics",
+  "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+  "sum": "Microsoft brings forward its post-quantum encryption deadline to 2027 amid concerns over AI threats to cryptography",
+  "img": "",
+  "body": "Microsoft brings forward its post-quantum encryption deadline to 2027 amid concerns over AI threats to cryptography |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "18 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2646257/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-on-ai-threats",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
  },
  {
   "id": 169818059,
@@ -391,36 +481,6 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 199819784,
-  "cat": "sports",
-  "title": "PSL's big-money raid on IPL stars raises questions over financial sustainability",
-  "sum": "The Pakistan Super League (PSL) has shaken up franchise cricket with a spending spree that has lured leading overseas players away from the Indian Premier League (IPL). Still, questions are mounting over whether it ​can sustain its newfound financial muscle. For much of its 11-season history, the PSL operated in the shadow of the IPL, the world’s richest Twenty20 competition, largely recruiting…",
-  "img": "https://i.dawn.com/large/2026/12/18184506b4dc38f.webp",
-  "body": "The Pakistan Super League (PSL) has shaken up franchise cricket with a spending spree that has lured leading overseas players away from the Indian Premier League (IPL). Still, questions are mounting over whether it ​can sustain its newfound financial muscle. For much of its 11-season history, the PSL operated in the shadow of the IPL, the world’s richest Twenty20 competition, largely recruiting… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052155/psls-big-money-raid-on-ipl-stars-raises-questions-over-financial-sustainability",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 7882242,
-  "cat": "pakistan",
-  "title": "Brazil's data centers face $15 billion in lost investments over tax incentive delays",
-  "sum": "Brazil has lost $5b in data centre investments and risks losing another $10bn over delays in tax incentives",
-  "img": "",
-  "body": "Brazil has lost $5b in data centre investments and risks losing another $10bn over delays in tax incentives |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2646255/brazils-data-centers-face-15-billion-in-lost-investments-over-tax-incentive-delays",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
  },
  {
   "id": 218066179,
@@ -603,6 +663,21 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
+  "id": 23381118,
+  "cat": "pakistan",
+  "title": "اگلے تین روز کے لیے پیٹرول اور ڈیزل کی قیمتوں کا اعلان",
+  "sum": "پیٹرول اور ڈیزل کی قیمتوں کا اطلاق 19 سے 21 دسمبر تک ہوگا، اوگرا",
+  "img": "",
+  "body": "پیٹرول اور ڈیزل کی قیمتوں کا اطلاق 19 سے 21 دسمبر تک ہوگا، اوگرا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "18 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850125/decision-to-maintain-prices-of-petrol-and-high-speed-diesel-2850125",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
   "id": 165021295,
   "cat": "sports",
   "title": "مچل مارش کی پی ایس ایل میں شمولیت، آسٹریلوی بورڈ کا بڑا فیصلہ!",
@@ -691,81 +766,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 246676047,
-  "cat": "sports",
-  "title": "پی ایس ایل کی سبقت، امریکی میگزین نے بھارتی کرکٹ بورڈ کی دوغلی پالیسی بے نقاب کردی",
-  "sum": "متعدد غیر ملکی کرکٹرز پی ایس ایل کو ترجیح دیتے ہوئے آئی پی ایل سے دوری اختیار کررہے ہیں، تجزیاتی رپورٹ",
-  "img": "",
-  "body": "متعدد غیر ملکی کرکٹرز پی ایس ایل کو ترجیح دیتے ہوئے آئی پی ایل سے دوری اختیار کررہے ہیں، تجزیاتی رپورٹ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850121/despite-huge-compensation-foreign-cricketers-are-staying-away-from-ipl-american-magazine-reports-2850121",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 208317856,
-  "cat": "punjab",
-  "title": "امریکی فضائیہ کا وہ افسر جس نے ایران میں ’سکول پر حملے میں بچوں کی ہلاکت‘ کے بعد فوج چھوڑ دی",
-  "sum": "ایران کے خلاف امریکہ اور اسرائیل کی جنگ پر احتجاج کرتے ہوئے امریکی فضائیہ کے لیفٹیننٹ الیحاندرو مونیز نے فوج چھوڑ دی ہے۔ ان کے مطابق ایران کے شہر میناب میں ایک سکول پر امریکی حملے میں بچوں کی ہلاکت اور فوجی قیادت کے رویے نے انھیں یہ فیصلہ کرنے پر مجبور کیا۔",
-  "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b609/live/03aed630-faf4-11f1-83aa-1be806eb3ef7.jpg",
-  "body": "ایران کے خلاف امریکہ اور اسرائیل کی جنگ پر احتجاج کرتے ہوئے امریکی فضائیہ کے لیفٹیننٹ الیحاندرو مونیز نے فوج چھوڑ دی ہے۔ ان کے مطابق ایران کے شہر میناب میں ایک سکول پر امریکی حملے میں بچوں کی ہلاکت اور فوجی قیادت کے رویے نے انھیں یہ فیصلہ کرنے پر مجبور کیا۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.com/urdu/articles/c64gngqd72e7o?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
- },
- {
-  "id": 48975303,
-  "cat": "sindh",
-  "title": "کراچی: مصنوعی ذہانت کے ذریعے بین الاقوامی مالیاتی فراڈ میں ملوث 5 ملزمان گرفتار",
-  "sum": "— فائل فوٹونیشنل سائبر کرائم انویسٹی گیشن ایجنسی کراچی نے مصنوعی ذہانت کے ذریعے بین الاقوامی مالیاتی فراڈ میں ملوث 2 خواتین سمیت 5...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-18/b_1643093_035126_updates.jpg",
-  "body": "— فائل فوٹونیشنل سائبر کرائم انویسٹی گیشن ایجنسی کراچی نے مصنوعی ذہانت کے ذریعے بین الاقوامی مالیاتی فراڈ میں ملوث 2 خواتین سمیت 5... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1643093",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 226043823,
-  "cat": "punjab",
-  "title": "پنجاب: ون ویلنگ کیلئے بائیک بنانے والے مکینکس کو جیل بھیجنے کا فیصلہ",
-  "sum": "— فائل فوٹوڈی آئی جی آپریشنز فیصل کامران کا کہنا ہے کہ ون ویلرز کے سہولت کار موٹر سائیکل مکینکس بھی جیل جائیں گے۔ترجمان پنجاب پولیس...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-18/b_1643094_040058_updates.jpg",
-  "body": "— فائل فوٹوڈی آئی جی آپریشنز فیصل کامران کا کہنا ہے کہ ون ویلرز کے سہولت کار موٹر سائیکل مکینکس بھی جیل جائیں گے۔ترجمان پنجاب پولیس... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1643094",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 84815903,
-  "cat": "pakistan",
-  "title": "مسلح افواج کی ملکی خودمختاری کے تحفظ کی صلاحیت پر مکمل اعتماد ہے: فیلڈ مارشل سید عاصم منیر",
-  "sum": "— تصویر بشکریہ آئی ایس پی آرفیلڈ مارشل سید عاصم منیر نے کہا ہے کہ مسلح افواج کی ملک کی خود مختاری اور علاقائی سالمیت کے تحفظ کی...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-18/b_1643090_032132_updates.jpg",
-  "body": "— تصویر بشکریہ آئی ایس پی آرفیلڈ مارشل سید عاصم منیر نے کہا ہے کہ مسلح افواج کی ملک کی خود مختاری اور علاقائی سالمیت کے تحفظ کی... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1643090",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
  },
  {
   "id": 221353653,
@@ -1458,6 +1458,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 29262238,
+  "cat": "districts",
+  "title": "Pak: Security collapse leads to gunning down of two tribal elders in KPs Lower South Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Tribune",
+  "time": "9 اگست 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONjdsQTllR25sM3ZHMXBKcFZnRl9QT2F3UXFrQ1RTcmxwbm5vRGM3NlFnN1ZZZVVOMHBMa0ZBdEJHLWlqY1lHejVPR3ZJZUt6S1JPYkVRUnN4Qmo1dmRnbzhlc0xFRFJfQnlCX3JwUEZXNmlUTjNEbjh0eU1ZZldfb1UyZnVNNm5NUXo2ODVSMTQ2dlZpS3pnVTI2bE1ic1hSTjR0bzlzdmFWMWNBemVpa0xpaGhyRF9QWUZ0Q25pb2xHUFNpTHdydTZ6NXFZU1hT0gHUAUFVX3lxTE1VbTIzeGxHNC1ZSkw1aFJQZ3hhZlY2Zy1COW9IUTBvZFBlOU9zbjBGWnE4bENMMG9XSVhaZXhUWXhKN1hkT19hVHV2ZGI2UE1lWWdKWm5IQzV1U1dFOWVKSzBVLVBoY2F0UlpyMEUzTGpHekxzOFNXN1BUN3NrV0ItV3RnOGlUV2tCN3BvOGtpbjQ0RHp2VWlUNXdkbHNCb2x0b0h1YVJPdG9qRlVfSWdlVU4tWHp6QVozSm9jNVJmWDJ2dktmVGVURWVqWWxsaXc5YnBa?oc=5",
+  "lang": "en",
+  "district": "Lower South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Tribune"
+ },
+ {
   "id": 102842883,
   "cat": "districts",
   "title": "Policeman martyred in S. Waziristan attack",
@@ -1503,21 +1518,6 @@
   "sourceName": "The Express Tribune"
  },
  {
-  "id": 230681956,
-  "cat": "districts",
-  "title": "3 girls killed, 4 injured in suspected quadcopter attack in Lower South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "5 جولائی 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GWkpkdTBLV3JCSnpLcmY1dmljTjB2M3lYYjQtaUdTX3FDTDByRHZkLTdCc1Uwb3Q2aHl3UXdJeXFDRjFmYzRWSQ?oc=5",
-  "lang": "en",
-  "district": "Lower South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 32944636,
   "cat": "districts",
   "title": "SHO and BDU Members Kidnapped After UXO Mission in S. Waziri",
@@ -1527,21 +1527,6 @@
   "author": "ماخذ: Pakistan Today",
   "time": "24 جون 2026",
   "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOal82dFQwVU1ZMk1PblUwaFNrNVZkWk9nbEo4LXVHVWFIY09KOFdfYnA2WkxEZUZqVHZoVlNqZTJYajA2N3lLUzN5aVhfYW9xdlBCZ2Q3RnJJaXhJNHFXdzhhT0RUVlZmWlpYcFJOdFU4RUNFMmVPQS1DOEl2dU4tRDd1YlNFX25kY2tGU21ySldETjVzU3RqMzRVdV9zRng0QXA5cHl1SkQ1X09YX2NHQ21QTVAtZTJpNGxueVFlUU1OVy02RzVVaDF5VQ?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Pakistan Today"
- },
- {
-  "id": 76320205,
-  "cat": "districts",
-  "title": "PHC seeks reply on Upper South Waziristan health plea",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Pakistan Today",
-  "time": "4 جون 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOUV4dnVKei1tNHdObVRvU2x3OFJ1Uk1OT2pLVjNEcHpUV1Y2aHVoa3M4UzhzSHRmQmV5dE1lN2ZPa1lCLWlLV0lCd1JaWFVaMUR2RGNLNk4ydXlYSjJRVVgzczhLUHdkek1ab3E5WUhEblF4ZHdMSW5zS3VnaDZJNHFZVHVaWGFEUjc3YXNUUnhnRHphU2w2ZVlWaUpnR1pBLVNlOTFDZjFtTVhCSVFHc21ZOXZJblpZaVJRVG1aU2lxY2c5?oc=5",
   "lang": "en",
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
@@ -1591,6 +1576,21 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 75553457,
+  "cat": "districts",
+  "title": "Garlic cultivation brings new hope for farmers in S. Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "9 نومبر 2025",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nazNiVGxOTndiaWFacWJwVXNkYURwZHFuZkhpa0gycDhSek9MUnM0ZzdTYWVmQm5LOThlQWpYTGhObUVTdk15Mw?oc=5",
+  "lang": "en",
+  "district": "Upper South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  }
 ];
 })();
