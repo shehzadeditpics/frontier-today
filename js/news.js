@@ -93,21 +93,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 25428308,
-  "cat": "politics",
-  "title": "اسحاق ڈار، عباس عراقچی کا جلد ملاقات کرنے پر اتفاق",
-  "sum": "نائب وزیراعظم و وزیر خارجہ سینیٹر اسحاق ڈار اور ایرانی وزیر خارجہ عباس عراقچی نے جلد ملاقات کرنے پر اتفاق کیا ہے۔ترجمان دفتر خارجہ...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-19/b_1643398_103759_updates.jpg",
-  "body": "نائب وزیراعظم و وزیر خارجہ سینیٹر اسحاق ڈار اور ایرانی وزیر خارجہ عباس عراقچی نے جلد ملاقات کرنے پر اتفاق کیا ہے۔ترجمان دفتر خارجہ... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1643398",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
   "id": 168019634,
   "cat": "pakistan",
   "title": "یمن کے حوثی جنگجوؤں کا سعودی عرب کے تین بجلی گھروں کو نشانہ بنانے کا دعویٰ",
@@ -121,6 +106,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "BBC اردو"
+ },
+ {
+  "id": 25428308,
+  "cat": "politics",
+  "title": "اسحاق ڈار، عباس عراقچی کا جلد ملاقات کرنے پر اتفاق",
+  "sum": "نائب وزیراعظم و وزیر خارجہ سینیٹر اسحاق ڈار اور ایرانی وزیر خارجہ عباس عراقچی نے جلد ملاقات کرنے پر اتفاق کیا ہے۔ترجمان دفتر خارجہ...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-19/b_1643398_103759_updates.jpg",
+  "body": "نائب وزیراعظم و وزیر خارجہ سینیٹر اسحاق ڈار اور ایرانی وزیر خارجہ عباس عراقچی نے جلد ملاقات کرنے پر اتفاق کیا ہے۔ترجمان دفتر خارجہ... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1643398",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
  },
  {
   "id": 256625726,
@@ -271,6 +271,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 99347792,
+  "cat": "pakistan",
+  "title": "3 Everyday Foods That May Be Quietly Raising Your Heart Disease Risk, According to Dietitians",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: EatingWell",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOEtQUHZPcnZDUTBYUDc0UmtNSWZHYnpyM3J1elQxUWQtY3pEczRzQm93OERFVnRtRmtQN2QtR1YzRnpabU1qZFk3UTgtNEJMNmk4eTNnYUpiQTNXSG1ZdmpxRXRtS3VDOEpWbUdUX2lacG5hVmtZN0VKMmowZkVaQXpR?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "EatingWell"
  },
  {
   "id": 100238274,
@@ -672,21 +687,6 @@
   "author": "ماخذ: Dawn",
   "time": "19 دسمبر 2026",
   "sourceUrl": "https://www.dawn.com/news/2052362/google-deepmind-ai-safety-researcher-resigns-warns-ai-development-is-moving-too-fast",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 100928722,
-  "cat": "politics",
-  "title": "Wife retains right to dower even if details omitted from nikahnama, rules SC",
-  "sum": "ISLAMABAD: The Supreme Court (SC) has ruled that any omission in the formal columns of the nikahnama by the nikkah registrar does not extinguish the wife’s right to dower ( haq mehr ), it emerged on Saturday. “An ante-nuptial written agreement executed between parties or their elders fixing property as dower remains valid, binding and fully enforceable notwithstanding any omission in the formal…",
-  "img": "https://i.dawn.com/large/2024/04/24081358ca473da.jpg",
-  "body": "ISLAMABAD: The Supreme Court (SC) has ruled that any omission in the formal columns of the nikahnama by the nikkah registrar does not extinguish the wife’s right to dower ( haq mehr ), it emerged on Saturday. “An ante-nuptial written agreement executed between parties or their elders fixing property as dower remains valid, binding and fully enforceable notwithstanding any omission in the formal… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052356/wife-retains-right-to-dower-even-if-details-omitted-from-nikahnama-rules-sc",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
@@ -1128,21 +1128,6 @@
   "sourceName": "The Express Tribune"
  },
  {
-  "id": 187228001,
-  "cat": "districts",
-  "title": "Governor Kundi announces relief for CRBC-affected farmers, new development projects in DI Khan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: | Associated Press Of Pakistan",
-  "time": "28 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeElEc1NhbGRSUzZMZmdiOGtseUNMRTdGZWVYTHB1eWI2NUZsekQtOFozQk84dDFIRk92Y1RtYUVLRXJfaXVvWEtob0RuazdHaDZDSXMtVGFPSFo4RTR2VXZLRDdPSUVRckdsajFpUk1tM3JSQk00ZUNtSk1KMmtTeG4yc0FNcS1vbGh6WTcyY0tibnc?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "| Associated Press Of Pakistan"
- },
- {
   "id": 103759021,
   "cat": "districts",
   "title": "Subsidized flour distributed at 12 points in Dera Ismail Khan",
@@ -1186,6 +1171,21 @@
   "district": "Dera Ismail Khan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 259731245,
+  "cat": "districts",
+  "title": "Police SHO gunned down in DI Khan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Pakistan Today",
+  "time": "26 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0cUhvRnl2ZTQwTHg0Ql85c0w3MGVadGhHX1JQOWZzMUxuODAxVmlRajA5VjNPUTYxTmhEZWExblRPLXZxbFBIWWpvMnA4ODA1Zk1tbEJnUzVOTlJ6NnlON0pLQUFSSDc3dHFEdE82UUpJQ3BUcXo2dEx3?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Pakistan Today"
  },
  {
   "id": 25373655,
@@ -1398,6 +1398,21 @@
   "sourceName": "ARYnews.tv"
  },
  {
+  "id": 235044497,
+  "cat": "districts",
+  "title": "Pakistan pounds Afghan Taliban positions after deadly cross-border attack",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The News Pakistan",
+  "time": "28 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGhEV3MtajFZTEU2clRYZWoyZUplRDhIaUVVT1FiRno0NzJCZTFMMUxPYU5pY3VQNTZhNVYteVNPeTh2emdNckZ2OFZuWU9XcFEwVDBucTdOc2VhOVdEbzJGWl9NNjRyQUxHMVU0WEw5OHdWdGpVMVRneDdYMnBzekRCQkM0eFFHaDMxX0prWmFTckJ2QWI4MWo0ckU4NV95WjZqZUtZTllQcTRMbVNwYVczcF82bGUwZWc?oc=5",
+  "lang": "en",
+  "district": "Lower South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The News Pakistan"
+ },
+ {
   "id": 235185738,
   "cat": "districts",
   "title": "Khyber Pakhtunkhwa in governor’s hands after Centre slaps emergency",
@@ -1503,21 +1518,6 @@
   "sourceName": "The Express Tribune"
  },
  {
-  "id": 230681956,
-  "cat": "districts",
-  "title": "3 girls killed, 4 injured in suspected quadcopter attack in Lower South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "5 جولائی 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GWkpkdTBLV3JCSnpLcmY1dmljTjB2M3lYYjQtaUdTX3FDTDByRHZkLTdCc1Uwb3Q2aHl3UXdJeXFDRjFmYzRWSQ?oc=5",
-  "lang": "en",
-  "district": "Lower South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 32944636,
   "cat": "districts",
   "title": "SHO and BDU Members Kidnapped After UXO Mission in S. Waziri",
@@ -1531,6 +1531,21 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Pakistan Today"
+ },
+ {
+  "id": 92673298,
+  "cat": "districts",
+  "title": "PHC seeks explanation over lack of healthcare facilities in Upper South Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: | Associated Press Of Pakistan",
+  "time": "4 جون 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTTk3NVNuUGpmV3gtaVdtTlVxaTBLS2tzQ3lqOWtxc0t0QUVpWXpWeHdrdjZKR1VXVUtPeHFaZVR0N0lJVm9MZi1EUHI5REpIX0VTUVFTZ1ktdm5uTXlyNTJtSFhULUs5VWczYnJUMWRpcnpyODQ5a25nMmxXRFRybU9kamN5N05XRGNTTElrU0NlbU1icnRSN2xuVXg4LWlzeXNhNTRxS1I1N1dYNmc?oc=5",
+  "lang": "en",
+  "district": "Upper South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "| Associated Press Of Pakistan"
  },
  {
   "id": 116623520,
@@ -1576,21 +1591,6 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 75553457,
-  "cat": "districts",
-  "title": "Garlic cultivation brings new hope for farmers in S. Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "9 نومبر 2025",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nazNiVGxOTndiaWFacWJwVXNkYURwZHFuZkhpa0gycDhSek9MUnM0ZzdTYWVmQm5LOThlQWpYTGhObUVTdk15Mw?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  }
 ];
 })();
