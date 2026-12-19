@@ -138,6 +138,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 168019634,
+  "cat": "pakistan",
+  "title": "یمن کے حوثی جنگجوؤں کا سعودی عرب کے تین بجلی گھروں کو نشانہ بنانے کا دعویٰ",
+  "sum": "یمن کے حوثی جنگجوؤں نے سعودی عرب کے علاقے جازان میں تین بجلی گھروں کو نشانہ بنانے کا دعویٰ کیا ہے۔ اس سے ایک روز قبل بھی سعودی عرب میں تیل و گیس کی تنصیبات اور بجلی گھروں پر حملوں کی اطلاعات سامنے آئی تھیں۔ دوسری جانب سعودی فضائی حملوں کی اطلاعات بھی ہیں، جن میں حوثیوں کے زیرِ کنٹرول صنعا اور تعز کو نشانہ بنایا گیا۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4336/live/0b757a50-fbca-11f1-9370-d5018922a27d.jpg",
+  "body": "یمن کے حوثی جنگجوؤں نے سعودی عرب کے علاقے جازان میں تین بجلی گھروں کو نشانہ بنانے کا دعویٰ کیا ہے۔ اس سے ایک روز قبل بھی سعودی عرب میں تیل و گیس کی تنصیبات اور بجلی گھروں پر حملوں کی اطلاعات سامنے آئی تھیں۔ دوسری جانب سعودی فضائی حملوں کی اطلاعات بھی ہیں، جن میں حوثیوں کے زیرِ کنٹرول صنعا اور تعز کو نشانہ بنایا گیا۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 193985732,
   "cat": "punjab",
   "title": "£190m corruption case: Dec 23 hearing unlikely to proceed as Imran's counsel goes abroad",
@@ -153,19 +168,19 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 168019634,
+  "id": 11764358,
   "cat": "pakistan",
-  "title": "یمن کے حوثی جنگجوؤں کا سعودی عرب کے تین بجلی گھروں کو نشانہ بنانے کا دعویٰ",
-  "sum": "یمن کے حوثی جنگجوؤں نے سعودی عرب کے علاقے جازان میں تین بجلی گھروں کو نشانہ بنانے کا دعویٰ کیا ہے۔ اس سے ایک روز قبل بھی سعودی عرب میں تیل و گیس کی تنصیبات اور بجلی گھروں پر حملوں کی اطلاعات سامنے آئی تھیں۔ دوسری جانب سعودی فضائی حملوں کی اطلاعات بھی ہیں، جن میں حوثیوں کے زیرِ کنٹرول صنعا اور تعز کو نشانہ بنایا گیا۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4336/live/0b757a50-fbca-11f1-9370-d5018922a27d.jpg",
-  "body": "یمن کے حوثی جنگجوؤں نے سعودی عرب کے علاقے جازان میں تین بجلی گھروں کو نشانہ بنانے کا دعویٰ کیا ہے۔ اس سے ایک روز قبل بھی سعودی عرب میں تیل و گیس کی تنصیبات اور بجلی گھروں پر حملوں کی اطلاعات سامنے آئی تھیں۔ دوسری جانب سعودی فضائی حملوں کی اطلاعات بھی ہیں، جن میں حوثیوں کے زیرِ کنٹرول صنعا اور تعز کو نشانہ بنایا گیا۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
+  "title": "نئے صوبے کیوں؟",
+  "sum": "مقامی قیادت خود بھی اپنے آس پاس کے حالات سے واقف ہوتی ہے",
+  "img": "",
+  "body": "مقامی قیادت خود بھی اپنے آس پاس کے حالات سے واقف ہوتی ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850271/why-new-provinces-2850271",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 177313668,
@@ -271,6 +286,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
+ },
+ {
+  "id": 29173907,
+  "cat": "pakistan",
+  "title": "نقشِ قدم",
+  "sum": "خود ن ۔ م راشد نے ’’ ماروا‘‘ کے بعد اُردو شاعری کو کئی یاد گار مجموعے دئیے",
+  "img": "",
+  "body": "خود ن ۔ م راشد نے ’’ ماروا‘‘ کے بعد اُردو شاعری کو کئی یاد گار مجموعے دئیے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850270/footprints-2850270",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 175091167,
@@ -513,6 +543,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 102157060,
+  "cat": "pakistan",
+  "title": "Rosie O’Donnell reacts after daughter Chelsea is released from prison",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: USA Today",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOT3RPZ0pNSGVhLWhvX19fTHFBM2FCSmtrcUU1a1U2YS1mU0ZUVFdBdzh3UFR1Q1NJSEZYSjhnR0xKVV8tVkFoT0JzeTAwUWVQODlyOGVqSm9vdXBxejV6TEFQdWtsdzVYWjZkeDlrY0Jxc0g4VWlSamNWVjBGQm15SGVFeU1acjVsNE5waEdnR0ZsWEVQTEtfOFZPc0tiX2FiTklOUlVuT1pfdjRsLWducGVKakVpbFNzNnVLdks5R2dBUXNJdFdN?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "USA Today"
+ },
+ {
   "id": 74499477,
   "cat": "pakistan",
   "title": "Who Is Nikki Glaser? The Golden Globes Host Is Also a Nominee",
@@ -573,34 +618,19 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 221316587,
-  "cat": "pakistan",
-  "title": "5 die in Bangladesh clashes between ex-PM Hasina supporters, security forces",
-  "sum": "Dozens of people have been injured in the unrest which began after Sheikh Hasina, who fled in 2024, vowed to return",
-  "img": "",
-  "body": "Dozens of people have been injured in the unrest which began after Sheikh Hasina, who fled in 2024, vowed to return |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2646403/5-die-in-bangladesh-clashes-between-ex-pm-hasina-supporters-security-forces",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
- },
- {
-  "id": 235010099,
-  "cat": "pakistan",
-  "title": "Pakistan Embassy in Paris celebrates Quaid's birth anniversary",
+  "id": 263605305,
+  "cat": "sports",
+  "title": "Mohsin Naqvi vows to expand PSL's global presence, backs grassroots cricket",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
-  "author": "ماخذ: RADIO PAKISTAN",
+  "author": "ماخذ: The Nation (Pakistan )",
   "time": "19 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNVRDb1JFcE9oRXg3eFhob1dzVTJXTWNrSXVSY25mcFItMk5qeDEwNFNSQXFHamlWYnZsNDZGZ2lzODBPcUFiRllKc2VUSUotN3Qta0xManNTZi1VeHJLYjNBUXJ6STJLRzd2RUNvNENnY2k4QVkza0g3a1ZuQml3dmJYREcwTW43bFF2TWV3QlltcUZYVGNpcktfMXdyQQ?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNajl5SXY4akNRWFdScGxxMGZ1MnhBZTF6T0s2OVZJWEV6RFUwOEV1T3B1eVJOcXAxVTQyLUVjaWU4empVUGtKUl93a1Q2OGJlbDRkQ0JKNC02cUMxNUVOTWRXMVE4dTE2NjBiMWtYalVzR2FOeFZwUUVYUUdQaDU2alFlR2xTU3AtMXJvNWRybzZNWGdLdlYtTmZjVms1TUdPOC1GY3AxNGlON3EzV1E?oc=5",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "RADIO PAKISTAN"
+  "sourceName": "The Nation (Pakistan )"
  },
  {
   "id": 94980693,
@@ -723,34 +753,19 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 43277465,
-  "cat": "pakistan",
-  "title": "’چند سیکنڈ کی دیر ہو جاتی تو اژدھا مجھے جکڑ لیتا‘: 12 سال کی عمر میں سانپ پکڑنے والا نوجوان جس کے گھر ایک ماہ میں 60 سانپ جمع ہو گئے",
-  "sum": "گونگو صرف 12 سال کی عمر میں اپنے سکول کے ہیرو بن گئے تھے جب انھوں نے بچپن ہی میں سانپوں کو پکڑنا اور سنبھالنا سیکھ لیا تھا۔",
-  "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6766/live/94090470-faf0-11f1-b462-6bbda1ac84cb.jpg",
-  "body": "گونگو صرف 12 سال کی عمر میں اپنے سکول کے ہیرو بن گئے تھے جب انھوں نے بچپن ہی میں سانپوں کو پکڑنا اور سنبھالنا سیکھ لیا تھا۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
+  "id": 167771229,
+  "cat": "districts",
+  "title": "Shamyl Hussain’s ton powers Islamabad victory",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
   "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.com/urdu/articles/cqly4yvgjnjpo?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
- },
- {
-  "id": 90905645,
-  "cat": "politics",
-  "title": "میرے شہر میں 80 فیصد لوگ دوپہر کی روٹی نہیں کھاتے: شیخ رشید",
-  "sum": "سابق وفاقی وزیر شیخ رشید—فائل فوٹوسابق وفاقی وزیر شیخ رشید کا کہنا ہے کہ میرے شہر میں 80 فیصد لوگ دوپہر کی روٹی نہیں کھا پاتے۔اے ٹی سی...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-19/b_1643339_021603_updates.jpg",
-  "body": "سابق وفاقی وزیر شیخ رشید—فائل فوٹوسابق وفاقی وزیر شیخ رشید کا کہنا ہے کہ میرے شہر میں 80 فیصد لوگ دوپہر کی روٹی نہیں کھا پاتے۔اے ٹی سی... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1643339",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
+  "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lX0NuWXVmejBzU0FGclo4c0FUZjcwNEZFcmx1S1hadDNwNDRtQ1ZTUG1uNGhEZEc3ZWZTMVNENVBtUHlBaXRFM1ZVMWd2VThXOXBtR2QzUFJYWHhuemJxWG1sUUd6VEZILTlQNHlwU2xMVGtTTnpYeWhlZWhQUdIBhgFBVV95cUxPLWZhcWI5NFNFTl8wazVTODlXeEUydkIyV252TTZtMW5BS2d1OU9pc0sxQk9oUDFlX2FWUS1PWTNvVXpacW5TaHJ1N0pPUEZNV2VLM2hQQ1FrcjBWR05kQ3AtNXZJMG9Vamw1OW01eE8yOExhLW9SZUYxdlBTVlFBaWpnbGlUQQ?oc=5",
+  "lang": "en",
+  "district": "Peshawar",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
  },
  {
   "id": 129171593,
@@ -886,21 +901,6 @@
   "district": "Tank",
   "linkText": "Read the full story at the original source →",
   "sourceName": "thekabultribune.com"
- },
- {
-  "id": 207777632,
-  "cat": "districts",
-  "title": "Security forces kill three terrorists in Peshawar intelligence-based operation",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Pakistan Today",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS3lfRE9acTlLVDF4UHZoSy1WcjR0YWRKX1JZMkw1X3h4VExEVTNxSURsQ0lvclh2aVVLdGNvZEpNQ0RlYmZfa1lEUGd2ZE5EMElSbFV3VHRtSFlQT1EzamtBY2VjMmZHOUdMRVJmbS1od2VfQ0F6RVJqUTRNYVdMNGlHVzdFMVlwR080X3NDMTRyODIzQk4wNUhndFNlQnZwMEpETUtGNFZWVFN4TU11dDB0TnF4Z041R3ZqRldoNA?oc=5",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Pakistan Today"
  },
  {
   "id": 12385391,
