@@ -2,6 +2,37 @@
 (function () {
   window.NEWS = [
  {
+  "id": 193277753,
+  "cat": "breaking",
+  "title": "At Berlin summit, Pakistan reaffirms 'full support' for Saudi sovereignty amid Houthi attacks",
+  "sum": "Deputy Prime Minister and Foreign Minister Ishaq Dar greets Saudi Foreign Minister Prince Faisal bin Farhan Al Saud on the sidelines of the R4 and R4+E4 ministerial meetings in Berlin, Germany, December 19, 2026. — X/@ForeignOfficePkDPM Dar reiterates unwavering solidarity with...",
+  "img": "https://www.geo.tv/assets/uploads/2026-12-19/695682_125259_updates.jpg",
+  "body": "Deputy Prime Minister and Foreign Minister Ishaq Dar greets Saudi Foreign Minister Prince Faisal bin Farhan Al Saud on the sidelines of the R4 and R4+E4 ministerial meetings in Berlin, Germany, December 19, 2026. — X/@ForeignOfficePkDPM Dar reiterates unwavering solidarity with... |Read the full story at the original source →",
+  "author": "ماخذ: Geo News",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://www.geo.tv/latest/695682-at-berlin-summit-pakistan-reaffirms-full-support-for-saudi-sovereignty-amid-houthi-attacks",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Geo News",
+  "hero": true
+ },
+ {
+  "id": 112586191,
+  "cat": "breaking",
+  "title": "کراچی: بچے کی شرارت، گھر میں آگ لگنے سے بہن بھائی جاں بحق",
+  "sum": "— فائل فوٹوکراچی کے علاقے منگھو پیر میں گھر میں جھلس کر بہن بھائی جاں بحق ہو گئے۔پولیس کے مطابق بچے نے شرارتاً گھر میں آگ جلائی جو...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-19/b_1643334_010030_updates.jpg",
+  "body": "— فائل فوٹوکراچی کے علاقے منگھو پیر میں گھر میں جھلس کر بہن بھائی جاں بحق ہو گئے۔پولیس کے مطابق بچے نے شرارتاً گھر میں آگ جلائی جو... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1643334",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
+ },
+ {
   "id": 31489244,
   "cat": "breaking",
   "title": "راولپنڈی میں 5 مبینہ پولیس مقابلے، ایک مطلوب ملزم ہلاک، 4 زخمی حالت میں گرفتار",
@@ -14,23 +45,22 @@
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو",
-  "hero": true
+  "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 181180952,
-  "cat": "breaking",
-  "title": "Three police officers killed across districts",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
+  "id": 246294786,
+  "cat": "kpk",
+  "title": "Spanish hunter pays $52,500 for Markhor trophy hunt in Chitral",
+  "sum": "A Spanish citizen paid $52,500 to hunt a Markhor in Khyber Pakhtunkhwa’s Chitral Gol National Park in Lower Chitral under the trophy hunting programme, a statement said on Saturday. Following the hunt, the trophy was measured, with the right horn measuring 41 inches and the left 42 inches. The circumference of the horns was approximately 11.5 inches, the department said. According to the…",
+  "img": "https://i.dawn.com/large/2026/12/191334485a16aa2.webp",
+  "body": "A Spanish citizen paid $52,500 to hunt a Markhor in Khyber Pakhtunkhwa’s Chitral Gol National Park in Lower Chitral under the trophy hunting programme, a statement said on Saturday. Following the hunt, the trophy was measured, with the right horn measuring 41 inches and the left 42 inches. The circumference of the horns was approximately 11.5 inches, the department said. According to the… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
   "time": "19 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbVZ5X3VXb29WRTFzc3RKb3FGeG9EVF9oaGJpQm9pejFCVnY1ai1fNDRYTkVFTkNkTTA1cXpFeE1DaWNnYUdkUzNxc3BsdE9rdTUtc1ZBOUllRjVNTkFpOUJETEIxQkM0SWw3NkhsWHJyTUtMU1VoaXJ6UHluaHRCMkk1LUdnZTVIWHfSAZIBQVVfeXFMTXJXOEVGRU1PWlliNFRXb0FkbjJpd291NkdfUl9GNkw2ZEVpQ1FLYWJuRjBtZFR2U0RlRmw2bHFuc2Y2MzNZcVQxVEhueWZmMVh2enhZZXBnbzMzWU9ZQXdrcDEzd20xUWdxZFVkTVZRcS1JTE1Va2pXOWFNakJydHNVNVk4ckdXUkJCSjQwZy05eWc?oc=5",
+  "sourceUrl": "https://www.dawn.com/news/2052338/spanish-hunter-pays-52500-for-markhor-trophy-hunt-in-chitral",
   "lang": "en",
-  "district": "Peshawar",
+  "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
+  "sourceName": "Dawn"
  },
  {
   "id": 57180321,
@@ -198,6 +228,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 168019634,
+  "cat": "punjab",
+  "title": "ٹرمپ انتظامیہ نے کانگریس کی اجازت کے بغیر اسرائیل کو چھ ارب ڈالر کے ہتھیار فروخت کرنے کی منظوری دے دی",
+  "sum": "یہ فیصلہ امریکی کانگریس کی سال کے اختتام پر تعطیلات شروع ہونے سے چند روز قبل اور اسرائیل کے نئے وزیرِ اعظم گادی آئزنکوٹ کی منگل کو فلوریڈا میں صدر ڈونلڈ ٹرمپ سے طے شدہ ملاقات سے پہلے سامنے آیا ہے۔ ایران کے خلاف جنگ کے اخراجات اور اسرائیل کے لیے امریکی فوجی امداد جاری رکھنے کا معاملہ کانگریس میں ایک بڑے سیاسی تنازعے کی شکل اختیار کر چکا ہے۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cd4/live/a69f7e70-fb72-11f1-ac4f-8f30bb2726a5.jpg",
+  "body": "یہ فیصلہ امریکی کانگریس کی سال کے اختتام پر تعطیلات شروع ہونے سے چند روز قبل اور اسرائیل کے نئے وزیرِ اعظم گادی آئزنکوٹ کی منگل کو فلوریڈا میں صدر ڈونلڈ ٹرمپ سے طے شدہ ملاقات سے پہلے سامنے آیا ہے۔ ایران کے خلاف جنگ کے اخراجات اور اسرائیل کے لیے امریکی فوجی امداد جاری رکھنے کا معاملہ کانگریس میں ایک بڑے سیاسی تنازعے کی شکل اختیار کر چکا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 251566497,
   "cat": "pakistan",
   "title": "Pakistan agrees to five new IMF benchmarks",
@@ -273,21 +318,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 168019634,
-  "cat": "punjab",
-  "title": "ٹرمپ انتظامیہ نے کانگریس کی اجازت کے بغیر اسرائیل کو چھ ارب ڈالر کے ہتھیار فروخت کرنے کی منظوری دے دی",
-  "sum": "یہ فیصلہ امریکی کانگریس کی سال کے اختتام پر تعطیلات شروع ہونے سے چند روز قبل اور اسرائیل کے نئے وزیرِ اعظم گادی آئزنکوٹ کی منگل کو فلوریڈا میں صدر ڈونلڈ ٹرمپ سے طے شدہ ملاقات سے پہلے سامنے آیا ہے۔ ایران کے خلاف جنگ کے اخراجات اور اسرائیل کے لیے امریکی فوجی امداد جاری رکھنے کا معاملہ کانگریس میں ایک بڑے سیاسی تنازعے کی شکل اختیار کر چکا ہے۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cd4/live/a69f7e70-fb72-11f1-ac4f-8f30bb2726a5.jpg",
-  "body": "یہ فیصلہ امریکی کانگریس کی سال کے اختتام پر تعطیلات شروع ہونے سے چند روز قبل اور اسرائیل کے نئے وزیرِ اعظم گادی آئزنکوٹ کی منگل کو فلوریڈا میں صدر ڈونلڈ ٹرمپ سے طے شدہ ملاقات سے پہلے سامنے آیا ہے۔ ایران کے خلاف جنگ کے اخراجات اور اسرائیل کے لیے امریکی فوجی امداد جاری رکھنے کا معاملہ کانگریس میں ایک بڑے سیاسی تنازعے کی شکل اختیار کر چکا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
- },
- {
   "id": 54089201,
   "cat": "pakistan",
   "title": "Gaza supply curbs persist under new Israeli govt: aid groups",
@@ -303,19 +333,19 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 217648157,
-  "cat": "politics",
-  "title": "UK PM details plan to reduce House of Lords by ‘at least half’",
-  "sum": "LONDON: British Prime Minister Andy Burnham has further outlined how he plans to reform the centuries-old upper house of parliament through “indirect election” and slashing numbers, warning on Friday the country should not be a “museum state”. It follows the UK leader announcing in his newly unveiled 10-year “reset” plan that he intended to scrap the chamber in its current form and replace it…",
-  "img": "https://i.dawn.com/large/2026/12/17182548a0dfa6b.webp",
-  "body": "LONDON: British Prime Minister Andy Burnham has further outlined how he plans to reform the centuries-old upper house of parliament through “indirect election” and slashing numbers, warning on Friday the country should not be a “museum state”. It follows the UK leader announcing in his newly unveiled 10-year “reset” plan that he intended to scrap the chamber in its current form and replace it… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
+  "id": 78922727,
+  "cat": "pakistan",
+  "title": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Al Jazeera",
   "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052275/uk-pm-details-plan-to-reduce-house-of-lords-by-at-least-half",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdENETmhTeFlwRTNBNHEwTHhJUnVZckdvM19fc2ZoVXZyZnBKWk1zMDFUajdWM0ducDV6S044VmVOZ0c5TGFVM2FrT1FoaVRuQU5EUFVINGFHVzFZc24tVDBYNXkxMUttdk1kZHZNMFNKdTBqUDVCQW81Y0JHVFc3OEpSVjgyeW54NHRuQzJNM3JUWkFNWXpWZUx1Wk1aeDR0X0RFb1NSMXdXaUs4MDFr0gG0AUFVX3lxTE9jeTVnSlE5TDJzZHFlZjBNQUhDdmlIOGZ0TERDMGhkUEROc0hMaEVudmZ5MHFBOGQ2Qksyd1FReWtWOEJod1dpLUpSRjYyQXp4WnNmVVFmZnpYbFhRcGdZQUk1Qm5xdzVOMWowOHZHLVdpdl9WZEpFS2hGZVlWSkQ5Q1djNGk0UTFaWUU4LV9JV1NKRko4Znk3SnQ0NkVHMjRUb0NaS01ZbVBySFNPYVlzVHB3RA?oc=5",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
+  "sourceName": "Al Jazeera"
  },
  {
   "id": 59658564,
@@ -346,36 +376,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 144652851,
-  "cat": "kpk",
-  "title": "GB govt underfunded to tackle climate-induced disasters: CM",
-  "sum": "GILGIT: Gilgit-Baltistan Chief Minister Amjad Hussain has said the GB government lacks the resources to tackle climate change-induced disasters in the region. He noted that the people of GB are among those most affected by climate change. “The people of GB are suffering losses from climate change impacts that exceed the annual budget the GB government receives from the federal government,” he…",
-  "img": "https://i.dawn.com/large/2026/07/2008015564ea5e3.webp",
-  "body": "GILGIT: Gilgit-Baltistan Chief Minister Amjad Hussain has said the GB government lacks the resources to tackle climate change-induced disasters in the region. He noted that the people of GB are among those most affected by climate change. “The people of GB are suffering losses from climate change impacts that exceed the annual budget the GB government receives from the federal government,” he… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052260/gb-govt-underfunded-to-tackle-climate-induced-disasters-cm",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 6260027,
-  "cat": "pakistan",
-  "title": "Pakistan’s first Internet of Things low-power WAN launched",
-  "sum": "ISLAMABAD: Pakistan’s first low-power wide-area network (LPWAN) for Internet of Things (IoT) applications has been launched by Dynasys Networks (Pvt) Ltd, paving the way for expanded connectivity across sectors such as agriculture, utilities, smart cities and industrial automation. The Pakistan Telecommunication Authority (PTA) marked the commencement of the network at a ceremony on Friday. PTA…",
-  "img": "https://i.dawn.com/large/2020/10/5f755f774fc8c.jpg",
-  "body": "ISLAMABAD: Pakistan’s first low-power wide-area network (LPWAN) for Internet of Things (IoT) applications has been launched by Dynasys Networks (Pvt) Ltd, paving the way for expanded connectivity across sectors such as agriculture, utilities, smart cities and industrial automation. The Pakistan Telecommunication Authority (PTA) marked the commencement of the network at a ceremony on Friday. PTA… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052262/pakistans-first-internet-of-things-low-power-wan-launched",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 151055650,
@@ -753,19 +753,19 @@
   "sourceName": "انڈیپنڈنٹ اردو"
  },
  {
-  "id": 112365420,
-  "cat": "pakistan",
-  "title": "افغانستان میں طالبان کے امن،معاشی ترقی اور منشیات کے خاتمے کے دعووں کا پردہ چاک",
-  "sum": "ایک کروڑ92 لاکھ افراد غذائی عدم تحفظ کےخطرے سے دوچار،51 لاکھ افراد کو ہنگامی صورتحال کا سامناہے",
+  "id": 181180952,
+  "cat": "districts",
+  "title": "Three police officers killed across districts",
+  "sum": "",
   "img": "",
-  "body": "ایک کروڑ92 لاکھ افراد غذائی عدم تحفظ کےخطرے سے دوچار،51 لاکھ افراد کو ہنگامی صورتحال کا سامناہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
   "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850165/talibans-claims-of-peace-economic-development-and-drug-eradication-in-afghanistan-exposed-2850165",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbVZ5X3VXb29WRTFzc3RKb3FGeG9EVF9oaGJpQm9pejFCVnY1ai1fNDRYTkVFTkNkTTA1cXpFeE1DaWNnYUdkUzNxc3BsdE9rdTUtc1ZBOUllRjVNTkFpOUJETEIxQkM0SWw3NkhsWHJyTUtMU1VoaXJ6UHluaHRCMkk1LUdnZTVIWHfSAZIBQVVfeXFMTXJXOEVGRU1PWlliNFRXb0FkbjJpd291NkdfUl9GNkw2ZEVpQ1FLYWJuRjBtZFR2U0RlRmw2bHFuc2Y2MzNZcVQxVEhueWZmMVh2enhZZXBnbzMzWU9ZQXdrcDEzd20xUWdxZFVkTVZRcS1JTE1Va2pXOWFNakJydHNVNVk4ckdXUkJCSjQwZy05eWc?oc=5",
+  "lang": "en",
+  "district": "Peshawar",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
  },
  {
   "id": 165756383,
@@ -888,19 +888,19 @@
   "sourceName": "The Express Tribune"
  },
  {
-  "id": 165210097,
+  "id": 161790809,
   "cat": "districts",
-  "title": "CTD foils planned attacks on police posts in Peshawar, three terrorists killed",
+  "title": "Peshawar court questions government over Sohail Afridi’s whereabouts",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
-  "author": "ماخذ: ARYnews.tv",
+  "author": "ماخذ: Pakistan Today",
   "time": "17 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSGdVUkhGNzJQbUNfSDRQOGZMNkJPY1hFeWdNS1IteGhFeDNjMTdORXZ0c0l3a1ZkMU9XLVJlY2NQQ1ZVVXU5WDVudUdvZXlCSjhrWkVwV29iUWxPMVJCVF9wUm14cmZVMWtnaDQ1RlRvRkhLd2tsUXRqQjVieXhmc3NsZGQ1ZVc2QjBsQnJQTXNwb2s3QkxzMGpzeGo?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWjR0akpqOHJRYnJXV2dvMURIWWxrYURveG1yeC1iclJqOF9IdzJ5aHozS2FOVEVDbmpiazhjR0dRaExLSl9EUDY0MU1iRFQ5dW90YzN2UV9ZN1ZXRGNWMzZTX1gzbEo2Z0lNUjZnVGtuZWltWmRkaU9PSzZPdG11eVV5TVl1RF9henF0TnpuOWMxWnF1cmhVSHJUeWNyRVNwSm53MjMyQVNHb2hkQzBGZQ?oc=5",
   "lang": "en",
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "ARYnews.tv"
+  "sourceName": "Pakistan Today"
  },
  {
   "id": 12385391,
@@ -1038,7 +1038,7 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 117232034,
+  "id": 50516902,
   "cat": "districts",
   "title": "Three terrorists killed in Bajaur, Tank operations; CTD official martyred",
   "sum": "",
@@ -1046,7 +1046,7 @@
   "body": "Read the full story at the original source →",
   "author": "ماخذ: Aaj English TV",
   "time": "14 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdVo1YnJUY3pEYkd1VnZUeGU4S2RzTTN1SE1kWEFxbkVhTGFpU21xVl93WEFpelBralZfVFhwY2pqLVRkMnItSmhzZ2NEVHo1Y1Y3cGJKWUNMOXVsb3IxS3N2WlNlNGx2MTNiNmVZbWhvWGtmb2ZPUWc5M1NmUGNncmcwQ1VYX0czUG8yUkJqYjFHTlZXcWJuV0xxRHRSMjJkWTk0U1Q0dkdPZjZMYlHSAVNBVV95cUxPVnVKRm1mYWN3NTRLVlZ4bUZVTXRvNmZWc1dzVE1qZFlLVVJIYTVHR29kT1FhV3RiVEpmZVEta01tWW1oU2RJY2tWWlJvTzFDa3hDUQ?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4MlB5eDNpXzE2RE1UNE1WZElUeGp2RzRYMlNlQVp1TlRkRUVaWm5MTUI2ejN2NGQ1OHhUTzBFRlFMaW5uSTc3ZzBwNFFfQdIBU0FVX3lxTE9WdUpGbWZhY3c1NEtWVnhtRlVNdG82ZlZzV3NUTWpkWUtVUkhhNUdHb2RPUWFXdGJUSmZlUS1rTW1ZbWhTZElja1ZaUm9PMUNreENR?oc=5",
   "lang": "en",
   "district": "Tank",
   "linkText": "Read the full story at the original source →",
@@ -1533,21 +1533,6 @@
   "sourceName": "Pakistan Today"
  },
  {
-  "id": 92673298,
-  "cat": "districts",
-  "title": "PHC seeks explanation over lack of healthcare facilities in Upper South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: | Associated Press Of Pakistan",
-  "time": "4 جون 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTTk3NVNuUGpmV3gtaVdtTlVxaTBLS2tzQ3lqOWtxc0t0QUVpWXpWeHdrdjZKR1VXVUtPeHFaZVR0N0lJVm9MZi1EUHI5REpIX0VTUVFTZ1ktdm5uTXlyNTJtSFhULUs5VWczYnJUMWRpcnpyODQ5a25nMmxXRFRybU9kamN5N05XRGNTTElrU0NlbU1icnRSN2xuVXg4LWlzeXNhNTRxS1I1N1dYNmc?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "| Associated Press Of Pakistan"
- },
- {
   "id": 76320205,
   "cat": "districts",
   "title": "PHC seeks reply on Upper South Waziristan health plea",
@@ -1587,6 +1572,21 @@
   "author": "ماخذ: The Express Tribune",
   "time": "3 مئی 2026",
   "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdGpjRy1LMlNnbUVfcEtkaHR0aF9OeVFZSHNmXzJxRGg1Y0E3VWRXRzlDeXVlTEZ2aU9iSVBtT0doTFd6eG5oWWJjZHpraE9Yajd6dUQ2MC1pNXNxekt5Nm91R0FTaFlmV3BycXFEazdwbVA4bkQ2UU9JMm1oN2xGZDI4SXhEd3B4enI5WmoxMUk1Nkh1d1JGSjVYN2lRdWJrblhMMlpGSzJoYlNRRnfSAbYBQVVfeXFMUFBWTVZBam84WVNXNEpjNHpkdDFyS1JDdHA1Vk56WndRUFVfTnZ5U0dldllWcTBxdTEwZ29Pa0JnWFFHME9QWTR5cWxpbkJvUzBLWjNOZzhoQkh2WHdLdkdqVWRaN2lzbEpEc1V1aW1ZN3ZRbkZJTkJwdWllYnJfOXFpWUdZMnhfYlE1c210b3pTNGpEZnJtR2FrbjAxTkFxOGRLa2FsTDM4cG1vY1lQSTZnN2hjNXc?oc=5",
+  "lang": "en",
+  "district": "Upper South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 5532725,
+  "cat": "districts",
+  "title": "9 killed as avalanche hits house in K-P's Lower Chitral",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "23 جنوری 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ3RoUnRacmk5WFlJZVNGTVlvZWFEcWU2NWFhbG5ZREpaSU1FbFRJWV9iTnRZLXpZS2NManNxSFQwWjhiUVRCQ3RHa21RSXRkdkZ4VElfa2szQTBLbkJYT0JQd3RxWXhWQnJQOXdmMWpKQmg5RkFOQmsxbDRSeWhsaU1yWGd5a0U1aWpNeUlEVTZRd2NM0gGcAUFVX3lxTE9JNjJUMDJvMUxRbk93cnIyLWFSY1RNbDRLLUpGUFA2c3NWRERhUHBIMmFWU2h6WktwVVo3OW9UWUNuMldFM0JXdFZEX3lzZl94akR3RldiVWo1bUk3NnRSTXd6MzRYQ3FzaEtWVEZjZ0lvNDZQYTJjb3l1eHhPdGhPODRPTzBRRXBSaHpxYXk0SW5PNWtveTNvYU9UXw?oc=5",
   "lang": "en",
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
