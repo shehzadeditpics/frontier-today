@@ -48,6 +48,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 65771681,
+  "cat": "sindh",
+  "title": "سندھ حکومت کا گنے کی فی من قیمت کا نیا نوٹیفکیشن آگیا",
+  "sum": "سندھ حکومت نے گنے کی فی من قیمت سے متعلق نیا نوٹیفکیشن جاری کردیا ہے۔نوٹیفکیشن کے مطابق گنے کی نئی کم از کم قیمت 425 روپے فی من مقرر کی...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-19/b_1643399_110119_updates.jpg",
+  "body": "سندھ حکومت نے گنے کی فی من قیمت سے متعلق نیا نوٹیفکیشن جاری کردیا ہے۔نوٹیفکیشن کے مطابق گنے کی نئی کم از کم قیمت 425 روپے فی من مقرر کی... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1643399",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
+ },
+ {
   "id": 146577462,
   "cat": "sindh",
   "title": "Bilawal says 'conspiracies' afoot to divide Sindh",
@@ -136,6 +151,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 168019634,
+  "cat": "pakistan",
+  "title": "یمن کے حوثی جنگجوؤں کا سعودی عرب کے تین بجلی گھروں کو نشانہ بنانے کا دعویٰ",
+  "sum": "یمن کے حوثی جنگجوؤں نے سعودی عرب کے علاقے جازان میں تین بجلی گھروں کو نشانہ بنانے کا دعویٰ کیا ہے۔ اس سے ایک روز قبل بھی سعودی عرب میں تیل و گیس کی تنصیبات اور بجلی گھروں پر حملوں کی اطلاعات سامنے آئی تھیں۔ دوسری جانب سعودی فضائی حملوں کی اطلاعات بھی ہیں، جن میں حوثیوں کے زیرِ کنٹرول صنعا اور تعز کو نشانہ بنایا گیا۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4336/live/0b757a50-fbca-11f1-9370-d5018922a27d.jpg",
+  "body": "یمن کے حوثی جنگجوؤں نے سعودی عرب کے علاقے جازان میں تین بجلی گھروں کو نشانہ بنانے کا دعویٰ کیا ہے۔ اس سے ایک روز قبل بھی سعودی عرب میں تیل و گیس کی تنصیبات اور بجلی گھروں پر حملوں کی اطلاعات سامنے آئی تھیں۔ دوسری جانب سعودی فضائی حملوں کی اطلاعات بھی ہیں، جن میں حوثیوں کے زیرِ کنٹرول صنعا اور تعز کو نشانہ بنایا گیا۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
  },
  {
   "id": 177313668,
@@ -243,6 +273,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 175091167,
+  "cat": "pakistan",
+  "title": "پی ایس ایل کے حوالے سے اہم اجلاس، پلیئرز آکشن سمیت اہم امور پر تبادلہ خیال",
+  "sum": "چئیرمین پی سی بی محسن نقوی کی زیر صدارت آن لائن اجلاس میں ٹیم مالکان اور نمائندے شریک ہوئے",
+  "img": "",
+  "body": "چئیرمین پی سی بی محسن نقوی کی زیر صدارت آن لائن اجلاس میں ٹیم مالکان اور نمائندے شریک ہوئے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850269/important-meeting-regarding-psl-discussion-on-important-issues-including-players-auction-2850269",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
   "id": 24261953,
   "cat": "kpk",
   "title": "SC decides to institutionalise psychosocial support services at family, gender-based violence courts",
@@ -271,21 +316,6 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 168019634,
-  "cat": "pakistan",
-  "title": "یمن کے حوثی جنگجوؤں کا سعودی عرب کے تین بجلی گھروں کو نشانہ بنانے کا دعویٰ",
-  "sum": "یمن کے حوثی جنگجوؤں نے سعودی عرب کے علاقے جازان میں تین بجلی گھروں کو نشانہ بنانے کا دعویٰ کیا ہے۔ اس سے ایک روز قبل بھی سعودی عرب میں تیل و گیس کی تنصیبات اور بجلی گھروں پر حملوں کی اطلاعات سامنے آئی تھیں۔ دوسری جانب سعودی فضائی حملوں کی اطلاعات بھی ہیں، جن میں حوثیوں کے زیرِ کنٹرول صنعا اور تعز کو نشانہ بنایا گیا۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4336/live/0b757a50-fbca-11f1-9370-d5018922a27d.jpg",
-  "body": "یمن کے حوثی جنگجوؤں نے سعودی عرب کے علاقے جازان میں تین بجلی گھروں کو نشانہ بنانے کا دعویٰ کیا ہے۔ اس سے ایک روز قبل بھی سعودی عرب میں تیل و گیس کی تنصیبات اور بجلی گھروں پر حملوں کی اطلاعات سامنے آئی تھیں۔ دوسری جانب سعودی فضائی حملوں کی اطلاعات بھی ہیں، جن میں حوثیوں کے زیرِ کنٹرول صنعا اور تعز کو نشانہ بنایا گیا۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
  },
  {
   "id": 100928722,
@@ -423,6 +453,21 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
+  "id": 57420277,
+  "cat": "kpk",
+  "title": "'Conspiracy' underway to break Sindh, Bilawal says days after talk with PM Shehbaz on provinces",
+  "sum": "PPP chairman vows people of Sindh will stand united against any attempt to undermine the federation, divide province",
+  "img": "",
+  "body": "PPP chairman vows people of Sindh will stand united against any attempt to undermine the federation, divide province |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2646405/conspiracy-underway-to-break-sindh-bilawal-says-days-after-talk-with-pm-shehbaz-on-provinces",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
+ },
+ {
   "id": 182563247,
   "cat": "pakistan",
   "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
@@ -543,6 +588,21 @@
   "sourceName": "Express Tribune"
  },
  {
+  "id": 235010099,
+  "cat": "pakistan",
+  "title": "Pakistan Embassy in Paris celebrates Quaid's birth anniversary",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: RADIO PAKISTAN",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNVRDb1JFcE9oRXg3eFhob1dzVTJXTWNrSXVSY25mcFItMk5qeDEwNFNSQXFHamlWYnZsNDZGZ2lzODBPcUFiRllKc2VUSUotN3Qta0xManNTZi1VeHJLYjNBUXJ6STJLRzd2RUNvNENnY2k4QVkza0g3a1ZuQml3dmJYREcwTW43bFF2TWV3QlltcUZYVGNpcktfMXdyQQ?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "RADIO PAKISTAN"
+ },
+ {
   "id": 94980693,
   "cat": "pakistan",
   "title": "حوثی گروپ کا سعودی عرب میں 3 بجلی گھروں اور تیل و گیس کی تنصیبات پر حملے کا دعویٰ",
@@ -586,36 +646,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 66895090,
-  "cat": "pakistan",
-  "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
-  "sum": "Killings are deadliest incident for UNDOF in decades, prompts pressure on Israel to halt its military operations",
-  "img": "",
-  "body": "Killings are deadliest incident for UNDOF in decades, prompts pressure on Israel to halt its military operations |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2646402/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
- },
- {
-  "id": 236982519,
-  "cat": "punjab",
-  "title": "Punjab extends ban on smart glasses with hidden cameras, similar mini devices for 30 days",
-  "sum": "The Punjab government on Saturday extended a ban on the “unrestricted use of camera-enabled smart glasses with hidden recording ability and miniature cameras disguised as everyday objects” for 30 days, citing risks to public order and individual privacy. According to an order issued by the Home Department, a copy of which is available with Dawn , the extension under Section 144 of the Code of…",
-  "img": "https://i.dawn.com/large/2026/09/2910302766d49e7.webp",
-  "body": "The Punjab government on Saturday extended a ban on the “unrestricted use of camera-enabled smart glasses with hidden recording ability and miniature cameras disguised as everyday objects” for 30 days, citing risks to public order and individual privacy. According to an order issued by the Home Department, a copy of which is available with Dawn , the extension under Section 144 of the Code of… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052349/punjab-extends-ban-on-smart-glasses-with-hidden-cameras-similar-mini-devices-for-30-days",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 263892800,
@@ -723,36 +753,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 41379409,
-  "cat": "punjab",
-  "title": "اپنا کھیت اپنا روزگار اسکیم: لاہور ہائیکورٹ نے کمشنرز کے احکامات کالعدم قرار دے دیے",
-  "sum": "لاہور ہائی کورٹ — فائل فوٹولاہور ہائی کورٹ نے پنجاب حکومت کی اپنا کھیت اپنا روزگار اسکیم کے خلاف دائر درخواستوں پر فیصلہ جاری کر...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-19/b_1643343_024322_updates.jpg",
-  "body": "لاہور ہائی کورٹ — فائل فوٹولاہور ہائی کورٹ نے پنجاب حکومت کی اپنا کھیت اپنا روزگار اسکیم کے خلاف دائر درخواستوں پر فیصلہ جاری کر... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1643343",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 184388961,
-  "cat": "pakistan",
-  "title": "سابق چیف جسٹس گلزار کی سالی کے قتل کی تحقیقات کیلئے ٹیم تشکیل",
-  "sum": "—فائل فوٹوسابق چیف جسٹس گلزار احمد کی سالی کے قتل کی تحقیقات کے لیے ٹیم تشکیل دے دی گئی۔پولیس حکام کے مطابق ڈی آئی جی ساؤتھ نے قتل کی...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-19/b_1643342_024542_updates.jpg",
-  "body": "—فائل فوٹوسابق چیف جسٹس گلزار احمد کی سالی کے قتل کی تحقیقات کے لیے ٹیم تشکیل دے دی گئی۔پولیس حکام کے مطابق ڈی آئی جی ساؤتھ نے قتل کی... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1643342",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
   "id": 129171593,
   "cat": "districts",
   "title": "Gas Shortage Peshawar | Gas Load Shedding | Winter Crisis - Aaj News",
@@ -766,21 +766,6 @@
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Aaj TV"
- },
- {
-  "id": 77566174,
-  "cat": "districts",
-  "title": "پشاور: دوستی نہ کرنے پر خواجہ سرا کے بال کاٹنے کا واقعہ، ملزم گرفتار",
-  "sum": "ایس پی کینٹ علی عبداللہ کے مطابق مرکزی ملزم عمران نے دوستی نہ کرنے پر خواجہ سرا کے بال کاٹ دیے تھے",
-  "img": "",
-  "body": "ایس پی کینٹ علی عبداللہ کے مطابق مرکزی ملزم عمران نے دوستی نہ کرنے پر خواجہ سرا کے بال کاٹ دیے تھے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850212/the-main-accused-in-the-incident-of-cutting-the-hair-of-a-transgender-person-in-peshawar-imran-was-arrested-from-mardan-2850212",
-  "lang": "ur",
-  "district": "Peshawar",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 181180952,
@@ -826,6 +811,21 @@
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 77566174,
+  "cat": "districts",
+  "title": "پشاور: دوستی نہ کرنے پر خواجہ سرا کے بال کاٹنے کا واقعہ، ملزم گرفتار",
+  "sum": "ایس پی کینٹ علی عبداللہ کے مطابق مرکزی ملزم عمران نے دوستی نہ کرنے پر خواجہ سرا کے بال کاٹ دیے تھے",
+  "img": "",
+  "body": "ایس پی کینٹ علی عبداللہ کے مطابق مرکزی ملزم عمران نے دوستی نہ کرنے پر خواجہ سرا کے بال کاٹ دیے تھے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850212/the-main-accused-in-the-incident-of-cutting-the-hair-of-a-transgender-person-in-peshawar-imran-was-arrested-from-mardan-2850212",
+  "lang": "ur",
+  "district": "Peshawar",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 80139074,
