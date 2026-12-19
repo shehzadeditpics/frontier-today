@@ -78,21 +78,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 146577462,
-  "cat": "sindh",
-  "title": "Bilawal says 'conspiracies' afoot to divide Sindh",
-  "sum": "PPP Chairman Bilawal Bhutto-Zardari on Saturday alleged that conspiracies were being hatched to divide Sindh, vowing that the people would stand together and not allow such a plan to come to fruition. The remarks come amid growing sentiment across the political spectrum supporting the creation of new administrative units , increasing pressure on the PPP, which opposes the creation of new…",
-  "img": "https://i.dawn.com/large/2026/12/192056569528346.webp",
-  "body": "PPP Chairman Bilawal Bhutto-Zardari on Saturday alleged that conspiracies were being hatched to divide Sindh, vowing that the people would stand together and not allow such a plan to come to fruition. The remarks come amid growing sentiment across the political spectrum supporting the creation of new administrative units , increasing pressure on the PPP, which opposes the creation of new… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 168019634,
   "cat": "pakistan",
   "title": "یمن کے حوثی جنگجوؤں کا سعودی عرب کے تین بجلی گھروں کو نشانہ بنانے کا دعویٰ",
@@ -106,6 +91,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "BBC اردو"
+ },
+ {
+  "id": 146577462,
+  "cat": "sindh",
+  "title": "Bilawal says 'conspiracies' afoot to divide Sindh",
+  "sum": "PPP Chairman Bilawal Bhutto-Zardari on Saturday alleged that conspiracies were being hatched to divide Sindh, vowing that the people would stand together and not allow such a plan to come to fruition. The remarks come amid growing sentiment across the political spectrum supporting the creation of new administrative units , increasing pressure on the PPP, which opposes the creation of new…",
+  "img": "https://i.dawn.com/large/2026/12/192056569528346.webp",
+  "body": "PPP Chairman Bilawal Bhutto-Zardari on Saturday alleged that conspiracies were being hatched to divide Sindh, vowing that the people would stand together and not allow such a plan to come to fruition. The remarks come amid growing sentiment across the political spectrum supporting the creation of new administrative units , increasing pressure on the PPP, which opposes the creation of new… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2052372/bilawal-says-conspiracies-afoot-to-divide-sindh",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  },
  {
   "id": 25428308,
@@ -1128,6 +1128,21 @@
   "sourceName": "The Express Tribune"
  },
  {
+  "id": 187228001,
+  "cat": "districts",
+  "title": "Governor Kundi announces relief for CRBC-affected farmers, new development projects in DI Khan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: | Associated Press Of Pakistan",
+  "time": "28 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeElEc1NhbGRSUzZMZmdiOGtseUNMRTdGZWVYTHB1eWI2NUZsekQtOFozQk84dDFIRk92Y1RtYUVLRXJfaXVvWEtob0RuazdHaDZDSXMtVGFPSFo4RTR2VXZLRDdPSUVRckdsajFpUk1tM3JSQk00ZUNtSk1KMmtTeG4yc0FNcS1vbGh6WTcyY0tibnc?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "| Associated Press Of Pakistan"
+ },
+ {
   "id": 103759021,
   "cat": "districts",
   "title": "Subsidized flour distributed at 12 points in Dera Ismail Khan",
@@ -1171,21 +1186,6 @@
   "district": "Dera Ismail Khan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 259731245,
-  "cat": "districts",
-  "title": "Police SHO gunned down in DI Khan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Pakistan Today",
-  "time": "26 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0cUhvRnl2ZTQwTHg0Ql85c0w3MGVadGhHX1JQOWZzMUxuODAxVmlRajA5VjNPUTYxTmhEZWExblRPLXZxbFBIWWpvMnA4ODA1Zk1tbEJnUzVOTlJ6NnlON0pLQUFSSDc3dHFEdE82UUpJQ3BUcXo2dEx3?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Pakistan Today"
  },
  {
   "id": 25373655,
@@ -1398,21 +1398,6 @@
   "sourceName": "ARYnews.tv"
  },
  {
-  "id": 235044497,
-  "cat": "districts",
-  "title": "Pakistan pounds Afghan Taliban positions after deadly cross-border attack",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The News Pakistan",
-  "time": "28 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGhEV3MtajFZTEU2clRYZWoyZUplRDhIaUVVT1FiRno0NzJCZTFMMUxPYU5pY3VQNTZhNVYteVNPeTh2emdNckZ2OFZuWU9XcFEwVDBucTdOc2VhOVdEbzJGWl9NNjRyQUxHMVU0WEw5OHdWdGpVMVRneDdYMnBzekRCQkM0eFFHaDMxX0prWmFTckJ2QWI4MWo0ckU4NV95WjZqZUtZTllQcTRMbVNwYVczcF82bGUwZWc?oc=5",
-  "lang": "en",
-  "district": "Lower South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The News Pakistan"
- },
- {
   "id": 235185738,
   "cat": "districts",
   "title": "Khyber Pakhtunkhwa in governor’s hands after Centre slaps emergency",
@@ -1518,6 +1503,21 @@
   "sourceName": "The Express Tribune"
  },
  {
+  "id": 230681956,
+  "cat": "districts",
+  "title": "3 girls killed, 4 injured in suspected quadcopter attack in Lower South Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "5 جولائی 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GWkpkdTBLV3JCSnpLcmY1dmljTjB2M3lYYjQtaUdTX3FDTDByRHZkLTdCc1Uwb3Q2aHl3UXdJeXFDRjFmYzRWSQ?oc=5",
+  "lang": "en",
+  "district": "Lower South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
   "id": 32944636,
   "cat": "districts",
   "title": "SHO and BDU Members Kidnapped After UXO Mission in S. Waziri",
@@ -1531,21 +1531,6 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Pakistan Today"
- },
- {
-  "id": 92673298,
-  "cat": "districts",
-  "title": "PHC seeks explanation over lack of healthcare facilities in Upper South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: | Associated Press Of Pakistan",
-  "time": "4 جون 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTTk3NVNuUGpmV3gtaVdtTlVxaTBLS2tzQ3lqOWtxc0t0QUVpWXpWeHdrdjZKR1VXVUtPeHFaZVR0N0lJVm9MZi1EUHI5REpIX0VTUVFTZ1ktdm5uTXlyNTJtSFhULUs5VWczYnJUMWRpcnpyODQ5a25nMmxXRFRybU9kamN5N05XRGNTTElrU0NlbU1icnRSN2xuVXg4LWlzeXNhNTRxS1I1N1dYNmc?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "| Associated Press Of Pakistan"
  },
  {
   "id": 116623520,
@@ -1591,6 +1576,21 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 75553457,
+  "cat": "districts",
+  "title": "Garlic cultivation brings new hope for farmers in S. Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "9 نومبر 2025",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nazNiVGxOTndiaWFacWJwVXNkYURwZHFuZkhpa0gycDhSek9MUnM0ZzdTYWVmQm5LOThlQWpYTGhObUVTdk15Mw?oc=5",
+  "lang": "en",
+  "district": "Upper South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  }
 ];
 })();
