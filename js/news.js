@@ -93,6 +93,21 @@
   "sourceName": "BBC اردو"
  },
  {
+  "id": 49107763,
+  "cat": "pakistan",
+  "title": "Surviving is not thriving: A perspective on Earth's oxygenation",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Phys.org",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92VWdzWDZHVWwtLTRZMzB1d2JsaXFDcmZSekNCMTdWNG5xSTBpeHZOdThoSVNiQ0RiM0RUSFlMVUJXSGt5d0NNajUxbkRILXJZeTY5b1Y0MUtmMEh1eGNiMGp1RkNtdGRJcWNWYkIyQ002dU1aSHBiZkIzdjZpZDg?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Phys.org"
+ },
+ {
   "id": 65771681,
   "cat": "sindh",
   "title": "سندھ حکومت کا گنے کی فی من قیمت کا نیا نوٹیفکیشن آگیا",
@@ -108,19 +123,19 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 150983469,
-  "cat": "sindh",
-  "title": "کراچی، امریکی فیملی پولیس وردی میں ملبوس ڈاکوؤں کے ہاتھوں لٹ گئی",
-  "sum": "متاثرہ امریکی شہری کی مدعیت میں لیاقت آباد تھانے میں درج کرلیا گیا",
+  "id": 159000012,
+  "cat": "pakistan",
+  "title": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
+  "sum": "",
   "img": "",
-  "body": "متاثرہ امریکی شہری کی مدعیت میں لیاقت آباد تھانے میں درج کرلیا گیا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850291/karachi-american-family-robbed-by-bandits-dressed-in-police-uniforms-2850291",
-  "lang": "ur",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Hindu",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQXzFNdG1jMU51TEhkR0I2RWxTd2ZZOXN4cEdManhtdy1CMnBhdDdtbDB4Tkt2eWZ3Mzd4WllqQkgxaU44TWZHbFBJOUlibktVT1hTQnFBbWhTRHNyUHBmSzhDb3RJNW4tX0U3R3NRUUlXQm9rQ1Q3UEJROEt2UVI5cWlHVFVjSGJtS2gwalBsNUk1Ym5ScGJndDZoUUhIQm9LUkNTNVpHY21IbDF1RVl6enJoVFVMOWNtMF84NlhUUnZHUmJJbHpyMEFZdGpUbFE3c2pRa3dmNkpONnZFS1h5YWhn0gHoAUFVX3lxTFBDSkNSSGV6OTV3TXU2RDNYYnBadmlCdGZtZHI4UkJ5NFJhYVM0OFgzRDZJRmgtcUg2NWcyZ292aTVtMUkybS1MZnZ4c3p0dkpqUFRTcVNBVFhNWmljUHlKdzZpcU1pOW1TTXdTUFcwWEM4dW5kNmlBcV9vbWZYbE9QUmVhQ1JuZmNKZGtZak1SVlJLNmdtWmVsdnp3TEV5MUxocTVrd1hLWm5oVWpXc0N5RkpGd3dqZ2ZnUXJOMVJUVkN5N3hSd1lkdUM3dzRyTmZXZTlUS0MydHV3d2lFOUFnQi1WRF9vaDE?oc=5",
+  "lang": "en",
   "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Hindu"
  },
  {
   "id": 146577462,
@@ -528,21 +543,6 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 193985732,
-  "cat": "punjab",
-  "title": "£190m corruption case: Dec 23 hearing unlikely to proceed as Imran's counsel goes abroad",
-  "sum": "The hearing of the £190 million corruption case, scheduled for Dec 23 (Wednesday) before the Islamabad High Court (IHC), is unlikely to proceed as the lead defence counsel, Barrister Salman Safdar, has gone abroad. PTI founder and former prime minister Imran Khan — imprisoned since Aug 5, 2023, for concealing details of Toshakhana gifts — is serving a 14-year sentence at Rawalpindi’s Adiala jail…",
-  "img": "https://i.dawn.com/large/2026/12/021457173317941.webp",
-  "body": "The hearing of the £190 million corruption case, scheduled for Dec 23 (Wednesday) before the Islamabad High Court (IHC), is unlikely to proceed as the lead defence counsel, Barrister Salman Safdar, has gone abroad. PTI founder and former prime minister Imran Khan — imprisoned since Aug 5, 2023, for concealing details of Toshakhana gifts — is serving a 14-year sentence at Rawalpindi’s Adiala jail… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052368/ps190m-corruption-case-dec-23-hearing-unlikely-to-proceed-as-imrans-counsel-goes-abroad",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 183769770,
   "cat": "education",
   "title": "امتحان",
@@ -708,21 +708,6 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 24261953,
-  "cat": "kpk",
-  "title": "SC decides to institutionalise psychosocial support services at family, gender-based violence courts",
-  "sum": "ISLAMABAD: Recognising that women and children often experience considerable emotional distress, psychological trauma and social vulnerability when they come into contact or conflict with the law, the Supreme Court on Saturday decided to institutionalise psychosocial support services in family courts and gender-based violence (GBV) courts across the country. Chaired by Chief Justice of Pakistan…",
-  "img": "https://i.dawn.com/large/2026/12/19183728f0ff9c9.webp",
-  "body": "ISLAMABAD: Recognising that women and children often experience considerable emotional distress, psychological trauma and social vulnerability when they come into contact or conflict with the law, the Supreme Court on Saturday decided to institutionalise psychosocial support services in family courts and gender-based violence (GBV) courts across the country. Chaired by Chief Justice of Pakistan… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052361/sc-decides-to-institutionalise-psychosocial-support-services-at-family-gender-based-violence-courts",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 248598471,
   "cat": "sindh",
   "title": "سندھ کا موجودہ انتظامی نظام ناکام ہوچکا، گورننس ماڈل میں تبدیلی ناگزیر ہے، علی خورشیدی",
@@ -747,6 +732,21 @@
   "author": "ماخذ: جنگ",
   "time": "19 دسمبر 2026",
   "sourceUrl": "https://jang.com.pk/news/1643378",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
+ },
+ {
+  "id": 242204970,
+  "cat": "punjab",
+  "title": "جماعت اسلامی کا پیٹرول پر مزید 3 ماہ ریلیف کا مطالبہ",
+  "sum": "نائب امیر جماعت اسلامی پاکستان لیاقت بلوچ نے کہا ہے کہ وزیراعظم فی لیٹر پیٹرول پر 3 ماہ مزید ریلیف دینے کے لیے اقدامات کریں۔لاہور سے...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-19/b_1643377_064459_updates.jpg",
+  "body": "نائب امیر جماعت اسلامی پاکستان لیاقت بلوچ نے کہا ہے کہ وزیراعظم فی لیٹر پیٹرول پر 3 ماہ مزید ریلیف دینے کے لیے اقدامات کریں۔لاہور سے... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1643377",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
@@ -1533,6 +1533,21 @@
   "sourceName": "Pakistan Today"
  },
  {
+  "id": 92673298,
+  "cat": "districts",
+  "title": "PHC seeks explanation over lack of healthcare facilities in Upper South Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: | Associated Press Of Pakistan",
+  "time": "4 جون 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTTk3NVNuUGpmV3gtaVdtTlVxaTBLS2tzQ3lqOWtxc0t0QUVpWXpWeHdrdjZKR1VXVUtPeHFaZVR0N0lJVm9MZi1EUHI5REpIX0VTUVFTZ1ktdm5uTXlyNTJtSFhULUs5VWczYnJUMWRpcnpyODQ5a25nMmxXRFRybU9kamN5N05XRGNTTElrU0NlbU1icnRSN2xuVXg4LWlzeXNhNTRxS1I1N1dYNmc?oc=5",
+  "lang": "en",
+  "district": "Upper South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "| Associated Press Of Pakistan"
+ },
+ {
   "id": 116623520,
   "cat": "districts",
   "title": "KSrelief completes distribution of 3,500 shelter NFI kits across merged districts of KP",
@@ -1576,21 +1591,6 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 75553457,
-  "cat": "districts",
-  "title": "Garlic cultivation brings new hope for farmers in S. Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "9 نومبر 2025",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nazNiVGxOTndiaWFacWJwVXNkYURwZHFuZkhpa0gycDhSek9MUnM0ZzdTYWVmQm5LOThlQWpYTGhObUVTdk15Mw?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  }
 ];
 })();
