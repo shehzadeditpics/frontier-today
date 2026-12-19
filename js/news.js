@@ -2,6 +2,22 @@
 (function () {
   window.NEWS = [
  {
+  "id": 144122726,
+  "cat": "breaking",
+  "title": "Flooding hampers rescue at India mine after deadly blast",
+  "sum": "Severe waterlogging hampered rescue efforts on Saturday at an Indian coal mine where a massive explosion killed 42 workers nearly a week ago, with hopes of finding survivors “minimal”, authorities said. The blast struck late last Sunday at the Chinakuri mine in West Bengal state after a build-up of toxic methane gas, trapping 58 workers deep underground. Rescuers have so far recovered 34 bodies,…",
+  "img": "https://i.dawn.com/large/2026/12/19162459233d565.webp",
+  "body": "Severe waterlogging hampered rescue efforts on Saturday at an Indian coal mine where a massive explosion killed 42 workers nearly a week ago, with hopes of finding survivors “minimal”, authorities said. The blast struck late last Sunday at the Chinakuri mine in West Bengal state after a build-up of toxic methane gas, trapping 58 workers deep underground. Rescuers have so far recovered 34 bodies,… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2052335/flooding-hampers-rescue-at-india-mine-after-deadly-blast",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn",
+  "hero": true
+ },
+ {
   "id": 174422213,
   "cat": "breaking",
   "title": "'Unsubstantiated allegations': FO condemns 'unprovoked' firing by India's BSF that killed Pakistani farmer",
@@ -14,8 +30,7 @@
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn",
-  "hero": true
+  "sourceName": "Dawn"
  },
  {
   "id": 48616270,
@@ -33,19 +48,19 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 223005311,
-  "cat": "breaking",
-  "title": "پاکستان کی قصور سرحد پر بھارتی بارڈر سیکیورٹی فورس کی بلااشتعال فائرنگ کی مذمت",
-  "sum": "سجاد حیدر خان---فائل فوٹوپاکستان نے قصور کی سرحد پر بھارتی سرحدی فورس کی بلااشتعال فائرنگ سے پاکستانی شہری اسلم کی شہادت کی شدید مذمت...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-19/b_1643341_022853_updates.jpg",
-  "body": "سجاد حیدر خان---فائل فوٹوپاکستان نے قصور کی سرحد پر بھارتی سرحدی فورس کی بلااشتعال فائرنگ سے پاکستانی شہری اسلم کی شہادت کی شدید مذمت... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
+  "id": 256625726,
+  "cat": "politics",
+  "title": "Islamabad, Riyadh hail ‘special bond’ in Berlin meeting; Dar also meets foreign ministers of UK, France, Italy",
+  "sum": "Deputy Prime Minister and Foreign Minister Ishaq Dar and Saudi FM Prince Faisal bin Farhan Al Saud on Saturday underscored the special bond between their countries as the two leaders met on the sidelines of the R4+E4 ministerial gathering in Berlin. DPM Dar is in Berlin, where he attended the 2nd R4+E4 Ministerial Meeting on Friday. The R4, which consists of Pakistan, Turkiye, Egypt and Saudi…",
+  "img": "https://i.dawn.com/large/2026/12/19121715eacd57e.webp",
+  "body": "Deputy Prime Minister and Foreign Minister Ishaq Dar and Saudi FM Prince Faisal bin Farhan Al Saud on Saturday underscored the special bond between their countries as the two leaders met on the sidelines of the R4+E4 ministerial gathering in Berlin. DPM Dar is in Berlin, where he attended the 2nd R4+E4 Ministerial Meeting on Friday. The R4, which consists of Pakistan, Turkiye, Egypt and Saudi… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
   "time": "19 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1643341",
-  "lang": "ur",
+  "sourceUrl": "https://www.dawn.com/news/2052334/islamabad-riyadh-hail-special-bond-in-berlin-meeting-dar-also-meets-foreign-ministers-of-uk-france-italy",
+  "lang": "en",
   "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  },
  {
   "id": 236982519,
@@ -153,19 +168,19 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 57180321,
-  "cat": "politics",
-  "title": "Islamabad, Riyadh hail ‘special bond’ as Dar meets Saudi, British, French FMs in Berlin",
-  "sum": "Deputy Prime Minister and Foreign Minister Ishaq Dar and Saudi FM Prince Faisal bin Farhan Al Saud on Saturday underscored the special bond between their countries as the two leaders met on the sidelines of the R4+E4 ministerial gathering in Berlin. DPM Dar is in Berlin, where he attended the 2nd R4+E4 Ministerial Meeting on Friday. The R4, which consists of Pakistan, Turkiye, Egypt and Saudi…",
-  "img": "https://i.dawn.com/large/2026/12/19121715eacd57e.webp",
-  "body": "Deputy Prime Minister and Foreign Minister Ishaq Dar and Saudi FM Prince Faisal bin Farhan Al Saud on Saturday underscored the special bond between their countries as the two leaders met on the sidelines of the R4+E4 ministerial gathering in Berlin. DPM Dar is in Berlin, where he attended the 2nd R4+E4 Ministerial Meeting on Friday. The R4, which consists of Pakistan, Turkiye, Egypt and Saudi… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
+  "id": 223005311,
+  "cat": "pakistan",
+  "title": "پاکستان کی قصور سرحد پر بھارتی بارڈر سیکیورٹی فورس کی بلااشتعال فائرنگ کی مذمت",
+  "sum": "سجاد حیدر خان---فائل فوٹوپاکستان نے قصور کی سرحد پر بھارتی سرحدی فورس کی بلااشتعال فائرنگ سے پاکستانی شہری اسلم کی شہادت کی شدید مذمت...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-19/b_1643341_022853_updates.jpg",
+  "body": "سجاد حیدر خان---فائل فوٹوپاکستان نے قصور کی سرحد پر بھارتی سرحدی فورس کی بلااشتعال فائرنگ سے پاکستانی شہری اسلم کی شہادت کی شدید مذمت... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
   "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052334/islamabad-riyadh-hail-special-bond-as-dar-meets-saudi-british-french-fms-in-berlin",
-  "lang": "en",
+  "sourceUrl": "https://jang.com.pk/news/1643341",
+  "lang": "ur",
   "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
  },
  {
   "id": 60543770,
@@ -243,6 +258,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 168019634,
+  "cat": "pakistan",
+  "title": "قصور سرحد پر انڈین فائرنگ سے شہری کی ہلاکت: ’ایسے واقعات دونوں ملکوں کو خطرناک راستے پر لے جا رہے ہیں،‘ پاکستان کا شفاف تحقیقات کا مطالبہ",
+  "sum": "پاکستان نے قصور سرحد پر انڈین فائرنگ سے ایک شہری کی ہلاکت پر تشویش کا اظہار کرتے ہوئے واقعے کی شفاف تحقیقات کا مطالبہ کیا ہے۔ دفتر خارجہ کے مطابق ایسے واقعات کا بار بار پیش آنا پاکستان اور انڈیا کو ایک انتہائی خطرناک راستے پر لے جا رہا ہے۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02ad/live/9cd2cf40-fb9b-11f1-8302-9b61f58a6458.jpg",
+  "body": "پاکستان نے قصور سرحد پر انڈین فائرنگ سے ایک شہری کی ہلاکت پر تشویش کا اظہار کرتے ہوئے واقعے کی شفاف تحقیقات کا مطالبہ کیا ہے۔ دفتر خارجہ کے مطابق ایسے واقعات کا بار بار پیش آنا پاکستان اور انڈیا کو ایک انتہائی خطرناک راستے پر لے جا رہا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 199594983,
   "cat": "politics",
   "title": "US approves $6bn in arms sales to Israel",
@@ -273,19 +303,49 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 168019634,
-  "cat": "pakistan",
-  "title": "قصور سرحد پر انڈین فائرنگ سے شہری کی ہلاکت: ’ایسے واقعات دونوں ملکوں کو خطرناک راستے پر لے جا رہے ہیں،‘ پاکستان کا شفاف تحقیقات کا مطالبہ",
-  "sum": "پاکستان نے قصور سرحد پر انڈین فائرنگ سے ایک شہری کی ہلاکت پر تشویش کا اظہار کرتے ہوئے واقعے کی شفاف تحقیقات کا مطالبہ کیا ہے۔ دفتر خارجہ کے مطابق ایسے واقعات کا بار بار پیش آنا پاکستان اور انڈیا کو ایک انتہائی خطرناک راستے پر لے جا رہا ہے۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02ad/live/9cd2cf40-fb9b-11f1-8302-9b61f58a6458.jpg",
-  "body": "پاکستان نے قصور سرحد پر انڈین فائرنگ سے ایک شہری کی ہلاکت پر تشویش کا اظہار کرتے ہوئے واقعے کی شفاف تحقیقات کا مطالبہ کیا ہے۔ دفتر خارجہ کے مطابق ایسے واقعات کا بار بار پیش آنا پاکستان اور انڈیا کو ایک انتہائی خطرناک راستے پر لے جا رہا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
+  "id": 43417982,
+  "cat": "sports",
+  "title": "ہیری بروک کو پی ایس ایل سے روکنے پر ورلڈ کرکٹرز ایسوسی ایشن برہم، قانونی کارروائی کا عندیہ",
+  "sum": "ای سی بی کی پالیسی کے تحت بیرون ملک لیگز میں شرکت کے لیے مخصوص کنٹریکٹ رکھنے والے کھلاڑیوں کو ہی اجازت دی جاتی ہے",
+  "img": "",
+  "body": "ای سی بی کی پالیسی کے تحت بیرون ملک لیگز میں شرکت کے لیے مخصوص کنٹریکٹ رکھنے والے کھلاڑیوں کو ہی اجازت دی جاتی ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
   "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
+  "sourceUrl": "https://www.express.pk/story/2850243/wca-warns-ecb-over-brooks-psl-block-2850243",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 218161834,
+  "cat": "pakistan",
+  "title": "مشرق وسطیٰ کے تنازعات اور کم ترسیلات زر سے پاکستان کو منفی معاشی خطرات لاحق: آئی ایم ایف",
+  "sum": "بین الاقوامی مالیاتی فنڈ (آئی ایم ایف) نے رواں ہفتے پاکستان کو خبردار کیا کہ اس کا معاشی منظرنامہ کافی حد تک غیر یقینی صورت حال سے دوچار ہے۔ اس ادارے نے زور دیا کہ پاکستان کی معیشت کو درپیش بڑے خطرات میں مشرق وسطیٰ میں بڑھتے ہوئے تنازعات، عالمی مالیاتی حالات کی سختی اور معاشی تعطل کے باعث ترسیلات زر میں کمی شامل ہیں۔ جمعے کو جاری کردہ اپنی تازہ ترین کنٹری رپورٹ میں عالمی مالیاتی ادارے نے پالیسیوں…",
+  "img": "https://www.independenturdu.com/sites/default/files/article/main-image/2026/12/19/400834-1045702387.png",
+  "body": "بین الاقوامی مالیاتی فنڈ (آئی ایم ایف) نے رواں ہفتے پاکستان کو خبردار کیا کہ اس کا معاشی منظرنامہ کافی حد تک غیر یقینی صورت حال سے دوچار ہے۔ اس ادارے نے زور دیا کہ پاکستان کی معیشت کو درپیش بڑے خطرات میں مشرق وسطیٰ میں بڑھتے ہوئے تنازعات، عالمی مالیاتی حالات کی سختی اور معاشی تعطل کے باعث ترسیلات زر میں کمی شامل ہیں۔ جمعے کو جاری کردہ اپنی تازہ ترین کنٹری رپورٹ میں عالمی مالیاتی ادارے نے پالیسیوں… |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: انڈیپنڈنٹ اردو",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://www.independenturdu.com/node/189274",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "انڈیپنڈنٹ اردو"
+ },
+ {
+  "id": 110970189,
+  "cat": "pakistan",
+  "title": "جرمنی میں تیز رفتار ٹرین اور کار میں تصادم، 2 افراد ہلاک",
+  "sum": "امدادی کارکنوں اور پولیس نے جائے حادثہ پر کارروائیاں شروع کردی",
+  "img": "",
+  "body": "امدادی کارکنوں اور پولیس نے جائے حادثہ پر کارروائیاں شروع کردی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850242/train-collision-two-dead-in-germany-2850242",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 254592417,
@@ -376,6 +436,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "انڈیپنڈنٹ اردو"
+ },
+ {
+  "id": 38860536,
+  "cat": "politics",
+  "title": "پی پی پی، ن لیگ کا مائنڈ سیٹ قبضہ سسٹم، پیپلز پارٹی نسل پرست ہے، ‘ محسن نقوی نے حافظ نعیم کا بیان ٹوئٹ کردیا",
+  "sum": "وزیر داخلہ نے امیر جماعت اسلامی پاکستان کا ویڈیو بیان شیئر کیا جس میں پیپلز پارٹی اور مسلم لیگ ن پر سخت تنقید کی گئی",
+  "img": "",
+  "body": "وزیر داخلہ نے امیر جماعت اسلامی پاکستان کا ویڈیو بیان شیئر کیا جس میں پیپلز پارٹی اور مسلم لیگ ن پر سخت تنقید کی گئی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850236/the-mindset-of-the-ppp-and-n-league-is-a-system-of-occupation-the-peoples-party-is-racistmohsin-naqvi-tweets-hafiz-naeems-statement-2850236",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 199264300,
@@ -498,34 +573,19 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 87833638,
+  "id": 225017606,
   "cat": "pakistan",
-  "title": "Virat Kohli worth $50 million? Pakistan franchise owner says he’d pay upfront",
+  "title": "Princess Eugenie Charity Merges With Anti-Slavery International",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
-  "author": "ماخذ: Telegraph India",
+  "author": "ماخذ: cwibc.co.id",
   "time": "19 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc2NIQWxhRW1nSUxHSWtwSFY5RmNsZUsxTnhOOU5mT2tDaWttSjRGY1hxVnhDejZqU0I1c0lGbThOdG1xTzZoaXpoOENnZy1wSS0tV0FRTGdIU20xcmFyd3MtN3hWNThWOS01NVFFelhjbks0QXNOd3VJSlBKN214UUJqVk0zbDhBUGJKbTlkZHhHakdGVVRaMmF4bUxwcW9qUEhCMl9NeVdoeUw4QlU0Y2V6RXhWUkk1eE9FMWFDZWFGcS1sRVdOUUljQm9ySkJJcUHSAdcBQVVfeXFMTjBoUmJrNElqb2lCOFV5Q2ZTeUxJT2c2YnpYZUd0dHBac0RUZXNJSkphZHV1VVFxdXRoakRvakgxcUdUYnRpVGpwVHkweFptT2pvX0hWdWdNSGxJcER6bW5vTTloVGRCcUthQ0RCLTRXRFJ4NUswQ1RCeGp1R3dHb3ZDMmxsUjdjLXc1Zk9QYnJwUC1JY1dYT1cxaW55MnBwbGIzWXFQUENQR190MUNZdGpRZGVtSzM1VHRGN2NFaUNYVGsyOFFUOHFPdnFodGJnZnFnaDNTYkk?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPZ2NNcFJ3ODFSWkdGblFrZFZ5YTA2QTM1RDJNczN3bFQzMFgwME5qSHFBaWs2NXo3TGFjMlExMVlUUl9nbTNkQlBIaldneEdnazd0d1FITW82amxvVnJnOGZFZlhDMUI5bGc?oc=5",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Telegraph India"
- },
- {
-  "id": 2751445,
-  "cat": "politics",
-  "title": "France faces fresh protests amid Christmas shopping rush",
-  "sum": "France is deploying heavy security Saturday to police a new day of protests, fearing a repeat on the last weekend of Christmas shopping of the riots and looting that rocked the country two months ago. Still facing criticism over the authorities’ handling of cost-of-living protests that spiralled into riots on October 17, Interior Minister Laurent Nuñez said 70,000 officers would be deployed…",
-  "img": "https://i.dawn.com/large/2026/10/241637299a1a2ec.webp",
-  "body": "France is deploying heavy security Saturday to police a new day of protests, fearing a repeat on the last weekend of Christmas shopping of the riots and looting that rocked the country two months ago. Still facing criticism over the authorities’ handling of cost-of-living protests that spiralled into riots on October 17, Interior Minister Laurent Nuñez said 70,000 officers would be deployed… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052326/france-faces-fresh-protests-amid-christmas-shopping-rush",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
+  "sourceName": "cwibc.co.id"
  },
  {
   "id": 132643482,
@@ -691,66 +751,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 162694916,
-  "cat": "pakistan",
-  "title": "ربیقہ خان کی گود بھرائی کی شاندار تقریب، تصاویر سوشل میڈیا پر وائرل",
-  "sum": "تقریب کی تصاویر سامنے آنے کے بعد مداحوں کی جانب سے جوڑی کو مبارکباد اور نیک خواہشات کے پیغامات دیے جا رہے ہیں۔",
-  "img": "",
-  "body": "تقریب کی تصاویر سامنے آنے کے بعد مداحوں کی جانب سے جوڑی کو مبارکباد اور نیک خواہشات کے پیغامات دیے جا رہے ہیں۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850203/rebecca-khans-grand-adoption-ceremony-photos-viral-on-social-media-2850203",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 73156324,
-  "cat": "punjab",
-  "title": "امریکا کی شکست تسلیم کرنے پر جنگ ختم ہوگی، فیصلہ کن لمحہ زیادہ دور نہیں، عباس عراقچی",
-  "sum": "ایرانی وزیر خارجہ کے مطابق جنگ سے امریکا کو کوئی فائدہ حاصل نہیں ہوا بلکہ اسے ناکامیوں کا سامنا کرنا پڑا",
-  "img": "",
-  "body": "ایرانی وزیر خارجہ کے مطابق جنگ سے امریکا کو کوئی فائدہ حاصل نہیں ہوا بلکہ اسے ناکامیوں کا سامنا کرنا پڑا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850201/araghchi-says-iran-war-will-end-only-when-us-accepts-defeat-2850201",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 52971613,
-  "cat": "pakistan",
-  "title": "اقتدار کی خواہش، اقربا پروری یا تشہیری حربہ: وسط ایشیائی ممالک کے رہنماؤں کی ’لاڈلی بیٹیوں‘ کے بڑھتے اثر و رسوخ کی کہانی",
-  "sum": "یہ خواتین ایک ایسے خطے میں خواتین کے حقوق کو فروغ دینے کا وعدہ کر رہی ہیں، جہاں طویل عرصے سے قدامت پسند روایات کا غلبہ رہا ہے۔",
-  "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eb5c/live/b6440760-fa2d-11f1-857b-116d6e26972c.jpg",
-  "body": "یہ خواتین ایک ایسے خطے میں خواتین کے حقوق کو فروغ دینے کا وعدہ کر رہی ہیں، جہاں طویل عرصے سے قدامت پسند روایات کا غلبہ رہا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.com/urdu/articles/cj62pp7p9g7zo?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
- },
- {
-  "id": 2598892,
-  "cat": "politics",
-  "title": "وفاداری کے دعوؤں سے سوالات ختم نہیں ہوتے",
-  "sum": "پاکستانی سیاست کا ایک دلچسپ پہلو یہ بھی ہے کہ جب کسی حکومتی عہدے دار سے اس کے اثاثوں یا مالی وسائل کے بارے میں سوال کیا جائے تو اکثر جواب ان سوالات کی بجائے سیاسی وفاداری اور قیادت سے وابستگی کے اظہار کی صورت میں سامنے آتا ہے۔ یوں اصل معاملہ پس منظر میں چلا جاتا ہے اور بحث کا رخ کہیں اور مڑ جاتا ہے۔ ان دنوں وزیرِ مملکت حذیفہ رحمان بھی سوشل میڈیا پر اسی نوعیت کی بحث کا مرکز بنے ہوئے ہیں۔ صحافت سے…",
-  "img": "https://www.independenturdu.com/sites/default/files/article/main-image/2026/12/18/400815-1013783653.jpg",
-  "body": "پاکستانی سیاست کا ایک دلچسپ پہلو یہ بھی ہے کہ جب کسی حکومتی عہدے دار سے اس کے اثاثوں یا مالی وسائل کے بارے میں سوال کیا جائے تو اکثر جواب ان سوالات کی بجائے سیاسی وفاداری اور قیادت سے وابستگی کے اظہار کی صورت میں سامنے آتا ہے۔ یوں اصل معاملہ پس منظر میں چلا جاتا ہے اور بحث کا رخ کہیں اور مڑ جاتا ہے۔ ان دنوں وزیرِ مملکت حذیفہ رحمان بھی سوشل میڈیا پر اسی نوعیت کی بحث کا مرکز بنے ہوئے ہیں۔ صحافت سے… |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: انڈیپنڈنٹ اردو",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.independenturdu.com/node/189253",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "انڈیپنڈنٹ اردو"
  },
  {
   "id": 181180952,
