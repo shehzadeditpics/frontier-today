@@ -2,6 +2,22 @@
 (function () {
   window.NEWS = [
  {
+  "id": 76418135,
+  "cat": "breaking",
+  "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed 4 peacekeepers",
+  "sum": "Syria and Nepal on Saturday called for an independent, United Nations-led probe into the killing of four Nepalese peacekeepers in Israeli artillery fire in the buffer zone between Syria and the Israel-occupied Golan Heights. Wednesday’s killings were the deadliest incident for the UN Disengagement Observer Force (UNDOF) in decades and prompted international pressure on Israel to halt its military…",
+  "img": "https://i.dawn.com/large/2026/12/191944501c49162.webp",
+  "body": "Syria and Nepal on Saturday called for an independent, United Nations-led probe into the killing of four Nepalese peacekeepers in Israeli artillery fire in the buffer zone between Syria and the Israel-occupied Golan Heights. Wednesday’s killings were the deadliest incident for the UN Disengagement Observer Force (UNDOF) in decades and prompted international pressure on Israel to halt its military… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2052367/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-4-peacekeepers",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn",
+  "hero": true
+ },
+ {
   "id": 213586261,
   "cat": "breaking",
   "title": "Flooding hampers rescue at mine in India's West Bengal after deadly blast",
@@ -14,8 +30,7 @@
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn",
-  "hero": true
+  "sourceName": "Dawn"
  },
  {
   "id": 174422213,
@@ -33,19 +48,19 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 48616270,
-  "cat": "breaking",
-  "title": "کراچی: 16 گھنٹوں میں ٹریفک حادثات، 5 افراد جاں بحق",
-  "sum": "—فائل فوٹوکراچی میں 16 گھنٹوں میں مختلف علاقوں میں پیش آئے ٹریفک حادثات میں 5 افراد جاں بحق ہو گئے۔ریسکیو حکام کے مطابق ناظم آباد نمبر...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-19/b_1643353_031506_updates.jpg",
-  "body": "—فائل فوٹوکراچی میں 16 گھنٹوں میں مختلف علاقوں میں پیش آئے ٹریفک حادثات میں 5 افراد جاں بحق ہو گئے۔ریسکیو حکام کے مطابق ناظم آباد نمبر... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
+  "id": 193985732,
+  "cat": "punjab",
+  "title": "£190m corruption case: Dec 23 hearing unlikely to proceed as Imran's counsel goes abroad",
+  "sum": "The hearing of the £190 million corruption case, scheduled for Dec 23 (Wednesday) before the Islamabad High Court (IHC), is unlikely to proceed as the lead defence counsel, Barrister Salman Safdar, has gone abroad. PTI founder and former prime minister Imran Khan — imprisoned since Aug 5, 2023, for concealing details of Toshakhana gifts — is serving a 14-year sentence at Rawalpindi’s Adiala jail…",
+  "img": "https://i.dawn.com/large/2026/12/021457173317941.webp",
+  "body": "The hearing of the £190 million corruption case, scheduled for Dec 23 (Wednesday) before the Islamabad High Court (IHC), is unlikely to proceed as the lead defence counsel, Barrister Salman Safdar, has gone abroad. PTI founder and former prime minister Imran Khan — imprisoned since Aug 5, 2023, for concealing details of Toshakhana gifts — is serving a 14-year sentence at Rawalpindi’s Adiala jail… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
   "time": "19 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1643353",
-  "lang": "ur",
+  "sourceUrl": "https://www.dawn.com/news/2052368/ps190m-corruption-case-dec-23-hearing-unlikely-to-proceed-as-imrans-counsel-goes-abroad",
+  "lang": "en",
   "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  },
  {
   "id": 147543855,
@@ -333,6 +348,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 48616270,
+  "cat": "sindh",
+  "title": "کراچی: 16 گھنٹوں میں ٹریفک حادثات، 5 افراد جاں بحق",
+  "sum": "—فائل فوٹوکراچی میں 16 گھنٹوں میں مختلف علاقوں میں پیش آئے ٹریفک حادثات میں 5 افراد جاں بحق ہو گئے۔ریسکیو حکام کے مطابق ناظم آباد نمبر...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-19/b_1643353_031506_updates.jpg",
+  "body": "—فائل فوٹوکراچی میں 16 گھنٹوں میں مختلف علاقوں میں پیش آئے ٹریفک حادثات میں 5 افراد جاں بحق ہو گئے۔ریسکیو حکام کے مطابق ناظم آباد نمبر... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1643353",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
+ },
+ {
   "id": 168019634,
   "cat": "pakistan",
   "title": "امریکہ نے ایرانی تیل کی مبینہ سمگلنگ سے منسلک چھ کمپنیوں اور نو آئل ٹینکروں پر پابندیاں ختم کر دیں",
@@ -342,6 +372,21 @@
   "author": "ماخذ: BBC اردو",
   "time": "19 دسمبر 2026",
   "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
+  "id": 43277465,
+  "cat": "pakistan",
+  "title": "’چند سیکنڈ کی دیر ہو جاتی تو اژدھا مجھے جکڑ لیتا‘: 12 سال کی عمر میں سانپ پکڑنے والا نوجوان جس کے گھر ایک ماہ میں 60 سانپ جمع ہو گئے",
+  "sum": "گونگو صرف 12 سال کی عمر میں اپنے سکول کے ہیرو بن گئے تھے جب انھوں نے بچپن ہی میں سانپوں کو پکڑنا اور سنبھالنا سیکھ لیا تھا۔",
+  "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6766/live/94090470-faf0-11f1-b462-6bbda1ac84cb.jpg",
+  "body": "گونگو صرف 12 سال کی عمر میں اپنے سکول کے ہیرو بن گئے تھے جب انھوں نے بچپن ہی میں سانپوں کو پکڑنا اور سنبھالنا سیکھ لیا تھا۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.com/urdu/articles/cqly4yvgjnjpo?at_medium=RSS&at_campaign=rss",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
@@ -451,36 +496,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 60543770,
-  "cat": "punjab",
-  "title": "Punjab, Azerbaijan sign MoU to boost agriculture, livestock sectors",
-  "sum": "Punjab and Azerbaijan on Saturday signed a memorandum of understanding (MoU) to strengthen cooperation in agriculture, livestock and fisheries, focusing on joint investment, research, education and modern farming practices. The agreement was signed in the presence of Chief Minister Maryam Nawaz by Azerbaijan’s Minister for Agriculture, Majnun Gadir oglu Mammadov, and Punjab Agriculture Minister…",
-  "img": "https://i.dawn.com/large/2026/12/191324078db7946.webp",
-  "body": "Punjab and Azerbaijan on Saturday signed a memorandum of understanding (MoU) to strengthen cooperation in agriculture, livestock and fisheries, focusing on joint investment, research, education and modern farming practices. The agreement was signed in the presence of Chief Minister Maryam Nawaz by Azerbaijan’s Minister for Agriculture, Majnun Gadir oglu Mammadov, and Punjab Agriculture Minister… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052342/punjab-azerbaijan-sign-mou-to-boost-agriculture-livestock-sectors",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 78922727,
-  "cat": "pakistan",
-  "title": "Trump White House accused of ‘bypassing Congress’ on Israel arms sale",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Al Jazeera",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdENETmhTeFlwRTNBNHEwTHhJUnVZckdvM19fc2ZoVXZyZnBKWk1zMDFUajdWM0ducDV6S044VmVOZ0c5TGFVM2FrT1FoaVRuQU5EUFVINGFHVzFZc24tVDBYNXkxMUttdk1kZHZNMFNKdTBqUDVCQW81Y0JHVFc3OEpSVjgyeW54NHRuQzJNM3JUWkFNWXpWZUx1Wk1aeDR0X0RFb1NSMXdXaUs4MDFr0gG0AUFVX3lxTE9jeTVnSlE5TDJzZHFlZjBNQUhDdmlIOGZ0TERDMGhkUEROc0hMaEVudmZ5MHFBOGQ2Qksyd1FReWtWOEJod1dpLUpSRjYyQXp4WnNmVVFmZnpYbFhRcGdZQUk1Qm5xdzVOMWowOHZHLVdpdl9WZEpFS2hGZVlWSkQ5Q1djNGk0UTFaWUU4LV9JV1NKRko4Znk3SnQ0NkVHMjRUb0NaS01ZbVBySFNPYVlzVHB3RA?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Al Jazeera"
  },
  {
   "id": 93247618,
@@ -738,21 +753,6 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 182342731,
-  "cat": "pakistan",
-  "title": "جیٹ فیول سمیت 3 اقسام کا ایندھن مزید سستا ہوگیا",
-  "sum": "پیٹرولیم مصنوعات کی یہ نئی قیمتیں 19 دسمبر سے نافذ العمل ہوچکی ہیں",
-  "img": "",
-  "body": "پیٹرولیم مصنوعات کی یہ نئی قیمتیں 19 دسمبر سے نافذ العمل ہوچکی ہیں |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850232/three-types-of-fuel-including-jet-fuel-have-become-cheaper-2850232",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
   "id": 129171593,
   "cat": "districts",
   "title": "Gas Shortage Peshawar | Gas Load Shedding | Winter Crisis - Aaj News",
@@ -766,21 +766,6 @@
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Aaj TV"
- },
- {
-  "id": 77566174,
-  "cat": "districts",
-  "title": "پشاور: دوستی نہ کرنے پر خواجہ سرا کے بال کاٹنے کا واقعہ، ملزم گرفتار",
-  "sum": "ایس پی کینٹ علی عبداللہ کے مطابق مرکزی ملزم عمران نے دوستی نہ کرنے پر خواجہ سرا کے بال کاٹ دیے تھے",
-  "img": "",
-  "body": "ایس پی کینٹ علی عبداللہ کے مطابق مرکزی ملزم عمران نے دوستی نہ کرنے پر خواجہ سرا کے بال کاٹ دیے تھے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850212/the-main-accused-in-the-incident-of-cutting-the-hair-of-a-transgender-person-in-peshawar-imran-was-arrested-from-mardan-2850212",
-  "lang": "ur",
-  "district": "Peshawar",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 181180952,
@@ -826,6 +811,21 @@
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 77566174,
+  "cat": "districts",
+  "title": "پشاور: دوستی نہ کرنے پر خواجہ سرا کے بال کاٹنے کا واقعہ، ملزم گرفتار",
+  "sum": "ایس پی کینٹ علی عبداللہ کے مطابق مرکزی ملزم عمران نے دوستی نہ کرنے پر خواجہ سرا کے بال کاٹ دیے تھے",
+  "img": "",
+  "body": "ایس پی کینٹ علی عبداللہ کے مطابق مرکزی ملزم عمران نے دوستی نہ کرنے پر خواجہ سرا کے بال کاٹ دیے تھے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850212/the-main-accused-in-the-incident-of-cutting-the-hair-of-a-transgender-person-in-peshawar-imran-was-arrested-from-mardan-2850212",
+  "lang": "ur",
+  "district": "Peshawar",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 1454146,
@@ -1068,6 +1068,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 8453750,
+  "cat": "districts",
+  "title": "Motorway M-4 section closed due to fog",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: HUM News English",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa0pCM25lQThSUFVSMjlobWVsTm92NHhhNVdSbUw2d0NoVGZ2VTNuV1lOWFVRZ3F0aUc5c2RCblhPd1g1Tmxnb2tKSWRERHBSU0gwWUNyaFAxVXlOQ0FScE82WTF4UnluZWUxMkJleGlwWDhLZnFBRE1xbWRBY2pfRDB2eG8?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "HUM News English"
+ },
+ {
   "id": 187524318,
   "cat": "districts",
   "title": "Policeman injured in terrorist drone attack on police post in K-P's Tank",
@@ -1171,21 +1186,6 @@
   "district": "Dera Ismail Khan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 259731245,
-  "cat": "districts",
-  "title": "Police SHO gunned down in DI Khan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Pakistan Today",
-  "time": "26 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0cUhvRnl2ZTQwTHg0Ql85c0w3MGVadGhHX1JQOWZzMUxuODAxVmlRajA5VjNPUTYxTmhEZWExblRPLXZxbFBIWWpvMnA4ODA1Zk1tbEJnUzVOTlJ6NnlON0pLQUFSSDc3dHFEdE82UUpJQ3BUcXo2dEx3?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Pakistan Today"
  },
  {
   "id": 25373655,
@@ -1533,21 +1533,6 @@
   "sourceName": "Pakistan Today"
  },
  {
-  "id": 92673298,
-  "cat": "districts",
-  "title": "PHC seeks explanation over lack of healthcare facilities in Upper South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: | Associated Press Of Pakistan",
-  "time": "4 جون 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTTk3NVNuUGpmV3gtaVdtTlVxaTBLS2tzQ3lqOWtxc0t0QUVpWXpWeHdrdjZKR1VXVUtPeHFaZVR0N0lJVm9MZi1EUHI5REpIX0VTUVFTZ1ktdm5uTXlyNTJtSFhULUs5VWczYnJUMWRpcnpyODQ5a25nMmxXRFRybU9kamN5N05XRGNTTElrU0NlbU1icnRSN2xuVXg4LWlzeXNhNTRxS1I1N1dYNmc?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "| Associated Press Of Pakistan"
- },
- {
   "id": 116623520,
   "cat": "districts",
   "title": "KSrelief completes distribution of 3,500 shelter NFI kits across merged districts of KP",
@@ -1591,6 +1576,21 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 75553457,
+  "cat": "districts",
+  "title": "Garlic cultivation brings new hope for farmers in S. Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "9 نومبر 2025",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nazNiVGxOTndiaWFacWJwVXNkYURwZHFuZkhpa0gycDhSek9MUnM0ZzdTYWVmQm5LOThlQWpYTGhObUVTdk15Mw?oc=5",
+  "lang": "en",
+  "district": "Upper South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  }
 ];
 })();
