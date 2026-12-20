@@ -2,6 +2,22 @@
 (function () {
   window.NEWS = [
  {
+  "id": 178196028,
+  "cat": "breaking",
+  "title": "4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO",
+  "sum": "ISLAMABAD: The Foreign Office (FO) on Sunday said four Pakistanis had been killed and two others injured in an attack in Iran’s Sistan-Baluchestan province. FO spokesperson Sajjad Haider Khan told Dawn that the attack took place on Dec 19, but did not share further details. Dawn sought more details from the FO, but there was no immediate response. 🔊 PR No. 3️⃣8️⃣8️⃣/2️⃣0️⃣2️⃣6️⃣ Pakistan Condemns…",
+  "img": "https://i.dawn.com/large/2026/05/03193302cf54476.webp",
+  "body": "ISLAMABAD: The Foreign Office (FO) on Sunday said four Pakistanis had been killed and two others injured in an attack in Iran’s Sistan-Baluchestan province. FO spokesperson Sajjad Haider Khan told Dawn that the attack took place on Dec 19, but did not share further details. Dawn sought more details from the FO, but there was no immediate response. 🔊 PR No. 3️⃣8️⃣8️⃣/2️⃣0️⃣2️⃣6️⃣ Pakistan Condemns… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "21 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2052591/4-pakistanis-killed-2-injured-in-attack-in-irans-sistan-baluchestan-fo",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn",
+  "hero": true
+ },
+ {
   "id": 212652731,
   "cat": "breaking",
   "title": "Four Pakistanis killed in 'cowardly attack' in Iran's Sistan and Baluchestan: FO",
@@ -14,23 +30,7 @@
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Geo News",
-  "hero": true
- },
- {
-  "id": 178196028,
-  "cat": "breaking",
-  "title": "4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO",
-  "sum": "ISLAMABAD: The Foreign Office (FO) on Sunday said four Pakistanis had been killed and two others injured in an attack in Iran’s Sistan-Baluchestan province. FO spokesperson Sajjad Haider Khan told Dawn that the attack took place on Dec 19, but did not share further details. Dawn has sought more details from the FO. 🔊 PR No. 3️⃣8️⃣8️⃣/2️⃣0️⃣2️⃣6️⃣ Pakistan Condemns Attack in Iran’s Sistan and…",
-  "img": "https://i.dawn.com/large/2026/05/03193302cf54476.webp",
-  "body": "ISLAMABAD: The Foreign Office (FO) on Sunday said four Pakistanis had been killed and two others injured in an attack in Iran’s Sistan-Baluchestan province. FO spokesperson Sajjad Haider Khan told Dawn that the attack took place on Dec 19, but did not share further details. Dawn has sought more details from the FO. 🔊 PR No. 3️⃣8️⃣8️⃣/2️⃣0️⃣2️⃣6️⃣ Pakistan Condemns Attack in Iran’s Sistan and… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052591/4-pakistanis-killed-2-injured-in-attack-in-irans-sistan-baluchestan-fo",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
+  "sourceName": "Geo News"
  },
  {
   "id": 96702252,
@@ -51,9 +51,9 @@
   "id": 123268747,
   "cat": "education",
   "title": "Quaid-i-Azam University disputes reports on campus clash, blames students",
-  "sum": "Islamabad’s Quaid-i-Azam University (QAU) on Sunday held students responsible for a physical altercation on campus, disputing media reports about the incident. The incident had taken place earlier this month and centred on a student’s viva, following which two separate complaints were filed with police, seeking action against students and faculty members. Sources in the police and the university…",
+  "sum": "Islamabad’s Quaid-i-Azam University (QAU) on Sunday held students responsible for a recent altercation on campus, disputing media reports about the incident. The incident had taken place earlier this month and centred on a student’s viva, following which two separate complaints were filed with police, seeking action against students and faculty members. Sources in the police and the university…",
   "img": "https://i.dawn.com/large/2014/12/54963dfac0e3a.jpg",
-  "body": "Islamabad’s Quaid-i-Azam University (QAU) on Sunday held students responsible for a physical altercation on campus, disputing media reports about the incident. The incident had taken place earlier this month and centred on a student’s viva, following which two separate complaints were filed with police, seeking action against students and faculty members. Sources in the police and the university… |Read the full story at the original source →",
+  "body": "Islamabad’s Quaid-i-Azam University (QAU) on Sunday held students responsible for a recent altercation on campus, disputing media reports about the incident. The incident had taken place earlier this month and centred on a student’s viva, following which two separate complaints were filed with police, seeking action against students and faculty members. Sources in the police and the university… |Read the full story at the original source →",
   "author": "ماخذ: Dawn",
   "time": "21 دسمبر 2026",
   "sourceUrl": "https://www.dawn.com/news/2052600/quaid-i-azam-university-disputes-reports-on-campus-clash-blames-students",
@@ -243,6 +243,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 168019634,
+  "cat": "balochistan",
+  "title": "پاکستان نے ایران کے صوبے سیستان و بلوچستان میں چار شہریوں کی ہلاکت کی تصدیق کر دی، تہران سے تحقیقات کا مطالبہ",
+  "sum": "دفتر خارجہ کے مطابق ایران میں پاکستانی سفارتی مشن ایرانی حکام کے ساتھ رابطے میں ہے اور زخمیوں تک قونصلر رسائی حاصل کرنے کی درخواست کی گئی ہے۔ پاکستان نے ایرانی حکام سے ان اقدامات میں مکمل تعاون کی توقع ظاہر کرتے ہوئے حملے کی جامع تحقیقات اور ذمہ داروں کو انصاف کے کٹہرے میں لانے کا مطالبہ کیا ہے۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8f8/live/45b8f900-fc8b-11f1-83aa-1be806eb3ef7.jpg",
+  "body": "دفتر خارجہ کے مطابق ایران میں پاکستانی سفارتی مشن ایرانی حکام کے ساتھ رابطے میں ہے اور زخمیوں تک قونصلر رسائی حاصل کرنے کی درخواست کی گئی ہے۔ پاکستان نے ایرانی حکام سے ان اقدامات میں مکمل تعاون کی توقع ظاہر کرتے ہوئے حملے کی جامع تحقیقات اور ذمہ داروں کو انصاف کے کٹہرے میں لانے کا مطالبہ کیا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "21 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 244743518,
   "cat": "sports",
   "title": "India women's cricket team refuses U-19 Asia Cup trophy from ACC chief Naqvi",
@@ -258,19 +273,34 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 168019634,
+  "id": 114813577,
   "cat": "balochistan",
-  "title": "پاکستان نے ایران کے صوبے سیستان و بلوچستان میں چار شہریوں کی ہلاکت کی تصدیق کر دی، تہران سے تحقیقات کا مطالبہ",
-  "sum": "دفتر خارجہ کے مطابق ایران میں پاکستانی سفارتی مشن ایرانی حکام کے ساتھ رابطے میں ہے اور زخمیوں تک قونصلر رسائی حاصل کرنے کی درخواست کی گئی ہے۔ پاکستان نے ایرانی حکام سے ان اقدامات میں مکمل تعاون کی توقع ظاہر کرتے ہوئے حملے کی جامع تحقیقات اور ذمہ داروں کو انصاف کے کٹہرے میں لانے کا مطالبہ کیا ہے۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8f8/live/45b8f900-fc8b-11f1-83aa-1be806eb3ef7.jpg",
-  "body": "دفتر خارجہ کے مطابق ایران میں پاکستانی سفارتی مشن ایرانی حکام کے ساتھ رابطے میں ہے اور زخمیوں تک قونصلر رسائی حاصل کرنے کی درخواست کی گئی ہے۔ پاکستان نے ایرانی حکام سے ان اقدامات میں مکمل تعاون کی توقع ظاہر کرتے ہوئے حملے کی جامع تحقیقات اور ذمہ داروں کو انصاف کے کٹہرے میں لانے کا مطالبہ کیا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "21 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
+  "title": "Pakistan-Russia freight train to begin operations in late January",
+  "sum": "First cargo service to transport pink salt and rice to Russia via Iran; preparations underway on Quetta railway route",
+  "img": "",
+  "body": "First cargo service to transport pink salt and rice to Russia via Iran; preparations underway on Quetta railway route |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2646558/pakistan-russia-freight-train-to-begin-operations-in-late-january",
+  "lang": "en",
   "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
+ },
+ {
+  "id": 105627277,
+  "cat": "education",
+  "title": "K-P decides to change school uniforms for girls across province",
+  "sum": "New dark-coloured uniform to replace white attire, with six-month transition allowing students to wear either",
+  "img": "",
+  "body": "New dark-coloured uniform to replace white attire, with six-month transition allowing students to wear either |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2646556/k-p-decides-to-change-school-uniforms-for-girls-across-province",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
  },
  {
   "id": 232220078,
@@ -333,6 +363,21 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
+  "id": 153607613,
+  "cat": "pakistan",
+  "title": "MQM-P renews demand for new provinces, administrative units",
+  "sum": "Addressing workers' rally in Malir, Khalid Maqbool says MQM-P faced political curbs for standing by Pakistan",
+  "img": "",
+  "body": "Addressing workers' rally in Malir, Khalid Maqbool says MQM-P faced political curbs for standing by Pakistan |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2646555/mqm-p-renews-demand-for-new-provinces-administrative-units",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
+ },
+ {
   "id": 75581776,
   "cat": "pakistan",
   "title": "Economic agenda ’27",
@@ -346,6 +391,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 204347939,
+  "cat": "pakistan",
+  "title": "Bigg Boss 20 Winner LIVE Updates: Qazi Touqeer and Yung DSA are top 2; Scout OP, Gullu, Arishfa evicted from Salman Khan’s show",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Indian Express",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMHdNYW1SWnFyak03Mng4dDhaN1hEa0xuaTJzY3ozNGI5eml2blplVENGanB5aTFBeV9UNU5YU3NSZGo2QWVyMlh2TVQtR3Fua0lndEVwMDlPa1RYc2NLYTVnZjFSRGlqZ2pCWm9HTGlYRXljYnRfWVMtLUtCanlENF8zTG5wakloMk1hVVljemxUNjhpQXJ0MUM5Z0R5QW9SSjdKS256X1Bub2dUeERya25aOUpGT2tiTEtNVjVwT2RoTWVsbDY1REJvZmlMdw?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Indian Express"
  },
  {
   "id": 155475639,
@@ -363,21 +423,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 32812099,
-  "cat": "pakistan",
-  "title": "Yemen's Houthis hit Saudi gas company with drone",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Reuters",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Reuters"
- },
- {
   "id": 38086052,
   "cat": "sindh",
   "title": "پی پی نے ملکی تاریخ میں سب سے زیادہ تنقید و میڈیا ٹرائل کا سامنا کیا: شرجیل میمن",
@@ -391,6 +436,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
+ },
+ {
+  "id": 9002970,
+  "cat": "sports",
+  "title": "Indian cricket team again refuses trophy from Pakistan official",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: New Age BD",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSEJPOXo2U09vdXU0akhsTG1lRy11TnNMQzc5alNhUHQtVndDQ3pRNmhFMVJ1Rl8zVGZhRFdFQng3R04zR201eno5NXhwMkpHdDd2aG85X1dfYTU5ZTY2bTFmRzdWV09laURQTUQ3cGl0T2hKeHdzY0VSTHpZbUh5bnBiTkd4MGlNYUg1RDlKellHV0xYMWJ5U2VJYkJCLU5Sb1p2aWp4d0VzcFEz?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "New Age BD"
  },
  {
   "id": 33245405,
@@ -528,36 +588,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 33345824,
-  "cat": "education",
-  "title": "How To Check And Stop NVIDIA Drivers From Excessively Writing To Your SSD",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Wccftech",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRUlmSzB1STU0ZHFYcHljYVd3ZU5KVjhGbXJ3TTBqVDQydEtjTmZvZzdjbVZqb1lkbmg3aVNGWUhVeXo1al9GUVl3cEwxUHpvdEt4eC1CakNZZTMtOW5lbTh0MThBWmFhQVgwem4zeWZiVndwbTA4S1ZkSlI0T053N2trNDR0YnI1LXhROTdVUWpGUHRzU29JcEZLU1paUjB1dVVVStIBqgFBVV95cUxNOHJRcEhpZ0VqUG95NEZuWW80bXg2WUJ4OGQyNEdiakNFR1FOVkhwMl80NC1QY0xVTGR0VW1JNW15VHN2cWV0cmRoVy1Cd3NuRm5qb05ueWloT253TzB0NmxfS2wtUHJxS3ZtYUJPRFBjLTdmaWpmOG5zMWczZWx1QkxGMU9FTDZNN1Jfd29FbkxZM3NkVFh0ektTRjZRV0x6Q01VeTJKSko1dw?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Wccftech"
- },
- {
-  "id": 141404546,
-  "cat": "pakistan",
-  "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: BBC",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KaVNKTHdHbGE0UUVlNnVDZjhqWklBM3pia21kd3poSDg1SFhIYWFnclRjazRoMXNjTUV6ZHU1NWgxSXNTU3JyRDcxYk41Z1U3TjBoSkFMVmE2bEk?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "BBC"
- },
- {
   "id": 37544961,
   "cat": "pakistan",
   "title": "تمباکو کے پودوں سے کینسر کی دوا تیار کرنے کا طریقہ دریافت",
@@ -571,36 +601,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 109762282,
-  "cat": "pakistan",
-  "title": "Air India files police complaint against staff over theft of safety-critical plane parts",
-  "sum": "Air India has filed a complaint with police against some of its staff, alleging they stole safety-critical aircraft parts and sold them to outside dealers, with some offered to buyers in the Middle East and Asia Pacific, according to a document seen by Reuters . In the complaint lodged on Dec 18 in New Delhi, Air India said an internal investigation had uncovered a “well-organised and continuing…",
-  "img": "https://i.dawn.com/large/2021/10/6160ff60042be.png",
-  "body": "Air India has filed a complaint with police against some of its staff, alleging they stole safety-critical aircraft parts and sold them to outside dealers, with some offered to buyers in the Middle East and Asia Pacific, according to a document seen by Reuters . In the complaint lodged on Dec 18 in New Delhi, Air India said an internal investigation had uncovered a “well-organised and continuing… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052574/air-india-files-police-complaint-against-staff-over-theft-of-safety-critical-plane-parts",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 97471170,
-  "cat": "pakistan",
-  "title": "Australia's Home Affairs hit by cyber attack on online services",
-  "sum": "Says as precaution, 'some online forms and portals' have been taken offline while investigations continue",
-  "img": "",
-  "body": "Says as precaution, 'some online forms and portals' have been taken offline while investigations continue |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2646551/australias-home-affairs-hit-by-cyber-attack-on-online-services",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
  },
  {
   "id": 58899247,
@@ -1158,21 +1158,6 @@
   "sourceName": "The Nation (Pakistan )"
  },
  {
-  "id": 59008675,
-  "cat": "districts",
-  "title": "SHO martyred in firing incident in Dera Ismail Khan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "26 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVHh0ZG9ReU1pdGhSTkVtMjdDVDhUclRtU1RTWDRpb0JSTmd0NUtnemxEQUxzRDJmeXNESVdLQzFUYTdna2IzNEJGc241S1d0dmwzNWp5Qkt5aGE2ZEZzZ2loSTAtNmRFQTlvZkZrQ2lZTjYyMmhuVV9BX245ZmdCa2hERUQ4OUpMVUl5WHA5YVV3Z9IBmgFBVV95cUxNYUlQeXk4elNVWnMwOWJ5OUlORFRaY09JNFhnMGVNVjk0eWxGV2VHRloydEFoRHNZWG15eWR1YVRFWVRfczFkNmlRb00zb0ZnbU5jQWRWMlg1N01LTzdvSjlpVk9keHhSTEs5aFphX19iakZUaE5PWW5rRXFfSVd5RUlBekFBUkpBY01uSmd6ZzFVM1dRdnU4RkVn?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
   "id": 238352704,
   "cat": "districts",
   "title": "Two cousins killed in gas cylinder blast in KP's Dera Ismail Khan",
@@ -1186,6 +1171,21 @@
   "district": "Dera Ismail Khan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 59008675,
+  "cat": "districts",
+  "title": "SHO martyred in firing incident in Dera Ismail Khan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "26 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVHh0ZG9ReU1pdGhSTkVtMjdDVDhUclRtU1RTWDRpb0JSTmd0NUtnemxEQUxzRDJmeXNESVdLQzFUYTdna2IzNEJGc241S1d0dmwzNWp5Qkt5aGE2ZEZzZ2loSTAtNmRFQTlvZkZrQ2lZTjYyMmhuVV9BX245ZmdCa2hERUQ4OUpMVUl5WHA5YVV3Z9IBmgFBVV95cUxNYUlQeXk4elNVWnMwOWJ5OUlORFRaY09JNFhnMGVNVjk0eWxGV2VHRloydEFoRHNZWG15eWR1YVRFWVRfczFkNmlRb00zb0ZnbU5jQWRWMlg1N01LTzdvSjlpVk9keHhSTEs5aFphX19iakZUaE5PWW5rRXFfSVd5RUlBekFBUkpBY01uSmd6ZzFVM1dRdnU4RkVn?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
  },
  {
   "id": 25373655,
@@ -1473,21 +1473,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 29262238,
-  "cat": "districts",
-  "title": "Pak: Security collapse leads to gunning down of two tribal elders in KPs Lower South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Tribune",
-  "time": "9 اگست 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONjdsQTllR25sM3ZHMXBKcFZnRl9QT2F3UXFrQ1RTcmxwbm5vRGM3NlFnN1ZZZVVOMHBMa0ZBdEJHLWlqY1lHejVPR3ZJZUt6S1JPYkVRUnN4Qmo1dmRnbzhlc0xFRFJfQnlCX3JwUEZXNmlUTjNEbjh0eU1ZZldfb1UyZnVNNm5NUXo2ODVSMTQ2dlZpS3pnVTI2bE1ic1hSTjR0bzlzdmFWMWNBemVpa0xpaGhyRF9QWUZ0Q25pb2xHUFNpTHdydTZ6NXFZU1hT0gHUAUFVX3lxTE1VbTIzeGxHNC1ZSkw1aFJQZ3hhZlY2Zy1COW9IUTBvZFBlOU9zbjBGWnE4bENMMG9XSVhaZXhUWXhKN1hkT19hVHV2ZGI2UE1lWWdKWm5IQzV1U1dFOWVKSzBVLVBoY2F0UlpyMEUzTGpHekxzOFNXN1BUN3NrV0ItV3RnOGlUV2tCN3BvOGtpbjQ0RHp2VWlUNXdkbHNCb2x0b0h1YVJPdG9qRlVfSWdlVU4tWHp6QVozSm9jNVJmWDJ2dktmVGVURWVqWWxsaXc5YnBa?oc=5",
-  "lang": "en",
-  "district": "Lower South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Tribune"
- },
- {
   "id": 102842883,
   "cat": "districts",
   "title": "Policeman martyred in S. Waziristan attack",
@@ -1499,6 +1484,21 @@
   "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA4TGpCbC0tTlJTN1NiYWFPNk1YY1c0cW12bkRyRnJjYWJfd3NTRW9SS1VNRkE2cDRoREJNTnh4TGhIUU1rUzVPMw?oc=5",
   "lang": "en",
   "district": "Upper South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 239608703,
+  "cat": "districts",
+  "title": "Terrorist killed as security forces destroy explosive-laden vehicle intended for suicide attack in Wana: state media",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "18 جولائی 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBEMWF0Y0FPTVlpeGlpbU0wdUtqZnVNVXJkM0lMa0RSVzUxUFFySERYTEZIOHJNUHVjcE02TENzWXZoT1R5aGJVOQ?oc=5",
+  "lang": "en",
+  "district": "Lower South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
  },
