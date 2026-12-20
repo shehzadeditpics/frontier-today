@@ -48,6 +48,21 @@
   "sourceName": "انڈیپنڈنٹ اردو"
  },
  {
+  "id": 75060027,
+  "cat": "punjab",
+  "title": "Official suspended over alleged misuse of Pera vehicle",
+  "sum": "LAHORE: The Punjab Enforcement and Regulatory Authority (Pera) has suspended an official over the alleged misuse of a Pera vehicle, it emerged on Sunday. According to an order dated Dec 18, the authority ordered the suspension of Sub-Divisional Enforcement Officer (SDEO) Saba Asghar “on account of misuse of official vehicle”, and relevant proceedings were initiated against her. Asghar was…",
+  "img": "https://i.dawn.com/large/2026/12/2019530392b07dd.webp",
+  "body": "LAHORE: The Punjab Enforcement and Regulatory Authority (Pera) has suspended an official over the alleged misuse of a Pera vehicle, it emerged on Sunday. According to an order dated Dec 18, the authority ordered the suspension of Sub-Divisional Enforcement Officer (SDEO) Saba Asghar “on account of misuse of official vehicle”, and relevant proceedings were initiated against her. Asghar was… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2052587/official-suspended-over-alleged-misuse-of-pera-vehicle",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
   "id": 244743518,
   "cat": "sports",
   "title": "India women's cricket team refuses U-19 Asia Cup trophy from ACC chief Naqvi",
@@ -91,6 +106,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 38086052,
+  "cat": "sindh",
+  "title": "پی پی نے ملکی تاریخ میں سب سے زیادہ تنقید و میڈیا ٹرائل کا سامنا کیا: شرجیل میمن",
+  "sum": "سندھ کے سینئر وزیر شرجیل انعام میمن نے کہا ہے کہ ملکی تاریخ میں پیپلز پارٹی نے سب سے زیادہ تنقید اور میڈیا ٹرائل کا سامنا کیا ہے۔کراچی...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-20/b_1643645_071141_updates.jpg",
+  "body": "سندھ کے سینئر وزیر شرجیل انعام میمن نے کہا ہے کہ ملکی تاریخ میں پیپلز پارٹی نے سب سے زیادہ تنقید اور میڈیا ٹرائل کا سامنا کیا ہے۔کراچی... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1643645",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
  },
  {
   "id": 33245405,
@@ -228,6 +258,51 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 168019634,
+  "cat": "politics",
+  "title": "اسرائیل: حکومت مخالف مظاہروں میں 43 پولیس اہلکار زخمی، وزیراعظم گادی آئزنکوٹ کا تشدد کے سامنے نہ جھکنے کا اعلان",
+  "sum": "اسرائیلی وزیراعظم گادی آئزنکوٹ نے سابق وزیراعظم بنیامین نتن یاہو کی حمایت سے ہونے والے حکومت مخالف مظاہروں میں درجنوں پولیس اہلکاروں کے زخمی ہونے کے بعد اپنی کابینہ سے کہا ہے کہ ’ہم تشدد کے سامنے ہتھیار نہیں ڈالیں گے۔‘ دوسری جانب نیتن یاہو نے ویڈیو خطاب میں کہا کہ ’مظاہرین سے ویڈیو خطاب میں انھوں نے کہا کہ ’ہم اپنی شناخت اور اپنے وجود کی بقا کے لیے کنیسٹ میں، سڑکوں پر اور ہر جگہ لڑیں گے۔‘",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b794/live/f3c96c80-fc60-11f1-b462-6bbda1ac84cb.jpg",
+  "body": "اسرائیلی وزیراعظم گادی آئزنکوٹ نے سابق وزیراعظم بنیامین نتن یاہو کی حمایت سے ہونے والے حکومت مخالف مظاہروں میں درجنوں پولیس اہلکاروں کے زخمی ہونے کے بعد اپنی کابینہ سے کہا ہے کہ ’ہم تشدد کے سامنے ہتھیار نہیں ڈالیں گے۔‘ دوسری جانب نیتن یاہو نے ویڈیو خطاب میں کہا کہ ’مظاہرین سے ویڈیو خطاب میں انھوں نے کہا کہ ’ہم اپنی شناخت اور اپنے وجود کی بقا کے لیے کنیسٹ میں، سڑکوں پر اور ہر جگہ لڑیں گے۔‘ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
+  "id": 48884694,
+  "cat": "pakistan",
+  "title": "کرسمس اور نیو ایئر کے موقع پرآسمان پر پانچ اہم فلکیاتی نظارے متوقع",
+  "sum": "ان مظاہر میں میٹیور شاور، سپر مون اور چاند کی دیگر سیاروں کے ساتھ خوبصورت ملاقات شامل ہے",
+  "img": "",
+  "body": "ان مظاہر میں میٹیور شاور، سپر مون اور چاند کی دیگر سیاروں کے ساتھ خوبصورت ملاقات شامل ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850392/christmas-eve-new-year-2850392",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 220095483,
+  "cat": "pakistan",
+  "title": "گاندھی جی کی ’ہندوستان چھوڑ دو‘ تحریک کے جواب میں قائداعظم نے ’تقسیم کرو اور جاؤ‘ کا نعرہ دیا",
+  "sum": "قائد اعظم محمد علی جناح اور مسلم لیگ نے اس ہنگامہ آرائی میں حصہ نہیں لیا",
+  "img": "",
+  "body": "قائد اعظم محمد علی جناح اور مسلم لیگ نے اس ہنگامہ آرائی میں حصہ نہیں لیا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850390/gandhi-ji-ki-hindustan-chhoro-tehreek-ke-jawab-mein-quaid-e-azam-ka-naara-taqseem-karo-aur-jao-2850390",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
   "id": 162333764,
   "cat": "punjab",
   "title": "شرجیل میمن بلدیاتی الیکشن معطل ہونے کا الزام کس طرح پنجاب حکومت پر لگا رہے ہیں: عظمیٰ بخاری",
@@ -258,6 +333,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 113092977,
+  "cat": "sindh",
+  "title": "کراچی: باپ کے انتقال کے 9 روز بعد گھر کا اکلوتا چراغ بھی بجھ گیا، قاتل ڈور نے6 سالہ بچے کی جان لے لی",
+  "sum": "پولیس نے واقعے کے بعد کارروائی کرتے ہوئے پتنگ بازی میں مصروف 10 افراد کو حراست میں لے لیا",
+  "img": "",
+  "body": "پولیس نے واقعے کے بعد کارروائی کرتے ہوئے پتنگ بازی میں مصروف 10 افراد کو حراست میں لے لیا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850389/karachi-nine-days-after-his-fathers-passing-the-familys-only-son-also-lost-his-life-2850389",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
   "id": 93153383,
   "cat": "sports",
   "title": "Australia's Travis Head offered record PSL deal by Multan Sultans, reports say",
@@ -273,19 +363,19 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 168019634,
-  "cat": "politics",
-  "title": "اسرائیل: حکومت مخالف مظاہروں میں 43 پولیس اہلکار زخمی، وزیراعظم گادی آئزنکوٹ کا تشدد کے سامنے نہ جھکنے کا اعلان",
-  "sum": "اسرائیلی وزیراعظم گادی آئزنکوٹ نے سابق وزیراعظم بنیامین نتن یاہو کی حمایت سے ہونے والے حکومت مخالف مظاہروں میں درجنوں پولیس اہلکاروں کے زخمی ہونے کے بعد اپنی کابینہ سے کہا ہے کہ ’ہم تشدد کے سامنے ہتھیار نہیں ڈالیں گے۔‘ دوسری جانب نیتن یاہو نے ویڈیو خطاب میں کہا کہ ’مظاہرین سے ویڈیو خطاب میں انھوں نے کہا کہ ’ہم اپنی شناخت اور اپنے وجود کی بقا کے لیے کنیسٹ میں، سڑکوں پر اور ہر جگہ لڑیں گے۔‘",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b794/live/f3c96c80-fc60-11f1-b462-6bbda1ac84cb.jpg",
-  "body": "اسرائیلی وزیراعظم گادی آئزنکوٹ نے سابق وزیراعظم بنیامین نتن یاہو کی حمایت سے ہونے والے حکومت مخالف مظاہروں میں درجنوں پولیس اہلکاروں کے زخمی ہونے کے بعد اپنی کابینہ سے کہا ہے کہ ’ہم تشدد کے سامنے ہتھیار نہیں ڈالیں گے۔‘ دوسری جانب نیتن یاہو نے ویڈیو خطاب میں کہا کہ ’مظاہرین سے ویڈیو خطاب میں انھوں نے کہا کہ ’ہم اپنی شناخت اور اپنے وجود کی بقا کے لیے کنیسٹ میں، سڑکوں پر اور ہر جگہ لڑیں گے۔‘ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
+  "id": 198485343,
+  "cat": "punjab",
+  "title": "ملتان سلطانز کا پی ایس ایل 12 کیلیے صاحبزادہ فرحان سے متعلق بڑا اعلان !",
+  "sum": "گزشتہ پی ایس ایل میں ٹم پین، اسٹیو اسمتھ اور ایشٹن ٹرنر سے بہت کچھ سیکھا، صاحبزادہ فرحان",
+  "img": "",
+  "body": "گزشتہ پی ایس ایل میں ٹم پین، اسٹیو اسمتھ اور ایشٹن ٹرنر سے بہت کچھ سیکھا، صاحبزادہ فرحان |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
   "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
+  "sourceUrl": "https://www.express.pk/story/2850386/multan-sultans-make-a-major-announcement-regarding-sahibzada-farhan-for-psl-12-2850386",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 189262852,
@@ -301,6 +391,36 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Arab News PK"
+ },
+ {
+  "id": 190925396,
+  "cat": "pakistan",
+  "title": "صوابی: پرانی دشمنی اور جائیداد کے تنازعات کے دو الگ واقعات میں 2 افراد قتل",
+  "sum": "شیوہ کولالو میں اراضی کی تنازعہ پر پھوپھی زاد نے ماموں زاد بھائی کو قتل کیا",
+  "img": "",
+  "body": "شیوہ کولالو میں اراضی کی تنازعہ پر پھوپھی زاد نے ماموں زاد بھائی کو قتل کیا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850385/swabi-2-people-killed-in-two-separate-incidents-over-old-enmity-and-property-disputes-2850385",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 89186821,
+  "cat": "sindh",
+  "title": "Sindh's healthcare development suffers amid budget cuts",
+  "sum": "New medical council law expands provincial powers as underfunded public hospitals face infrastructure crisis",
+  "img": "",
+  "body": "New medical council law expands provincial powers as underfunded public hospitals face infrastructure crisis |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2646538/sindhs-healthcare-development-suffers-amid-budget-cuts",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
  },
  {
   "id": 27360139,
@@ -408,6 +528,21 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
+  "id": 185842650,
+  "cat": "pakistan",
+  "title": "U-19 Women's Asia Cup final: Indian women follow tradition, refuse to accept trophy from Mohsin Naqvi after beating SL-W",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Yahoo Sports",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc1ZaX3dlZnZrSGprVGhKNjJVbXp6dHQ4cXlVQllQUXhFZzRvTloyNnQzekhtbEl5RldWMnY3RnBqbjJFbVNEUmR5SG1HY3pfWnV6Y0lQZVJsc1ZOVlNmS2dBb1VtcnhyT0RKd25YX1ZHWUIwTm41YWM4akstV0tRYzVnRQ?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Yahoo Sports"
+ },
+ {
   "id": 129513765,
   "cat": "pakistan",
   "title": "India turn trophy triumph into controversy",
@@ -451,36 +586,6 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 1240760,
-  "cat": "sindh",
-  "title": "PIA privatisation being developed into academic case study by Karachi's IBA: PM's adviser",
-  "sum": "The Institute of Business Administration (IBA) Karachi is developing the privatisation of Pakistan International Airlines (PIA) into an academic case study, according to Privatisation Commission Chairman Muhammad Ali. Ali, also the adviser to the prime minister on privatisation, shared the plan while speaking at the Management Association of Pakistan’s (MAP) annual convention on Dec 17, according…",
-  "img": "https://i.dawn.com/large/2026/12/20133127beeb969.webp",
-  "body": "The Institute of Business Administration (IBA) Karachi is developing the privatisation of Pakistan International Airlines (PIA) into an academic case study, according to Privatisation Commission Chairman Muhammad Ali. Ali, also the adviser to the prime minister on privatisation, shared the plan while speaking at the Management Association of Pakistan’s (MAP) annual convention on Dec 17, according… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052553/pia-privatisation-being-developed-into-academic-case-study-by-karachis-iba-pms-adviser",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 162247022,
-  "cat": "pakistan",
-  "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: CNBC",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rMlRUNENkZ01YaXFCenUyWDMyeUp1d29Bdk80dkFuMGdtZVNBWlVRZTRZZUt5S0ExMFE1VGk2TXZGajhXVndkd2NuLVhmckZSRVRhQXlfYlVJdnJKY2N4ZFlUSE5aV3VaVzdIcU1RVkttQWNneHNIUA?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "CNBC"
  },
  {
   "id": 224503377,
@@ -541,21 +646,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 208164076,
-  "cat": "pakistan",
-  "title": "India U19 women follow senior teams' stand, refuse trophy from Pakistan's Mohsin Naqvi after Asia Cup victory",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Times of India",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSWZvSmpBcHdqQnItODFwWGRFWFdtaGFTdUhzcXprNXFzalR4R3NyRDNKYnVCLXZfLURiY0lCVXhXM3A4SWZsTjhhcEluUEVqTm5DcnQzcUhUb2RfOEdNZUYzeEtjczBxbVpTRFFSVW9xXzF1dU4tNXhDRWRRRkxXcTc2eGZfamVHY3pzdXBfQWY3Sk5YUzBNaXlHbVQzejJ0aFVxNm10blRqU0ltYVJSY3RIMkFjelkwbDFWT21ySW5uM2ttNkRaeF95elYzU2Z3Qk9nMkh3dmlzemdxcy1DN1RvYl9JdUo3UlBKVS1IM3A5TWl6QVJUSTM1cG1TdXRaTmFoNTJEY185UQ?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Times of India"
  },
  {
   "id": 150981677,
@@ -678,36 +768,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 219513741,
-  "cat": "pakistan",
-  "title": "پاسکو گندم چوری اسکینڈل، قومی خزانے کو ساڑھے 15 ارب روپے کے نقصان کا انکشاف",
-  "sum": "---فائل فوٹوگوجرانوالہ میں پاسکو گندم چوری اسکینڈل کی تحقیقات مکمل کرلی گئیں۔ ایف آئی اے کے مطابق مشترکہ تحقیقاتی ٹیم کی تیار کردہ...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-20/b_1643606_115603_updates.jpg",
-  "body": "---فائل فوٹوگوجرانوالہ میں پاسکو گندم چوری اسکینڈل کی تحقیقات مکمل کرلی گئیں۔ ایف آئی اے کے مطابق مشترکہ تحقیقاتی ٹیم کی تیار کردہ... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1643606",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 172215565,
-  "cat": "pakistan",
-  "title": "ملک میں سیاسی بحران سنگین، ہائبرڈ نظام مزید طاقتور ہو رہا ہے: لیاقت بلوچ",
-  "sum": "---فائل فوٹونائب امیر جماعت اسلامی پاکستان لیاقت بلوچ نے کہا ہے کہ ملک میں سیاسی بحران سنگین ہوتا جارہا ہے۔ان کا کہنا ہے کہ سیاسی...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-20/b_1643603_113507_updates.jpg",
-  "body": "---فائل فوٹونائب امیر جماعت اسلامی پاکستان لیاقت بلوچ نے کہا ہے کہ ملک میں سیاسی بحران سنگین ہوتا جارہا ہے۔ان کا کہنا ہے کہ سیاسی... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1643603",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
   "id": 95866231,
   "cat": "districts",
   "title": "Anwar Maqsood’s last stage play blends humour with social commentary",
@@ -723,36 +783,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 42004936,
-  "cat": "punjab",
-  "title": "لاہور برائیڈل اینڈ فیشن ویک کا دوسرا روز، مہوش حیات اور سارہ خان سمیت ستاروں کی شرکت",
-  "sum": "ریمپ پر مشرقی روایات اور جدید فیشن کا امتزاج، معروف فنکاروں کی پرفارمنس نے تقریب کو چار چاند لگا دیے",
-  "img": "",
-  "body": "ریمپ پر مشرقی روایات اور جدید فیشن کا امتزاج، معروف فنکاروں کی پرفارمنس نے تقریب کو چار چاند لگا دیے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850359/lahore-bridal-fashion-week-celebrities-designers-2850359",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 183356769,
-  "cat": "pakistan",
-  "title": "لندن میں ایرانی پاسدارانِ انقلاب کے مبینہ ’قتل کے منصوبے‘ کو برطانوی خفیہ ادارے نے کیسے ناکام بنایا؟",
-  "sum": "41 سالہ مصطفیٰ سپاہ وند اور 46 سالہ فرہاد جوادی منش کو برطانیہ میں ایران کی پاسداران انقلاب کی مدد کرنے کا مجرم قرار دیا گیا۔",
-  "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/066a/live/44ec2690-fa2f-11f1-83aa-1be806eb3ef7.png",
-  "body": "41 سالہ مصطفیٰ سپاہ وند اور 46 سالہ فرہاد جوادی منش کو برطانیہ میں ایران کی پاسداران انقلاب کی مدد کرنے کا مجرم قرار دیا گیا۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.com/urdu/articles/cmlywww7gg41o?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
- },
- {
   "id": 127166246,
   "cat": "districts",
   "title": "مرمتی کام کے باعث بلوچستان میں آج ٹرین سروس معطل",
@@ -766,36 +796,6 @@
   "district": "Peshawar",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 30364219,
-  "cat": "pakistan",
-  "title": "سعودی عرب میں ایک ہفتے کے دوران 8,168 افراد ملک بدر، 8,038 گرفتار",
-  "sum": "1,111 افراد کو غیر قانونی طور پر سعودی عرب میں داخل ہونے کی کوشش کے دوران گرفتار کیا گیا",
-  "img": "",
-  "body": "1,111 افراد کو غیر قانونی طور پر سعودی عرب میں داخل ہونے کی کوشش کے دوران گرفتار کیا گیا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850357/saudi-arabia-deports-8168-people-arrests-8038-in-week-long-crackdown-2850357",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 254241164,
-  "cat": "pakistan",
-  "title": "سدھو موسے والا کے گانے ’فینٹم فراری‘ پر قانونی تنازع ختم، گانا ریلیز ہوتے ہی چھا گیا",
-  "sum": "مقتول گلوکار کا بعد از مرگ ریلیز ہونے والا 15واں گانا یوٹیوب پر جاری کردیا گیا",
-  "img": "",
-  "body": "مقتول گلوکار کا بعد از مرگ ریلیز ہونے والا 15واں گانا یوٹیوب پر جاری کردیا گیا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850354/sidhu-moose-wala-phantom-ferrari-release-2850354",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 72530825,
@@ -858,19 +858,19 @@
   "sourceName": "The Nation (Pakistan )"
  },
  {
-  "id": 167771229,
+  "id": 129171593,
   "cat": "districts",
-  "title": "Shamyl Hussain’s ton powers Islamabad victory",
+  "title": "Gas Shortage Peshawar | Gas Load Shedding | Winter Crisis - Aaj News",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
+  "author": "ماخذ: Aaj TV",
   "time": "19 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lX0NuWXVmejBzU0FGclo4c0FUZjcwNEZFcmx1S1hadDNwNDRtQ1ZTUG1uNGhEZEc3ZWZTMVNENVBtUHlBaXRFM1ZVMWd2VThXOXBtR2QzUFJYWHhuemJxWG1sUUd6VEZILTlQNHlwU2xMVGtTTnpYeWhlZWhQUdIBhgFBVV95cUxPLWZhcWI5NFNFTl8wazVTODlXeEUydkIyV252TTZtMW5BS2d1OU9pc0sxQk9oUDFlX2FWUS1PWTNvVXpacW5TaHJ1N0pPUEZNV2VLM2hQQ1FrcjBWR05kQ3AtNXZJMG9Vamw1OW01eE8yOExhLW9SZUYxdlBTVlFBaWpnbGlUQQ?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Vd29zWUtrRWRqaURhckE3eG5ZZ1lNRzRMRVZIUVJGRk01Y0VKanY2eEJKVHFhdGc5c0hLRFpkRXpBQlRBSkRQb2hYY1XSAUxBVV95cUxOVXdvc1lLa0VkamlEYXJBN3huWWdZTUc0TEVWSFFSRkZNNWNFSmp2NnhCSlRxYXRnOXNIS0RaZEV6QUJUQUpEUG9oWGNV?oc=5",
   "lang": "en",
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
+  "sourceName": "Aaj TV"
  },
  {
   "id": 251016671,
