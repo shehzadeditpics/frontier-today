@@ -2,6 +2,22 @@
 (function () {
   window.NEWS = [
  {
+  "id": 127175232,
+  "cat": "breaking",
+  "title": "BCCI reports 'no financial loss' after wider $10m bank cyberattack impacts cricket board, govt funds",
+  "sum": "India’s cricket board said on Sunday it had recovered some $436,000 stolen from its bank account in a cyberattack, insisting its funds were secure and it had suffered no financial loss. The Board of Control for Cricket in India’s (BCCI) statement came after India’s Bank of Maharashtra on Saturday said cybercriminals had allegedly siphoned off over 925 million Indian rupees ($10m) by exploiting…",
+  "img": "https://i.dawn.com/large/2026/12/2016093652949be.webp",
+  "body": "India’s cricket board said on Sunday it had recovered some $436,000 stolen from its bank account in a cyberattack, insisting its funds were secure and it had suffered no financial loss. The Board of Control for Cricket in India’s (BCCI) statement came after India’s Bank of Maharashtra on Saturday said cybercriminals had allegedly siphoned off over 925 million Indian rupees ($10m) by exploiting… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2052568/bcci-reports-no-financial-loss-after-wider-10m-bank-cyberattack-impacts-cricket-board-govt-funds",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn",
+  "hero": true
+ },
+ {
   "id": 95577511,
   "cat": "breaking",
   "title": "Bangladesh deploys security personnel after 8 killed in clashes between Hasina’s supporters, police",
@@ -14,34 +30,63 @@
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn",
-  "hero": true
- },
- {
-  "id": 50038385,
-  "cat": "breaking",
-  "title": "Cyber attacks hit Australia's Home Affairs department, govt systems in Canada's Alberta",
-  "sum": "Australia’s Home Affairs department said on Sunday it was investigating a “cyber incident”, joining scores of organisations nationwide falling victim to hackers. Cybercriminals have launched waves of attacks against Australia in recent weeks, bringing down banking services, stealing confidential records and breaching government agencies. The Department of Home Affairs, which is responsible for…",
-  "img": "https://i.dawn.com/large/2023/07/071521268accfa8.jpg",
-  "body": "Australia’s Home Affairs department said on Sunday it was investigating a “cyber incident”, joining scores of organisations nationwide falling victim to hackers. Cybercriminals have launched waves of attacks against Australia in recent weeks, bringing down banking services, stealing confidential records and breaching government agencies. The Department of Home Affairs, which is responsible for… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052561/cyber-attacks-hit-australias-home-affairs-department-govt-systems-in-canadas-alberta",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
  },
  {
   "id": 215994202,
   "cat": "breaking",
   "title": "بھارتی بارڈر فورسز کی فائرنگ سے پاکستانی شہری کی شہادت پر بھارتی ڈپٹی ہائی کمشنر دفتر خارجہ طلب",
-  "sum": "—فائل فوٹوقصور کے قریب عالمی سرحد پر بھارتی بارڈر سیکیورٹی فورسز کی بلااشتعال فائرنگ سے پاکستانی شہری کی شہادت پر بھارتی ڈپٹی ہائی...",
+  "sum": "قصور کے قریب عالمی سرحد پر بھارتی بارڈر سیکیورٹی فورسز کی بلااشتعال فائرنگ سے پاکستانی شہری کی شہادت پر بھارتی ڈپٹی ہائی کمشنر...",
   "img": "https://jang.com.pk/assets/uploads/updates/2026-12-20/b_1643610_123524_updates.jpg",
-  "body": "—فائل فوٹوقصور کے قریب عالمی سرحد پر بھارتی بارڈر سیکیورٹی فورسز کی بلااشتعال فائرنگ سے پاکستانی شہری کی شہادت پر بھارتی ڈپٹی ہائی... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "body": "قصور کے قریب عالمی سرحد پر بھارتی بارڈر سیکیورٹی فورسز کی بلااشتعال فائرنگ سے پاکستانی شہری کی شہادت پر بھارتی ڈپٹی ہائی کمشنر... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "author": "ماخذ: جنگ",
   "time": "20 دسمبر 2026",
   "sourceUrl": "https://jang.com.pk/news/1643610",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
+ },
+ {
+  "id": 264071117,
+  "cat": "pakistan",
+  "title": "FO summons New Delhi diplomat, lodges protest over Pakistani farmer's killing by Indian force",
+  "sum": "The foreign ministry said on Sunday it summoned New Delhi’s deputy high commissioner to lodge Islamabad’s “strong protest over the unprovoked firing” by India’s Border Security Force (BSF) that claimed the life of a Pakistani farmer. The incident took place on Dec 17 along the international border near Kasur, resulting in the death of Aslam, a resident of Nagar Amanpura village. The Foreign…",
+  "img": "https://i.dawn.com/large/2025/12/19130314946e12d.webp",
+  "body": "The foreign ministry said on Sunday it summoned New Delhi’s deputy high commissioner to lodge Islamabad’s “strong protest over the unprovoked firing” by India’s Border Security Force (BSF) that claimed the life of a Pakistani farmer. The incident took place on Dec 17 along the international border near Kasur, resulting in the death of Aslam, a resident of Nagar Amanpura village. The Foreign… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2052559/fo-summons-new-delhi-diplomat-lodges-protest-over-pakistani-farmers-killing-by-indian-force",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 162333764,
+  "cat": "punjab",
+  "title": "شرجیل میمن بلدیاتی الیکشن معطل ہونے کا الزام کس طرح پنجاب حکومت پر لگا رہے ہیں: عظمیٰ بخاری",
+  "sum": "— فائل فوٹووزیر اطلاعات پنجاب عظمیٰ بخاری نے پیپلز پارٹی کے رہنما شرجیل میمن کے بیان پر ردعمل دیا ہے کہ وہ بلدیاتی الیکشن معطل ہونے...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-20/b_1643624_031156_updates.jpg",
+  "body": "— فائل فوٹووزیر اطلاعات پنجاب عظمیٰ بخاری نے پیپلز پارٹی کے رہنما شرجیل میمن کے بیان پر ردعمل دیا ہے کہ وہ بلدیاتی الیکشن معطل ہونے... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1643624",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
+ },
+ {
+  "id": 221551331,
+  "cat": "pakistan",
+  "title": "منڈی بہاؤالدین: بھائی کا بہن کو شادی پر 12 ایکڑ زرعی زمین، 36 بھینسیں، نئی گاڑی، زیورات کا تحفہ",
+  "sum": "— فائل فوٹومنڈی بہاؤالدین میں بھائی نے اپنی اکلوتی بہن کو شادی پر 12 ایکڑ زرعی زمین تحفے میں دے دی۔بھائی نے بہن کو 36 بھینسیں، خوبصورت...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-20/b_1643628_034654_updates.jpg",
+  "body": "— فائل فوٹومنڈی بہاؤالدین میں بھائی نے اپنی اکلوتی بہن کو شادی پر 12 ایکڑ زرعی زمین تحفے میں دے دی۔بھائی نے بہن کو 36 بھینسیں، خوبصورت... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1643628",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
@@ -156,9 +201,9 @@
   "id": 97450463,
   "cat": "sindh",
   "title": "کراچی: لانڈھی میں گھر سے 2 کم عمر بہن بھائی کی لاشیں برآمد",
-  "sum": "— فائل فوٹوکراچی کے علاقے لانڈھی تین نمبر میں گھر سے 2 کم عمر بہن بھائی کی لاشیں ملی ہیں۔ریسکیو حکام کا کہنا ہے کہ ابتدائی اطلاعات کے...",
+  "sum": "کراچی کے علاقے لانڈھی تین نمبر میں گھر سے 2 کم عمر بہن بھائی کی لاشیں ملی ہیں۔ریسکیو حکام کا کہنا ہے کہ ابتدائی اطلاعات کے مطابق...",
   "img": "https://jang.com.pk/assets/uploads/updates/2026-12-20/b_1643617_015020_updates.jpg",
-  "body": "— فائل فوٹوکراچی کے علاقے لانڈھی تین نمبر میں گھر سے 2 کم عمر بہن بھائی کی لاشیں ملی ہیں۔ریسکیو حکام کا کہنا ہے کہ ابتدائی اطلاعات کے... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "body": "کراچی کے علاقے لانڈھی تین نمبر میں گھر سے 2 کم عمر بہن بھائی کی لاشیں ملی ہیں۔ریسکیو حکام کا کہنا ہے کہ ابتدائی اطلاعات کے مطابق... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "author": "ماخذ: جنگ",
   "time": "20 دسمبر 2026",
   "sourceUrl": "https://jang.com.pk/news/1643617",
@@ -181,21 +226,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 48745086,
-  "cat": "pakistan",
-  "title": "FO summons New Delhi diplomat to lodge protest over Pakistani farmer's killing by Indian force",
-  "sum": "The foreign ministry said on Sunday it summoned New Delhi’s deputy high commissioner to lodge Islamabad’s “strong protest over the unprovoked firing” by India’s Border Security Force (BSF) that claimed the life of a Pakistani farmer. The incident took place on Dec 17 along the international border near Kasur, resulting in the death of Aslam, a resident of Nagar Amanpura village. The Foreign…",
-  "img": "https://i.dawn.com/large/2025/12/19130314946e12d.webp",
-  "body": "The foreign ministry said on Sunday it summoned New Delhi’s deputy high commissioner to lodge Islamabad’s “strong protest over the unprovoked firing” by India’s Border Security Force (BSF) that claimed the life of a Pakistani farmer. The incident took place on Dec 17 along the international border near Kasur, resulting in the death of Aslam, a resident of Nagar Amanpura village. The Foreign… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052559/fo-summons-new-delhi-diplomat-to-lodge-protest-over-pakistani-farmers-killing-by-indian-force",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 119478359,
@@ -247,7 +277,7 @@
   "cat": "kpk",
   "title": "First markhor trophy hunt in Lower Kohistan’s Ganga Conservancy generates Rs3.3m",
   "sum": "The first successful trophy hunt of a Kashmir markhor in Lower Kohistan’s Ganga Conservancy has generated around Rs3.33 million, with 80 per cent of the amount to be directly allocated to local communities, according to Khyber Pakhtunkhwa’s wildlife department. The department said the 42-inch markhor had been hunted by a Pakistani national, Syed Muhammad Murtaza Zaidi, under the Community-Based…",
-  "img": "https://i.dawn.com/large/2026/12/20113230582b7fa.webp",
+  "img": "https://i.dawn.com/large/2026/12/20161540456f27d.webp",
   "body": "The first successful trophy hunt of a Kashmir markhor in Lower Kohistan’s Ganga Conservancy has generated around Rs3.33 million, with 80 per cent of the amount to be directly allocated to local communities, according to Khyber Pakhtunkhwa’s wildlife department. The department said the 42-inch markhor had been hunted by a Pakistani national, Syed Muhammad Murtaza Zaidi, under the Community-Based… |Read the full story at the original source →",
   "author": "ماخذ: Dawn",
   "time": "20 دسمبر 2026",
@@ -271,6 +301,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 168019634,
+  "cat": "politics",
+  "title": "اسرائیل: حکومت مخالف مظاہروں میں 43 پولیس اہلکار زخمی، وزیراعظم گادی آئزنکوٹ کا تشدد کے سامنے نہ جھکنے کا اعلان",
+  "sum": "اسرائیلی وزیراعظم گادی آئزنکوٹ نے سابق وزیراعظم بنیامین نتن یاہو کی حمایت سے ہونے والے حکومت مخالف مظاہروں میں درجنوں پولیس اہلکاروں کے زخمی ہونے کے بعد اپنی کابینہ سے کہا ہے کہ ’ہم تشدد کے سامنے ہتھیار نہیں ڈالیں گے۔‘ دوسری جانب نیتن یاہو نے ویڈیو خطاب میں کہا کہ ’مظاہرین سے ویڈیو خطاب میں انھوں نے کہا کہ ’ہم اپنی شناخت اور اپنے وجود کی بقا کے لیے کنیسٹ میں، سڑکوں پر اور ہر جگہ لڑیں گے۔‘",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b794/live/f3c96c80-fc60-11f1-b462-6bbda1ac84cb.jpg",
+  "body": "اسرائیلی وزیراعظم گادی آئزنکوٹ نے سابق وزیراعظم بنیامین نتن یاہو کی حمایت سے ہونے والے حکومت مخالف مظاہروں میں درجنوں پولیس اہلکاروں کے زخمی ہونے کے بعد اپنی کابینہ سے کہا ہے کہ ’ہم تشدد کے سامنے ہتھیار نہیں ڈالیں گے۔‘ دوسری جانب نیتن یاہو نے ویڈیو خطاب میں کہا کہ ’مظاہرین سے ویڈیو خطاب میں انھوں نے کہا کہ ’ہم اپنی شناخت اور اپنے وجود کی بقا کے لیے کنیسٹ میں، سڑکوں پر اور ہر جگہ لڑیں گے۔‘ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
  },
  {
   "id": 122180489,
@@ -348,6 +393,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 70816292,
+  "cat": "pakistan",
+  "title": "Pakistan and India summon diplomats over border incident",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Al Jazeera",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXNCQ0NFZlE1V1pjNVo0ZHNyM3I2aDhyYTNucVNwNkZ1dDhkTFJPVFlWQ2VOWURUUnJvRWQ2Si0ydm9jT1VWa3BNeEIwcjYyRzVUMmdzWGhXTmFaa1JaUTJ0MjhPMk9XcHAtTXN3eWxZdUZJT251aGVOXzJCNzZGbWNUcGpUZ2ZvdV9uNEpvQi1YcXVnTlVsNWdRMTFWUFXSAaQBQVVfeXFMUHYzZ1dwZU9SUkw0emRrVkktM1pUSFNGMlF2NzNzbHdXSDZ5UzB0ZXdmeURYSnB4LUVMdXVjQy1YSEtPeGRxS2FiWmxwWWd6MlAzRjd0UlI2VS1iTl95OElKX1p4Z3p4RDRrWFZhc09XUlVsa2dPUkVWWUY2Tkx1cl9jSXdadGlNRUpSa0lrMEszVFZSX3pFSWRDcTdrV2ZUM01jQno?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Al Jazeera"
+ },
+ {
   "id": 116307346,
   "cat": "kpk",
   "title": "Bilawal warns of 'conspiracy to divide' Sindh, vows to foil attempts",
@@ -378,21 +438,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 168019634,
-  "cat": "pakistan",
-  "title": "اسرائیل میں نئی حکومت کے خلاف مظاہروں میں 43 پولیس اہلکار زخمی، نیتن یاہو کی آئزنکوٹ کی حکومت کے خاتمے تک احتجاج جاری رکھنے کی اپیل",
-  "sum": "اسرائیلی اخبار ٹائمز آف اسرائیل نے سنیچر کی رات ہونے والے مظاہرے کو آئزنکوٹ کے خلاف اب تک کا ’سب سے بڑا اور پُرتشدد‘ احتجاج قرار دیا ہے۔ نیتن یاہو نے ویڈیو خطاب میں کہا کہ ’مظاہرین سے ویڈیو خطاب میں انھوں نے کہا کہ ’ہم اپنی شناخت اور اپنے وجود کی بقا کے لیے کنیسٹ میں، سڑکوں پر اور ہر جگہ لڑیں گے۔‘",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b02a/live/d811ed00-fc51-11f1-857b-116d6e26972c.jpg",
-  "body": "اسرائیلی اخبار ٹائمز آف اسرائیل نے سنیچر کی رات ہونے والے مظاہرے کو آئزنکوٹ کے خلاف اب تک کا ’سب سے بڑا اور پُرتشدد‘ احتجاج قرار دیا ہے۔ نیتن یاہو نے ویڈیو خطاب میں کہا کہ ’مظاہرین سے ویڈیو خطاب میں انھوں نے کہا کہ ’ہم اپنی شناخت اور اپنے وجود کی بقا کے لیے کنیسٹ میں، سڑکوں پر اور ہر جگہ لڑیں گے۔‘ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
- },
- {
   "id": 37255712,
   "cat": "politics",
   "title": "Israel's Eisenkot holds first call with UAE president, discusses deepening cooperation",
@@ -406,6 +451,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 42004936,
+  "cat": "punjab",
+  "title": "لاہور برائیڈل اینڈ فیشن ویک کا دوسرا روز، مہوش حیات اور سارہ خان سمیت ستاروں کی شرکت",
+  "sum": "ریمپ پر مشرقی روایات اور جدید فیشن کا امتزاج، معروف فنکاروں کی پرفارمنس نے تقریب کو چار چاند لگا دیے",
+  "img": "",
+  "body": "ریمپ پر مشرقی روایات اور جدید فیشن کا امتزاج، معروف فنکاروں کی پرفارمنس نے تقریب کو چار چاند لگا دیے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850359/lahore-bridal-fashion-week-celebrities-designers-2850359",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 183356769,
@@ -466,21 +526,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 118402778,
-  "cat": "sports",
-  "title": "COMMENT: PSL must seize the opportunity to become a global brand",
-  "sum": "Just a few days ago, few could have anticipated the remarkable turnaround witnessed by the HBL Pakistan Super League (PSL), with several leading international cricketers agreeing to join the competition , particularly players who opted out of the cash-rich Indian Premier League (IPL). The development could mark the beginning of a significant shift in the mindset of the international cric­ket…",
-  "img": "https://i.dawn.com/large/2025/11/211452379355be3.webp",
-  "body": "Just a few days ago, few could have anticipated the remarkable turnaround witnessed by the HBL Pakistan Super League (PSL), with several leading international cricketers agreeing to join the competition , particularly players who opted out of the cash-rich Indian Premier League (IPL). The development could mark the beginning of a significant shift in the mindset of the international cric­ket… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052390/comment-psl-must-seize-the-opportunity-to-become-a-global-brand",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 248348113,
@@ -738,51 +783,6 @@
   "sourceName": "BBC اردو"
  },
  {
-  "id": 225319059,
-  "cat": "pakistan",
-  "title": "افغانستان میں خواتین دشمن پالیسیاں؛ یورپی پارلیمنٹ میں طالبان رجیم کیخلاف قرارداد منظور",
-  "sum": "قرارداد میں افغان طالبان رجیم کے خواتین مخالف تمام امتیازی احکامات منسوخ کرنے کا مطالبہ کیا گیا ہے",
-  "img": "",
-  "body": "قرارداد میں افغان طالبان رجیم کے خواتین مخالف تمام امتیازی احکامات منسوخ کرنے کا مطالبہ کیا گیا ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850320/anti-women-policies-in-afghanistan-european-parliament-adopts-resolution-against-the-taliban-regime-2850320",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 234755666,
-  "cat": "pakistan",
-  "title": "راولاکوٹ؛ مرکزی جامع مسجد 6 ماہ بعد آباد، شہریوں کا قانون نافذ کرنیوالے اداروں کو خراج تحسین",
-  "sum": "شرپسند عناصر کی جانب سے امن و امان خراب کیے جانے پر مقامی لوگوں کو مختلف مشکلات اور پریشانیوں کا سامنا کرنا پڑتا ہے، شہری",
-  "img": "",
-  "body": "شرپسند عناصر کی جانب سے امن و امان خراب کیے جانے پر مقامی لوگوں کو مختلف مشکلات اور پریشانیوں کا سامنا کرنا پڑتا ہے، شہری |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850318/rawalakot-central-jamia-masjid-becomes-active-again-after-6-months-citizens-pay-tribute-to-law-enforcement-agencies-2850318",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 157783111,
-  "cat": "punjab",
-  "title": "وہ سہیلیاں جنھوں نے جین زی میں اچار کے بڑھتے ہوئے رجحان کو 80 لاکھ ڈالر کے کاروبار میں بدل دیا",
-  "sum": "2023 میں دو دوستوں نے کام کے دوران ٹک ٹاک دیکھتے ہوئے کھانے پینے کی ایک غیر متوقع چیز، یعنی اچار، کو تیزی سے مقبول ہوتے دیکھا۔ جین زی میں اچار کے بڑھتے ہوئے شوق سے متاثر ہو کر انہوں نے اپنا اچار کا برانڈ شروع کرنے کا فیصلہ کیا۔",
-  "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc6e/live/0100c3b0-f7b3-11f1-a177-cdd300155b36.jpg",
-  "body": "2023 میں دو دوستوں نے کام کے دوران ٹک ٹاک دیکھتے ہوئے کھانے پینے کی ایک غیر متوقع چیز، یعنی اچار، کو تیزی سے مقبول ہوتے دیکھا۔ جین زی میں اچار کے بڑھتے ہوئے شوق سے متاثر ہو کر انہوں نے اپنا اچار کا برانڈ شروع کرنے کا فیصلہ کیا۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.com/urdu/articles/cq20x0l3m8myo?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
- },
- {
   "id": 72530825,
   "cat": "districts",
   "title": "Two arrested for overcharging",
@@ -843,21 +843,6 @@
   "sourceName": "The Nation (Pakistan )"
  },
  {
-  "id": 250136170,
-  "cat": "districts",
-  "title": "Pashto Culture Day celebrated at Edwardes College",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQXA2UHItZTB4Q2hIXzZ6UWZTY1VRQ0xFbVBFSG5vSThXMU5mTFFvZVRKaVFtZkxvRVlnQ3pldE9QcVEzVnFPTFlISnMwV0NhN1ZQektvYXhrS1ZRb2lmNTlyUTloSEpkSng0WlVNclY4Z0U0anRBblpvUEpsYnpqdWVJNmpBdGJKZUhR?oc=5",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 167771229,
   "cat": "districts",
   "title": "Shamyl Hussain’s ton powers Islamabad victory",
@@ -871,6 +856,21 @@
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 129171593,
+  "cat": "districts",
+  "title": "Gas Shortage Peshawar | Gas Load Shedding | Winter Crisis - Aaj News",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Aaj TV",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Vd29zWUtrRWRqaURhckE3eG5ZZ1lNRzRMRVZIUVJGRk01Y0VKanY2eEJKVHFhdGc5c0hLRFpkRXpBQlRBSkRQb2hYY1XSAUxBVV95cUxOVXdvc1lLa0VkamlEYXJBN3huWWdZTUc0TEVWSFFSRkZNNWNFSmp2NnhCSlRxYXRnOXNIS0RaZEV6QUJUQUpEUG9oWGNV?oc=5",
+  "lang": "en",
+  "district": "Peshawar",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Aaj TV"
  },
  {
   "id": 251016671,
@@ -916,6 +916,21 @@
   "district": "Dera Ismail Khan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Aaj TV"
+ },
+ {
+  "id": 206734450,
+  "cat": "districts",
+  "title": "Retired headmaster gets life until death",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "17 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV0VnU2VVQjlRSXR4cGlEOHc1djNNRmx6a29NLTRrMTNFZnJLR3MycWpfSElwbExJMWRHT1c1aVRocjdQSXhyQnVwamxNMURiSGtrbWIzbmNQSHVCa3VVWEI5ZXpaUDZGdHgwN3B3SUVXZFJIb2s5ZHR6OUY0eHk2X2ZfUdIBiwFBVV95cUxNTFp6a01UODBoREMzWlB0S1NEVGo1TlhQTHFoOXM4TmJqTUpISGhzbmJmVFJ3VjRFMzdpeU5QYnZma0VjSV9CLUtTM2F6QzVkVEI5MGNrVFBzQ2RlX1VCZmQzdFFJellFcmRUZ0k0Tzd2aURuczY2Q3BESTRpZ1dvVkVXREw0ajFMMXhB?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
  },
  {
   "id": 202799218,
@@ -1171,21 +1186,6 @@
   "district": "Dera Ismail Khan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 259731245,
-  "cat": "districts",
-  "title": "Police SHO gunned down in DI Khan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Pakistan Today",
-  "time": "26 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0cUhvRnl2ZTQwTHg0Ql85c0w3MGVadGhHX1JQOWZzMUxuODAxVmlRajA5VjNPUTYxTmhEZWExblRPLXZxbFBIWWpvMnA4ODA1Zk1tbEJnUzVOTlJ6NnlON0pLQUFSSDc3dHFEdE82UUpJQ3BUcXo2dEx3?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Pakistan Today"
  },
  {
   "id": 25373655,
@@ -1533,6 +1533,21 @@
   "sourceName": "Pakistan Today"
  },
  {
+  "id": 116623520,
+  "cat": "districts",
+  "title": "KSrelief completes distribution of 3,500 shelter NFI kits across merged districts of KP",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: RADIO PAKISTAN",
+  "time": "3 جون 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXJEZ2NOVENMdDlKM0szZVpmbnItZktJd1Zjb0RHaXdfc0RwRnlpMTlEekJCVDEwdkNJekZNaldCMzZIdkJqdzJGMkVIcjVxYWRfaVBvWjRpRWktcFpnQWNEcmJDaUl5Y29rdTZYSzJzZWxSUGJWMnpDMGttRXBycTloMDFEOG9ha0J5Xy1qTGRrM2RxVktIQjNLX3lROS1mcmJjZ2hsSHJaSlEtdWRZTlRIZw?oc=5",
+  "lang": "en",
+  "district": "Upper South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "RADIO PAKISTAN"
+ },
+ {
   "id": 165978960,
   "cat": "districts",
   "title": "Constable killed by gunmen near his home in Lakki Marwat",
@@ -1542,6 +1557,21 @@
   "author": "ماخذ: The Express Tribune",
   "time": "3 مئی 2026",
   "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdGpjRy1LMlNnbUVfcEtkaHR0aF9OeVFZSHNmXzJxRGg1Y0E3VWRXRzlDeXVlTEZ2aU9iSVBtT0doTFd6eG5oWWJjZHpraE9Yajd6dUQ2MC1pNXNxekt5Nm91R0FTaFlmV3BycXFEazdwbVA4bkQ2UU9JMm1oN2xGZDI4SXhEd3B4enI5WmoxMUk1Nkh1d1JGSjVYN2lRdWJrblhMMlpGSzJoYlNRRnfSAbYBQVVfeXFMUFBWTVZBam84WVNXNEpjNHpkdDFyS1JDdHA1Vk56WndRUFVfTnZ5U0dldllWcTBxdTEwZ29Pa0JnWFFHME9QWTR5cWxpbkJvUzBLWjNOZzhoQkh2WHdLdkdqVWRaN2lzbEpEc1V1aW1ZN3ZRbkZJTkJwdWllYnJfOXFpWUdZMnhfYlE1c210b3pTNGpEZnJtR2FrbjAxTkFxOGRLa2FsTDM4cG1vY1lQSTZnN2hjNXc?oc=5",
+  "lang": "en",
+  "district": "Upper South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 5532725,
+  "cat": "districts",
+  "title": "9 killed as avalanche hits house in K-P's Lower Chitral",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "23 جنوری 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ3RoUnRacmk5WFlJZVNGTVlvZWFEcWU2NWFhbG5ZREpaSU1FbFRJWV9iTnRZLXpZS2NManNxSFQwWjhiUVRCQ3RHa21RSXRkdkZ4VElfa2szQTBLbkJYT0JQd3RxWXhWQnJQOXdmMWpKQmg5RkFOQmsxbDRSeWhsaU1yWGd5a0U1aWpNeUlEVTZRd2NM0gGcAUFVX3lxTE9JNjJUMDJvMUxRbk93cnIyLWFSY1RNbDRLLUpGUFA2c3NWRERhUHBIMmFWU2h6WktwVVo3OW9UWUNuMldFM0JXdFZEX3lzZl94akR3RldiVWo1bUk3NnRSTXd6MzRYQ3FzaEtWVEZjZ0lvNDZQYTJjb3l1eHhPdGhPODRPTzBRRXBSaHpxYXk0SW5PNWtveTNvYU9UXw?oc=5",
   "lang": "en",
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
@@ -1561,36 +1591,6 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 140431851,
-  "cat": "districts",
-  "title": "Soldier martyred, two militants killed in Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "11 اگست 2025",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBZWkhfc2Q1bXdMSl9GQXJTVXVqMGRScDRqdzdVT09TYzgwbVlvd2tReVFpaTBaMXFVeXp0VHYtOWZUNzdsa2ltQQ?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 81377469,
-  "cat": "districts",
-  "title": "Curfew imposed in Upper and Lower South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dunya News",
-  "time": "19 جولائی 2025",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNanVHSi12cWRtdTV4XzdNd0RMcXBUd1NUY2JyS2phNm5JTExCc3ZVS0VwTm05cVliQ3BOcFJvTWdmeEQ5Y2ZpN21CaHR5UTcwQnAzV0l1WmF6bldPZEUtUlJlM2lqVGVsb3RNYkhCQXY0dTNGd1FvNWphaDRfSlBSVjgtXzkxRDBIY3gtems1ZGdzQzZL0gFWQVVfeXFMUFYxeU1SNnloNzYyQ2k1eV9UUGtqZXlPeDNCYUpUaWg4TFF3U0YxNkJ3Yk04RWZPUVBaUUZSSE5WS01lZW8zUF9rQldsQms3b3owcE1TTXc?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dunya News"
  }
 ];
 })();
