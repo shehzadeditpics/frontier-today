@@ -48,6 +48,21 @@
   "sourceName": "Al Jazeera"
  },
  {
+  "id": 251222372,
+  "cat": "pakistan",
+  "title": "مسیحی کمیونٹی پاکستان کا امیج بہتر بنارہی ہے، سید حیدر شاہ",
+  "sum": "اقوام متحدہ میں پاکستان کے مستقل مندوب سید حیدر شاہ نے کہا ہے کہ مسیحی کمیونٹی نہ صرف پاکستان بلکہ امریکا سمیت دیگر ممالک میں بھی...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-20/b_1643588_043722_updates.jpg",
+  "body": "اقوام متحدہ میں پاکستان کے مستقل مندوب سید حیدر شاہ نے کہا ہے کہ مسیحی کمیونٹی نہ صرف پاکستان بلکہ امریکا سمیت دیگر ممالک میں بھی... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1643588",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
+ },
+ {
   "id": 266396259,
   "cat": "politics",
   "title": "وزیر اعظم فیول سبسڈی اسکیم کا آخری دن",
@@ -91,6 +106,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "BBC اردو"
+ },
+ {
+  "id": 248316077,
+  "cat": "pakistan",
+  "title": "وکلاء برادری کی جانب سے جمہوری عمل میں بھرپور شرکت قابل تحسین ہے، بلاول بھٹو",
+  "sum": "وکلاء کے حقوق کے تحفظ، آئین کی بالادستی اور قانون کی حکمرانی کے لیے اپنا کردار ادا کریں گے",
+  "img": "",
+  "body": "وکلاء کے حقوق کے تحفظ، آئین کی بالادستی اور قانون کی حکمرانی کے لیے اپنا کردار ادا کریں گے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850292/the-legal-communitys-robust-participation-in-the-democratic-process-is-commendable-says-bilawal-bhutto-2850292",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 49107763,
@@ -198,6 +228,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 213949289,
+  "cat": "pakistan",
+  "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Al Jazeera",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTm5FOVpTcXcteFlTeHdVZklsNnZPc1U1eXRCUE84TE5YajNEOWlWQXdFYXJYaEJXSGFRaWU0YXNCSEdVOExpc1pBMFJYMURBTGdBdjFVaHFpakoxNnQxZzlKTXo1ZTRPclNzQlpNZW9UNTlaZmcyNGVpbWc1VzlTSmRpVm5QOXZqUWo3b2h1V0RqTlE4dks1amZZSXN3Y0VWMzVtQVhVQ3BSbk1lM3fSAbMBQVVfeXFMT2IxdW1sVEJlaTRIaWUwTWx3LVgtaGRXUTBmOWZQeHppT2wzN3pTVVNLb2tGVmpGNkx0ZWF5bEktSEIxbUptZ191ZDdlc0FfN2RHOHhkTlBiZlV0bVNpbFNYeDZjcDRpSnBZdzY3bEFBbDBzZmlkUllTWUN3cTdIbU5Na3FWcmNGTmNiMFhXQ2ZvZkNVR0d5OG1rTFptZUZvNDFyNUF6S01jNTlJb1BqS0swWm8?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Al Jazeera"
+ },
+ {
   "id": 131497094,
   "cat": "balochistan",
   "title": "پاکستان کی بہتر سفارتی حکمت عملی",
@@ -226,21 +271,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 213548745,
-  "cat": "pakistan",
-  "title": "SIFC hosts EU business dialogue",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83LWl3eFlrT2dVVjlFT0pSMUdoYmMyRHBCd0pRZjlrelZyd2UtUHI3enpldEYyV0F5TURIVldVYWhja0gxZ3pvQ2JUbmdaRTRLOVRFMWRiZW9LSGhwa29WdDNJZEg3cXBpNUd3OGVFOWdpbGFpQ2J30gF_QVVfeXFMUDl3THVkQklqQXpqdi1ZV1cwQnZIVjF0bUhOa004QTV2MG1fb1ExbTczS2QyZXkwSXI4NDhQelFqMkFPVkdnUk1HSlBTMHV2TWxBaUhadW9URGQ0aVhjbklKR0prTDhKMWRQWjFBTUZZRk8weVhNTEo2TUZPMkZiYw?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
  },
  {
   "id": 168576073,
@@ -438,21 +468,6 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 213949289,
-  "cat": "pakistan",
-  "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Al Jazeera",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTm5FOVpTcXcteFlTeHdVZklsNnZPc1U1eXRCUE84TE5YajNEOWlWQXdFYXJYaEJXSGFRaWU0YXNCSEdVOExpc1pBMFJYMURBTGdBdjFVaHFpakoxNnQxZzlKTXo1ZTRPclNzQlpNZW9UNTlaZmcyNGVpbWc1VzlTSmRpVm5QOXZqUWo3b2h1V0RqTlE4dks1amZZSXN3Y0VWMzVtQVhVQ3BSbk1lM3fSAbMBQVVfeXFMT2IxdW1sVEJlaTRIaWUwTWx3LVgtaGRXUTBmOWZQeHppT2wzN3pTVVNLb2tGVmpGNkx0ZWF5bEktSEIxbUptZ191ZDdlc0FfN2RHOHhkTlBiZlV0bVNpbFNYeDZjcDRpSnBZdzY3bEFBbDBzZmlkUllTWUN3cTdIbU5Na3FWcmNGTmNiMFhXQ2ZvZkNVR0d5OG1rTFptZUZvNDFyNUF6S01jNTlJb1BqS0swWm8?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Al Jazeera"
- },
- {
   "id": 154239953,
   "cat": "pakistan",
   "title": "ریاستی نظم نو کا تقاضا",
@@ -541,6 +556,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 193985732,
+  "cat": "punjab",
+  "title": "£190m corruption case: Dec 23 hearing unlikely to proceed as Imran's counsel goes abroad",
+  "sum": "The hearing of the £190 million corruption case, scheduled for Dec 23 (Wednesday) before the Islamabad High Court (IHC), is unlikely to proceed as the lead defence counsel, Barrister Salman Safdar, has gone abroad. PTI founder and former prime minister Imran Khan — imprisoned since Aug 5, 2023, for concealing details of Toshakhana gifts — is serving a 14-year sentence at Rawalpindi’s Adiala jail…",
+  "img": "https://i.dawn.com/large/2026/12/021457173317941.webp",
+  "body": "The hearing of the £190 million corruption case, scheduled for Dec 23 (Wednesday) before the Islamabad High Court (IHC), is unlikely to proceed as the lead defence counsel, Barrister Salman Safdar, has gone abroad. PTI founder and former prime minister Imran Khan — imprisoned since Aug 5, 2023, for concealing details of Toshakhana gifts — is serving a 14-year sentence at Rawalpindi’s Adiala jail… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2052368/ps190m-corruption-case-dec-23-hearing-unlikely-to-proceed-as-imrans-counsel-goes-abroad",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  },
  {
   "id": 183769770,
@@ -717,36 +747,6 @@
   "author": "ماخذ: جنگ",
   "time": "19 دسمبر 2026",
   "sourceUrl": "https://jang.com.pk/news/1643376",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 155098821,
-  "cat": "sindh",
-  "title": "روڈ پر کھلے گٹر کے قریب میئر کراچی کی تصویر لگادی گئی",
-  "sum": "ایم کیو ایم پاکستان کے رکن سندھ اسمبلی محمد دانیال نے کراچی میں خراب سڑکوں اور کھلے گٹروں کے خلاف منفرد احتجاج کرتے ہوئے کھلے...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-19/b_1643378_071020_updates.jpg",
-  "body": "ایم کیو ایم پاکستان کے رکن سندھ اسمبلی محمد دانیال نے کراچی میں خراب سڑکوں اور کھلے گٹروں کے خلاف منفرد احتجاج کرتے ہوئے کھلے... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1643378",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 242204970,
-  "cat": "punjab",
-  "title": "جماعت اسلامی کا پیٹرول پر مزید 3 ماہ ریلیف کا مطالبہ",
-  "sum": "نائب امیر جماعت اسلامی پاکستان لیاقت بلوچ نے کہا ہے کہ وزیراعظم فی لیٹر پیٹرول پر 3 ماہ مزید ریلیف دینے کے لیے اقدامات کریں۔لاہور سے...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-19/b_1643377_064459_updates.jpg",
-  "body": "نائب امیر جماعت اسلامی پاکستان لیاقت بلوچ نے کہا ہے کہ وزیراعظم فی لیٹر پیٹرول پر 3 ماہ مزید ریلیف دینے کے لیے اقدامات کریں۔لاہور سے... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "19 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1643377",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
@@ -1398,6 +1398,21 @@
   "sourceName": "ARYnews.tv"
  },
  {
+  "id": 235044497,
+  "cat": "districts",
+  "title": "Pakistan pounds Afghan Taliban positions after deadly cross-border attack",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The News Pakistan",
+  "time": "28 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGhEV3MtajFZTEU2clRYZWoyZUplRDhIaUVVT1FiRno0NzJCZTFMMUxPYU5pY3VQNTZhNVYteVNPeTh2emdNckZ2OFZuWU9XcFEwVDBucTdOc2VhOVdEbzJGWl9NNjRyQUxHMVU0WEw5OHdWdGpVMVRneDdYMnBzekRCQkM0eFFHaDMxX0prWmFTckJ2QWI4MWo0ckU4NV95WjZqZUtZTllQcTRMbVNwYVczcF82bGUwZWc?oc=5",
+  "lang": "en",
+  "district": "Lower South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The News Pakistan"
+ },
+ {
   "id": 235185738,
   "cat": "districts",
   "title": "Khyber Pakhtunkhwa in governor’s hands after Centre slaps emergency",
@@ -1503,21 +1518,6 @@
   "sourceName": "The Express Tribune"
  },
  {
-  "id": 230681956,
-  "cat": "districts",
-  "title": "3 girls killed, 4 injured in suspected quadcopter attack in Lower South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "5 جولائی 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GWkpkdTBLV3JCSnpLcmY1dmljTjB2M3lYYjQtaUdTX3FDTDByRHZkLTdCc1Uwb3Q2aHl3UXdJeXFDRjFmYzRWSQ?oc=5",
-  "lang": "en",
-  "district": "Lower South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 32944636,
   "cat": "districts",
   "title": "SHO and BDU Members Kidnapped After UXO Mission in S. Waziri",
@@ -1531,21 +1531,6 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Pakistan Today"
- },
- {
-  "id": 92673298,
-  "cat": "districts",
-  "title": "PHC seeks explanation over lack of healthcare facilities in Upper South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: | Associated Press Of Pakistan",
-  "time": "4 جون 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTTk3NVNuUGpmV3gtaVdtTlVxaTBLS2tzQ3lqOWtxc0t0QUVpWXpWeHdrdjZKR1VXVUtPeHFaZVR0N0lJVm9MZi1EUHI5REpIX0VTUVFTZ1ktdm5uTXlyNTJtSFhULUs5VWczYnJUMWRpcnpyODQ5a25nMmxXRFRybU9kamN5N05XRGNTTElrU0NlbU1icnRSN2xuVXg4LWlzeXNhNTRxS1I1N1dYNmc?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "| Associated Press Of Pakistan"
  },
  {
   "id": 116623520,
@@ -1591,6 +1576,21 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 75553457,
+  "cat": "districts",
+  "title": "Garlic cultivation brings new hope for farmers in S. Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "9 نومبر 2025",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nazNiVGxOTndiaWFacWJwVXNkYURwZHFuZkhpa0gycDhSek9MUnM0ZzdTYWVmQm5LOThlQWpYTGhObUVTdk15Mw?oc=5",
+  "lang": "en",
+  "district": "Upper South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  }
 ];
 })();
