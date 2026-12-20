@@ -228,6 +228,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 168019634,
+  "cat": "balochistan",
+  "title": "پاکستان نے ایران کے صوبے سیستان و بلوچستان میں چار شہریوں کی ہلاکت کی تصدیق کر دی، تہران سے تحقیقات کا مطالبہ",
+  "sum": "دفتر خارجہ کے مطابق ایران میں پاکستانی سفارتی مشن ایرانی حکام کے ساتھ رابطے میں ہے اور زخمیوں تک قونصلر رسائی حاصل کرنے کی درخواست کی گئی ہے۔ پاکستان نے ایرانی حکام سے ان اقدامات میں مکمل تعاون کی توقع ظاہر کرتے ہوئے حملے کی جامع تحقیقات اور ذمہ داروں کو انصاف کے کٹہرے میں لانے کا مطالبہ کیا ہے۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8f8/live/45b8f900-fc8b-11f1-83aa-1be806eb3ef7.jpg",
+  "body": "دفتر خارجہ کے مطابق ایران میں پاکستانی سفارتی مشن ایرانی حکام کے ساتھ رابطے میں ہے اور زخمیوں تک قونصلر رسائی حاصل کرنے کی درخواست کی گئی ہے۔ پاکستان نے ایرانی حکام سے ان اقدامات میں مکمل تعاون کی توقع ظاہر کرتے ہوئے حملے کی جامع تحقیقات اور ذمہ داروں کو انصاف کے کٹہرے میں لانے کا مطالبہ کیا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 33245405,
   "cat": "politics",
   "title": "Israel's new PM vows no 'surrender' after violent anti-government protests",
@@ -241,6 +256,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 196237095,
+  "cat": "sindh",
+  "title": "کراچی: لانڈھی میں کمسن بہن بھائی کا قتل، بچوں کے قتل میں ملوث ماں کے خلاف شواہد مل گئے",
+  "sum": "ملزمہ کے آشنا کو بھی پولیس نے تحویل میں لے رکھا ہے، دونوں ملزمان ایک دوسرے کے خلاف بیانات دے رہے ہیں",
+  "img": "",
+  "body": "ملزمہ کے آشنا کو بھی پولیس نے تحویل میں لے رکھا ہے، دونوں ملزمان ایک دوسرے کے خلاف بیانات دے رہے ہیں |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850405/karachi-murder-of-young-siblings-in-landhi-evidence-found-against-the-mother-involved-in-the-killing-of-the-children-2850405",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 131473457,
@@ -273,34 +303,19 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 168019634,
-  "cat": "balochistan",
-  "title": "پاکستان نے ایران کے صوبے سیستان و بلوچستان میں چار شہریوں کی ہلاکت کی تصدیق کر دی، تہران سے تحقیقات کا مطالبہ",
-  "sum": "دفتر خارجہ کے مطابق ایران میں پاکستانی سفارتی مشن ایرانی حکام کے ساتھ رابطے میں ہے اور زخمیوں تک قونصلر رسائی حاصل کرنے کی درخواست کی گئی ہے۔ پاکستان نے ایرانی حکام سے ان اقدامات میں مکمل تعاون کی توقع ظاہر کرتے ہوئے حملے کی جامع تحقیقات اور ذمہ داروں کو انصاف کے کٹہرے میں لانے کا مطالبہ کیا ہے۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8f8/live/45b8f900-fc8b-11f1-83aa-1be806eb3ef7.jpg",
-  "body": "دفتر خارجہ کے مطابق ایران میں پاکستانی سفارتی مشن ایرانی حکام کے ساتھ رابطے میں ہے اور زخمیوں تک قونصلر رسائی حاصل کرنے کی درخواست کی گئی ہے۔ پاکستان نے ایرانی حکام سے ان اقدامات میں مکمل تعاون کی توقع ظاہر کرتے ہوئے حملے کی جامع تحقیقات اور ذمہ داروں کو انصاف کے کٹہرے میں لانے کا مطالبہ کیا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
- },
- {
-  "id": 175635431,
-  "cat": "balochistan",
-  "title": "کوئٹہ: محمود آباد میں مسلح افراد کی فائرنگ، پولیس اہلکار شہید، بیٹا زخمی",
-  "sum": "واقعے کے بعد ملزمان فائرنگ کرتے ہوئے فرار ہونے میں کامیاب ہوگئے",
+  "id": 193793826,
+  "cat": "pakistan",
+  "title": "‘Avengers: Doomsday’ Sets Domestic Box Office Record For Biggest Opening Weekend After Grossing $365 Million",
+  "sum": "",
   "img": "",
-  "body": "واقعے کے بعد ملزمان فائرنگ کرتے ہوئے فرار ہونے میں کامیاب ہوگئے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Forbes",
   "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850403/quetta-armed-men-open-fire-in-mahmoodabad-police-official-martyred-son-injured-2850403",
-  "lang": "ur",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcGt0Q1NFYi0xeXVNTjdpY2VMWkRtcjZwZ0JtRnpvVHRha0hIaTVWbU44dUNUb3Fxd2JaY2hQWktmNVhiR1JvbnQwRTZIWVY1Tm45RGdsSDQxbExIZDJCWFV3LXNiOUVzV1JIT1lSc3VaZjBiZ0hwd0lNckQ5TUowaExELTRWY3N6VkZjOWpmRlNMZWVRdk1JQ2xNcFBPdURpem5zMGJRZ3ZfbjFFXzBUMmNxZUxfb2Q3R1NiM2l4dHFwLWphcjZEYVhYU0xYRUJ5OVZ5WDczN3BkQlp4Y1dLYV9EeU1aTVZGcVowaUl5MFB2eVE?oc=5",
+  "lang": "en",
   "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Forbes"
  },
  {
   "id": 107885728,
@@ -363,6 +378,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 141404546,
+  "cat": "pakistan",
+  "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: BBC",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KaVNKTHdHbGE0UUVlNnVDZjhqWklBM3pia21kd3poSDg1SFhIYWFnclRjazRoMXNjTUV6ZHU1NWgxSXNTU3JyRDcxYk41Z1U3TjBoSkFMVmE2bEk?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "BBC"
+ },
+ {
   "id": 37544961,
   "cat": "pakistan",
   "title": "تمباکو کے پودوں سے کینسر کی دوا تیار کرنے کا طریقہ دریافت",
@@ -393,6 +423,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 97471170,
+  "cat": "pakistan",
+  "title": "Australia's Home Affairs hit by cyber attack on online services",
+  "sum": "Says as precaution, 'some online forms and portals' have been taken offline while investigations continue",
+  "img": "",
+  "body": "Says as precaution, 'some online forms and portals' have been taken offline while investigations continue |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2646551/australias-home-affairs-hit-by-cyber-attack-on-online-services",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
+ },
+ {
   "id": 96531625,
   "cat": "pakistan",
   "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
@@ -406,6 +451,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Express Tribune"
+ },
+ {
+  "id": 233747164,
+  "cat": "pakistan",
+  "title": "Scarlett Johansson Reveals Real Reason Why She Joined The Batman II",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Comic Book Resources",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyWWpHWWFhb3FsZDZCZHdkOHNsTTZTLVRxYUNHbG5saGpJTDBRWkVYdjdfRTVLTUVNbUxJX1VnNUQxdDhWVUFsLWd0VHRBQ00yYUVhR2xWelNvS2dnYUFLVkx6RFFxQnM5?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Comic Book Resources"
  },
  {
   "id": 58899247,
@@ -438,21 +498,6 @@
   "sourceName": "Express Tribune"
  },
  {
-  "id": 264071117,
-  "cat": "pakistan",
-  "title": "FO summons New Delhi diplomat, lodges protest over Pakistani farmer's killing by Indian force",
-  "sum": "The foreign ministry said on Sunday it summoned New Delhi’s deputy high commissioner to lodge Islamabad’s “strong protest over the unprovoked firing” by India’s Border Security Force (BSF) that claimed the life of a Pakistani farmer. The incident took place on Dec 17 along the international border near Kasur, resulting in the death of Aslam, a resident of Nagar Amanpura village. The Foreign…",
-  "img": "https://i.dawn.com/large/2025/12/19130314946e12d.webp",
-  "body": "The foreign ministry said on Sunday it summoned New Delhi’s deputy high commissioner to lodge Islamabad’s “strong protest over the unprovoked firing” by India’s Border Security Force (BSF) that claimed the life of a Pakistani farmer. The incident took place on Dec 17 along the international border near Kasur, resulting in the death of Aslam, a resident of Nagar Amanpura village. The Foreign… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052559/fo-summons-new-delhi-diplomat-lodges-protest-over-pakistani-farmers-killing-by-indian-force",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 44172094,
   "cat": "balochistan",
   "title": "پاکستان کی ایران میں اپنے شہریوں پر حملے کی مذمت",
@@ -481,21 +526,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 127175232,
-  "cat": "sports",
-  "title": "BCCI reports 'no financial loss' after wider $10m bank cyberattack impacts cricket board, govt funds",
-  "sum": "India’s cricket board said on Sunday it had recovered some $436,000 stolen from its bank account in a cyberattack, insisting its funds were secure and it had suffered no financial loss. The Board of Control for Cricket in India’s (BCCI) statement came after India’s Bank of Maharashtra on Saturday said cybercriminals had allegedly siphoned off over 925 million Indian rupees ($10m) by exploiting…",
-  "img": "https://i.dawn.com/large/2026/12/2016093652949be.webp",
-  "body": "India’s cricket board said on Sunday it had recovered some $436,000 stolen from its bank account in a cyberattack, insisting its funds were secure and it had suffered no financial loss. The Board of Control for Cricket in India’s (BCCI) statement came after India’s Bank of Maharashtra on Saturday said cybercriminals had allegedly siphoned off over 925 million Indian rupees ($10m) by exploiting… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052568/bcci-reports-no-financial-loss-after-wider-10m-bank-cyberattack-impacts-cricket-board-govt-funds",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 44409688,
@@ -541,36 +571,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "انڈیپنڈنٹ اردو"
- },
- {
-  "id": 79559716,
-  "cat": "pakistan",
-  "title": "Pakistan says four nationals killed in Iran",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Reuters",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Reuters"
- },
- {
-  "id": 112413293,
-  "cat": "pakistan",
-  "title": "FO condemns 'cowardly' attack in Iran's Sistan-Baluchistan province that killed four Pakistanis",
-  "sum": "Says mission in Iran arranging care for two injured nationals, repatriation of four victims' remains",
-  "img": "",
-  "body": "Says mission in Iran arranging care for two injured nationals, repatriation of four victims' remains |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2646544/fo-condemns-cowardly-attack-in-irans-sistan-baluchistan-province-that-killed-four-pakistanis",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
  },
  {
   "id": 128072285,
@@ -1158,21 +1158,6 @@
   "sourceName": "The Nation (Pakistan )"
  },
  {
-  "id": 238352704,
-  "cat": "districts",
-  "title": "Two cousins killed in gas cylinder blast in KP's Dera Ismail Khan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "26 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1iNDQ3aDV1UUFyU1BSTGNnYUhXd09nUWxvUXczOU1FNWRUcjNmdzU3bE8xb1dxSUlfaDFyNDY5TkxtcXpBZkRBSg?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 59008675,
   "cat": "districts",
   "title": "SHO martyred in firing incident in Dera Ismail Khan",
@@ -1186,6 +1171,21 @@
   "district": "Dera Ismail Khan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 238352704,
+  "cat": "districts",
+  "title": "Two cousins killed in gas cylinder blast in KP's Dera Ismail Khan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "26 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1iNDQ3aDV1UUFyU1BSTGNnYUhXd09nUWxvUXczOU1FNWRUcjNmdzU3bE8xb1dxSUlfaDFyNDY5TkxtcXpBZkRBSg?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  },
  {
   "id": 25373655,
@@ -1533,21 +1533,6 @@
   "sourceName": "Pakistan Today"
  },
  {
-  "id": 116623520,
-  "cat": "districts",
-  "title": "KSrelief completes distribution of 3,500 shelter NFI kits across merged districts of KP",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: RADIO PAKISTAN",
-  "time": "3 جون 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXJEZ2NOVENMdDlKM0szZVpmbnItZktJd1Zjb0RHaXdfc0RwRnlpMTlEekJCVDEwdkNJekZNaldCMzZIdkJqdzJGMkVIcjVxYWRfaVBvWjRpRWktcFpnQWNEcmJDaUl5Y29rdTZYSzJzZWxSUGJWMnpDMGttRXBycTloMDFEOG9ha0J5Xy1qTGRrM2RxVktIQjNLX3lROS1mcmJjZ2hsSHJaSlEtdWRZTlRIZw?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "RADIO PAKISTAN"
- },
- {
   "id": 165978960,
   "cat": "districts",
   "title": "Constable killed by gunmen near his home in Lakki Marwat",
@@ -1587,6 +1572,21 @@
   "author": "ماخذ: Dawn",
   "time": "9 نومبر 2025",
   "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nazNiVGxOTndiaWFacWJwVXNkYURwZHFuZkhpa0gycDhSek9MUnM0ZzdTYWVmQm5LOThlQWpYTGhObUVTdk15Mw?oc=5",
+  "lang": "en",
+  "district": "Upper South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 140431851,
+  "cat": "districts",
+  "title": "Soldier martyred, two militants killed in Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "11 اگست 2025",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBZWkhfc2Q1bXdMSl9GQXJTVXVqMGRScDRqdzdVT09TYzgwbVlvd2tReVFpaTBaMXFVeXp0VHYtOWZUNzdsa2ltQQ?oc=5",
   "lang": "en",
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
