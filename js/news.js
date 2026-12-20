@@ -2,6 +2,22 @@
 (function () {
   window.NEWS = [
  {
+  "id": 50038385,
+  "cat": "breaking",
+  "title": "Cyber attacks hit Australia's Home Affairs department, govt systems in Canada's Alberta",
+  "sum": "Australia’s Home Affairs department said on Sunday it was investigating a “cyber incident”, joining scores of organisations nationwide falling victim to hackers. Cybercriminals have launched waves of attacks against Australia in recent weeks, bringing down banking services, stealing confidential records and breaching government agencies. The Department of Home Affairs, which is responsible for…",
+  "img": "https://i.dawn.com/large/2023/07/071521268accfa8.jpg",
+  "body": "Australia’s Home Affairs department said on Sunday it was investigating a “cyber incident”, joining scores of organisations nationwide falling victim to hackers. Cybercriminals have launched waves of attacks against Australia in recent weeks, bringing down banking services, stealing confidential records and breaching government agencies. The Department of Home Affairs, which is responsible for… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2052561/cyber-attacks-hit-australias-home-affairs-department-govt-systems-in-canadas-alberta",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn",
+  "hero": true
+ },
+ {
   "id": 215994202,
   "cat": "breaking",
   "title": "بھارتی بارڈر فورسز کی فائرنگ سے پاکستانی شہری کی شہادت پر بھارتی ڈپٹی ہائی کمشنر دفتر خارجہ طلب",
@@ -14,13 +30,12 @@
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ",
-  "hero": true
+  "sourceName": "جنگ"
  },
  {
   "id": 167741261,
   "cat": "breaking",
-  "title": "پاکستان کا ’شہری کے قتل‘ پر احتجاج، انڈین ڈپٹی ہائی کمشنر دفتر خارجہ طلب",
+  "title": "انڈین ڈپٹی ہائی کمشنر دفتر خارجہ طلب، پاکستان کا ’شہری کے قتل‘ پر احتجاج",
   "sum": "پاکستان نے اتوار کو انڈین بارڈر سکیورٹی فورس (بی ایس ایف) کی جانب سے ایک پاکستانی شہری کو مبینہ طور پر قتل کیے جانے پر احتجاج ریکارڈ کرانے کے لیے انڈین ڈپٹی ہائی کمشنر کو دفتر خارجہ طلب کیا۔ پاکستانی دفتر خارجہ کی جانب سے جاری بیان کے مطابق ’انڈین ڈپٹی ہائی کمشنر کو 17 دسمبر 2026 کو قصور کے قریب ورکنگ باؤنڈری پر بی ایس ایف کی بلااشتعال فائرنگ کے واقعے پر احتجاج ریکارڈ کرانے کے لیے دفتر خارجہ طلب…",
   "img": "https://www.independenturdu.com/sites/default/files/article/main-image/2026/12/20/400844-864354986.jpg",
   "body": "پاکستان نے اتوار کو انڈین بارڈر سکیورٹی فورس (بی ایس ایف) کی جانب سے ایک پاکستانی شہری کو مبینہ طور پر قتل کیے جانے پر احتجاج ریکارڈ کرانے کے لیے انڈین ڈپٹی ہائی کمشنر کو دفتر خارجہ طلب کیا۔ پاکستانی دفتر خارجہ کی جانب سے جاری بیان کے مطابق ’انڈین ڈپٹی ہائی کمشنر کو 17 دسمبر 2026 کو قصور کے قریب ورکنگ باؤنڈری پر بی ایس ایف کی بلااشتعال فائرنگ کے واقعے پر احتجاج ریکارڈ کرانے کے لیے دفتر خارجہ طلب… |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
@@ -33,19 +48,49 @@
   "sourceName": "انڈیپنڈنٹ اردو"
  },
  {
-  "id": 33215462,
-  "cat": "breaking",
-  "title": "اردن: رواں سال چرچ حملے کے تین مجرموں سمیت نو افراد کو پھانسی دے دی گئی",
-  "sum": "اردن میں حکومتی ترجمان نے کہا ہے کہ رواں سال اکتوبر میں چرچ پر حملے میں ملوث تین افراد سمیت دہشت گردی کے جرائم میں سزا یافتہ نو افراد کو اتوار کو پھانسی دے دی گئی ہے۔ اردن کے جنوبی علاقے كرک میں رواں سال 23 اکتوبر کو ایک چرچ میں آخری رسومات کی ادائیگی کے دوران مسلح افراد کی فائرنگ سے کم از کم سات افراد جان سے گئے تھے اور متعدد زخمی ہوئے تھے۔ اردن کے وزیر برائے حکومتی مواصلات اور حکومتی ترجمان…",
-  "img": "https://www.independenturdu.com/sites/default/files/article/main-image/2026/12/20/400840-976308771.jpg",
-  "body": "اردن میں حکومتی ترجمان نے کہا ہے کہ رواں سال اکتوبر میں چرچ پر حملے میں ملوث تین افراد سمیت دہشت گردی کے جرائم میں سزا یافتہ نو افراد کو اتوار کو پھانسی دے دی گئی ہے۔ اردن کے جنوبی علاقے كرک میں رواں سال 23 اکتوبر کو ایک چرچ میں آخری رسومات کی ادائیگی کے دوران مسلح افراد کی فائرنگ سے کم از کم سات افراد جان سے گئے تھے اور متعدد زخمی ہوئے تھے۔ اردن کے وزیر برائے حکومتی مواصلات اور حکومتی ترجمان… |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: انڈیپنڈنٹ اردو",
+  "id": 116201205,
+  "cat": "sports",
+  "title": "Australia's Head offered record PSL deal by Multan Sultans, reports say",
+  "sum": "Australia batter Travis Head has been offered a three-year contract worth $15 million by Pakistan Super League (PSL) franchise Multan Sultans from 2028, in what would be the richest deal in franchise cricket history, Australian media reported on Sunday. The proposal, worth about $4.98m per season, has been submitted to Head’s management but the 32-year-old has yet to make a decision, according to…",
+  "img": "https://i.dawn.com/large/2026/12/201351571b92fa5.webp",
+  "body": "Australia batter Travis Head has been offered a three-year contract worth $15 million by Pakistan Super League (PSL) franchise Multan Sultans from 2028, in what would be the richest deal in franchise cricket history, Australian media reported on Sunday. The proposal, worth about $4.98m per season, has been submitted to Head’s management but the 32-year-old has yet to make a decision, according to… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
   "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.independenturdu.com/node/189279",
-  "lang": "ur",
+  "sourceUrl": "https://www.dawn.com/news/2052564/australias-head-offered-record-psl-deal-by-multan-sultans-reports-say",
+  "lang": "en",
   "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "انڈیپنڈنٹ اردو"
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 94328192,
+  "cat": "pakistan",
+  "title": "AI can't beat our Knowledge, say London's black cab drivers",
+  "sum": "Black cabs are one of London’s most iconic symbols, but they now risk a head-on collision with the AI revolution bringing driverless cars onto the city’s streets. After navigating the arrival of ride-hailing apps in past years, London cabbies have since September been confronting a different challenge with Uber offering customers the choice of an autonomous vehicle from British AI start-up Wayve…",
+  "img": "https://i.dawn.com/large/2026/12/2013281932987bc.webp",
+  "body": "Black cabs are one of London’s most iconic symbols, but they now risk a head-on collision with the AI revolution bringing driverless cars onto the city’s streets. After navigating the arrival of ride-hailing apps in past years, London cabbies have since September been confronting a different challenge with Uber offering customers the choice of an autonomous vehicle from British AI start-up Wayve… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2052562/ai-cant-beat-our-knowledge-say-londons-black-cab-drivers",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 1240760,
+  "cat": "sindh",
+  "title": "PIA privatisation being developed into academic case study by Karachi's IBA: PM's adviser",
+  "sum": "The Institute of Business Administration (IBA) Karachi is developing the privatisation of Pakistan International Airlines (PIA) into an academic case study, according to Privatisation Commission Chairman Muhammad Ali. Ali, also the adviser to the prime minister on privatisation, shared the plan while speaking at the Management Association of Pakistan’s (MAP) annual convention on Dec 17, according…",
+  "img": "https://i.dawn.com/large/2026/12/20133127beeb969.webp",
+  "body": "The Institute of Business Administration (IBA) Karachi is developing the privatisation of Pakistan International Airlines (PIA) into an academic case study, according to Privatisation Commission Chairman Muhammad Ali. Ali, also the adviser to the prime minister on privatisation, shared the plan while speaking at the Management Association of Pakistan’s (MAP) annual convention on Dec 17, according… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2052553/pia-privatisation-being-developed-into-academic-case-study-by-karachis-iba-pms-adviser",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  },
  {
   "id": 48745086,
@@ -303,21 +348,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 128455936,
-  "cat": "politics",
-  "title": "Politics of aspiration",
-  "sum": "A SOCIETY must choose between the politics of resentment and the politics of aspiration. The former leads to decline and disintegration. The latter respects the rule of law, the separation of powers, and limits on government grounded in the constitutional contours of judicial independence and the supremacy of a truly representative parliament. Such a polity focuses on social justice, bridging the…",
-  "img": "https://i.dawn.com/large/2026/07/25081541fcaf732.webp",
-  "body": "A SOCIETY must choose between the politics of resentment and the politics of aspiration. The former leads to decline and disintegration. The latter respects the rule of law, the separation of powers, and limits on government grounded in the constitutional contours of judicial independence and the supremacy of a truly representative parliament. Such a polity focuses on social justice, bridging the… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052468/politics-of-aspiration",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 151835746,
   "cat": "sindh",
   "title": "کراچی: غریب آباد کے پاس امریکا سے آئی فیملی سے لوٹ مار",
@@ -333,49 +363,34 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 234010427,
+  "id": 168019634,
   "cat": "pakistan",
-  "title": "Saving industrial Pakistan",
-  "sum": "ALEXANDER Hamilton, one of America’s founding fathers, observed that not only wealth but also the independence and security of a country are tied to the prosperity of its ‘manufactures’. His observation has stood the test of time well. Countries with the highest per capita income, where opportunities thrive, and those that have the most dynamic, largest economies, are known as ‘industrialised’…",
-  "img": "https://i.dawn.com/large/2022/09/632d2104e0872.png",
-  "body": "ALEXANDER Hamilton, one of America’s founding fathers, observed that not only wealth but also the independence and security of a country are tied to the prosperity of its ‘manufactures’. His observation has stood the test of time well. Countries with the highest per capita income, where opportunities thrive, and those that have the most dynamic, largest economies, are known as ‘industrialised’… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
+  "title": "اسرائیل میں نئی حکومت کے خلاف پُرتشدد مظاہروں میں 43 پولیس اہلکار زخمی، نیتن یاہو کی آئزنکوٹ کی اتحادی حکومت کے خاتمے تک احتجاج جاری رکھنے کی اپیل",
+  "sum": "اسرائیلی اخبار ٹائمز آف اسرائیل نے سنیچر کی رات ہونے والے مظاہرے کو آئزنکوٹ کے خلاف اب تک کا ’سب سے بڑا اور پُرتشدد‘ احتجاج قرار دیا ہے۔ نیتن یاہو نے ویڈیو خطاب میں کہا کہ ’مظاہرین سے ویڈیو خطاب میں انھوں نے کہا کہ ’ہم اپنی شناخت اور اپنے وجود کی بقا کے لیے کنیسٹ میں، سڑکوں پر اور ہر جگہ لڑیں گے۔‘",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b02a/live/d811ed00-fc51-11f1-857b-116d6e26972c.jpg",
+  "body": "اسرائیلی اخبار ٹائمز آف اسرائیل نے سنیچر کی رات ہونے والے مظاہرے کو آئزنکوٹ کے خلاف اب تک کا ’سب سے بڑا اور پُرتشدد‘ احتجاج قرار دیا ہے۔ نیتن یاہو نے ویڈیو خطاب میں کہا کہ ’مظاہرین سے ویڈیو خطاب میں انھوں نے کہا کہ ’ہم اپنی شناخت اور اپنے وجود کی بقا کے لیے کنیسٹ میں، سڑکوں پر اور ہر جگہ لڑیں گے۔‘ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
   "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052469/saving-industrial-pakistan",
-  "lang": "en",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
   "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
  },
  {
-  "id": 34342251,
-  "cat": "politics",
-  "title": "Good faith",
-  "sum": "THE PPP chairman appears quite invested in playing peacemaker. On Wednesday, Bilawal Bhutto-Zardari called on Prime Minister Shehbaz Sharif for their first direct interaction on the new provinces debate. Shortly after, it was announced that the two sides had agreed to take matters forward through consensus. The prime minister later described the meeting as “ productive and meaningful ”. The very…",
-  "img": "",
-  "body": "THE PPP chairman appears quite invested in playing peacemaker. On Wednesday, Bilawal Bhutto-Zardari called on Prime Minister Shehbaz Sharif for their first direct interaction on the new provinces debate. Shortly after, it was announced that the two sides had agreed to take matters forward through consensus. The prime minister later described the meeting as “ productive and meaningful ”. The very… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
+  "id": 22014847,
+  "cat": "pakistan",
+  "title": "بائبل کی آیات، اسرائیلی پرچم اور منشیات کا کاروبار: برازیل کے پراسرار گینگ کی کہانی",
+  "sum": "برازیل کے انٹیلی جنس ادارے ٹی سی پی کو ملک کی تیسری طاقتور ترین جرائم پیشہ تنظیم سمجھتے ہیں اور خبردار کرتے ہیں کہ گزشتہ چند برسوں میں اس کا اثر و رسوخ بڑھا ہے۔",
+  "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d9db/live/02c8f4c0-c1f4-11ef-a2ca-e99d0c9a24e3.png",
+  "body": "برازیل کے انٹیلی جنس ادارے ٹی سی پی کو ملک کی تیسری طاقتور ترین جرائم پیشہ تنظیم سمجھتے ہیں اور خبردار کرتے ہیں کہ گزشتہ چند برسوں میں اس کا اثر و رسوخ بڑھا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
   "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052465/good-faith",
-  "lang": "en",
+  "sourceUrl": "https://www.bbc.com/urdu/articles/cwn8332zd1yjo?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
   "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 236312014,
-  "cat": "sindh",
-  "title": "Standoff ends after Sindh govt cuts cane price to Rs425 per 40kg",
-  "sum": "KARACHI: Chief Minister Syed Murad Ali Shah on Saturday announced that sugarcane growers and mill owners had agreed on a uniform minimum price of Rs425 per 40kg across the country, ending the standoff that had halted crushing across Sindh. Previously, the Sindh government had announced Rs500 per maund as the minimum price. The millers had refused to lift sugarcane from growers at this rate,…",
-  "img": "https://i.dawn.com/large/2025/11/171019056332cf4.gif",
-  "body": "KARACHI: Chief Minister Syed Murad Ali Shah on Saturday announced that sugarcane growers and mill owners had agreed on a uniform minimum price of Rs425 per 40kg across the country, ending the standoff that had halted crushing across Sindh. Previously, the Sindh government had announced Rs500 per maund as the minimum price. The millers had refused to lift sugarcane from growers at this rate,… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052412/standoff-ends-after-sindh-govt-cuts-cane-price-to-rs425-per-40kg",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
  },
  {
   "id": 21142786,
@@ -391,21 +406,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 168019634,
-  "cat": "pakistan",
-  "title": "سمندری راستے سے تیل کی برآمدات روکی گئیں تو متبادل راستے اختیار کریں گے: ایرانی صدر مسعود پزشکیان",
-  "sum": "مسعود پزشکیان نے ایرانی پارلیمنٹ سے خطاب کے دوران کہا کہ ’اگر دشمن سمندری راستے سے ایران کی تیل کی برآمدات روک دیتے ہیں تو ہم متبادل راستوں سے برآمدات جاری رکھیں گے۔‘ تاہم انھوں نے ان متبادل راستوں کی تفصیلات فراہم نہیں کیں۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9eb/live/a11a1f30-fc46-11f1-b0f4-bd1cf1d4240f.jpg",
-  "body": "مسعود پزشکیان نے ایرانی پارلیمنٹ سے خطاب کے دوران کہا کہ ’اگر دشمن سمندری راستے سے ایران کی تیل کی برآمدات روک دیتے ہیں تو ہم متبادل راستوں سے برآمدات جاری رکھیں گے۔‘ تاہم انھوں نے ان متبادل راستوں کی تفصیلات فراہم نہیں کیں۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
  },
  {
   "id": 124437326,
@@ -440,7 +440,7 @@
  {
   "id": 183825212,
   "cat": "sports",
-  "title": "ملتان سلطانز کی آسٹریلیوی بلے باز ٹریوس ہیڈ کو ریکارڈ ڈیل کی پیشکش: رپورٹ",
+  "title": "ملتان سلطانز کی آسٹریلوی بلے باز ٹریوس ہیڈ کو ریکارڈ ڈیل کی پیشکش: رپورٹ",
   "sum": "آسٹریلوی میڈیا نے اتوار کو رپورٹ کیا ہے کہ پاکستان سپر لیگ کی فرنچائز ملتان سلطانز نے سٹار بلے باز ٹریوس ہیڈ کو 2028 سے تین سالہ معاہدے کے لیے 23.2 ملین آسٹریلوی ڈالر (15 ملین امریکی ڈالر) کی پیشکش کی ہے۔ آسٹریلوی میڈیا کے مطابق یہ معاہدہ فرنچائز کرکٹ کی تاریخ کا سب سے مہنگا معاہدہ ثابت ہو سکتا ہے۔ متعدد آسٹریلوی میڈیا رپورٹس کے مطابق تقریباً 7.7 ملین آسٹریلوی ڈالر سالانہ مالیت کی یہ پیشکش ٹریوس…",
   "img": "https://www.independenturdu.com/sites/default/files/article/main-image/2026/12/20/400843-1555676872.jpg",
   "body": "آسٹریلوی میڈیا نے اتوار کو رپورٹ کیا ہے کہ پاکستان سپر لیگ کی فرنچائز ملتان سلطانز نے سٹار بلے باز ٹریوس ہیڈ کو 2028 سے تین سالہ معاہدے کے لیے 23.2 ملین آسٹریلوی ڈالر (15 ملین امریکی ڈالر) کی پیشکش کی ہے۔ آسٹریلوی میڈیا کے مطابق یہ معاہدہ فرنچائز کرکٹ کی تاریخ کا سب سے مہنگا معاہدہ ثابت ہو سکتا ہے۔ متعدد آسٹریلوی میڈیا رپورٹس کے مطابق تقریباً 7.7 ملین آسٹریلوی ڈالر سالانہ مالیت کی یہ پیشکش ٹریوس… |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
@@ -618,6 +618,21 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
+  "id": 33215462,
+  "cat": "politics",
+  "title": "اردن: رواں سال چرچ حملے کے تین مجرموں سمیت نو افراد کو پھانسی دے دی گئی",
+  "sum": "اردن میں حکومتی ترجمان نے کہا ہے کہ رواں سال اکتوبر میں چرچ پر حملے میں ملوث تین افراد سمیت دہشت گردی کے جرائم میں سزا یافتہ نو افراد کو اتوار کو پھانسی دے دی گئی ہے۔ اردن کے جنوبی علاقے كرک میں رواں سال 23 اکتوبر کو ایک چرچ میں آخری رسومات کی ادائیگی کے دوران مسلح افراد کی فائرنگ سے کم از کم سات افراد جان سے گئے تھے اور متعدد زخمی ہوئے تھے۔ اردن کے وزیر برائے حکومتی مواصلات اور حکومتی ترجمان…",
+  "img": "https://www.independenturdu.com/sites/default/files/article/main-image/2026/12/20/400840-976308771.jpg",
+  "body": "اردن میں حکومتی ترجمان نے کہا ہے کہ رواں سال اکتوبر میں چرچ پر حملے میں ملوث تین افراد سمیت دہشت گردی کے جرائم میں سزا یافتہ نو افراد کو اتوار کو پھانسی دے دی گئی ہے۔ اردن کے جنوبی علاقے كرک میں رواں سال 23 اکتوبر کو ایک چرچ میں آخری رسومات کی ادائیگی کے دوران مسلح افراد کی فائرنگ سے کم از کم سات افراد جان سے گئے تھے اور متعدد زخمی ہوئے تھے۔ اردن کے وزیر برائے حکومتی مواصلات اور حکومتی ترجمان… |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: انڈیپنڈنٹ اردو",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://www.independenturdu.com/node/189279",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "انڈیپنڈنٹ اردو"
+ },
+ {
   "id": 65966524,
   "cat": "pakistan",
   "title": "پاکستانی سفارت خانہ سوئٹزر لینڈ میں قائداعظم کی 150 ویں پیدائش کی تقریب",
@@ -648,6 +663,21 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
+  "id": 96601697,
+  "cat": "pakistan",
+  "title": "آئی ٹی سے وابستہ نوجوان مجرم نہیں، پاکستان کا قیمتی سرمایہ ہیں!",
+  "sum": "ڈیجیٹل جرائم میں ملوث چند افراد کے گناہوں کی سزا سیکڑوں بے خبر ملازمین کو کیوں؟ ملک کا مستقبل بچانے کیلیے تحقیقاتی اداروں کو اپنا طریقۂ کار بدلنا ہوگا",
+  "img": "",
+  "body": "ڈیجیٹل جرائم میں ملوث چند افراد کے گناہوں کی سزا سیکڑوں بے خبر ملازمین کو کیوں؟ ملک کا مستقبل بچانے کیلیے تحقیقاتی اداروں کو اپنا طریقۂ کار بدلنا ہوگا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850307/young-it-professionals-are-not-criminals-they-are-a-valuable-asset-to-pakistan-2850307",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
   "id": 36402718,
   "cat": "pakistan",
   "title": "مصری گلوکارہ ام کلثوم کے تاریخی پیرس کنسرٹ کی نایاب تصاویر",
@@ -661,21 +691,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "انڈیپنڈنٹ اردو"
- },
- {
-  "id": 166865778,
-  "cat": "kpk",
-  "title": "خیبر پختونخوا میں بارش اور برفباری کا نیا سلسلہ، سردی کی شدت بڑھ گئی، معمولات زندگی متاثر",
-  "sum": "صوبے کے بالائی علاقوں درجہ حرارت نقطہ انجماد سے نیچے آگیا، سوختی لکڑی اور ایل پی جی گیس کی قیمتیں بھی بڑھ گئیں",
-  "img": "",
-  "body": "صوبے کے بالائی علاقوں درجہ حرارت نقطہ انجماد سے نیچے آگیا، سوختی لکڑی اور ایل پی جی گیس کی قیمتیں بھی بڑھ گئیں |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850306/intermittent-rain-in-peshawar-and-other-parts-of-khyber-pakhtunkhwa-snowfall-in-mountains-2850306",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 234853778,
@@ -798,34 +813,19 @@
   "sourceName": "The Express Tribune"
  },
  {
-  "id": 92724052,
-  "cat": "sports",
-  "title": "2026 کے پاکستان کرکٹ کے ابھرتے ستارے، اگلے سال کس پر رہے گی نظریں؟",
-  "sum": "پاکستان کرکٹ کے لیے 2026 کا سال مجموعی طور پر مایوس کن رہا۔ ٹیسٹ ٹیم کو انگلینڈ میں یکطرفہ شکست کا سامنا کرنا پڑا تو بنگلہ دیش نے بھی پہلی مرتبہ پاکستان کے خلاف وائٹ واش کیا۔ ویسٹ انڈیز کے خلاف سیریز میں شکست سے تو بچ گئے لیکن کامیابی بھی حاصل نہ کر سکے۔ سری لنکا کے خلاف ٹیسٹ سیریز نسبتاً خوشگوار رہی۔ پاکستان نے دو میں سے ایک ٹیسٹ جیت کر سیریز اپنے نام کی، لیکن آئی سی سی ورلڈ ٹیسٹ چیمپئن شپ کی…",
-  "img": "https://www.independenturdu.com/sites/default/files/thumbnails/image/maxresdefault_8.jpg",
-  "body": "پاکستان کرکٹ کے لیے 2026 کا سال مجموعی طور پر مایوس کن رہا۔ ٹیسٹ ٹیم کو انگلینڈ میں یکطرفہ شکست کا سامنا کرنا پڑا تو بنگلہ دیش نے بھی پہلی مرتبہ پاکستان کے خلاف وائٹ واش کیا۔ ویسٹ انڈیز کے خلاف سیریز میں شکست سے تو بچ گئے لیکن کامیابی بھی حاصل نہ کر سکے۔ سری لنکا کے خلاف ٹیسٹ سیریز نسبتاً خوشگوار رہی۔ پاکستان نے دو میں سے ایک ٹیسٹ جیت کر سیریز اپنے نام کی، لیکن آئی سی سی ورلڈ ٹیسٹ چیمپئن شپ کی… |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: انڈیپنڈنٹ اردو",
+  "id": 232267954,
+  "cat": "sindh",
+  "title": "کراچی کے اختیار اور وسائل کے لیے عوام گھروں سے نکلیں، منعم ظفر",
+  "sum": "جلسہ کراچی شہر کے حق اور اختیار کی آواز ہے، امیر جماعت اسلامی کراچی",
+  "img": "",
+  "body": "جلسہ کراچی شہر کے حق اور اختیار کی آواز ہے، امیر جماعت اسلامی کراچی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
   "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.independenturdu.com/node/189129",
+  "sourceUrl": "https://www.express.pk/story/2850343/the-public-should-come-out-of-their-homes-for-the-sake-of-karachis-authority-and-resources-says-munim-zafar-2850343",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "انڈیپنڈنٹ اردو"
- },
- {
-  "id": 266396259,
-  "cat": "politics",
-  "title": "وزیراعظم فیول سبسڈی اسکیم کا آخری دن",
-  "sum": "وزیراعظم فیول سبسڈی کا آخری دن، سبسڈی اسکیم کا ٹوکن 20 دسمبر رات 11 بج کر 59 منٹ کے بعد جاری نہیں ہوگا۔رعایتی پیٹرول نہیں ملے گا۔ موٹر...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-20/b_1643480_033529_updates.jpg",
-  "body": "وزیراعظم فیول سبسڈی کا آخری دن، سبسڈی اسکیم کا ٹوکن 20 دسمبر رات 11 بج کر 59 منٹ کے بعد جاری نہیں ہوگا۔رعایتی پیٹرول نہیں ملے گا۔ موٹر... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1643480",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 9362050,
