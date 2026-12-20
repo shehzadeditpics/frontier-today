@@ -33,19 +33,19 @@
   "sourceName": "Geo News"
  },
  {
-  "id": 35995750,
+  "id": 47681636,
   "cat": "breaking",
-  "title": "ایران؛ کار بم دھماکے میں اہم سائنسدان اپنے ڈرائیور سمیت جاں بحق",
-  "sum": "ایران میں اسرائیلی ایجنسی موساد کے ہرکارے ایسی کارروائیوں میں ملوث رہے ہیں۔ جس میں ایٹمی ماہرین کو نشانہ بنایا گیا تھا",
+  "title": "Cyberattack hits Australia’s Home Affairs department",
+  "sum": "",
   "img": "",
-  "body": "ایران میں اسرائیلی ایجنسی موساد کے ہرکارے ایسی کارروائیوں میں ملوث رہے ہیں۔ جس میں ایٹمی ماہرین کو نشانہ بنایا گیا تھا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850416/iran-car-blast-killed-tech-expert-with-driver-2850416",
-  "lang": "ur",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Daily Star",
+  "time": "21 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRlpBMzlYTlp0czNQS1QwVEhNMzlDVUh5eXJBT0hJa0MzYW85aWVmeUloWk9LVjFJdlRXRTk1Nk5GTERSYTJ5Rl9Td0YwdkVHWTJ1d1BHT0tZWVZqUTg1V0VpZzBMRnBsNEwwemlaaFBkbmQyRE1yLXJ1WFpuWVU0RmRjRWM5c2VNa3ZlaWk4STU4YXc2VmdFRTMyQXVKZkYwcHJhU0FiRQ?oc=5",
+  "lang": "en",
   "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Daily Star"
  },
  {
   "id": 191336859,
@@ -108,21 +108,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 209339917,
-  "cat": "sindh",
-  "title": "حافظ نعیم کا بااختیار بلدیاتی نظام، کراچی کو میگا میٹروپولیٹن سٹی کا درجہ دینے کا مطالبہ",
-  "sum": "امیر جماعت اسلامی پاکستان حافظ نعیم الرحمان نے کراچی کو بااختیار بلدیاتی نظام اور میگا میٹرو پولیٹن سٹی کا درجہ دینے کا مطالبہ...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-20/b_1643670_113711_updates.jpg",
-  "body": "امیر جماعت اسلامی پاکستان حافظ نعیم الرحمان نے کراچی کو بااختیار بلدیاتی نظام اور میگا میٹرو پولیٹن سٹی کا درجہ دینے کا مطالبہ... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1643670",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
   "id": 168019634,
   "cat": "balochistan",
   "title": "پاکستان نے ایران کے صوبے سیستان و بلوچستان میں چار شہریوں کی ہلاکت کی تصدیق کر دی، تہران سے تحقیقات کا مطالبہ",
@@ -136,6 +121,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "BBC اردو"
+ },
+ {
+  "id": 209339917,
+  "cat": "sindh",
+  "title": "حافظ نعیم کا بااختیار بلدیاتی نظام، کراچی کو میگا میٹروپولیٹن سٹی کا درجہ دینے کا مطالبہ",
+  "sum": "امیر جماعت اسلامی پاکستان حافظ نعیم الرحمان نے کراچی کو بااختیار بلدیاتی نظام اور میگا میٹرو پولیٹن سٹی کا درجہ دینے کا مطالبہ...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-20/b_1643670_113711_updates.jpg",
+  "body": "امیر جماعت اسلامی پاکستان حافظ نعیم الرحمان نے کراچی کو بااختیار بلدیاتی نظام اور میگا میٹرو پولیٹن سٹی کا درجہ دینے کا مطالبہ... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1643670",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
  },
  {
   "id": 185988504,
@@ -196,21 +196,6 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 78069195,
-  "cat": "pakistan",
-  "title": "GTA 6 Fans Can Now Sign Up for Upcoming Collectible Figures",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: IMDb",
-  "time": "21 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZN1c1cHN6RkdJTkI2OG1CUktFaDF5UkVYcFNyZU0zTnFUSzVpa1I0RTNKVzc5TVoyXzJtOEtPajNkTVpHdDBRQXUxQ2FRYUJWeUJNVzZRdG9QTEVfaHJVUG5pWFdDRlk?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "IMDb"
  },
  {
   "id": 159222555,
@@ -318,6 +303,21 @@
   "sourceName": "Express Tribune"
  },
  {
+  "id": 69859487,
+  "cat": "pakistan",
+  "title": "The next-door trap in Pakistan's exports",
+  "sum": "Kinnow escaped because it had other buyers while ghee and motorcycles did not",
+  "img": "",
+  "body": "Kinnow escaped because it had other buyers while ghee and motorcycles did not |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2646575/the-next-door-trap-in-pakistans-exports",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
+ },
+ {
   "id": 34769092,
   "cat": "pakistan",
   "title": "Railways performance: a make-or-break case",
@@ -342,21 +342,6 @@
   "author": "ماخذ: Express Tribune",
   "time": "20 دسمبر 2026",
   "sourceUrl": "https://tribune.com.pk/story/2646572/small-farmers-need-an-ecosystem-not-just-subsidies",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
- },
- {
-  "id": 153658810,
-  "cat": "pakistan",
-  "title": "Pakistan's rankings: is the tide finally turning?",
-  "sum": "Indicators suggest country reversing prolonged trend of economic underperformance",
-  "img": "",
-  "body": "Indicators suggest country reversing prolonged trend of economic underperformance |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2646571/pakistans-rankings-is-the-tide-finally-turning",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
@@ -438,6 +423,21 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
+  "id": 135173910,
+  "cat": "education",
+  "title": "Olivia Rodrigo album becomes Billboard 200’s longest-running No. 1 of 2026 — Variety",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: UA.NEWS",
+  "time": "21 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZHNvWkIzUXp2bWVuUXM1Y3JYNDhyM3QxcEFMVjZ5V01GaVpUY2lRYkpiblBHREhaaG8tWTZ3dGxJWGVkTWNDbHlsbUZnMHR2RHVNQ3ExTFJuSVJkdVhOT1hFcG13NDRiUG5INzBMSUtoS0dsMGhVM2RkVVVCQl9QeXdaVmlKTEZGT3B3M0pvVUZQbGVqZ0dZYU42OWJpZGlhblUyTDE5dm1ra2RCdWhDZWZ3Yw?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "UA.NEWS"
+ },
+ {
   "id": 32563149,
   "cat": "pakistan",
   "title": "روس و وسطی ایشیا سے تجارتی اشتراک",
@@ -453,6 +453,21 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
+  "id": 156092881,
+  "cat": "pakistan",
+  "title": "Bigg Boss 20 Winner LIVE Updates: Yung DSA is the winner of Salman Khan’s show; Qazi Touqeer is runner-up",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Indian Express",
+  "time": "21 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMHdNYW1SWnFyak03Mng4dDhaN1hEa0xuaTJzY3ozNGI5eml2blplVENGanB5aTFBeV9UNU5YU3NSZGo2QWVyMlh2TVQtR3Fua0lndEVwMDlPa1RYc2NLYTVnZjFSRGlqZ2pCWm9HTGlYRXljYnRfWVMtLUtCanlENF8zTG5wakloMk1hVVljemxUNjhpQXJ0MUM5Z0R5QW9SSjdKS256X1Bub2dUeERya25aOUpGT2tiTEtNVjVwT2RoTWVsbDY1REJvZmlMd9IB1AFBVV95cUxOZVNnRHRFQ1R0TWhwYmRZeTRCSW9iU3V6dHRjQ1VLRWFIa2FJdThXVVg4cGNoLXNTY2ctT0FqaWM1U3pkNzRiTDRLNE9BM2gxTGNVRzlHWDhFQ0VWeUcxazFreFd3MVRCcGZIZjduSmNfSHV0TDlDVHFDbkdvdGJMMkprdk1zNVdSOU5rRTZLbjhTaWx6cU9SbFNhNV9LdUFJaGRsQ0hQQ09aYjJLakg2Mm1rU2Fma0pmQXZ1LV94U18yY2JEMlpzdU5yMFhtVVNWTTYzRA?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Indian Express"
+ },
+ {
   "id": 112885098,
   "cat": "politics",
   "title": "Who is Iran’s new oil minister, Hamid Bovard?",
@@ -466,6 +481,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Al Jazeera"
+ },
+ {
+  "id": 35995750,
+  "cat": "pakistan",
+  "title": "ایران؛ کار بم دھماکے میں اہم سائنسدان اپنے ڈرائیور سمیت جاں بحق",
+  "sum": "ایران میں اسرائیلی ایجنسی موساد کے ہرکارے ایسی کارروائیوں میں ملوث رہے ہیں۔ جس میں ایٹمی ماہرین کو نشانہ بنایا گیا تھا",
+  "img": "",
+  "body": "ایران میں اسرائیلی ایجنسی موساد کے ہرکارے ایسی کارروائیوں میں ملوث رہے ہیں۔ جس میں ایٹمی ماہرین کو نشانہ بنایا گیا تھا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850416/iran-car-blast-killed-tech-expert-with-driver-2850416",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 228222346,
@@ -511,6 +541,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
+ },
+ {
+  "id": 233747164,
+  "cat": "pakistan",
+  "title": "Scarlett Johansson Reveals Real Reason Why She Joined The Batman II",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Comic Book Resources",
+  "time": "21 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyWWpHWWFhb3FsZDZCZHdkOHNsTTZTLVRxYUNHbG5saGpJTDBRWkVYdjdfRTVLTUVNbUxJX1VnNUQxdDhWVUFsLWd0VHRBQ00yYUVhR2xWelNvS2dnYUFLVkx6RFFxQnM5?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Comic Book Resources"
  },
  {
   "id": 96702252,
@@ -573,7 +618,7 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 37883532,
+  "id": 190607385,
   "cat": "weather",
   "title": "Pakistan-Russia freight train to begin operations in late January",
   "sum": "",
@@ -581,7 +626,7 @@
   "body": "Read the full story at the original source →",
   "author": "ماخذ: The Express Tribune",
   "time": "21 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONXlaellidkUtaldoMFBEdkFHR2pUdE91T3N3aGpsd21jSElTckFVQXpDdmxrQTVhRWVSbUxKbjB4cUJLZXpBLW93TmozV2YxcnZOaTlkY1lsa2NLSERBM3BEbG90azljMkdrSTJHN0hYaURVaHV5OGZ5dEpIWExvbGdxbTFJUE9Ud3NERXVkV3BzZ01VNGxBR3dybmVGMk5hT3V5TtIBrAFBVV95cUxNeWtKVS1UUUFoWFI2V192WnBoYmFCLV9Xek5PMU5hZkVSUDVna1JaaE9ZSTlYYllJLUVxS3ctZklqWkVFMWJtUjFSX2NZU0V2N2JRekZUTHFfRTZOdkNOZU0ySXR5S1g2N3ZNNDUxSm0wRW9zNUUyWENtUmZEekZlMzJxdm00SE1VajlDWHFhQnd1MjhrV1dESzRjOG9RR01CZzFXUEtnRXd5U2N3?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONXlaellidkUtaldoMFBEdkFHR2pUdE91T3N3aGpsd21jSElTckFVQXpDdmxrQTVhRWVSbUxKbjB4cUJLZXpBLW93TmozV2YxcnZOaTlkY1lsa2NLSERBM3BEbG90azljMkdrSTJHN0hYaURVaHV5OGZ5dEpIWExvbGdxbTFJUE9Ud3NERXVkV3BzZ01VNGxBR3dybmVGMk5hT3V5Tg?oc=5",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
@@ -603,19 +648,19 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 105627277,
-  "cat": "education",
-  "title": "K-P decides to change school uniforms for girls across province",
-  "sum": "New dark-coloured uniform to replace white attire, with six-month transition allowing students to wear either",
+  "id": 208152635,
+  "cat": "balochistan",
+  "title": "PM Shehbaz orders suspension of gas loadshedding in cold areas of Balochistan",
+  "sum": "",
   "img": "",
-  "body": "New dark-coloured uniform to replace white attire, with six-month transition allowing students to wear either |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2646556/k-p-decides-to-change-school-uniforms-for-girls-across-province",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Nation (Pakistan )",
+  "time": "21 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeHZGRUxxYjA0aGJoNzdsT2RDYmxJWWx6TlpxQWFTaGdBRGVmaC1XNWR1R2xYdWlZcWlNdTE3bThrLXBtbnNSY1RNTC1JaFlFelFiNzMzYkg2YVZ1WGlKSDd1dHF0dzhJd3RWeElwRWFObUhhWDI0cVFpSWpuZHpsQ2NKRlZ6QXF3SFNEWXpYejVRTVJHRWtaNHh2S0FEenlXMUNXTlpSMFJuZw?oc=5",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
+  "sourceName": "The Nation (Pakistan )"
  },
  {
   "id": 232220078,
@@ -678,51 +723,6 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 153607613,
-  "cat": "pakistan",
-  "title": "MQM-P renews demand for new provinces, administrative units",
-  "sum": "Addressing workers' rally in Malir, Khalid Maqbool says MQM-P faced political curbs for standing by Pakistan",
-  "img": "",
-  "body": "Addressing workers' rally in Malir, Khalid Maqbool says MQM-P faced political curbs for standing by Pakistan |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2646555/mqm-p-renews-demand-for-new-provinces-administrative-units",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
- },
- {
-  "id": 75581776,
-  "cat": "pakistan",
-  "title": "Economic agenda ’27",
-  "sum": "GLOBAL governance stands fractured. International law is losing respect, while multilateralism is in retreat. The unilateral use of force is becoming the primary tool to handle conflicts. This world disorder is impacting global geoeconomics in many ways. First, energy price volatility has shaken up global markets. As a result, inflation has gripped the world, causing social unrest. Second,…",
-  "img": "https://i.dawn.com/large/2024/07/6689c97573b94.jpg",
-  "body": "GLOBAL governance stands fractured. International law is losing respect, while multilateralism is in retreat. The unilateral use of force is becoming the primary tool to handle conflicts. This world disorder is impacting global geoeconomics in many ways. First, energy price volatility has shaken up global markets. As a result, inflation has gripped the world, causing social unrest. Second,… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052466/economic-agenda-27",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 155475639,
-  "cat": "politics",
-  "title": "PM Shehbaz to embark on 2-day Oman visit on Monday",
-  "sum": "Prime Minister Shehbaz Sharif will undertake a two-day official visit to Oman from Dec 21, the Foreign Office (FO) said on Sunday. In a statement, the FO said the premier would visit the Middle Eastern country at the invitation of Sultan of Oman Haitham bin Tariq and hold meetings with him to discuss the “entire spectrum of bilateral relations” between the two nations. He will be accompanied by…",
-  "img": "https://i.dawn.com/large/2026/11/30141349debfaa4.webp",
-  "body": "Prime Minister Shehbaz Sharif will undertake a two-day official visit to Oman from Dec 21, the Foreign Office (FO) said on Sunday. In a statement, the FO said the premier would visit the Middle Eastern country at the invitation of Sultan of Oman Haitham bin Tariq and hold meetings with him to discuss the “entire spectrum of bilateral relations” between the two nations. He will be accompanied by… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052577/pm-shehbaz-to-embark-on-2-day-oman-visit-on-monday",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 38086052,
   "cat": "sindh",
   "title": "پی پی نے ملکی تاریخ میں سب سے زیادہ تنقید و میڈیا ٹرائل کا سامنا کیا: شرجیل میمن",
@@ -783,36 +783,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 195560366,
-  "cat": "districts",
-  "title": "FATA Cheetahs and Peshawar Markhors extend winning streak in National T20 Cup",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Pakistan Today",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS1B2bm9aZGpKbHNwQ2xXdjVyc3lyUjFpOGFtWTA4NDc1TEstU2tTeTBoTWU4aTBDNGtqbVZQM2RwM0s4VWc0VlNSNzVtc1N1TzdPSVRWdHpDRnJXNU5SbFZETUJGSkdqc01lY3hXUkhoU2VqbWlVOUk2NDdhSERXS1dzeHpDTWRmWXFhT2x1a2FrVWxXMXdWNDZQZG9tTUJnU2NMR21MSVh2ZHB5ODl5NmY0ZGRodENfYXk1NWxB?oc=5",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Pakistan Today"
- },
- {
-  "id": 67368195,
-  "cat": "districts",
-  "title": "Fawad, Haris shine in National T20 Cup",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44dFJrMVhxX01OaThjbGwydHJVd3o0dGxIYy1uQnBaZ0lhNkVjVFpfanRtZTRkNHA3WFl3SExjd1VQS0NieXpiV1lob2o0aXVDZFVXOXhlZHVEd0tvWV95a0J1UjNURldGLUdVYy1hazEyTGxZLXROODhVQWNINVU?oc=5",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
   "id": 95866231,
   "cat": "districts",
   "title": "Anwar Maqsood’s last stage play blends humour with social commentary",
@@ -841,51 +811,6 @@
   "district": "Peshawar",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 72530825,
-  "cat": "districts",
-  "title": "Two arrested for overcharging",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ocDZyc29ScE5KVTFiWUQzNk5VUDdhajlQMUt4cXAwN0VwQUpHYkxwOGRWampYWGRCd0htbHlLQjFibFdkR3BnU3JpWkpjc0o5Zks4SEtaemVNODlMc2xlcHN2QUlDRExLUC01emVDc1JNU21N0gF8QVVfeXFMTXdWb0xiZ0R5QnJvMkRKMVRKRUpjSjZJSkJ2LXQyN21YVEtVOWQtRDRGQ2ZjWjF0OUNTY3FBTWUxSlJxQmlvSGZ5ZXEyWTZxdGxmNEk1ODVUSGIwM1hGYTdUUjdUTWlqWFZET3lNS3prcFgwd3BLNGFHc3FoVA?oc=5",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
-  "id": 180164886,
-  "cat": "districts",
-  "title": "Peshawar AQI hits hazardous 558",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Gd3Mtc1NTemNuRVUzb3U0bnJieTBCaGFoVEhCdnpxeUhWTWV4LXNzcGpNVzkzaFJWNS1Ed2tKdzlUYzlFZmgxYVVDUlMxMWdLNUNlZVVOMlZ6cmZMbVY3WnNYd0ZRdEpMVDdTdEFmY29xWmRjR3NZ0gF_QVVfeXFMTlp5Q3lYNVNCZ1JjdnlYZGFma1otcVhlZHlIOV9Pblk5bjRaMjNha0twaGF5VnBXZ3dIamNMeElFd0stYjhRb2hfVkxwd3JKR2xNOFVyMDZZaWlHdFRoQkhTUmIwTmplc05iZkJTQlM3cnNvRjNBYnE2TDJmaHUyRQ?oc=5",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
-  "id": 264634389,
-  "cat": "districts",
-  "title": "K-P Governor vows support for families of Libya boat tragedy victims",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "20 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQWpMdzdhNUhpTDJIQm5zMDVDNmtPd1VsWTFoWmVVdTNpU1FyeWVlQi1RRVV5bGhzRUtHT3BYQkJCeF9XdGJPblRMQUNnZFE0XzNsdUNaSjNIeGRzX3lGTkVzT0ViVkk2cWkyUUZ6SXZYMjh1c1l2eWxPQV9PUWVqdzBVazgwM3p2aWFsUFRQZ29QaEw4R3NqNFdmcUJFVlRlSkJZ0gGrAUFVX3lxTE9ZNGxrOExDdDJoSW8yNG90RlFLR004UjBLbVNldXR1UmhHN296Zi1xcTVzS2RnLVNOX2s3aHVJeUx6LTlQeWM1Vk9yRzdkdUg0S2YzMzdvcjdoaXFRWGFLN0tYcHFQbjZVRGdIV1BUb2RmS3BRRUQwWkNZaHhlNENlcTVfRGpKSWVjUmp2dVFvWUh5SjFtTG9iTlRNSDdGVHFrT001cmhJSEZkZw?oc=5",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
  },
  {
   "id": 251016671,
@@ -993,6 +918,21 @@
   "sourceName": "Business Recorder"
  },
  {
+  "id": 258037392,
+  "cat": "districts",
+  "title": "Licensable picture: A man fleeing a military offensive in South Waziristan pushes a wheelbarrow of flour sacks at a distribution point for IDPs in Dera Ismail Khan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Reuters Connect",
+  "time": "16 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMivgNBVV95cUxQRk5fYXR2c2tNYm5OaEVnYVA0R0x3YXg2djRieDdzX3BlWmdEMzM0cXlLT3VCRHBKRjlPajl2Z3JYQ2pkaVdQVmk3OFMtcHcxVG9UbWpmOTJCVzMwMWpwTGdWZk1LZXF0Nk4ybFNTUTAzMVYtaWF4emJNRE5ESHdmSko3WGttZmZrRW40VEZzVEE1azA0d1ZXU0hOX1NrOUZjVnc4bXM2a1ljN0RaNERUUm1Dd3RteVlIWFpJdF92bFRFOEZOUTd1YTh5YjRrbnc1S0g0bzBXSjA3YmF3TkkzQV9sTnN2a0NGcmZrLXRMODRvNkVLR1B2eVdWQXlaakkyQ1hEeXhqQ3BmOHBFbnhPS3RjR2Z1dTdySlRLZ2xEcVFhdWgxQ3lNbmZ5V0Z2WXQwdTZuZXBVeU8xTlpadk1MbS1qNEQ4NTF3UjFsUmJxVFBMRHE3MUlpTmdiQnZWUzJQWWdvaVI4cTNPOVkxSGNUd1BlY1JHZGtIRlN2ZF9CWENvNGVuR3djcWJ0MHVEQnpGaklNOTNoMXZZSVVhLUxsc19Sb1daeVVIZEhiOXVIeHVKc2pNbVdKUU9oLWRVdw?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Reuters Connect"
+ },
+ {
   "id": 209022661,
   "cat": "districts",
   "title": "11 Indian-sponsored terrorists killed in North Waziristan IBO",
@@ -1068,6 +1008,51 @@
   "sourceName": "The Express Tribune"
  },
  {
+  "id": 225792805,
+  "cat": "districts",
+  "title": "Twelve years since APS tragedy, Pakistan renews pledge to eradicate terrorism",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: HUM News English",
+  "time": "16 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONlMxOG42TjBnM3JPczdqSGNZcjhHVXFsdVNHSlJnZmlMQXU0bkc0SzBYNlRSUW9UNUpDM2RnYnlWVmZlUUZsaTRDRlMxQUJGMExuVG0zdGVnSktPUm83NWs5ZXpCOEkzcHd5bjlnWlE2Z05oRWpfdllQNUp2S2dqWktMamY0ZE4ybDNpUVotVDBqbTNtcmtVeUhlYXBvNm0yY2drUWY2Ni1jdS04MFVMa0E5aWM1M0k?oc=5",
+  "lang": "en",
+  "district": "Peshawar",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "HUM News English"
+ },
+ {
+  "id": 186570012,
+  "cat": "districts",
+  "title": "Peshawar’s BRT buses not moved to Punjab after PTI-led KP govt’s suspension",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Soch Fact Check",
+  "time": "15 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUV5SnNydzVwM2VzZEF2dGpDV09ReXZRWjBUNS1EeU9oXy1BMy1mVi05ZDNyRlNJTnFUZFJEeWtWVHEwOFJFZzRYWGtBU2tWNlpsLW9nOFlBckx6RXFGQVVMRVU5NXJWQkhDQ0FkYTlkOXFKN0thNFVZZ0lrSVlvN0VIRGR0UTZHMkdCX3RxM3N2T0dIbGpxWUtVTEVHMTBMc1F1Y3d1dVJEbkNXaUdFM1FoQi1pTzEyYnc?oc=5",
+  "lang": "en",
+  "district": "Peshawar",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Soch Fact Check"
+ },
+ {
+  "id": 248311599,
+  "cat": "districts",
+  "title": "پشاور میں برائے فروخت ہائی اسپیڈ Freedom SR 200 Heavy موٹر سائیکلیں",
+  "sum": "",
+  "img": "",
+  "body": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: Pakwheels",
+  "time": "15 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFd2WW9RZXBOQmxXa0NWTHlZMWZSSFNjRFVfb0xXZlZmaFhFMVNQb0lxVWM1RVdSU2YtZVRpWmFlTTVLM3dFbUpORTNxdW1YeXFtSEk0dG1tcmE1SGV6RjFVRUZCeG1ORGVKOXJWRURuV3Q4NndadGNhbFIzUGo0NmJ4dm5GSWhYd29MNEhERmx5bWQwdWxZ?oc=5",
+  "lang": "ur",
+  "district": "Peshawar",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "Pakwheels"
+ },
+ {
   "id": 117232034,
   "cat": "districts",
   "title": "Three terrorists killed in Bajaur, Tank operations; CTD official martyred",
@@ -1098,21 +1083,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 8453750,
-  "cat": "districts",
-  "title": "Motorway M-4 section closed due to fog",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: HUM News English",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa0pCM25lQThSUFVSMjlobWVsTm92NHhhNVdSbUw2d0NoVGZ2VTNuV1lOWFVRZ3F0aUc5c2RCblhPd1g1Tmxnb2tKSWRERHBSU0gwWUNyaFAxVXlOQ0FScE82WTF4UnluZWUxMkJleGlwWDhLZnFBRE1xbWRBY2pfRDB2eG8?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "HUM News English"
- },
- {
   "id": 187524318,
   "cat": "districts",
   "title": "Policeman injured in terrorist drone attack on police post in K-P's Tank",
@@ -1124,6 +1094,36 @@
   "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY3lnTFhJdXVRMThPTTFJaENQcFhGM3J5NzI5V3huTVp5THdqcmZKeEpoSU14eGo4UlZ6M1VJMXlqaVdQOHdqTklBRGdGN2tBUGJYYVM0ZndhTlZ4NzRHSWdXZUpwem9ZQlFrcklER0szY2ZoWnBjYnQ5SG52N3c2aXFYNk5veTFGX1pndXB4RGE3TUZZR2lXRlgzQ2ZwSVFPYW9vQ2tvXzB2Uk510gG0AUFVX3lxTE9FSUs3MXdPVWFjUWxlcEJvX2tDQ1hRR3hkUW8wS3g3NjJIOVlMZzc3OGVaQmVabE9sNkl5amhWaHlyMUlrYkRGS2RTUnpWcUszd1FFNjNBYkR1WmJQLWp4bkFWUk1SVXlqTHh0VU5yZV9RWndpZDlyRUYxMnJzUmJRQnNMTWF3bG1HWGIwSkFPUjhENmNaVmpKS2FoOVpnb1NlRHUtWDMzWmNZWHlaMnJrSGYzaA?oc=5",
   "lang": "en",
   "district": "Tank",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 38279646,
+  "cat": "districts",
+  "title": "KP govt transfers Peshawar Board chairman Khuda Bakhsh",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: 24 News HD",
+  "time": "5 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaGZBZDZCY09qZHN2ZmpmalltX3BXLXJpcGpmTUNrdDJOaGRaeDBDMGhBQWxXQ1owRFNZZkJDU2JqNS1Ma2lOYmU3cWIzd1diWDNvak1mbGtCaDczcGRSbzcyUXVsd2dEbXlPYzk3OUpjY2NEam16WkdmWWNieEFLbGUxYUZyYnJoYzQzZFVCdUJZbDNt?oc=5",
+  "lang": "en",
+  "district": "Peshawar",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "24 News HD"
+ },
+ {
+  "id": 6203909,
+  "cat": "districts",
+  "title": "JI announces Lahore, Peshawar and Karachi rallies for Dec 6, 12 and 20, respectively",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "4 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLXdDelJWS0xVWTNOYk9kNDBxQ1lhajFTR1N4YWk2czZpY0VfdlFXbjdkNHFmNFpqQm9Hb3FRVmZxZ2NUdkhGaDQ4S3I5ckZhRE5kQkM4ZnVISkZEMTE0di1DRkI3VlhlZXE5QWJiRXluc2owRlFvc1h5RktHaUdnbE1Md0o2VENLZXFxWkhSZS0wSU8wZlZ2N2w0bjRwc1g3b20xbk80MFM?oc=5",
+  "lang": "en",
+  "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
  },
@@ -1173,19 +1173,19 @@
   "sourceName": "The Nation (Pakistan )"
  },
  {
-  "id": 59008675,
+  "id": 238352704,
   "cat": "districts",
-  "title": "SHO martyred in firing incident in Dera Ismail Khan",
+  "title": "Two cousins killed in gas cylinder blast in KP's Dera Ismail Khan",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
+  "author": "ماخذ: Dawn",
   "time": "26 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVHh0ZG9ReU1pdGhSTkVtMjdDVDhUclRtU1RTWDRpb0JSTmd0NUtnemxEQUxzRDJmeXNESVdLQzFUYTdna2IzNEJGc241S1d0dmwzNWp5Qkt5aGE2ZEZzZ2loSTAtNmRFQTlvZkZrQ2lZTjYyMmhuVV9BX245ZmdCa2hERUQ4OUpMVUl5WHA5YVV3Z9IBmgFBVV95cUxNYUlQeXk4elNVWnMwOWJ5OUlORFRaY09JNFhnMGVNVjk0eWxGV2VHRloydEFoRHNZWG15eWR1YVRFWVRfczFkNmlRb00zb0ZnbU5jQWRWMlg1N01LTzdvSjlpVk9keHhSTEs5aFphX19iakZUaE5PWW5rRXFfSVd5RUlBekFBUkpBY01uSmd6ZzFVM1dRdnU4RkVn?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1iNDQ3aDV1UUFyU1BSTGNnYUhXd09nUWxvUXczOU1FNWRUcjNmdzU3bE8xb1dxSUlfaDFyNDY5TkxtcXpBZkRBSg?oc=5",
   "lang": "en",
   "district": "Dera Ismail Khan",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
+  "sourceName": "Dawn"
  },
  {
   "id": 25373655,
@@ -1198,7 +1198,7 @@
   "time": "19 نومبر 2026",
   "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcWdUYmNjTXRWR1ItZkVlbUw4XzZtd0Z4RERrLXE3M1JJb3BoV05CNVRCbjFRSEx6R0pwRkhDeGwwRVk2V0pHbzlpelpoR19XS1E2UmRMMzFhdUVzMnpqNlJ4dTA4cnRZdHNwZ0VTaXUxVE9iWExOZUQzaTdiMWgtcnhRdVBEOXBDbnNENFlHTkZ1Vlk?oc=5",
   "lang": "en",
-  "district": "Tank",
+  "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
  },
@@ -1246,21 +1246,6 @@
   "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 139260666,
-  "cat": "districts",
-  "title": "Bomb Disposal Squad official martyred as IED goes off in KP's South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "8 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5peUp0bkFlam9BMmJ5d0ZXbEMtZWJMMnd4TWNJTTd4X2NoTjBEbEFWRG5lLUVfejA2YlpTSWFaSDFoSl9ZbFVpVg?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 33080028,
@@ -1336,21 +1321,6 @@
   "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 79485057,
-  "cat": "districts",
-  "title": "Security forces target Afghan Taliban posts after unprovoked firing in South Waziristan: DC",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Geo News",
-  "time": "1 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTTVjOUNtVGxWb05yV29BYTEyMGNsODRBekk3UDctQWMzb0ZDdjZFN2d5SkdPa2ZiNjhrT1hiSEZ1TUdNSXQwVmdoQzAzU09iT0JfYkVmM3Rlbjd3bHNUcFVnYTQ5NWhDMnV3aEo3cjBIR0poNlFOcV9UT0piUm0zcGFETndBa3N5Z21mcWJIX050WC1fb0oyc2hJLVJvbUVBeWdZcVRnOWl0VDR5cmluSVNldkwwd3RMT194d1FmNDFmZw?oc=5",
-  "lang": "en",
-  "district": "South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Geo News"
  },
  {
   "id": 207985137,
@@ -1443,6 +1413,21 @@
   "sourceName": "The Express Tribune"
  },
  {
+  "id": 135867059,
+  "cat": "districts",
+  "title": "Section 144 imposed in parts of KP amid security concerns",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dunya News",
+  "time": "4 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSzJ3OERzdGQtYkxzLVRTVlJSM1F1aGQydk1HNm0zVmJVSnNZMmp5Rk9UamxUdldJR0pVaDNDYkdvSHhyMXo0Qkl2Z2pnS1pyRno5WmlTcWdyZUNwNjlUZFl4SU9JbU4wMi14WV9ZNEMtUmhGOEdHZUpPY2V1TkRwM2lYdGlEY1ZnVEVpY0hFMTc4MElGWThZN3RMbkMxUdIBVkFVX3lxTE5DSnlLaE9NbDZ3eWNwWlZnZWVfOGRUWmxBcVBUQm4tLWZMSG5jRWM4aEgtd1NaandUTGt3QTN0ak9TdVBkRG9PNnZGUzlRU09RY0RpQkx3?oc=5",
+  "lang": "en",
+  "district": "Tank",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dunya News"
+ },
+ {
   "id": 50793399,
   "cat": "districts",
   "title": "Rally held against curfew restrictions in South Waziristan",
@@ -1473,21 +1458,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 102842883,
-  "cat": "districts",
-  "title": "Policeman martyred in S. Waziristan attack",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "23 جولائی 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA4TGpCbC0tTlJTN1NiYWFPNk1YY1c0cW12bkRyRnJjYWJfd3NTRW9SS1VNRkE2cDRoREJNTnh4TGhIUU1rUzVPMw?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 239608703,
   "cat": "districts",
   "title": "Terrorist killed as security forces destroy explosive-laden vehicle intended for suicide attack in Wana: state media",
@@ -1503,51 +1473,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 604876,
-  "cat": "districts",
-  "title": "Tribal district breaks new ground as first woman joins Dispute Resolution Council in K-P's South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "7 جولائی 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR0Q5d2hpT1JaYnpWTjdlazJUeU5YSkk3TThWQU5MR1drRC1nb0o2eUJvTzhoVUE4alJodWxMV0wxZDBVWkQ3WjM2ZmthMXRYb1FtVHFGWlhCZUNUbFhUX0NiN3g3R2xYRUlEV1NOX3VZUzhnV3VxN1gzRER4czFWV0NlUkhubVRaTmdMVGVBaEo2VzN6UzVkWExwclJFWDZBR2Rua19oSnRvNndXemlXZGNkNWZmN2RNSEHSAcIBQVVfeXFMUDFEbGxWTGNacXl1c1Z3ZEswV2xmRkt6NFRVMGlXbmNjRXVxN0dWOGZQR2RhdkVrUy03MUVxWkJQLUpfMElGR1Zfc3RUWWtxUTVrcUhpdkFJeEpncUY1WGhKQ0RZcDdPaGpMVmJQODlqOEVZYzMycmlrZ0ZGWldMSHpOTzcweHY5WGRpai1aMkZEeVVrOHgyTERTLWVGeFVfeWpaYkh3b3B1b013N25rdzZGNzBXWHFnbWdRNjlqbW94OUE?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
-  "id": 32944636,
-  "cat": "districts",
-  "title": "SHO and BDU Members Kidnapped After UXO Mission in S. Waziri",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Pakistan Today",
-  "time": "24 جون 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOal82dFQwVU1ZMk1PblUwaFNrNVZkWk9nbEo4LXVHVWFIY09KOFdfYnA2WkxEZUZqVHZoVlNqZTJYajA2N3lLUzN5aVhfYW9xdlBCZ2Q3RnJJaXhJNHFXdzhhT0RUVlZmWlpYcFJOdFU4RUNFMmVPQS1DOEl2dU4tRDd1YlNFX25kY2tGU21ySldETjVzU3RqMzRVdV9zRng0QXA5cHl1SkQ1X09YX2NHQ21QTVAtZTJpNGxueVFlUU1OVy02RzVVaDF5VQ?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Pakistan Today"
- },
- {
-  "id": 165978960,
-  "cat": "districts",
-  "title": "Constable killed by gunmen near his home in Lakki Marwat",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "3 مئی 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdGpjRy1LMlNnbUVfcEtkaHR0aF9OeVFZSHNmXzJxRGg1Y0E3VWRXRzlDeXVlTEZ2aU9iSVBtT0doTFd6eG5oWWJjZHpraE9Yajd6dUQ2MC1pNXNxekt5Nm91R0FTaFlmV3BycXFEazdwbVA4bkQ2UU9JMm1oN2xGZDI4SXhEd3B4enI5WmoxMUk1Nkh1d1JGSjVYN2lRdWJrblhMMlpGSzJoYlNRRnfSAbYBQVVfeXFMUFBWTVZBam84WVNXNEpjNHpkdDFyS1JDdHA1Vk56WndRUFVfTnZ5U0dldllWcTBxdTEwZ29Pa0JnWFFHME9QWTR5cWxpbkJvUzBLWjNOZzhoQkh2WHdLdkdqVWRaN2lzbEpEc1V1aW1ZN3ZRbkZJTkJwdWllYnJfOXFpWUdZMnhfYlE1c210b3pTNGpEZnJtR2FrbjAxTkFxOGRLa2FsTDM4cG1vY1lQSTZnN2hjNXc?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
   "id": 5532725,
   "cat": "districts",
   "title": "9 killed as avalanche hits house in K-P's Lower Chitral",
@@ -1561,36 +1486,6 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 75553457,
-  "cat": "districts",
-  "title": "Garlic cultivation brings new hope for farmers in S. Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "9 نومبر 2025",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nazNiVGxOTndiaWFacWJwVXNkYURwZHFuZkhpa0gycDhSek9MUnM0ZzdTYWVmQm5LOThlQWpYTGhObUVTdk15Mw?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 140431851,
-  "cat": "districts",
-  "title": "Soldier martyred, two militants killed in Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "11 اگست 2025",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBZWkhfc2Q1bXdMSl9GQXJTVXVqMGRScDRqdzdVT09TYzgwbVlvd2tReVFpaTBaMXFVeXp0VHYtOWZUNzdsa2ltQQ?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  }
 ];
 })();
