@@ -48,6 +48,21 @@
   "sourceName": "Geo News"
  },
  {
+  "id": 258563003,
+  "cat": "pakistan",
+  "title": "دشمن کے ڈرون حملوں کا جواب دے رہے ہیں، کویتی فوج",
+  "sum": "فائل فوٹوکویت کی فوج نے کہا ہے کہ دشمن کے ڈرون اور میزائل حملوں کے خطرات کا جواب دے رہے ہیں۔کویت کی سرکاری خبر رساں ایجنسی کے مطابق ...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-22/b_1644012_031545_updates.jpg",
+  "body": "فائل فوٹوکویت کی فوج نے کہا ہے کہ دشمن کے ڈرون اور میزائل حملوں کے خطرات کا جواب دے رہے ہیں۔کویت کی سرکاری خبر رساں ایجنسی کے مطابق ... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "22 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1644012",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
+ },
+ {
   "id": 99013017,
   "cat": "politics",
   "title": "قومی اسمبلی کا اجلاس آج صبح ہوگا، 32 نکاتی ایجنڈا",
@@ -59,6 +74,21 @@
   "sourceUrl": "https://jang.com.pk/news/1643990",
   "lang": "ur",
   "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
+ },
+ {
+  "id": 240851229,
+  "cat": "districts",
+  "title": "بلوچستان میں ٹرین سروس آج مہینے میں پانچویں بار معطل",
+  "sum": "بلوچستان میں ٹرین سروس آج مہینے میں پانچویں بار معطل کردی گئی۔پشاور جانے والی جعفر ایکسپریس منسوخ، پشاور سے کوئٹہ آنے والی جعفر...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-22/b_1643991_022302_updates.jpg",
+  "body": "بلوچستان میں ٹرین سروس آج مہینے میں پانچویں بار معطل کردی گئی۔پشاور جانے والی جعفر ایکسپریس منسوخ، پشاور سے کوئٹہ آنے والی جعفر... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "22 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1643991",
+  "lang": "ur",
+  "district": "Peshawar",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
  },
@@ -228,6 +258,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 186002225,
+  "cat": "pakistan",
+  "title": "آبنائے ہرمز میں مزید دو بحری جہازوں پر حملوں کے بعد آگ لگ گئی: یو کے میری ٹائم ٹریڈ آپریشنز",
+  "sum": "برطانوی ادارے یو کے میری ٹائم ٹریڈ آپریشنز کے مطابق آبنائے ہرمز سے گزرنے والے دو بحری جہازوں کو نامعلوم ہتھیاروں سے نشانہ بنایا گیا، جس کے نتیجے میں دونوں جہازوں میں آگ لگ گئی ہے۔ حالیہ اعداد و شمار کے تجزیے سے معلوم ہوتا ہے کہ آبنائے ہرمز اور اس کے آس پاس حملوں کا نشانہ بننے والے بحری جہازوں کی تعداد ریکارڈ سطح پر پہنچ گئی ہے۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7341/live/323420b0-fd64-11f1-857b-116d6e26972c.jpg",
+  "body": "برطانوی ادارے یو کے میری ٹائم ٹریڈ آپریشنز کے مطابق آبنائے ہرمز سے گزرنے والے دو بحری جہازوں کو نامعلوم ہتھیاروں سے نشانہ بنایا گیا، جس کے نتیجے میں دونوں جہازوں میں آگ لگ گئی ہے۔ حالیہ اعداد و شمار کے تجزیے سے معلوم ہوتا ہے کہ آبنائے ہرمز اور اس کے آس پاس حملوں کا نشانہ بننے والے بحری جہازوں کی تعداد ریکارڈ سطح پر پہنچ گئی ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "22 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cwlyyn64jkjmt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 138058582,
   "cat": "politics",
   "title": "وزیر اعظم اور بلاول بھٹو کی ملاقات میں تمام جماعتوں کو اعتماد میں لینا طے پایا تھا: پرویز رشید",
@@ -258,19 +303,19 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 186002225,
+  "id": 56224290,
   "cat": "pakistan",
-  "title": "آبنائے ہرمز میں مزید دو بحری جہازوں پر حملوں کے بعد آگ لگ گئی: یو کے میری ٹائم ٹریڈ آپریشنز",
-  "sum": "برطانوی ادارے یو کے میری ٹائم ٹریڈ آپریشنز کے مطابق آبنائے ہرمز سے گزرنے والے دو بحری جہازوں کو نامعلوم ہتھیاروں سے نشانہ بنایا گیا، جس کے نتیجے میں دونوں جہازوں میں آگ لگ گئی ہے۔ حالیہ اعداد و شمار کے تجزیے سے معلوم ہوتا ہے کہ آبنائے ہرمز اور اس کے آس پاس حملوں کا نشانہ بننے والے بحری جہازوں کی تعداد ریکارڈ سطح پر پہنچ گئی ہے۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7341/live/323420b0-fd64-11f1-857b-116d6e26972c.jpg",
-  "body": "برطانوی ادارے یو کے میری ٹائم ٹریڈ آپریشنز کے مطابق آبنائے ہرمز سے گزرنے والے دو بحری جہازوں کو نامعلوم ہتھیاروں سے نشانہ بنایا گیا، جس کے نتیجے میں دونوں جہازوں میں آگ لگ گئی ہے۔ حالیہ اعداد و شمار کے تجزیے سے معلوم ہوتا ہے کہ آبنائے ہرمز اور اس کے آس پاس حملوں کا نشانہ بننے والے بحری جہازوں کی تعداد ریکارڈ سطح پر پہنچ گئی ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cwlyyn64jkjmt?at_medium=RSS&at_campaign=rss",
+  "title": "گلوکارہ نصیبو لال سے تھانے میں گانا سننے والے تھانیدار کی شامت آگئی، مقدمہ درج",
+  "sum": "شہریوں کے ساتھ ناروا سلوک اور اختیارات سے تجاوز کسی صورت برداشت نہیں کیا جائے گا، ڈی آئی جی آپریشنز",
+  "img": "",
+  "body": "شہریوں کے ساتھ ناروا سلوک اور اختیارات سے تجاوز کسی صورت برداشت نہیں کیا جائے گا، ڈی آئی جی آپریشنز |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "21 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850591/police-officer-who-heard-singer-naseebo-lal-singing-in-the-police-station-got-angry-case-registered-2850591",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 149185960,
@@ -286,6 +331,36 @@
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Business Recorder"
+ },
+ {
+  "id": 223193510,
+  "cat": "pakistan",
+  "title": "China assured of mining security",
+  "sum": "Reko Diq interest retained, 7.835b yuan KKH loan subject to ministry letter",
+  "img": "",
+  "body": "Reko Diq interest retained, 7.835b yuan KKH loan subject to ministry letter |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "21 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2646739/china-assured-of-mining-security",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
+ },
+ {
+  "id": 220418738,
+  "cat": "sports",
+  "title": "Minister eyes Karachi-Malé shipping link",
+  "sum": "Seeks $200m trade with Maldives in two years and announces cricket stadium",
+  "img": "",
+  "body": "Seeks $200m trade with Maldives in two years and announces cricket stadium |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "21 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2646740/minister-eyes-karachi-male-shipping-link",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
  },
  {
   "id": 261893636,
@@ -543,21 +618,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 68901590,
-  "cat": "weather",
-  "title": "Senate sounds alarm over brain drain as 1.87m professionals leave country in three years",
-  "sum": "ISLAMABAD: With nearly 1.87 million professionals leaving Pakistan in just three years, the Senate on Monday raised the alarm over an exodus it warned was hollowing out the country’s hospitals, universities, public administration and technology sector. The House adopted a resolution moved by PTI Senator Mohsin Aziz, which said official figures from the Bureau of Emigration and Overseas Employment…",
-  "img": "https://i.dawn.com/large/2026/12/21183626c01ccdf.webp",
-  "body": "ISLAMABAD: With nearly 1.87 million professionals leaving Pakistan in just three years, the Senate on Monday raised the alarm over an exodus it warned was hollowing out the country’s hospitals, universities, public administration and technology sector. The House adopted a resolution moved by PTI Senator Mohsin Aziz, which said official figures from the Bureau of Emigration and Overseas Employment… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "21 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052816/senate-sounds-alarm-over-brain-drain-as-187m-professionals-leave-country-in-three-years",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 121714140,
   "cat": "balochistan",
   "title": "غیرت کے نام پر قتل کیسز، خصوصی عدالتوں کے قیام کی قرارداد منظور",
@@ -586,21 +646,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 188987418,
-  "cat": "politics",
-  "title": "US Senate bans sexual relations between members and staff",
-  "sum": "US Senate adopts ban on senator-staff sexual relationships amid misconduct scandals",
-  "img": "",
-  "body": "US Senate adopts ban on senator-staff sexual relationships amid misconduct scandals |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "21 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2646734/us-senate-bans-sexual-relations-between-members-and-staff",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
  },
  {
   "id": 32594970,
@@ -738,36 +783,6 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 6550931,
-  "cat": "punjab",
-  "title": "لاہور؛ کمسن بچی کو کچل کر فرار ہونے والا ہیوی ٹینک ڈرائیور گرفتار",
-  "sum": "بچی اپنی والدہ کے ہمراہ خریداری کے لیے جمو اسٹاپ گول چکر آئی ہوئی تھی کہ ہیوی ٹینک گاڑی کی زد میں آکر جاں بحق ہوگئی",
-  "img": "",
-  "body": "بچی اپنی والدہ کے ہمراہ خریداری کے لیے جمو اسٹاپ گول چکر آئی ہوئی تھی کہ ہیوی ٹینک گاڑی کی زد میں آکر جاں بحق ہوگئی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "21 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850566/lahore-driver-of-heavy-tank-arrested-after-running-over-and-killing-a-young-girl-then-fleeing-the-scene-2850566",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 232024290,
-  "cat": "sindh",
-  "title": "کراچی میں سیکیورٹی گارڈ کی فائرنگ سے رکشہ ڈرائیور جاں بحق",
-  "sum": "گلشن اقبال کے ڈی اے مارکیٹ بلاک تھری میں ہوٹل پر تعینات گارڈ نے رکشہ کھڑا کرنے پر فائرنگ کی، ملزم فرار",
-  "img": "",
-  "body": "گلشن اقبال کے ڈی اے مارکیٹ بلاک تھری میں ہوٹل پر تعینات گارڈ نے رکشہ کھڑا کرنے پر فائرنگ کی، ملزم فرار |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "21 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850565/rickshaw-driver-killed-by-a-guards-gunfire-in-karachi-2850565",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
   "id": 50786920,
   "cat": "districts",
   "title": "گورنر فیصل کنڈی کا صوبائیت کے بجائے وفاق کو مضبوط کرنے کا مشورہ",
@@ -800,7 +815,7 @@
  {
   "id": 129413474,
   "cat": "districts",
-  "title": "Sahibzada Farhan smashes 16 sixes in record-breaking T20 inn",
+  "title": "Sahibzada Farhan smashes 16 sixes in record-breaking T20 innings",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
@@ -897,21 +912,6 @@
   "author": "ماخذ: The Nation (Pakistan )",
   "time": "21 دسمبر 2026",
   "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOGc5MFVuTjRrR0l0RWE3TXNGMkM4U1RUOGJNZTQ0S2xhaGF5YWpienp1NXlpYXBDQmhNVldWXzM5WjlBR2cwOEpVZFVSdExEQ2R6cXFray1jdElPQ3A0azlCTm9sQi1WTElZekZXUzg1d203bDhUSHV2djZhUjZYb19RTXFLakxwek0tdVdpYU0xQUF2bDl4WHJ3?oc=5",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Nation (Pakistan )"
- },
- {
-  "id": 213555379,
-  "cat": "districts",
-  "title": "Suspect killed, ASI injured in Charsadda encounter",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Nation (Pakistan )",
-  "time": "21 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLUZ4WFlhX1J1cThETnIyMy1XR01XOWgzVG91S3ZZT193eElJZnM3bU1rc3ZvcklPNGRGUWEzaU82WnhYYzhJcWFvNlpqdzVJTlpyTGFEN0s2b1FtOFpuRVBNZmN3VnJpQlBwTFNHZkZtQUViZjIxWnBCdk1QYmNZSS1LYXB5Um1IQjBCdg?oc=5",
   "lang": "en",
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
@@ -1128,36 +1128,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 8453750,
-  "cat": "districts",
-  "title": "Motorway M-4 section closed due to fog",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: HUM News English",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa0pCM25lQThSUFVSMjlobWVsTm92NHhhNVdSbUw2d0NoVGZ2VTNuV1lOWFVRZ3F0aUc5c2RCblhPd1g1Tmxnb2tKSWRERHBSU0gwWUNyaFAxVXlOQ0FScE82WTF4UnluZWUxMkJleGlwWDhLZnFBRE1xbWRBY2pfRDB2eG8?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "HUM News English"
- },
- {
-  "id": 187524318,
-  "cat": "districts",
-  "title": "Policeman injured in terrorist drone attack on police post in K-P's Tank",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "7 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY3lnTFhJdXVRMThPTTFJaENQcFhGM3J5NzI5V3huTVp5THdqcmZKeEpoSU14eGo4UlZ6M1VJMXlqaVdQOHdqTklBRGdGN2tBUGJYYVM0ZndhTlZ4NzRHSWdXZUpwem9ZQlFrcklER0szY2ZoWnBjYnQ5SG52N3c2aXFYNk5veTFGX1pndXB4RGE3TUZZR2lXRlgzQ2ZwSVFPYW9vQ2tvXzB2Uk510gG0AUFVX3lxTE9FSUs3MXdPVWFjUWxlcEJvX2tDQ1hRR3hkUW8wS3g3NjJIOVlMZzc3OGVaQmVabE9sNkl5amhWaHlyMUlrYkRGS2RTUnpWcUszd1FFNjNBYkR1WmJQLWp4bkFWUk1SVXlqTHh0VU5yZV9RWndpZDlyRUYxMnJzUmJRQnNMTWF3bG1HWGIwSkFPUjhENmNaVmpKS2FoOVpnb1NlRHUtWDMzWmNZWHlaMnJrSGYzaA?oc=5",
-  "lang": "en",
-  "district": "Tank",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
   "id": 106812125,
   "cat": "districts",
   "title": "Art, calligraphy exhibition held in Dera Ismail Khan - Newspaper",
@@ -1171,6 +1141,21 @@
   "district": "Dera Ismail Khan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 196945232,
+  "cat": "districts",
+  "title": "DI Khan flyover delay hits businesses",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "2 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYQzJlSzVKVmZsWjFlTTNFV2tvUnNaY3NwSjdUTmFIT2Jtb1VxdnFZdGk4eTE1Z0ppeHNYMmliZEFmY0txNFpZSjhFMzNEV0ViRGtvT01nazVCQ3ZPcHRjZF9GUHMxZ041NXk0djRLOFR0MDhhb2kxYlYyS0pUdjTSAYcBQVVfeXFMT1JxZE5DbjZLWUV4eG45WkdEbVlmNkR0Mm9OY1V2ZjlMUjhzVmxEcUpISEdVRnFrWnc4c05zd3UyQmloRldaRkRJUE01VTdlNTJYR2RNeERUWmdIZFQzbnJ5bmlSVGJRbmxsQi1XUkxkWjZHT2xhUnV2WGw3LXpFQ2RJVzl5ZWNn?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
  },
  {
   "id": 25373655,
@@ -1199,21 +1184,6 @@
   "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBneHUxZ09jWXlJU3dBQ3B6VENNeW5ralNSeWRHSlo4NDJEdFVzZ0lkc3NGakxaMVFKSVhfWV9pNHJ0QmhHU1FBZQ?oc=5",
   "lang": "en",
   "district": "Lower South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 201398514,
-  "cat": "districts",
-  "title": "Authorities ban gatherings in five districts of KP for 30 days, citing law and order situation",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "15 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE04ZUNvak5VV190ZU5zVnpMWThqSENUNTl5MUZJeFQza1h1Mkd5c2ZJUENRVS0tbnhWVUFBSUlYLVEwcmhVTzlZUg?oc=5",
-  "lang": "en",
-  "district": "Tank",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
  },
@@ -1276,21 +1246,6 @@
   "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 187710951,
-  "cat": "districts",
-  "title": "Four polio workers abducted in KP’s Tank district",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Pakistan Today",
-  "time": "3 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNEJrWUdWMzhYd1V0TWp3NmRBaklRaTd5STNkbTc3SlA3dllXY2U0M0c0V0NqSzRMOHRzWWdiLUFqejVRUmd2WWZvX3Z6d3d2cFFySDlGZzU4OEw5MmExM1Zjb3liMEpmdmdod2lvVzM1N1pQQ05oUWFsVWFCbFB4cEpoY002cHZybnhUaE9zc0ZYU2xpcHJB?oc=5",
-  "lang": "en",
-  "district": "Tank",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Pakistan Today"
  },
  {
   "id": 147957064,
@@ -1381,81 +1336,6 @@
   "district": "Lower South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The News Pakistan"
- },
- {
-  "id": 235185738,
-  "cat": "districts",
-  "title": "Khyber Pakhtunkhwa in governor’s hands after Centre slaps emergency",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "12 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE41V3MxZFNFbWVPYjY4RURhMGNRaDNYLUpnZ3hOOGl1Rm5ja2RFNnp1SUxKTGZIeHNMRXF5cmNOd080QVF1SFJmbQ?oc=5",
-  "lang": "en",
-  "district": "Tank",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 91723914,
-  "cat": "districts",
-  "title": "ECP director general martyred in K-P’s Tank after gun attack",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "10 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZnRtMVZ3R2t3WThoclNKaEJUa080NW5Ea21CTXJEeW5YaVdMSnlCLXA5OTdfeDd5UG92cjBya2c1cjdfeGZXd0NNeUNpRFR4SXRiTG0wQzBUYXgxQzRVNmNpQ3RnRm9XUGZpSnJxc2NXcVN2d1pPYUtCVTRUYVA1UWV3TDJ4bGswOTJtMldkYnpUU1J3VndLMUhjVF8?oc=5",
-  "lang": "en",
-  "district": "Tank",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
-  "id": 135867059,
-  "cat": "districts",
-  "title": "Section 144 imposed in parts of KP amid security concerns",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dunya News",
-  "time": "4 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSzJ3OERzdGQtYkxzLVRTVlJSM1F1aGQydk1HNm0zVmJVSnNZMmp5Rk9UamxUdldJR0pVaDNDYkdvSHhyMXo0Qkl2Z2pnS1pyRno5WmlTcWdyZUNwNjlUZFl4SU9JbU4wMi14WV9ZNEMtUmhGOEdHZUpPY2V1TkRwM2lYdGlEY1ZnVEVpY0hFMTc4MElGWThZN3RMbkMxUdIBVkFVX3lxTE5DSnlLaE9NbDZ3eWNwWlZnZWVfOGRUWmxBcVBUQm4tLWZMSG5jRWM4aEgtd1NaandUTGt3QTN0ak9TdVBkRG9PNnZGUzlRU09RY0RpQkx3?oc=5",
-  "lang": "en",
-  "district": "Tank",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dunya News"
- },
- {
-  "id": 221199855,
-  "cat": "districts",
-  "title": "Cop martyred, another injured in attack on police in KP’s Tank district",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "2 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE80bEZ6YURUaWdLY3AtQ2pxd25FWHNPQjdGNU1kNkZUREFSa1RkNGtoblZQRGNaOWhrLUxjUWl5N2JfWGxiWWpTRA?oc=5",
-  "lang": "en",
-  "district": "Tank",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 36107515,
-  "cat": "districts",
-  "title": "3 traffic policemen martyred in attack on vehicle in KP's Tank",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "28 ستمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9UWDR2U1VwLUhqVHEza0Z0ZHJSMnRLa002NERvaF9BY0kwaG40NmRZQnhjeW9ObDhINTZFc2VhMURzVGNlZGN3bA?oc=5",
-  "lang": "en",
-  "district": "Tank",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 50793399,
@@ -1578,19 +1458,19 @@
   "sourceName": "The Express Tribune"
  },
  {
-  "id": 75553457,
+  "id": 5532725,
   "cat": "districts",
-  "title": "Garlic cultivation brings new hope for farmers in S. Waziristan",
+  "title": "9 killed as avalanche hits house in K-P's Lower Chitral",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "9 نومبر 2025",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nazNiVGxOTndiaWFacWJwVXNkYURwZHFuZkhpa0gycDhSek9MUnM0ZzdTYWVmQm5LOThlQWpYTGhObUVTdk15Mw?oc=5",
+  "author": "ماخذ: The Express Tribune",
+  "time": "23 جنوری 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ3RoUnRacmk5WFlJZVNGTVlvZWFEcWU2NWFhbG5ZREpaSU1FbFRJWV9iTnRZLXpZS2NManNxSFQwWjhiUVRCQ3RHa21RSXRkdkZ4VElfa2szQTBLbkJYT0JQd3RxWXhWQnJQOXdmMWpKQmg5RkFOQmsxbDRSeWhsaU1yWGd5a0U1aWpNeUlEVTZRd2NM0gGcAUFVX3lxTE9JNjJUMDJvMUxRbk93cnIyLWFSY1RNbDRLLUpGUFA2c3NWRERhUHBIMmFWU2h6WktwVVo3OW9UWUNuMldFM0JXdFZEX3lzZl94akR3RldiVWo1bUk3NnRSTXd6MzRYQ3FzaEtWVEZjZ0lvNDZQYTJjb3l1eHhPdGhPODRPTzBRRXBSaHpxYXk0SW5PNWtveTNvYU9UXw?oc=5",
   "lang": "en",
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
+  "sourceName": "The Express Tribune"
  }
 ];
 })();
