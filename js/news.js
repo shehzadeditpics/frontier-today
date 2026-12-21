@@ -2,6 +2,22 @@
 (function () {
   window.NEWS = [
  {
+  "id": 99412737,
+  "cat": "breaking",
+  "title": "کراچی، مرتضیٰ چورنگی کے قریب ٹریلر کی ٹکر سے موٹر سائیکل سوار جاں بحق",
+  "sum": "فائل فوٹوکراچی کے علاقے لانڈھی مرتضیٰ چورنگی کے قریب ٹریلر کی ٹکر سے موٹر سائیکل سوار جاں بحق ہوگیا۔پولیس کے مطابق ٹریلر تحویل میں...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-22/b_1644142_040647_updates.jpg",
+  "body": "فائل فوٹوکراچی کے علاقے لانڈھی مرتضیٰ چورنگی کے قریب ٹریلر کی ٹکر سے موٹر سائیکل سوار جاں بحق ہوگیا۔پولیس کے مطابق ٹریلر تحویل میں... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "22 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1644142",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ",
+  "hero": true
+ },
+ {
   "id": 179100099,
   "cat": "breaking",
   "title": "کراچی: سیکیورٹی گارڈ کی فائرنگ سے رکشا ڈرائیور جاں بحق",
@@ -14,8 +30,7 @@
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ",
-  "hero": true
+  "sourceName": "جنگ"
  },
  {
   "id": 177389603,
@@ -33,19 +48,19 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 214141791,
-  "cat": "breaking",
-  "title": "Pakistan slams Houthi attack on Saudi Arabia's key Jazan port, reaffirms solidarity with Riyadh",
-  "sum": "Flames rise from a facility belonging to Saudi oil giant Saudi Aramco south of Riyadh after it was targeted in a Houthi attack from Yemen amid escalating regional tensions on October 3, 2026. — AFPStrike kills Filipino worker, injures two others, according to Saudi reports.Attack comes...",
-  "img": "https://www.geo.tv/assets/uploads/2026-12-22/696021_013842_updates.jpg",
-  "body": "Flames rise from a facility belonging to Saudi oil giant Saudi Aramco south of Riyadh after it was targeted in a Houthi attack from Yemen amid escalating regional tensions on October 3, 2026. — AFPStrike kills Filipino worker, injures two others, according to Saudi reports.Attack comes... |Read the full story at the original source →",
-  "author": "ماخذ: Geo News",
+  "id": 204257751,
+  "cat": "politics",
+  "title": "صوبوں کے معاملے پر جو ہوگا مشاورت سے ہوگا، وفاقی وزیر داخلہ",
+  "sum": "وفاقی وزیر داخلہ محسن نقوی نے کہا ہے کہ صوبوں کے معاملے پر جو کچھ ہوگا، مشاورت سے ہوگا اور بہتر ہوگا، سمجھیں زرداری صاحب سے ملاقات...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-22/b_1644143_040756_updates.jpg",
+  "body": "وفاقی وزیر داخلہ محسن نقوی نے کہا ہے کہ صوبوں کے معاملے پر جو کچھ ہوگا، مشاورت سے ہوگا اور بہتر ہوگا، سمجھیں زرداری صاحب سے ملاقات... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
   "time": "22 دسمبر 2026",
-  "sourceUrl": "https://www.geo.tv/latest/696021-pakistan-strongly-condemns-houthi-attack-on-saudi-arabias-jazan-port",
-  "lang": "en",
+  "sourceUrl": "https://jang.com.pk/news/1644143",
+  "lang": "ur",
   "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Geo News"
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
  },
  {
   "id": 258563003,
@@ -138,6 +153,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 214141791,
+  "cat": "pakistan",
+  "title": "Pakistan slams Houthi attack on Saudi Arabia's key Jazan port, reaffirms solidarity with Riyadh",
+  "sum": "Flames rise from a facility belonging to Saudi oil giant Saudi Aramco south of Riyadh after it was targeted in a Houthi attack from Yemen amid escalating regional tensions on October 3, 2026. — AFPStrike kills Filipino worker, injures two others, according to Saudi reports.Attack comes...",
+  "img": "https://www.geo.tv/assets/uploads/2026-12-22/696021_013842_updates.jpg",
+  "body": "Flames rise from a facility belonging to Saudi oil giant Saudi Aramco south of Riyadh after it was targeted in a Houthi attack from Yemen amid escalating regional tensions on October 3, 2026. — AFPStrike kills Filipino worker, injures two others, according to Saudi reports.Attack comes... |Read the full story at the original source →",
+  "author": "ماخذ: Geo News",
+  "time": "22 دسمبر 2026",
+  "sourceUrl": "https://www.geo.tv/latest/696021-pakistan-strongly-condemns-houthi-attack-on-saudi-arabias-jazan-port",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Geo News"
+ },
+ {
   "id": 169326310,
   "cat": "balochistan",
   "title": "ڈی جی ISPR نے بلوچستان میں دہشتگردی کے گٹھ جوڑ کو بےنقاب کیا، وزیراعلیٰ",
@@ -213,6 +243,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 186002225,
+  "cat": "pakistan",
+  "title": "آبنائے ہرمز میں مزید دو بحری جہازوں پر حملوں کے بعد آگ لگ گئی: یو کے میری ٹائم ٹریڈ آپریشنز",
+  "sum": "برطانوی ادارے یو کے میری ٹائم ٹریڈ آپریشنز کے مطابق آبنائے ہرمز سے گزرنے والے دو بحری جہازوں کو نامعلوم ہتھیاروں سے نشانہ بنایا گیا، جس کے نتیجے میں دونوں جہازوں میں آگ لگ گئی ہے۔ حالیہ اعداد و شمار کے تجزیے سے معلوم ہوتا ہے کہ آبنائے ہرمز اور اس کے آس پاس حملوں کا نشانہ بننے والے بحری جہازوں کی تعداد ریکارڈ سطح پر پہنچ گئی ہے۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7341/live/323420b0-fd64-11f1-857b-116d6e26972c.jpg",
+  "body": "برطانوی ادارے یو کے میری ٹائم ٹریڈ آپریشنز کے مطابق آبنائے ہرمز سے گزرنے والے دو بحری جہازوں کو نامعلوم ہتھیاروں سے نشانہ بنایا گیا، جس کے نتیجے میں دونوں جہازوں میں آگ لگ گئی ہے۔ حالیہ اعداد و شمار کے تجزیے سے معلوم ہوتا ہے کہ آبنائے ہرمز اور اس کے آس پاس حملوں کا نشانہ بننے والے بحری جہازوں کی تعداد ریکارڈ سطح پر پہنچ گئی ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "22 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cwlyyn64jkjmt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 248009341,
   "cat": "politics",
   "title": "Bilawal, Achakzai call for political dialogue, stress greater engagement essential to steer country out of crises",
@@ -258,21 +303,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 186002225,
-  "cat": "pakistan",
-  "title": "آبنائے ہرمز میں مزید دو بحری جہازوں پر حملوں کے بعد آگ لگ گئی: یو کے میری ٹائم ٹریڈ آپریشنز",
-  "sum": "برطانوی ادارے یو کے میری ٹائم ٹریڈ آپریشنز کے مطابق آبنائے ہرمز سے گزرنے والے دو بحری جہازوں کو نامعلوم ہتھیاروں سے نشانہ بنایا گیا، جس کے نتیجے میں دونوں جہازوں میں آگ لگ گئی ہے۔ حالیہ اعداد و شمار کے تجزیے سے معلوم ہوتا ہے کہ آبنائے ہرمز اور اس کے آس پاس حملوں کا نشانہ بننے والے بحری جہازوں کی تعداد ریکارڈ سطح پر پہنچ گئی ہے۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7341/live/323420b0-fd64-11f1-857b-116d6e26972c.jpg",
-  "body": "برطانوی ادارے یو کے میری ٹائم ٹریڈ آپریشنز کے مطابق آبنائے ہرمز سے گزرنے والے دو بحری جہازوں کو نامعلوم ہتھیاروں سے نشانہ بنایا گیا، جس کے نتیجے میں دونوں جہازوں میں آگ لگ گئی ہے۔ حالیہ اعداد و شمار کے تجزیے سے معلوم ہوتا ہے کہ آبنائے ہرمز اور اس کے آس پاس حملوں کا نشانہ بننے والے بحری جہازوں کی تعداد ریکارڈ سطح پر پہنچ گئی ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cwlyyn64jkjmt?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
- },
- {
   "id": 138058582,
   "cat": "politics",
   "title": "وزیر اعظم اور بلاول بھٹو کی ملاقات میں تمام جماعتوں کو اعتماد میں لینا طے پایا تھا: پرویز رشید",
@@ -301,6 +331,36 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 47014084,
+  "cat": "pakistan",
+  "title": "Key Saudi Port Hit As Houthis Step Up Infrastructure Strikes",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Bloomberg.com",
+  "time": "22 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZG05cE1zVHpMS3FmTlRxbTlKT21ZQ2liVV8zZDhUSDRIY180SDhYbWFDMElzaHhkZktYZ2oyNVZHYnhxZ29lOV9JWVlkajNnTW05M0VCQjhzYmp3c3M3VHF3aTJ3TlhzNGFEd09rSjYwdW85WGV0QVhoZWJ4YjZmUFJEcFprOE9wUWVuVG50T3NSc3BwUUxXdDFIWGpmMnZkWllMZEVvb3Z1bzVyd1k4dlZvOEQ?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Bloomberg.com"
+ },
+ {
+  "id": 189280775,
+  "cat": "pakistan",
+  "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Guardian",
+  "time": "22 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdjFOWGx2bS1zN1hKR1ZlR0h4cUEzM21nNjluSHpUZ1RFakZpenJNYW1GNzNqT3pURjdJa3B6RlVzTVFjZkh5bGVRby1zMHBGWTQzQ2U2Vkx0UG9hV1hZTGhUT3VCTEF6ZFdGWFlQU2FMX0pVOHNzLTVWaFpXQl9Zdms3MjlMNEF6NGNVSU9wc1IyXzNlYUdjRW9LSlBib2FnSXo0?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Guardian"
  },
  {
   "id": 56224290,
@@ -348,15 +408,30 @@
   "sourceName": "Express Tribune"
  },
  {
-  "id": 220418738,
-  "cat": "sports",
-  "title": "Minister eyes Karachi-Malé shipping link",
-  "sum": "Seeks $200m trade with Maldives in two years and announces cricket stadium",
+  "id": 9418201,
+  "cat": "pakistan",
+  "title": "Govts, corporates to issue $22tr bonds",
+  "sum": "Record borrowing targeted at plugging deficits, funding AI boom",
   "img": "",
-  "body": "Seeks $200m trade with Maldives in two years and announces cricket stadium |Read the full story at the original source →",
+  "body": "Record borrowing targeted at plugging deficits, funding AI boom |Read the full story at the original source →",
   "author": "ماخذ: Express Tribune",
   "time": "21 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2646740/minister-eyes-karachi-male-shipping-link",
+  "sourceUrl": "https://tribune.com.pk/story/2646747/govts-corporates-to-issue-22tr-bonds",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
+ },
+ {
+  "id": 259563726,
+  "cat": "pakistan",
+  "title": "PSX tumbles over oil & gas stocks selling",
+  "sum": "KSE-100 index falls 1,812 points as investor confidence wanes",
+  "img": "",
+  "body": "KSE-100 index falls 1,812 points as investor confidence wanes |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "21 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2646746/psx-tumbles-over-oil-gas-stocks-selling",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
@@ -558,21 +633,6 @@
   "sourceName": "BBC اردو"
  },
  {
-  "id": 266121385,
-  "cat": "politics",
-  "title": "Barrick invokes force majeure at Pakistan mine after militant attack",
-  "sum": "Invoked in accordance with terms exempting parties from liability for failures caused by events beyond their control",
-  "img": "",
-  "body": "Invoked in accordance with terms exempting parties from liability for failures caused by events beyond their control |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "21 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2646737/barrick-invokes-force-majeure-at-pakistan-mine-after-militant-attack",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
- },
- {
   "id": 92247735,
   "cat": "pakistan",
   "title": "نہر جس نے برطانوی سلطنت کی طاقت ماند کر دی",
@@ -586,36 +646,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 122030149,
-  "cat": "pakistan",
-  "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-  "sum": "OpenAI found no evidence incident affected anyone outside the company",
-  "img": "",
-  "body": "OpenAI found no evidence incident affected anyone outside the company |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "21 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2646735/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding-1",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
- },
- {
-  "id": 138608757,
-  "cat": "politics",
-  "title": "Saddam Haftar replaces father as east Libya's army chief",
-  "sum": "Saddam Haftar is to replace his father, the leader of divided Libya’s east, as the territory’s army chief, a parliamentary source told AFP on Monday, in a move that underlines his growing influence. The younger Haftar, believed to be around 35 — his date of birth is not publicly known — moves up from deputy commander, succeeding his 83-year-old father as commander-in-chief of the Libyan National…",
-  "img": "https://i.dawn.com/large/2026/06/2418152242a7eb8.webp",
-  "body": "Saddam Haftar is to replace his father, the leader of divided Libya’s east, as the territory’s army chief, a parliamentary source told AFP on Monday, in a move that underlines his growing influence. The younger Haftar, believed to be around 35 — his date of birth is not publicly known — moves up from deputy commander, succeeding his 83-year-old father as commander-in-chief of the Libyan National… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "21 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2052827/saddam-haftar-replaces-father-as-east-libyas-army-chief",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 121714140,
@@ -751,36 +781,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 97545543,
-  "cat": "politics",
-  "title": "بلاول بھٹو کا خواجہ آصف کے انٹرویو سے متعلق سوال پر جواب",
-  "sum": "فائل فوٹو۔پیپلز پارٹی کے چیئرمین بلاول بھٹو زرداری نے وزیر دفاع خواجہ آصف کے انٹرویو سے متعلق لا علمی کا اظہار کردیا۔جیو نیوز سے...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-21/b_1643956_075911_updates.jpg",
-  "body": "فائل فوٹو۔پیپلز پارٹی کے چیئرمین بلاول بھٹو زرداری نے وزیر دفاع خواجہ آصف کے انٹرویو سے متعلق لا علمی کا اظہار کردیا۔جیو نیوز سے... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "21 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1643956",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 136937458,
-  "cat": "sports",
-  "title": "پاکستان کے مشہور اور معروف ٹیپ بال کرکٹر تیمور مرزا کی والدہ انتقال کر گئیں",
-  "sum": "37 سالہ مرزا محمد تیمور اپنی جارحانہ بیٹنگ اور چوکوں چھکوں کی وجہ سے دنیا بھر میں معروف ہیں",
-  "img": "",
-  "body": "37 سالہ مرزا محمد تیمور اپنی جارحانہ بیٹنگ اور چوکوں چھکوں کی وجہ سے دنیا بھر میں معروف ہیں |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "21 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850567/the-mother-of-taimoor-mirza-a-famous-and-well-known-tape-ball-cricketer-from-pakistan-has-passed-away-2850567",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 50786920,
@@ -978,6 +978,21 @@
   "sourceName": "The Nation (Pakistan )"
  },
  {
+  "id": 179469086,
+  "cat": "districts",
+  "title": "Two Police Officers Killed in Attack on Polio Security Team in Khyber-Pakhtunkhwa's Mohmand District",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: thekabultribune.com",
+  "time": "18 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yZ3BGR0VEQlBndzhyLVY4R2xHM2E1NEV6QXRrY0g0QzM4M1JNSC0yWjZCWmtPU2hXYlFFazhqSUVNUUJlQ0VIMXNHTEZYRHM?oc=5",
+  "lang": "en",
+  "district": "Tank",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "thekabultribune.com"
+ },
+ {
   "id": 12385391,
   "cat": "districts",
   "title": "Traditional Desi Gur Making | From Sugarcane Juice to Jaggery in Dera Ismail Khan | Aaj News",
@@ -1128,6 +1143,36 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 8453750,
+  "cat": "districts",
+  "title": "Motorway M-4 section closed due to fog",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: HUM News English",
+  "time": "8 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa0pCM25lQThSUFVSMjlobWVsTm92NHhhNVdSbUw2d0NoVGZ2VTNuV1lOWFVRZ3F0aUc5c2RCblhPd1g1Tmxnb2tKSWRERHBSU0gwWUNyaFAxVXlOQ0FScE82WTF4UnluZWUxMkJleGlwWDhLZnFBRE1xbWRBY2pfRDB2eG8?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "HUM News English"
+ },
+ {
+  "id": 187524318,
+  "cat": "districts",
+  "title": "Policeman injured in terrorist drone attack on police post in K-P's Tank",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "7 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY3lnTFhJdXVRMThPTTFJaENQcFhGM3J5NzI5V3huTVp5THdqcmZKeEpoSU14eGo4UlZ6M1VJMXlqaVdQOHdqTklBRGdGN2tBUGJYYVM0ZndhTlZ4NzRHSWdXZUpwem9ZQlFrcklER0szY2ZoWnBjYnQ5SG52N3c2aXFYNk5veTFGX1pndXB4RGE3TUZZR2lXRlgzQ2ZwSVFPYW9vQ2tvXzB2Uk510gG0AUFVX3lxTE9FSUs3MXdPVWFjUWxlcEJvX2tDQ1hRR3hkUW8wS3g3NjJIOVlMZzc3OGVaQmVabE9sNkl5amhWaHlyMUlrYkRGS2RTUnpWcUszd1FFNjNBYkR1WmJQLWp4bkFWUk1SVXlqTHh0VU5yZV9RWndpZDlyRUYxMnJzUmJRQnNMTWF3bG1HWGIwSkFPUjhENmNaVmpKS2FoOVpnb1NlRHUtWDMzWmNZWHlaMnJrSGYzaA?oc=5",
+  "lang": "en",
+  "district": "Tank",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
   "id": 106812125,
   "cat": "districts",
   "title": "Art, calligraphy exhibition held in Dera Ismail Khan - Newspaper",
@@ -1143,21 +1188,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 196945232,
-  "cat": "districts",
-  "title": "DI Khan flyover delay hits businesses",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "2 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYQzJlSzVKVmZsWjFlTTNFV2tvUnNaY3NwSjdUTmFIT2Jtb1VxdnFZdGk4eTE1Z0ppeHNYMmliZEFmY0txNFpZSjhFMzNEV0ViRGtvT01nazVCQ3ZPcHRjZF9GUHMxZ041NXk0djRLOFR0MDhhb2kxYlYyS0pUdjTSAYcBQVVfeXFMT1JxZE5DbjZLWUV4eG45WkdEbVlmNkR0Mm9OY1V2ZjlMUjhzVmxEcUpISEdVRnFrWnc4c05zd3UyQmloRldaRkRJUE01VTdlNTJYR2RNeERUWmdIZFQzbnJ5bmlSVGJRbmxsQi1XUkxkWjZHT2xhUnV2WGw3LXpFQ2RJVzl5ZWNn?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
   "id": 25373655,
   "cat": "districts",
   "title": "22 terrorists killed in multiple K-P operations: ISPR",
@@ -1168,7 +1198,7 @@
   "time": "19 نومبر 2026",
   "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcWdUYmNjTXRWR1ItZkVlbUw4XzZtd0Z4RERrLXE3M1JJb3BoV05CNVRCbjFRSEx6R0pwRkhDeGwwRVk2V0pHbzlpelpoR19XS1E2UmRMMzFhdUVzMnpqNlJ4dTA4cnRZdHNwZ0VTaXUxVE9iWExOZUQzaTdiMWgtcnhRdVBEOXBDbnNENFlHTkZ1Vlk?oc=5",
   "lang": "en",
-  "district": "South Waziristan",
+  "district": "Tank",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
  },
@@ -1184,6 +1214,21 @@
   "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBneHUxZ09jWXlJU3dBQ3B6VENNeW5ralNSeWRHSlo4NDJEdFVzZ0lkc3NGakxaMVFKSVhfWV9pNHJ0QmhHU1FBZQ?oc=5",
   "lang": "en",
   "district": "Lower South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 201398514,
+  "cat": "districts",
+  "title": "Authorities ban gatherings in five districts of KP for 30 days, citing law and order situation",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "15 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE04ZUNvak5VV190ZU5zVnpMWThqSENUNTl5MUZJeFQza1h1Mkd5c2ZJUENRVS0tbnhWVUFBSUlYLVEwcmhVTzlZUg?oc=5",
+  "lang": "en",
+  "district": "Tank",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
  },
@@ -1248,6 +1293,21 @@
   "sourceName": "The Express Tribune"
  },
  {
+  "id": 187710951,
+  "cat": "districts",
+  "title": "Four polio workers abducted in KP’s Tank district",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Pakistan Today",
+  "time": "3 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNEJrWUdWMzhYd1V0TWp3NmRBaklRaTd5STNkbTc3SlA3dllXY2U0M0c0V0NqSzRMOHRzWWdiLUFqejVRUmd2WWZvX3Z6d3d2cFFySDlGZzU4OEw5MmExM1Zjb3liMEpmdmdod2lvVzM1N1pQQ05oUWFsVWFCbFB4cEpoY002cHZybnhUaE9zc0ZYU2xpcHJB?oc=5",
+  "lang": "en",
+  "district": "Tank",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Pakistan Today"
+ },
+ {
   "id": 147957064,
   "cat": "districts",
   "title": "Pakistan Says Its Forces Responded to Afghan Taliban Firing in South Waziristan",
@@ -1276,6 +1336,21 @@
   "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 79485057,
+  "cat": "districts",
+  "title": "Security forces target Afghan Taliban posts after unprovoked firing in South Waziristan: DC",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Geo News",
+  "time": "1 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTTVjOUNtVGxWb05yV29BYTEyMGNsODRBekk3UDctQWMzb0ZDdjZFN2d5SkdPa2ZiNjhrT1hiSEZ1TUdNSXQwVmdoQzAzU09iT0JfYkVmM3Rlbjd3bHNUcFVnYTQ5NWhDMnV3aEo3cjBIR0poNlFOcV9UT0piUm0zcGFETndBa3N5Z21mcWJIX050WC1fb0oyc2hJLVJvbUVBeWdZcVRnOWl0VDR5cmluSVNldkwwd3RMT194d1FmNDFmZw?oc=5",
+  "lang": "en",
+  "district": "South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Geo News"
  },
  {
   "id": 207985137,
@@ -1336,6 +1411,51 @@
   "district": "Lower South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The News Pakistan"
+ },
+ {
+  "id": 235185738,
+  "cat": "districts",
+  "title": "Khyber Pakhtunkhwa in governor’s hands after Centre slaps emergency",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "12 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE41V3MxZFNFbWVPYjY4RURhMGNRaDNYLUpnZ3hOOGl1Rm5ja2RFNnp1SUxKTGZIeHNMRXF5cmNOd080QVF1SFJmbQ?oc=5",
+  "lang": "en",
+  "district": "Tank",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 91723914,
+  "cat": "districts",
+  "title": "ECP director general martyred in K-P’s Tank after gun attack",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "10 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZnRtMVZ3R2t3WThoclNKaEJUa080NW5Ea21CTXJEeW5YaVdMSnlCLXA5OTdfeDd5UG92cjBya2c1cjdfeGZXd0NNeUNpRFR4SXRiTG0wQzBUYXgxQzRVNmNpQ3RnRm9XUGZpSnJxc2NXcVN2d1pPYUtCVTRUYVA1UWV3TDJ4bGswOTJtMldkYnpUU1J3VndLMUhjVF8?oc=5",
+  "lang": "en",
+  "district": "Tank",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 135867059,
+  "cat": "districts",
+  "title": "Section 144 imposed in parts of KP amid security concerns",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dunya News",
+  "time": "4 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSzJ3OERzdGQtYkxzLVRTVlJSM1F1aGQydk1HNm0zVmJVSnNZMmp5Rk9UamxUdldJR0pVaDNDYkdvSHhyMXo0Qkl2Z2pnS1pyRno5WmlTcWdyZUNwNjlUZFl4SU9JbU4wMi14WV9ZNEMtUmhGOEdHZUpPY2V1TkRwM2lYdGlEY1ZnVEVpY0hFMTc4MElGWThZN3RMbkMxUdIBVkFVX3lxTE5DSnlLaE9NbDZ3eWNwWlZnZWVfOGRUWmxBcVBUQm4tLWZMSG5jRWM4aEgtd1NaandUTGt3QTN0ak9TdVBkRG9PNnZGUzlRU09RY0RpQkx3?oc=5",
+  "lang": "en",
+  "district": "Tank",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dunya News"
  },
  {
   "id": 50793399,
