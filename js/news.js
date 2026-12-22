@@ -228,6 +228,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 186002225,
+  "cat": "politics",
+  "title": "’ایران ہتھیار ڈالنا یا معاہدہ کرنا چاہتا ہے‘، صدر ٹرمپ کا اسرائیلی وزیر اعظم سے ملاقات سے قبل دعویٰ",
+  "sum": "ٹرمپ نے ٹروتھ سوشل پر دعویٰ کیا کہ ’ایران بری طرح شکست کھا رہا ہے اور ہتھیار ڈالنے یا کسی معاہدے تک پہنچنے کے لیے بے تاب ہے، لیکن ڈیموکریٹس نے سالانہ دفاعی اختیارات کے قانون کی منظوری روک کر حیران کن طور پر اسے امید کی ایک نئی کرن فراہم کر دی ہے۔‘",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/167d/live/2e80baf0-fe3b-11f1-956f-bf3173795f07.jpg",
+  "body": "ٹرمپ نے ٹروتھ سوشل پر دعویٰ کیا کہ ’ایران بری طرح شکست کھا رہا ہے اور ہتھیار ڈالنے یا کسی معاہدے تک پہنچنے کے لیے بے تاب ہے، لیکن ڈیموکریٹس نے سالانہ دفاعی اختیارات کے قانون کی منظوری روک کر حیران کن طور پر اسے امید کی ایک نئی کرن فراہم کر دی ہے۔‘ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cwlyyn64jkjmt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 163612313,
   "cat": "politics",
   "title": "FIR over deadly Pims fire not filed despite September reminder to interior ministry: health ministry",
@@ -258,19 +273,34 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 186002225,
-  "cat": "politics",
-  "title": "’ایران ہتھیار ڈالنا یا معاہدہ کرنا چاہتا ہے‘، صدر ٹرمپ کا اسرائیلی وزیر اعظم سے ملاقات سے قبل دعویٰ",
-  "sum": "ٹرمپ نے ٹروتھ سوشل پر دعویٰ کیا کہ ’ایران بری طرح شکست کھا رہا ہے اور ہتھیار ڈالنے یا کسی معاہدے تک پہنچنے کے لیے بے تاب ہے، لیکن ڈیموکریٹس نے سالانہ دفاعی اختیارات کے قانون کی منظوری روک کر حیران کن طور پر اسے امید کی ایک نئی کرن فراہم کر دی ہے۔‘",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/167d/live/2e80baf0-fe3b-11f1-956f-bf3173795f07.jpg",
-  "body": "ٹرمپ نے ٹروتھ سوشل پر دعویٰ کیا کہ ’ایران بری طرح شکست کھا رہا ہے اور ہتھیار ڈالنے یا کسی معاہدے تک پہنچنے کے لیے بے تاب ہے، لیکن ڈیموکریٹس نے سالانہ دفاعی اختیارات کے قانون کی منظوری روک کر حیران کن طور پر اسے امید کی ایک نئی کرن فراہم کر دی ہے۔‘ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "23 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cwlyyn64jkjmt?at_medium=RSS&at_campaign=rss",
+  "id": 124510544,
+  "cat": "pakistan",
+  "title": "ہر 10 میں سے 8 پاکستانی غیر رسمی شعبوں سے روزگار کمانے لگے",
+  "sum": "ڈیجیٹل پلیٹ فارمز آمدن کے نئے ذرائع بن گئے، ساڑھے 23 لاکھ افراد ان شعبوں سے وابستہ",
+  "img": "",
+  "body": "ڈیجیٹل پلیٹ فارمز آمدن کے نئے ذرائع بن گئے، ساڑھے 23 لاکھ افراد ان شعبوں سے وابستہ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "22 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850736/8-out-of-every-10-pakistanis-have-begun-earning-their-livelihood-from-the-informal-sector-2850736",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 120596885,
+  "cat": "sindh",
+  "title": "کراچی، تجاوزات آپریشن کے دوران پی اے اور ڈرائیور کو نشانہ بنانے والوں کے خلاف مقدمہ درج",
+  "sum": "ڈپٹی کمشنر کورنگی کے نائب قاصد کی مدعیت میں مقدمہ درج کیا گیا",
+  "img": "",
+  "body": "ڈپٹی کمشنر کورنگی کے نائب قاصد کی مدعیت میں مقدمہ درج کیا گیا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "22 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850735/karachi-case-registered-against-those-who-targeted-pa-and-driver-during-encroachment-operation-2850735",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 22999693,
@@ -468,6 +498,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 38176512,
+  "cat": "pakistan",
+  "title": "Trump, Israel's new leader to test ties in first talks on Iran, Gaza",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Reuters",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Reuters"
+ },
+ {
   "id": 5397225,
   "cat": "pakistan",
   "title": "AI agents seek jobs, reach out to philosophers about machine consciousness",
@@ -543,34 +588,19 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 177389416,
+  "id": 122997383,
   "cat": "pakistan",
-  "title": "US Muslim group calls for hate crime probe into Illinois mosque attack",
-  "sum": "Nationwide incidents targeting Islamic places of worship rose 112% in 2026, advocacy group reports",
+  "title": "Anthropic Issues Heartfelt Apology—to Its Own AI Model",
+  "sum": "",
   "img": "",
-  "body": "Nationwide incidents targeting Islamic places of worship rose 112% in 2026, advocacy group reports |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2646907/us-muslim-group-calls-for-hate-crime-probe-into-illinois-mosque-attack",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Gizmodo",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaENOeC1oNDhLWVZpRVBqZUZYNDFZcVJrU29IUFBVRUdBSktKQzM0M2dUUHUzaHB6VF9vUHJkSGdXWmY5YURwWnBLWWZ4TjFwOXVIaXp5bmFnN2xUZHNaOTdwUk1aVWdxTkxXaGtyYTFzOXU5UDFpaEFlelFUYUpSVmI4bndoOGFnMGdsSTJR?oc=5",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
- },
- {
-  "id": 39627552,
-  "cat": "politics",
-  "title": "Chastened by the US midterms, data centre industry tries to win over wary Americans",
-  "sum": "The US midterm elections signalled political trouble for the data centre industry, with voters backing dozens of local ballot measures to crack down on the sprawling server warehouses. Now, with record investments at stake and the global AI race under way, the industry is trying to win over a hostile American public. In Hermantown, Minnesota, Alphabet’s Google offered a $20 million gift this…",
-  "img": "https://i.dawn.com/large/2026/12/22192235725b5ef.webp",
-  "body": "The US midterm elections signalled political trouble for the data centre industry, with voters backing dozens of local ballot measures to crack down on the sprawling server warehouses. Now, with record investments at stake and the global AI race under way, the industry is trying to win over a hostile American public. In Hermantown, Minnesota, Alphabet’s Google offered a $20 million gift this… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2053039/chastened-by-the-us-midterms-data-centre-industry-tries-to-win-over-wary-americans",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
+  "sourceName": "Gizmodo"
  },
  {
   "id": 236792553,
@@ -768,36 +798,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 236951104,
-  "cat": "pakistan",
-  "title": "بھارت کیلئے پاکستان کے نئے ناظم الامور کو بھارتی ویزا جاری",
-  "sum": "دہلی میں قائم پاکستان ہائی کمیشن۔بھارت کیلئے پاکستان کے نئے ناظم الامور کو بھارت کی جانب سے ویزا جاری کر دیا گیا۔ بھارت میں تعینات...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-22/b_1644231_060900_updates.jpg",
-  "body": "دہلی میں قائم پاکستان ہائی کمیشن۔بھارت کیلئے پاکستان کے نئے ناظم الامور کو بھارت کی جانب سے ویزا جاری کر دیا گیا۔ بھارت میں تعینات... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1644231",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 133428193,
-  "cat": "pakistan",
-  "title": "اسلام آباد میں رواں سال کے دوران جرائم کی شرح میں 32 فیصد کمی",
-  "sum": "وفاقی دارالحکومت اسلام آباد میں سال 2026 کے دوران گزشتہ برس کے مقابلے میں جرائم کی مجموعی شرح میں 32 فیصد کمی ریکارڈ کی گئی ہے۔پولیس کی...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-22/b_1644226_051534_updates.jpg",
-  "body": "وفاقی دارالحکومت اسلام آباد میں سال 2026 کے دوران گزشتہ برس کے مقابلے میں جرائم کی مجموعی شرح میں 32 فیصد کمی ریکارڈ کی گئی ہے۔پولیس کی... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1644226",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
   "id": 102559310,
   "cat": "districts",
   "title": "جنوبی وزیرستان میں نامعلوم ملزمان کا سرکاری اسکول پر بم سے حملہ",
@@ -888,21 +888,6 @@
   "sourceName": "The Nation (Pakistan )"
  },
  {
-  "id": 22167022,
-  "cat": "districts",
-  "title": "Peshawar seals four filling stations over substandard petrol",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Nation (Pakistan )",
-  "time": "21 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSWZxVENIUGtRZmVyaURTYllsM0tHZG8zczV4UW54Y01BZGxtZUVEaTQ2RnlDWDlCMW1zVWdWNWtJU21jUUVQMFZxWEEzWlBheFdyTGhBdVNfMWNqM2dJOFlXOXJUMmx1b1FaejVrOTdkSnNpUVllY3BQZDV3SV8ySVlTbWhxUGM3czVpWktDSnlFSUk5QlpqSA?oc=5",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Nation (Pakistan )"
- },
- {
   "id": 67528608,
   "cat": "districts",
   "title": "DHO directs measures to improve hospitals’ performance in DIKhan",
@@ -914,6 +899,21 @@
   "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb1ZlZ2xVeWQ5RUQ1UlN4VWpvc3hoYXJPWERQZXF3SEZBREJaLWc4akFucllONjNxOTNIbVgydEdBOHAxQlRIVmREeERLZTFfTE9WdlBtbWlSd2FaWUF1QkFFbjlnOHJTRHJuNG4xYXEyQWJzbVJ6NVByZlo2S1hmUENGQjNQMGlhS1VLRTdBTU04N2EwZzFEZERqUQ?oc=5",
   "lang": "en",
   "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Nation (Pakistan )"
+ },
+ {
+  "id": 170325326,
+  "cat": "districts",
+  "title": "Rubina urges PPP Women’s Wing to step up election preparations",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Nation (Pakistan )",
+  "time": "21 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOGc5MFVuTjRrR0l0RWE3TXNGMkM4U1RUOGJNZTQ0S2xhaGF5YWpienp1NXlpYXBDQmhNVldWXzM5WjlBR2cwOEpVZFVSdExEQ2R6cXFray1jdElPQ3A0azlCTm9sQi1WTElZekZXUzg1d203bDhUSHV2djZhUjZYb19RTXFLakxwek0tdVdpYU0xQUF2bDl4WHJ3?oc=5",
+  "lang": "en",
+  "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Nation (Pakistan )"
  },
@@ -946,6 +946,21 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 109650562,
+  "cat": "districts",
+  "title": "Licensable picture: A man fleeing a military offensive in South Waziristan pushes a wheelbarrow of flour sacks at a distribution point for IDPs in Dera Ismail Khan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Reuters Connect",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPWFFnYnkzSTliTjliM280SVZiaklWUm91TGZKR3Q0RmZ3eDJIMVdnbTlwOC1ablpadXhtLXh0eWdfWlFOY2djdkVveW1XTWlrYkRnYlR1WmdvcjBuTkFScG1YblhOTUlCaG00QmJHUVlNZWoxR2oxVXlRX1NKNTlZLTAwV3V3bVpUYjNKc3MzdUUtMG9WNTVWVTNKb2ZoLXJRcHFRb1FYYkVQWW0xYXQyZFp6Y0lpUEZPdWpFQjEzZzVxaTBHQVp4WjFhYnEtSUo4NjJJMkVDNWplWWdUNmdyUkhhUXVCbmNSZWRUM2hKU3ZJNjAzUW92WVdFLU5PRFFNRFNuWU9VSm1Wd0dCaTVET0pRZGhMODVsRDJENXU4YTBLRTA2R3d4TEI3S0ZzYU1MY3hGanZoM2hTcUMzVlhRM3NUcnl1NHRDXzRUdG1HanRwc19mbEhzSXQ5cDNRMEYwUXpRZFZZdTJtLWVBYkdMbERKWHNEVFAxbW9UOVFoMnVXOWFiLUNnTFlDZm5QdWYtejFkd3p5VmpRaFJKN3QtM1RwaG1IQVNFb0lzSllKV0J5RjVLZ2YwUGNsX25pUQ?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Reuters Connect"
  },
  {
   "id": 251016671,
@@ -1006,21 +1021,6 @@
   "district": "North Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 52000827,
-  "cat": "districts",
-  "title": "A man waits for handouts outside a distribution point for internally displaced persons (IDPs) in Dera Ismail Khan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Reuters Connect",
-  "time": "16 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPWk1RTUNUYmpIRTk5VGdCUjNWVGdhMEtZbkZSMktkbGwyX2ticUJ5VGRvOTN6b29HcEFDRG9CdXBSOVNYbHJEc2xMVFA5S05nNGZ1NXdENTVfa0JjcjRsQ1FHbFkxR2w2VE5QQ1hnaF9XMncyUE80SlQzek42d1VzNXpDWi1fLXZMdm1kMGxKNmlCQTFZaUJtbW9oeFdSRWpfMXcwaHh5TmxhZDIyY1ktVEFrLU5vQ2lIbHdnRktoNDhIS25tbWdfZ2FjM3ZCczdVb01xVXlrWkJrQ2tzRDdFYktkd0RuVVJrbEJVR0pVZU4wbDdwVWE1d210SlZrOUgzaWtxV1Z5cmJIVjBDQXZVLWN2WVptdnNZblJDQWJzN0lmNU12cVYxV3R4YUV4MFhLVkszUTFXc3R2Q3c3MGNTQW5vUVMxTVVHYlJWajV6eTItQnlSMzJieWd1RS14QnF1WDJmb1VuNTNwUjlFT3FMLXpobGVMTmNTQ255VlRJMzdLb1ZzYVdoT1Faaml0ZDEzaG5B?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Reuters Connect"
  },
  {
   "id": 209022661,
