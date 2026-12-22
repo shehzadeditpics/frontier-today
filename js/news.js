@@ -48,6 +48,66 @@
   "sourceName": "Geo News"
  },
  {
+  "id": 166272914,
+  "cat": "pakistan",
+  "title": "Pakistan rejects India's 'unilateral' legislative changes on delimitation in occupied Kashmir",
+  "sum": "The Foreign Office (FO) on Tuesday “categorically rejected” recent legislation enacted by New Delhi concerning delimitation and legislative representation in India-occupied Kashmir. In response to a media query, FO Spokesperson Sajjad Haider Khan said Islamabad “categorically rejects the application of the recent Indian constitutional and legislative amendments” regarding IoK. 🔊PR…",
+  "img": "https://i.dawn.com/large/2026/09/180731003ccad1f.webp",
+  "body": "The Foreign Office (FO) on Tuesday “categorically rejected” recent legislation enacted by New Delhi concerning delimitation and legislative representation in India-occupied Kashmir. In response to a media query, FO Spokesperson Sajjad Haider Khan said Islamabad “categorically rejects the application of the recent Indian constitutional and legislative amendments” regarding IoK. 🔊PR… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "22 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2053059/pakistan-rejects-indias-unilateral-legislative-changes-on-delimitation-in-occupied-kashmir",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 113708923,
+  "cat": "punjab",
+  "title": "گنے کی قیمت، شوگرملوں کا معاملہ پنجاب اسمبلی تک جا پہنچا",
+  "sum": "گنے کی قیمت اور شوگر ملوں میں کرشنگ شروع نہ ہونے کا معاملہ پنجاب اسمبلی تک جا پہنچا۔ حکومتی ارکان نے گنے کے مسئلے پر اپوزیشن لیڈر معین...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-22/b_1644259_102016_updates.jpg",
+  "body": "گنے کی قیمت اور شوگر ملوں میں کرشنگ شروع نہ ہونے کا معاملہ پنجاب اسمبلی تک جا پہنچا۔ حکومتی ارکان نے گنے کے مسئلے پر اپوزیشن لیڈر معین... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "22 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1644259",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
+ },
+ {
+  "id": 163612313,
+  "cat": "politics",
+  "title": "FIR over deadly Pims fire not filed despite September reminder to interior ministry: health ministry",
+  "sum": "ISLAMABAD: The health ministry on Tuesday informed the National Assembly that a first information report (FIR) over the deaths of 15 newborns in a fire at the Pakistan Institute of Medical Sciences (Pims) could not be registered even after a reminder to the interior ministry. On Aug 26, a devastating fire occurred in a nursery at the Mother and Child Health Centre at Pims. The fire initially…",
+  "img": "https://i.dawn.com/large/2026/08/2718375913c7b36.webp",
+  "body": "ISLAMABAD: The health ministry on Tuesday informed the National Assembly that a first information report (FIR) over the deaths of 15 newborns in a fire at the Pakistan Institute of Medical Sciences (Pims) could not be registered even after a reminder to the interior ministry. On Aug 26, a devastating fire occurred in a nursery at the Mother and Child Health Centre at Pims. The fire initially… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "22 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2053054/fir-over-deadly-pims-fire-not-filed-despite-september-reminder-to-interior-ministry-health-ministry",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 209974593,
+  "cat": "pakistan",
+  "title": "Govt raises petrol price by Re1 per litre as diesel rate remains unchanged",
+  "sum": "Pakistan fuel prices, 2026 Official ex-depot prices (PKR/litre) — OGRA & Ministry of Energy notifications Petrol (MS-92) Diesel (HSD) Pre-crisis baseline Source: OGRA / Ministry of Energy (Petroleum Division); Dawn.com · .fpw-root { --fpw-navy: #0a2240; --fpw-red: #b5341a; --fpw-grey: #888888; --fpw-border: #e0e0e0; --fpw-bg: #ffffff; --fpw-text: #1a1a1a; --fpw-muted: #666666; --fpw-insight-bg:…",
+  "img": "https://i.dawn.com/large/2026/07/1803022932159df.webp",
+  "body": "Pakistan fuel prices, 2026 Official ex-depot prices (PKR/litre) — OGRA & Ministry of Energy notifications Petrol (MS-92) Diesel (HSD) Pre-crisis baseline Source: OGRA / Ministry of Energy (Petroleum Division); Dawn.com · .fpw-root { --fpw-navy: #0a2240; --fpw-red: #b5341a; --fpw-grey: #888888; --fpw-border: #e0e0e0; --fpw-bg: #ffffff; --fpw-text: #1a1a1a; --fpw-muted: #666666; --fpw-insight-bg:… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "22 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2053052/govt-raises-petrol-price-by-re1-per-litre-as-diesel-rate-remains-unchanged",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
   "id": 22999693,
   "cat": "politics",
   "title": "Constitution lays down procedure for creating new provinces, PPP and JUI-F agree",
@@ -61,6 +121,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 3751475,
+  "cat": "districts",
+  "title": "پشاور ہائی کورٹ برہم، پولیس کا لاپتہ 12 سالہ عمان کی بازیابی کیلئے انعامی رقم کا اعلان",
+  "sum": "پشاور کے علاقے فقیرآباد سے لاپتہ 12 سال کے عمان کی بازیابی کے معاملے میں چیف جسٹس پشاور ہائیکورٹ کی برہمی کے بعد پولیس نے بچے کی...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-22/b_1644253_102643_updates.jpg",
+  "body": "پشاور کے علاقے فقیرآباد سے لاپتہ 12 سال کے عمان کی بازیابی کے معاملے میں چیف جسٹس پشاور ہائیکورٹ کی برہمی کے بعد پولیس نے بچے کی... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "22 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1644253",
+  "lang": "ur",
+  "district": "Peshawar",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
  },
  {
   "id": 79252502,
@@ -78,19 +153,19 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 160834468,
+  "id": 2603139,
   "cat": "punjab",
-  "title": "Senate panel orders end to wheat blockades, warns Punjab-KP dispute threatens Ramazan supplies",
-  "sum": "ISLAMABAD: A Senate committee on Tuesday unanimously agreed to ensure the free movement of wheat and flour between provinces, warning that trucks were being intercepted, mills sealed and consignments seized, raising the risk of a food crisis during Ramazan. The Senate Standing Committee on Inter-Provincial Coordination, chaired by Senator Dilawar Khan, discussed the inter-provincial movement of…",
-  "img": "https://i.dawn.com/large/2026/12/221916582c37416.webp",
-  "body": "ISLAMABAD: A Senate committee on Tuesday unanimously agreed to ensure the free movement of wheat and flour between provinces, warning that trucks were being intercepted, mills sealed and consignments seized, raising the risk of a food crisis during Ramazan. The Senate Standing Committee on Inter-Provincial Coordination, chaired by Senator Dilawar Khan, discussed the inter-provincial movement of… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
+  "title": "اسلام آباد ہائیکورٹ: 300 سے زائد صنعتی اداروں کی درخواستیں خارج، تفصیلی فیصلہ جاری",
+  "sum": "اسلام آباد ہائی کورٹ نے ویڈیو مانیٹرنگ روکنے کے لیے 300 سے زائد صنعتی اداروں کی درخواستیں خارج کرنے کا تفصیلی فیصلہ جاری کردیا۔ صنعتی...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-22/b_1644251_094502_updates.jpg",
+  "body": "اسلام آباد ہائی کورٹ نے ویڈیو مانیٹرنگ روکنے کے لیے 300 سے زائد صنعتی اداروں کی درخواستیں خارج کرنے کا تفصیلی فیصلہ جاری کردیا۔ صنعتی... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
   "time": "22 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2053045/senate-panel-orders-end-to-wheat-blockades-warns-punjab-kp-dispute-threatens-ramazan-supplies",
-  "lang": "en",
+  "sourceUrl": "https://jang.com.pk/news/1644251",
+  "lang": "ur",
   "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
  },
  {
   "id": 5397225,
@@ -303,6 +378,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 186002225,
+  "cat": "pakistan",
+  "title": "63 انڈین شہری روسی فوج میں بھرتی ہونے کے بعد ہلاک ہوئے، شہری ملازمت کی پیشکشن قبول نہ کریں: انڈیا",
+  "sum": "انڈیا کی وزارت خارجہ نے تصدیق کی ہے کہ روسی فوج میں بھرتی ہونے والے 335 انڈین شہریوں میں سے 63 ہلاک ہو چکے ہیں، جبکہ 122 اب بھی روسی فوج کے ساتھ موجود ہیں اور ان کے بارے میں معلومات حاصل کرنے کے لیے روسی حکام سے رابطہ کیا جا رہا ہے۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/868d/live/03de6910-fe12-11f1-946f-6352b676968a.jpg",
+  "body": "انڈیا کی وزارت خارجہ نے تصدیق کی ہے کہ روسی فوج میں بھرتی ہونے والے 335 انڈین شہریوں میں سے 63 ہلاک ہو چکے ہیں، جبکہ 122 اب بھی روسی فوج کے ساتھ موجود ہیں اور ان کے بارے میں معلومات حاصل کرنے کے لیے روسی حکام سے رابطہ کیا جا رہا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "22 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cwlyyn64jkjmt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 109094610,
   "cat": "weather",
   "title": "El Nino to peak in January, then stay strong: UN",
@@ -316,6 +406,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 127534176,
+  "cat": "pakistan",
+  "title": "انڈیا کے زیر انتظام کشمیر میں نئی آئینی ترامیم کا اطلاق مسترد کرتے ہیں: پاکستان",
+  "sum": "پاکستان نے انڈیا کے زیر انتظام جموں و کشمیر میں حلقہ بندیوں اور قانون ساز اداروں میں نمائندگی سے متعلق حالیہ انڈیا کی آئینی و قانونی ترامیم کے اطلاق کو مسترد کرتے ہوئے کہا ہے کہ کوئی یک طرفہ اقدام اس متنازع خطے کی حیثیت تبدیل نہیں کر سکتا۔ دفتر خارجہ کی جانب سے جاری بیان میں انڈیا کی جانب سے جموں و کشمیر میں حلقہ بندیوں اور قانون ساز اداروں میں نمائندگی سے متعلق حالیہ آئینی اور قانونی ترامیم کے…",
+  "img": "https://www.independenturdu.com/sites/default/files/article/main-image/2026/12/22/397797-1827571178.jpg",
+  "body": "پاکستان نے انڈیا کے زیر انتظام جموں و کشمیر میں حلقہ بندیوں اور قانون ساز اداروں میں نمائندگی سے متعلق حالیہ انڈیا کی آئینی و قانونی ترامیم کے اطلاق کو مسترد کرتے ہوئے کہا ہے کہ کوئی یک طرفہ اقدام اس متنازع خطے کی حیثیت تبدیل نہیں کر سکتا۔ دفتر خارجہ کی جانب سے جاری بیان میں انڈیا کی جانب سے جموں و کشمیر میں حلقہ بندیوں اور قانون ساز اداروں میں نمائندگی سے متعلق حالیہ آئینی اور قانونی ترامیم کے… |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: انڈیپنڈنٹ اردو",
+  "time": "22 دسمبر 2026",
+  "sourceUrl": "https://www.independenturdu.com/node/189320",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "انڈیپنڈنٹ اردو"
  },
  {
   "id": 162632,
@@ -408,36 +513,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 12809089,
-  "cat": "punjab",
-  "title": "No one will be allowed to impede national projects, vows army top brass after India-backed Reko Diq attack",
-  "sum": "Chief of Army Staff and Chief of Defence Forces Field Marshal Syed Asim Munir chairs 278th Corps Commanders' Conference at General Headquarters in Rawalpindi on December 22, 2026. — ISPR The military's top leadership has vowed to hold all those responsible for the...",
-  "img": "https://www.geo.tv/assets/uploads/2026-12-22/696101_045657_updates.jpg",
-  "body": "Chief of Army Staff and Chief of Defence Forces Field Marshal Syed Asim Munir chairs 278th Corps Commanders' Conference at General Headquarters in Rawalpindi on December 22, 2026. — ISPR The military's top leadership has vowed to hold all those responsible for the... |Read the full story at the original source →",
-  "author": "ماخذ: Geo News",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://www.geo.tv/latest/696101-no-one-will-be-allowed-to-impede-national-projects-vows-army-top-brass-after-india-backed-reko-diq-attack",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Geo News"
- },
- {
-  "id": 186002225,
-  "cat": "pakistan",
-  "title": "63 انڈین شہری روسی فوج میں بھرتی ہونے کے بعد ہلاک ہوئے، شہری ملازمت کی پیشکشن قبول نہ کریں: انڈیا",
-  "sum": "انڈیا کی وزارت خارجہ نے تصدیق کی ہے کہ روسی فوج میں بھرتی ہونے والے 335 انڈین شہریوں میں سے 63 ہلاک ہو چکے ہیں، جبکہ 122 اب بھی روسی فوج کے ساتھ موجود ہیں اور ان کے بارے میں معلومات حاصل کرنے کے لیے روسی حکام سے رابطہ کیا جا رہا ہے۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/868d/live/03de6910-fe12-11f1-946f-6352b676968a.jpg",
-  "body": "انڈیا کی وزارت خارجہ نے تصدیق کی ہے کہ روسی فوج میں بھرتی ہونے والے 335 انڈین شہریوں میں سے 63 ہلاک ہو چکے ہیں، جبکہ 122 اب بھی روسی فوج کے ساتھ موجود ہیں اور ان کے بارے میں معلومات حاصل کرنے کے لیے روسی حکام سے رابطہ کیا جا رہا ہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cwlyyn64jkjmt?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
- },
- {
   "id": 28935927,
   "cat": "politics",
   "title": "صوبوں پر جو کچھ بھی ہوگا مشاورت سے ہوگا، محسن نقوی",
@@ -511,21 +586,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 107819650,
-  "cat": "pakistan",
-  "title": "China reports first MERS virus cases in over a decade",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Washington Post",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxON3dJZVBCZXNGRzdXVVl1UGdFdUw3bmRwRkV0dWhUbWctak9rMm9iakRrb0RwajdRMlYxZ2x3VFFBaFd6Yk1EdC1IYVVTTXFjSnc3S0J0ZTgxTW9nTC1Dblo2RE4td2ZVRjNvbDlyS3Y2b25URFY5a2ItNzJNNE9wai14MFJIX2JhWGt4N19GcmpHREE4amVRWGIzel9RUQ?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Washington Post"
  },
  {
   "id": 102559310,
@@ -753,51 +813,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 137072291,
-  "cat": "pakistan",
-  "title": "تین سال کی عمر میں جنسی زیادتی کا نشانہ بنایا گیا، جسٹن ٹمبرلیک کا انکشاف",
-  "sum": "جسٹن ٹمبرلیک نے انکشاف کیا کہ میمفس کے ایک بپٹسٹ ڈے کیئر سینٹر میں ایک پادری نے انھیں جنسی زیادتی کا نشانہ بنایا",
-  "img": "",
-  "body": "جسٹن ٹمبرلیک نے انکشاف کیا کہ میمفس کے ایک بپٹسٹ ڈے کیئر سینٹر میں ایک پادری نے انھیں جنسی زیادتی کا نشانہ بنایا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850699/justin-timberlake-reveals-he-was-sexually-abused-at-the-age-of-three-2850699",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 210068801,
-  "cat": "pakistan",
-  "title": "بکنگ منسوخی پر رقم کی واپسی میں تاخیر، آٹو کمپنی پر 20 لاکھ جرمانہ",
-  "sum": "کنزیومر پروٹیکشن کورٹ نے گاڑیوں کی بکنگ منسوخ کرنے کے باوجود رقم کی واپسی میں تاخیر پر آٹو کمپنی پر جرمانہ کردیا",
-  "img": "",
-  "body": "کنزیومر پروٹیکشن کورٹ نے گاڑیوں کی بکنگ منسوخ کرنے کے باوجود رقم کی واپسی میں تاخیر پر آٹو کمپنی پر جرمانہ کردیا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850695/auto-company-fined-rs20-million-for-delaying-refund-after-booking-cancellation-2850695",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 257295177,
-  "cat": "pakistan",
-  "title": "فنگر پرنٹس مدھم پڑنے پر بائیومیٹرک متبادل موجود: نادرا",
-  "sum": "پاکستان میں محنت مزدوری کرنے والے بعض افراد کے لیے انگلیوں کے نشانات مدھم پڑ جانا شناخت کی تصدیق اور مالی معاملات میں رکاوٹ بن رہا ہے۔ تعمیرات، پینٹ، صفائی اور دیگر مشقت طلب کام کرنے والے افراد کو فنگر پرنٹس کی تصدیق نہ ہونے کے باعث بینکوں، سرکاری اداروں اور مالی معاونت کی سہولیات تک رسائی میں دشواری پیش آتی ہے۔ مردان سے تعلق رکھنے والے لال بخش بتاتے ہیں کہ ان کی والدہ کے انگوٹھوں کے نشانات مدھم…",
-  "img": "https://www.independenturdu.com/sites/default/files/article/main-image/2026/12/22/400929-87154785.jpg",
-  "body": "پاکستان میں محنت مزدوری کرنے والے بعض افراد کے لیے انگلیوں کے نشانات مدھم پڑ جانا شناخت کی تصدیق اور مالی معاملات میں رکاوٹ بن رہا ہے۔ تعمیرات، پینٹ، صفائی اور دیگر مشقت طلب کام کرنے والے افراد کو فنگر پرنٹس کی تصدیق نہ ہونے کے باعث بینکوں، سرکاری اداروں اور مالی معاونت کی سہولیات تک رسائی میں دشواری پیش آتی ہے۔ مردان سے تعلق رکھنے والے لال بخش بتاتے ہیں کہ ان کی والدہ کے انگوٹھوں کے نشانات مدھم… |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: انڈیپنڈنٹ اردو",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://www.independenturdu.com/node/189319",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "انڈیپنڈنٹ اردو"
- },
- {
   "id": 106246472,
   "cat": "districts",
   "title": "PESCO to suspend pensions of employees failing to complete physical verification",
@@ -873,21 +888,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 149185960,
-  "cat": "districts",
-  "title": "Registration, data collection of foreigners begin in Peshawar",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Business Recorder",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR1ZBVS1ic2l6MXVMbEMxRFd4am02Y3lSWFk4RGlQVTk4LU1uczlkZllId2ZqRkF2SkZPMm1VUTVzS2VCRzhBQTdjNXppbU1FcF9DQ3RZR1QyZHpGS3A1Y0FoRF9RaFZuZ2MwcHVMMGNGbjZaSm1aOFUtakpZSGQ5RWlfLTJQTjJNdDFoR1JyMkFjRENUc2JFUVA3dDEwN0tzWlHSAVZBVV95cUxNT0FkeVBWUTJkN1BadE9tZDBrNm93SzJRWWVOOGs5ZFVSeWpkLUxuTTRJbnBUSkFtak1kbVZhcnptSTdTSzEwbnlTdDVSdDNHdFhTZ0dSQQ?oc=5",
-  "lang": "en",
-  "district": "Peshawar",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Business Recorder"
- },
- {
   "id": 23831184,
   "cat": "districts",
   "title": "Rs1 billion SIUT hospital project launched in Dera Ismail Khan",
@@ -918,7 +918,7 @@
   "sourceName": "The Nation (Pakistan )"
  },
  {
-  "id": 140407763,
+  "id": 149599578,
   "cat": "districts",
   "title": "Rs1bn SIUT hospital project launched in DI Khan",
   "sum": "",
@@ -926,7 +926,7 @@
   "body": "Read the full story at the original source →",
   "author": "ماخذ: Business Recorder",
   "time": "21 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83MEtYa1A2N3NBTkc2MDBIUWNzdFV6R3c1R3NFOVd4VnN4aExlZzVwblVySTZpaWdvM0VvenYyeFM2N2NodmpWYXlsVExCeXZM0gFWQVVfeXFMTmJYNENWOVh6Q2pqcFE5ek52TUZlZXpjbzdGb1ZKbDNYeWdtM0h1RDl2Rk5ucDhqbkZtZjE0QnR1dHprWXhEZHZoM0FzV25wM2c0NnJ2TUE?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMkpWcWRDWmZTUEhvdHNkNU1ROTdjZnVUMzdCdjBVeFFjMVhLOUh4RFBrdzZEaERnS2JDeWE1aWN5eG9QaElvUjV4enRKVGwwN01pdzVYdWtqVGtETEF1UWVzck83MW4xU05Zdk5CQTBSSlprT3Y1SnBXckxGcHNFYTIzRklKYVh2bjRzZm1OUGvSAVZBVV95cUxOYlg0Q1Y5WHpDampwUTl6TnZNRmVlemNvN0ZvVkpsM1h5Z20zSHVEOXZGTm5wOGpuRm1mMTRCdHV0emtZeERkdmgzQXNXbnAzZzQ2cnZNQQ?oc=5",
   "lang": "en",
   "district": "Dera Ismail Khan",
   "linkText": "Read the full story at the original source →",
@@ -961,21 +961,6 @@
   "district": "North Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Nation (Pakistan )"
- },
- {
-  "id": 179469086,
-  "cat": "districts",
-  "title": "Two Police Officers Killed in Attack on Polio Security Team in Khyber-Pakhtunkhwa's Mohmand District",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: thekabultribune.com",
-  "time": "18 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yZ3BGR0VEQlBndzhyLVY4R2xHM2E1NEV6QXRrY0g0QzM4M1JNSC0yWjZCWmtPU2hXYlFFazhqSUVNUUJlQ0VIMXNHTEZYRHM?oc=5",
-  "lang": "en",
-  "district": "Tank",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "thekabultribune.com"
  },
  {
   "id": 104370549,
@@ -1456,6 +1441,21 @@
   "district": "Tank",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dunya News"
+ },
+ {
+  "id": 132772516,
+  "cat": "districts",
+  "title": "K-P CM Afridi doubles down on PTI's October 4 long march",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "3 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUHdPVlJDdTZmcDBjVk0tWjNFYnNPMlVXSlF6QUhuX3BJTVRlVEVzV0FKU21NbTRDQTJ2a3pkNktjX0s4VWFRT2Jqb1RkcDV3bkt0dk0teXByRXFuMGhaaVl4Uk9SVVVvM2lZM21qaXk4NmQ1S051S1drSXJhZ0JRR3NXRVdCS3FPRXpFZGtFaC1WZm15UU1N?oc=5",
+  "lang": "en",
+  "district": "Tank",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
  },
  {
   "id": 50793399,
