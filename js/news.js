@@ -48,6 +48,36 @@
   "sourceName": "Geo News"
  },
  {
+  "id": 85290170,
+  "cat": "sindh",
+  "title": "بلاول نے مقامی حکومتوں کو بااختیار بنانے کی بحث کا آغاز کیا، مرتضیٰ وہاب",
+  "sum": "فائل فوٹومیئر کراچی اور بلاول بھٹو زرداری کے ترجمان مرتضیٰ وہاب نے کہا ہے کہ بلاول بھٹو زرداری نے مقامی حکومتوں کو بااختیار بنانے کی...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-23/b_1644279_013036_updates.jpg",
+  "body": "فائل فوٹومیئر کراچی اور بلاول بھٹو زرداری کے ترجمان مرتضیٰ وہاب نے کہا ہے کہ بلاول بھٹو زرداری نے مقامی حکومتوں کو بااختیار بنانے کی... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1644279",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
+ },
+ {
+  "id": 157799581,
+  "cat": "sindh",
+  "title": "کراچی، یوم ولادت حضرت علیؓ پر آج جلوس نکالا جائے گا، ٹریفک پلان جاری",
+  "sum": "فائل فوٹویوم ولادت حضرت علی کے موقع پر آج کراچی میں جلوس نکالا جائے گا۔ٹریفک پولیس کے مطابق شام 4 بجے جی پی او سگنل صدر سے محفل شاہ...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-23/b_1644278_012225_updates.jpg",
+  "body": "فائل فوٹویوم ولادت حضرت علی کے موقع پر آج کراچی میں جلوس نکالا جائے گا۔ٹریفک پولیس کے مطابق شام 4 بجے جی پی او سگنل صدر سے محفل شاہ... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1644278",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
+ },
+ {
   "id": 102700707,
   "cat": "pakistan",
   "title": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation",
@@ -61,6 +91,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 202568554,
+  "cat": "pakistan",
+  "title": "پمز اسپتال کی میڈیکل ٹیم کا اڈیالہ جیل میں بانی پی ٹی آئی کا معائنہ",
+  "sum": "فائل فوٹوپمز اسپتال کی میڈیکل ٹیم نے بانی پی ٹی آئی کا اڈیالہ جیل میں معائنہ کیا۔جیل ذرائع کے مطابق ڈاکٹر عمر فاروق نے بانی پی ٹی آئی...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-23/b_1644277_010702_updates.jpg",
+  "body": "فائل فوٹوپمز اسپتال کی میڈیکل ٹیم نے بانی پی ٹی آئی کا اڈیالہ جیل میں معائنہ کیا۔جیل ذرائع کے مطابق ڈاکٹر عمر فاروق نے بانی پی ٹی آئی... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1644277",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
  },
  {
   "id": 166272914,
@@ -243,6 +288,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 186002225,
+  "cat": "politics",
+  "title": "’ایران ہتھیار ڈالنا یا معاہدہ کرنا چاہتا ہے‘، صدر ٹرمپ کا اسرائیلی وزیر اعظم سے ملاقات سے قبل دعویٰ",
+  "sum": "ٹرمپ نے ٹروتھ سوشل پر دعویٰ کیا کہ ’ایران بری طرح شکست کھا رہا ہے اور ہتھیار ڈالنے یا کسی معاہدے تک پہنچنے کے لیے بے تاب ہے، لیکن ڈیموکریٹس نے سالانہ دفاعی اختیارات کے قانون کی منظوری روک کر حیران کن طور پر اسے امید کی ایک نئی کرن فراہم کر دی ہے۔‘",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/167d/live/2e80baf0-fe3b-11f1-956f-bf3173795f07.jpg",
+  "body": "ٹرمپ نے ٹروتھ سوشل پر دعویٰ کیا کہ ’ایران بری طرح شکست کھا رہا ہے اور ہتھیار ڈالنے یا کسی معاہدے تک پہنچنے کے لیے بے تاب ہے، لیکن ڈیموکریٹس نے سالانہ دفاعی اختیارات کے قانون کی منظوری روک کر حیران کن طور پر اسے امید کی ایک نئی کرن فراہم کر دی ہے۔‘ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cwlyyn64jkjmt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 79252502,
   "cat": "politics",
   "title": "Pakistan, Oman reaffirm commitment to continuing mediation efforts amid regional conflict",
@@ -256,6 +316,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 72855004,
+  "cat": "pakistan",
+  "title": "اسکاٹ لینڈ: ساحل پر ریت سے انسانی جبڑا برآمد، وائکنگ دور سے تعلق کا شبہ",
+  "sum": "66 سالہ ریٹائرڈ ٹیچر نے یہ دریافت ساحل پر چہل قدمی کے دوران کی",
+  "img": "",
+  "body": "66 سالہ ریٹائرڈ ٹیچر نے یہ دریافت ساحل پر چہل قدمی کے دوران کی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "22 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850724/human-jawbone-on-scottish-beach-2850724",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 2603139,
@@ -303,21 +378,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 186002225,
-  "cat": "politics",
-  "title": "’ایران ہتھیار ڈالنا یا معاہدہ کرنا چاہتا ہے‘، صدر ٹرمپ کا اسرائیلی وزیر اعظم سے ملاقات سے قبل دعویٰ",
-  "sum": "ٹرمپ نے ٹروتھ سوشل پر دعویٰ کیا کہ ’ایران بری طرح شکست کھا رہا ہے اور ہتھیار ڈالنے یا کسی معاہدے تک پہنچنے کے لیے بے تاب ہے، لیکن ڈیموکریٹس نے سالانہ دفاعی اختیارات کے قانون کی منظوری روک کر حیران کن طور پر اسے امید کی ایک نئی کرن فراہم کر دی ہے۔‘",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/167d/live/2e80baf0-fe3b-11f1-956f-bf3173795f07.jpg",
-  "body": "ٹرمپ نے ٹروتھ سوشل پر دعویٰ کیا کہ ’ایران بری طرح شکست کھا رہا ہے اور ہتھیار ڈالنے یا کسی معاہدے تک پہنچنے کے لیے بے تاب ہے، لیکن ڈیموکریٹس نے سالانہ دفاعی اختیارات کے قانون کی منظوری روک کر حیران کن طور پر اسے امید کی ایک نئی کرن فراہم کر دی ہے۔‘ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "23 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cwlyyn64jkjmt?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
- },
- {
   "id": 146486979,
   "cat": "politics",
   "title": "Israeli forces arrest dozens in raid at West Bank refugee camp, dismantle settler outpost",
@@ -331,6 +391,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 177389416,
+  "cat": "pakistan",
+  "title": "US Muslim group calls for hate crime probe into Illinois mosque attack",
+  "sum": "Nationwide incidents targeting Islamic places of worship rose 112% in 2026, advocacy group reports",
+  "img": "",
+  "body": "Nationwide incidents targeting Islamic places of worship rose 112% in 2026, advocacy group reports |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "22 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2646907/us-muslim-group-calls-for-hate-crime-probe-into-illinois-mosque-attack",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
  },
  {
   "id": 39627552,
@@ -378,6 +453,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 244070141,
+  "cat": "pakistan",
+  "title": "Oil prices up more than 3% on escalating Middle East attacks",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Reuters",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Reuters"
+ },
+ {
   "id": 197821992,
   "cat": "pakistan",
   "title": "عظیم فٹبالر میراڈونا کی موت کا معاملہ، ذاتی معالج کو 10 سال قید",
@@ -393,21 +483,6 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 224847724,
-  "cat": "weather",
-  "title": "Pakistan, Brunei agree to deepen cooperation in fight against drug trafficking",
-  "sum": "ISLAMABAD: Pakistan and Brunei Darussalam on Tuesday agreed to expand cooperation in security, cybercrime, organised and transnational crime, counterterrorism, police training and mutual legal assistance. The understanding was reached during a meeting in Islamabad between Interior Minister Mohsin Naqvi and Brunei’s Minister for Security and Law Haji Sufian bin Haji Sabtu. Delegation-level talks…",
-  "img": "https://i.dawn.com/large/2026/12/22182148c3859c8.webp",
-  "body": "ISLAMABAD: Pakistan and Brunei Darussalam on Tuesday agreed to expand cooperation in security, cybercrime, organised and transnational crime, counterterrorism, police training and mutual legal assistance. The understanding was reached during a meeting in Islamabad between Interior Minister Mohsin Naqvi and Brunei’s Minister for Security and Law Haji Sufian bin Haji Sabtu. Delegation-level talks… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2053029/pakistan-brunei-agree-to-deepen-cooperation-in-fight-against-drug-trafficking",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 149374726,
   "cat": "pakistan",
   "title": "امریکا: چار سالہ بچے پر دو روز تک تشدد کرنے والی خاتون ٹیچر",
@@ -421,21 +496,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 153799508,
-  "cat": "sports",
-  "title": "PSL 2027: Steve Smith signs three-year deal with Multan Sultans",
-  "sum": "Former Australia captain Steve Smith has agreed to a three-year contract with Multan Sultans for the 2027, 2028 and 2029 seasons of the HBL Pakistan Super League (PSL), Australian media reported on Tuesday. The deal is reportedly worth $2.93 million in total, with Smith set to earn approximately $975,000 per season. Smith represented the Sultans in the PSL 11, emerging as one of the franchise’s…",
-  "img": "https://i.dawn.com/large/2025/01/291421515fef510.jpg",
-  "body": "Former Australia captain Steve Smith has agreed to a three-year contract with Multan Sultans for the 2027, 2028 and 2029 seasons of the HBL Pakistan Super League (PSL), Australian media reported on Tuesday. The deal is reportedly worth $2.93 million in total, with Smith set to earn approximately $975,000 per season. Smith represented the Sultans in the PSL 11, emerging as one of the franchise’s… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2053035/psl-2027-steve-smith-signs-three-year-deal-with-multan-sultans",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 160975661,
@@ -648,6 +708,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 106178238,
+  "cat": "pakistan",
+  "title": "حکومت نے پیٹرول کی قیمت میں ایک دفعہ پھر اضافہ کردیا",
+  "sum": "اوگرا نے پیٹرولیم مصنوعات کی نئی قیمتوں کا نوٹیفکیشن جاری کردیا، جس کا اطلاق23 دسمبر کے لیے ہوگا",
+  "img": "",
+  "body": "اوگرا نے پیٹرولیم مصنوعات کی نئی قیمتوں کا نوٹیفکیشن جاری کردیا، جس کا اطلاق23 دسمبر کے لیے ہوگا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "22 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850711/petrol-price-hike-2850711",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
   "id": 28935927,
   "cat": "politics",
   "title": "صوبوں پر جو کچھ بھی ہوگا مشاورت سے ہوگا، محسن نقوی",
@@ -723,21 +798,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 96553954,
-  "cat": "sindh",
-  "title": "کراچی کو کئی مسائل درپیش، ٹریفک سب سے بڑا مسئلہ ہے، آئی جی سندھ",
-  "sum": "امن و امان کی بحالی کے ساتھ ساتھ ٹریفک کے مسائل سے نمٹنے کے لیے بھی کوشاں ہیں، جاوید عالم اوڈھو",
-  "img": "",
-  "body": "امن و امان کی بحالی کے ساتھ ساتھ ٹریفک کے مسائل سے نمٹنے کے لیے بھی کوشاں ہیں، جاوید عالم اوڈھو |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850708/karachi-faces-alot-of-issues-ig-sindh-2850708",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
   "id": 102559310,
   "cat": "districts",
   "title": "جنوبی وزیرستان میں نامعلوم ملزمان کا سرکاری اسکول پر بم سے حملہ",
@@ -751,66 +811,6 @@
   "district": "South Waziristan",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 152545967,
-  "cat": "sindh",
-  "title": "کراچی میں سرکاری پلاٹ پر قبضہ چھڑوانے کیلیے آپریشن کے دوران مشتعل افراد کی ہنگامہ آرائی",
-  "sum": "مشتعل افراد نے ہنگامہ آرائی کرتے ہوئے پولیس اور انسداد تجاوزات کے عملے پر پتھراؤ کیا",
-  "img": "",
-  "body": "مشتعل افراد نے ہنگامہ آرائی کرتے ہوئے پولیس اور انسداد تجاوزات کے عملے پر پتھراؤ کیا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850706/karachi-hangama-arrai-bufferzone-operation-2850706",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 9774814,
-  "cat": "pakistan",
-  "title": "برطانیہ ورک ویزا فراڈ کا شکار شہری کو 36 لاکھ روپے واپس مل گئے",
-  "sum": "ملزمہ صفیہ واجد نے شکایت کنندہ رئیس مسعود سے برطانیہ کا ورک ویزا فراہم کرنے کے نام پر رقم وصول کی تھی",
-  "img": "",
-  "body": "ملزمہ صفیہ واجد نے شکایت کنندہ رئیس مسعود سے برطانیہ کا ورک ویزا فراہم کرنے کے نام پر رقم وصول کی تھی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850704/a-citizen-who-fell-victim-to-a-uk-work-visa-scam-has-recovered-36-million-rupees-2850704",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 185382834,
-  "cat": "weather",
-  "title": "استور: 5 روز سے برفباری جاری، شہری گھروں میں محصور",
-  "sum": "— فائل فوٹوملک کے بالائی علاقوں میں برف باری اور سردی کی شدت برقرار ہے۔استور میں 5 روز سے جاری برف باری سے شہری گھروں میں محصور ہو...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-22/b_1644204_031434_updates.jpg",
-  "body": "— فائل فوٹوملک کے بالائی علاقوں میں برف باری اور سردی کی شدت برقرار ہے۔استور میں 5 روز سے جاری برف باری سے شہری گھروں میں محصور ہو... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1644204",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 11105954,
-  "cat": "punjab",
-  "title": "منڈی بہاءالدین: پولیس وین کی ٹکر، موٹر سائیکل سوار میاں بیوی جاں بحق",
-  "sum": "—فائل فوٹوپنجاب کے شہر منڈی بہاءالدین میں پولیس وین کی ٹکر سے موٹر سائیکل سوار میاں بیوی جاں بحق ہو گئے۔ریسکیو حکام کے مطابق حادثہ...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-22/b_1644215_033700_updates.jpg",
-  "body": "—فائل فوٹوپنجاب کے شہر منڈی بہاءالدین میں پولیس وین کی ٹکر سے موٹر سائیکل سوار میاں بیوی جاں بحق ہو گئے۔ریسکیو حکام کے مطابق حادثہ... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1644215",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
  },
  {
   "id": 106246472,
@@ -873,21 +873,6 @@
   "sourceName": "The Nation (Pakistan )"
  },
  {
-  "id": 240851229,
-  "cat": "districts",
-  "title": "بلوچستان میں ٹرین سروس آج مہینے میں پانچویں بار معطل",
-  "sum": "بلوچستان میں ٹرین سروس آج مہینے میں پانچویں بار معطل کردی گئی۔پشاور جانے والی جعفر ایکسپریس منسوخ، پشاور سے کوئٹہ آنے والی جعفر...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-22/b_1643991_022302_updates.jpg",
-  "body": "بلوچستان میں ٹرین سروس آج مہینے میں پانچویں بار معطل کردی گئی۔پشاور جانے والی جعفر ایکسپریس منسوخ، پشاور سے کوئٹہ آنے والی جعفر... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1643991",
-  "lang": "ur",
-  "district": "Peshawar",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
   "id": 23831184,
   "cat": "districts",
   "title": "Rs1 billion SIUT hospital project launched in Dera Ismail Khan",
@@ -899,6 +884,21 @@
   "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWF9hdHYzQ3JVWUFLR0doQmZEZTZPak4yUjhWOUJ5c3hQeGpqQVJudlJMMjlxS09yQ1NuTzlDeHF3SE5oQ3NmdVQ2eVJNdFIyOFpSdnAwZFZSSE8tT1ptdFUzYTBFYkVHQnE2VzFkaHpReTlvTnoydGQ0NEw4S0dZYU5iSmc1Yy1hUUNEcWZPdWp3TDlxSV9QMTM0VzBHUQ?oc=5",
   "lang": "en",
   "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Nation (Pakistan )"
+ },
+ {
+  "id": 55200658,
+  "cat": "districts",
+  "title": "KP launches app to monitor Peshawar water supply and complaints",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Nation (Pakistan )",
+  "time": "21 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd0JNaFdsZjR4ZHh0OTJDR2h4dzNzM1lWRzlneWtyM0tNTzlzX19EeU1HcUI2LUV4a3B3VGZ2TEhqQXh2d3hfSFQ2QTAwNUhKRmtWM2lGQ184NEZSZkxDdXFoRHExV3pvM0F0V203MmZTNmc0UGF0anAtdHpmYWxZUWcwM0tRS2kyc3kwS1VrenJSTVc3dlpiYldn?oc=5",
+  "lang": "en",
+  "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Nation (Pakistan )"
  },
@@ -946,6 +946,21 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 109650562,
+  "cat": "districts",
+  "title": "Licensable picture: A man fleeing a military offensive in South Waziristan pushes a wheelbarrow of flour sacks at a distribution point for IDPs in Dera Ismail Khan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Reuters Connect",
+  "time": "19 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPWFFnYnkzSTliTjliM280SVZiaklWUm91TGZKR3Q0RmZ3eDJIMVdnbTlwOC1ablpadXhtLXh0eWdfWlFOY2djdkVveW1XTWlrYkRnYlR1WmdvcjBuTkFScG1YblhOTUlCaG00QmJHUVlNZWoxR2oxVXlRX1NKNTlZLTAwV3V3bVpUYjNKc3MzdUUtMG9WNTVWVTNKb2ZoLXJRcHFRb1FYYkVQWW0xYXQyZFp6Y0lpUEZPdWpFQjEzZzVxaTBHQVp4WjFhYnEtSUo4NjJJMkVDNWplWWdUNmdyUkhhUXVCbmNSZWRUM2hKU3ZJNjAzUW92WVdFLU5PRFFNRFNuWU9VSm1Wd0dCaTVET0pRZGhMODVsRDJENXU4YTBLRTA2R3d4TEI3S0ZzYU1MY3hGanZoM2hTcUMzVlhRM3NUcnl1NHRDXzRUdG1HanRwc19mbEhzSXQ5cDNRMEYwUXpRZFZZdTJtLWVBYkdMbERKWHNEVFAxbW9UOVFoMnVXOWFiLUNnTFlDZm5QdWYtejFkd3p5VmpRaFJKN3QtM1RwaG1IQVNFb0lzSllKV0J5RjVLZ2YwUGNsX25pUQ?oc=5",
+  "lang": "en",
+  "district": "South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Reuters Connect"
  },
  {
   "id": 251016671,
@@ -1336,21 +1351,6 @@
   "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "thekabultribune.com"
- },
- {
-  "id": 93046681,
-  "cat": "districts",
-  "title": "Security forces respond to unprovoked firing from Afghan border posts: DC South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "1 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWZXa1FpX2ZjUDE3Y2hiS2ZYMEtoTE1hSHNDeGR6dE03Y0FXbklwQ2JHZVRCeUhqQUFobWUxeUhqQ0lXVmJLdTJ4eW93ZnQyNXhYc3ZWbzA0UE1yajJxNnY2TEVjTy04ZUd3Z1NiZlFmY0RORWpBWm1tVVMzbkFTeTBZQ0FNTTd0YTNFa2FUMUxNc2tTQ1RfczYzelZIS2tYMjQxb1A3MGZlbU5tU2tHSFA5c2ltdw?oc=5",
-  "lang": "en",
-  "district": "South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
  },
  {
   "id": 207985137,
