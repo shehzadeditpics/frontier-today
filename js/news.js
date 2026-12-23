@@ -2,6 +2,22 @@
 (function () {
   window.NEWS = [
  {
+  "id": 27898219,
+  "cat": "breaking",
+  "title": "Reko Diq questions",
+  "sum": "THE state has once again pointed to “cross-border transnational linkages” in the attack on the Reko Diq mining site earlier this month. While investigations are ongoing, both the ISPR chief and the foreign secretary told journalists on Monday that they had “concrete evidence of Indian involvement and the use of Afghan territory for planning and facilitating this callous terrorist act”.…",
+  "img": "https://i.dawn.com/large/2026/12/220751208d6464d.webp",
+  "body": "THE state has once again pointed to “cross-border transnational linkages” in the attack on the Reko Diq mining site earlier this month. While investigations are ongoing, both the ISPR chief and the foreign secretary told journalists on Monday that they had “concrete evidence of Indian involvement and the use of Afghan territory for planning and facilitating this callous terrorist act”.… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2053181/reko-diq-questions",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn",
+  "hero": true
+ },
+ {
   "id": 259933715,
   "cat": "breaking",
   "title": "Iran blames US, vows ‘revenge’ over killings in Iraq",
@@ -14,8 +30,7 @@
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn",
-  "hero": true
+  "sourceName": "Dawn"
  },
  {
   "id": 66675887,
@@ -33,19 +48,49 @@
   "sourceName": "Geo News"
  },
  {
-  "id": 185419175,
-  "cat": "breaking",
-  "title": "Oil Holds Surge as Pick-Up in Vessel Attacks Endangers Supplies",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Bloomberg.com",
+  "id": 208731951,
+  "cat": "weather",
+  "title": "Failures all around",
+  "sum": "THE unceremonious end to COP31 signals dark days ahead for our planet. The UN’s Emissions Gap Report 2026 states that crossing the long-term 1.5°C mark within the next few years is now unavoidable. In South Asia, higher temperatures accelerate glacier melt in the Hindu Kush and Himalaya mountain ranges, which feed major river systems relied on by roughly two billion people. We have already seen…",
+  "img": "https://i.dawn.com/large/2026/10/160736291b4209e.webp",
+  "body": "THE unceremonious end to COP31 signals dark days ahead for our planet. The UN’s Emissions Gap Report 2026 states that crossing the long-term 1.5°C mark within the next few years is now unavoidable. In South Asia, higher temperatures accelerate glacier melt in the Hindu Kush and Himalaya mountain ranges, which feed major river systems relied on by roughly two billion people. We have already seen… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
   "time": "23 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRlZWdnl1dXhXRjNEbHlfNVAwcnN2TGFJY3dVUF9LNlJxTENjQkZjNjI1eFNsTFdLMTBEaGdWTm9SLURSLXZOQ1lvSC1xUEJ6aXUwd3dvLXR3RGhzZmYyLXVOTV9SQ3NnMDRLMTRQbjB3elBTZjN5dXFDQW84M0dpOWp6Wmt1NGpKcWQzY0M3WnV5TUMxM3JHc0JhdmItdw?oc=5",
+  "sourceUrl": "https://www.dawn.com/news/2053192/failures-all-around",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Bloomberg.com"
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 88773049,
+  "cat": "kpk",
+  "title": "Pakistan risks losing $2.8bn in EU exports without GSP+: FPCCI",
+  "sum": "• Textiles, clothing account for 95pc of projected losses • FBR to start upgrading faceless customs system in January KARACHI: Federation of Pakistan Chambers of Commerce and Industry (FPCCI) President Atif Ikram Sheikh has warned that Pakistan could lose about $2.8 billion a year in exports to the European Union if its GSP+ status is replaced by the EU’s standard GSP arrangement. Citing a new…",
+  "img": "https://i.dawn.com/large/2026/08/0607280213994aa.webp",
+  "body": "• Textiles, clothing account for 95pc of projected losses • FBR to start upgrading faceless customs system in January KARACHI: Federation of Pakistan Chambers of Commerce and Industry (FPCCI) President Atif Ikram Sheikh has warned that Pakistan could lose about $2.8 billion a year in exports to the European Union if its GSP+ status is replaced by the EU’s standard GSP arrangement. Citing a new… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2053161/pakistan-risks-losing-28bn-in-eu-exports-without-gsp-fpcci",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 153023453,
+  "cat": "pakistan",
+  "title": "A year not to remember",
+  "sum": "THE year 2026 was not one worth remembering for anything positive, at home or abroad. The country remains unstable, while the world is still reckoning with the fallout of unending wars. What the new year holds remains uncertain, and the challenges facing both Pakistan and the world are more daunting than perhaps at any time in recent history. Pakistan today is a more deeply divided country,…",
+  "img": "https://i.dawn.com/large/2023/04/19085329f4eec05.jpg",
+  "body": "THE year 2026 was not one worth remembering for anything positive, at home or abroad. The country remains unstable, while the world is still reckoning with the fallout of unending wars. What the new year holds remains uncertain, and the challenges facing both Pakistan and the world are more daunting than perhaps at any time in recent history. Pakistan today is a more deeply divided country,… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2053193/a-year-not-to-remember",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  },
  {
   "id": 49702027,
@@ -57,21 +102,6 @@
   "author": "ماخذ: Dawn",
   "time": "23 دسمبر 2026",
   "sourceUrl": "https://www.dawn.com/news/2053151/ihc-issues-notice-to-capital-development-authority-over-sealing-of-fazls-home",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 245801817,
-  "cat": "pakistan",
-  "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
-  "sum": "",
-  "img": "https://i.dawn.com/large/2026/12/23082424c2f93bf.webp",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "23 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2053202/clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
@@ -121,6 +151,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
+ },
+ {
+  "id": 138794856,
+  "cat": "politics",
+  "title": "PTI floats nationalising sugar mills if crisis unsolvable",
+  "sum": "ISLAMABAD: The opposition PTI on Tuesday suggested that the government nationalise sugar mills if it cannot resolve the industry’s issues as farmers continue to protest over ‘insufficient’ support price. The party also demanded that the government fix the minimum support price of sugarcane at Rs500 per maund, accusing it of protecting the interests of sugar mill owners at the expense of farmers…",
+  "img": "https://i.dawn.com/large/2025/11/29074033f85c5e3.webp",
+  "body": "ISLAMABAD: The opposition PTI on Tuesday suggested that the government nationalise sugar mills if it cannot resolve the industry’s issues as farmers continue to protest over ‘insufficient’ support price. The party also demanded that the government fix the minimum support price of sugarcane at Rs500 per maund, accusing it of protecting the interests of sugar mill owners at the expense of farmers… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2053150/pti-floats-nationalising-sugar-mills-if-crisis-unsolvable",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  },
  {
   "id": 77376802,
@@ -183,12 +228,42 @@
   "sourceName": "BBC اردو"
  },
  {
+  "id": 121745710,
+  "cat": "pakistan",
+  "title": "کلنٹ ایسٹ وڈ کی وفات: سات دہائیوں تک ہالی وڈ پر راج کرنے والے اداکار کی کہانی",
+  "sum": "کلنٹ ایسٹ ووڈ کا فلمی کریئر سات دہائیوں پر محیط تھا۔ انھوں نے سنہ 1955 میں پہلی بار کسی فلم میں ایسا کردار ادا کیا جس کے لیے ان کا نام فلم کے کریڈٹس میں شامل کیا گیا تھا۔ وہ 90 برس کی عمر کے بعد بھی فلموں میں اداکاری اور ہدایت کاری کرتے رہے۔",
+  "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0f87/live/33f08e50-fe83-11f1-b76c-37a68234538f.jpg",
+  "body": "کلنٹ ایسٹ ووڈ کا فلمی کریئر سات دہائیوں پر محیط تھا۔ انھوں نے سنہ 1955 میں پہلی بار کسی فلم میں ایسا کردار ادا کیا جس کے لیے ان کا نام فلم کے کریڈٹس میں شامل کیا گیا تھا۔ وہ 90 برس کی عمر کے بعد بھی فلموں میں اداکاری اور ہدایت کاری کرتے رہے۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.com/urdu/articles/cq8jj7kvl442o?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
+  "id": 172905682,
+  "cat": "pakistan",
+  "title": "اسلام آباد کی سڑکوں سے امریکہ تک: ’جرنی‘ کے نئے گھر تک کا سفر",
+  "sum": "اسلام آباد میں ایک پاکستانی نژاد امریکی شہری کے خاندان کی مدد کرنے والی لاوارث ’جرنی‘ آج امریکہ میں اپنے نئے گھر کی مقبول رکن ہے، جبکہ اس کی کہانی نے پاکستان میں دیگر لاوارث اور بے گھر کتوں کی دیکھ بھال اور انہیں گود لینے کی مہم کو جنم دیا ہے۔ اسلام آباد کی ایک سرد رات میں تقریباً تین سال قبل سڑکوں پر گھومنے والے ایک عام کتے نے اجنبی افراد کے ایک گروپ کو دوسرے کتوں کے حملے سے بچانے کی کوشش کی۔ اس…",
+  "img": "https://www.independenturdu.com/sites/default/files/thumbnails/image/11_14.jpg",
+  "body": "اسلام آباد میں ایک پاکستانی نژاد امریکی شہری کے خاندان کی مدد کرنے والی لاوارث ’جرنی‘ آج امریکہ میں اپنے نئے گھر کی مقبول رکن ہے، جبکہ اس کی کہانی نے پاکستان میں دیگر لاوارث اور بے گھر کتوں کی دیکھ بھال اور انہیں گود لینے کی مہم کو جنم دیا ہے۔ اسلام آباد کی ایک سرد رات میں تقریباً تین سال قبل سڑکوں پر گھومنے والے ایک عام کتے نے اجنبی افراد کے ایک گروپ کو دوسرے کتوں کے حملے سے بچانے کی کوشش کی۔ اس… |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: انڈیپنڈنٹ اردو",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://www.independenturdu.com/node/189315",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "انڈیپنڈنٹ اردو"
+ },
+ {
   "id": 104039476,
   "cat": "pakistan",
   "title": "پکتیکا میں پاکستانی بمباری سے 12 افراد کی موت: افغان طالبان",
-  "sum": "افغان طالبان حکومت کے نائب ترجمان حمد اللہ فطرت نے بدھ کو کہا ہے کہ پاکستان نے صوبہ پکتیکا میں تین گھروں پر بمباری کی، جس کے نتیجے میں خواتین اور بچوں سمیت 12 افراد جان سے چلے گئے۔ حمد اللہ فطرت نے ایکس پر اپنے پیغام میں بتایا کہ یہ بمباری پکتیکا کے ضلع برمل کے علاقے ڈنگر لگد میں کی گئی، جس کے نتیجے میں ’تقریباً 20 دیگر افراد بھی زخمی ہوئے، جن میں بھی زیادہ تر خواتین اور بچے ہیں۔‘ انہوں نے اس…",
+  "sum": "افغان طالبان حکومت کے نائب ترجمان حمد اللہ فطرت نے بدھ کو کہا ہے کہ پاکستان نے صوبہ پکتیکا میں تین مکانات پر بمباری کی، جس کے نتیجے میں خواتین اور بچوں سمیت 12 افراد جان سے چلے گئے۔ حمد اللہ فطرت نے ایکس پر اپنے پیغام میں بتایا کہ یہ بمباری پکتیکا کے ضلع برمل کے علاقے ڈنگر لگڈ میں کی گئی، جس کے نتیجے میں ’تقریباً 20 دیگر افراد بھی زخمی ہوئے، جن میں بھی زیادہ تر خواتین اور بچے ہیں۔‘ انہوں نے اس…",
   "img": "https://www.independenturdu.com/sites/default/files/Screenshot%202026-12-23%20082942.jpg",
-  "body": "افغان طالبان حکومت کے نائب ترجمان حمد اللہ فطرت نے بدھ کو کہا ہے کہ پاکستان نے صوبہ پکتیکا میں تین گھروں پر بمباری کی، جس کے نتیجے میں خواتین اور بچوں سمیت 12 افراد جان سے چلے گئے۔ حمد اللہ فطرت نے ایکس پر اپنے پیغام میں بتایا کہ یہ بمباری پکتیکا کے ضلع برمل کے علاقے ڈنگر لگد میں کی گئی، جس کے نتیجے میں ’تقریباً 20 دیگر افراد بھی زخمی ہوئے، جن میں بھی زیادہ تر خواتین اور بچے ہیں۔‘ انہوں نے اس… |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "body": "افغان طالبان حکومت کے نائب ترجمان حمد اللہ فطرت نے بدھ کو کہا ہے کہ پاکستان نے صوبہ پکتیکا میں تین مکانات پر بمباری کی، جس کے نتیجے میں خواتین اور بچوں سمیت 12 افراد جان سے چلے گئے۔ حمد اللہ فطرت نے ایکس پر اپنے پیغام میں بتایا کہ یہ بمباری پکتیکا کے ضلع برمل کے علاقے ڈنگر لگڈ میں کی گئی، جس کے نتیجے میں ’تقریباً 20 دیگر افراد بھی زخمی ہوئے، جن میں بھی زیادہ تر خواتین اور بچے ہیں۔‘ انہوں نے اس… |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "author": "ماخذ: انڈیپنڈنٹ اردو",
   "time": "23 دسمبر 2026",
   "sourceUrl": "https://www.independenturdu.com/node/189321",
@@ -196,6 +271,36 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "انڈیپنڈنٹ اردو"
+ },
+ {
+  "id": 122374071,
+  "cat": "pakistan",
+  "title": "Key government bodies shut down online services over Christmas amid Australia’s cyber-attack crisis",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Guardian",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMHp0M0NXdXB5UkQzQVRPaU5lZE9PWkczZFZJWC1pVzlCY3ZOU0R4bVVrdjYwVmVxaVJZNVJfUHQ1d1RfTHRaOU03aF9rYnlMQkRCMjVhR1didDRhMEZzWk5wU0plSDZWMkRLNktET3lsblRyaFRFNmp1TFowVm1wb3QySUlIajlKSlJaWmNua3d6WVhqYVJ6NWpCY1lNdzUyMW9QMXU3OWxOeE56XzhVYldWNTNTSkhLTEhuYWdMQ0EtM2tPdHFkbEJ3UUlPazJESUNoN2tZNHk5TWR6UkJRUGtjckhqS2YtMm1XeUdvRVZyTnVaN2c?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Guardian"
+ },
+ {
+  "id": 238194875,
+  "cat": "politics",
+  "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Al Jazeera",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdGk4aDctaEhlMGJCbHEzc1J1UDgyU2R3THNFY1ZzRnBySkxva2FJSHI1U3ZEczZTUUNHU0NXVTk3akZDb1FwdzlDS1EtWW9naUtsV3FocG1yRmVRY1ZBWXJWV1AwUnNFcGxGV3pMZVNVNUYtdGNWVTJTdUh0ZEJVU1BmS0VUcHdoUjE4R2I5dlpmU2RsUEZ4aVNNM1F3dURIMHV2NkJBdWVQMWRqaHfSAbMBQVVfeXFMTUFuT3ltb1MtX2dQNHduYnhfS2dkVVBiYUFJTXFLcTZScUZXY3Q5bVY3RzFoXzFLYks3ZHBpeHBwZ2JYb1NJTVE5UzBDb05JekJER093bk9CZ3prTXplY01mZk1hcFZUUWluTDN0WGVzcEd0X2tKV3IxVHhZWDZmM3Q3VHQxeDhYcUw3cG04QXhkWWZvLUxlMU5wc3NNTWk1R1ZObDZHNWk2b1FJRlBHaEF5ZGM?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Al Jazeera"
  },
  {
   "id": 117347295,
@@ -273,21 +378,6 @@
   "sourceName": "Express Tribune"
  },
  {
-  "id": 122374071,
-  "cat": "pakistan",
-  "title": "Several government bodies shut down online services over Christmas break amid Australia’s cyber-attack crisis",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Guardian",
-  "time": "23 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMHp0M0NXdXB5UkQzQVRPaU5lZE9PWkczZFZJWC1pVzlCY3ZOU0R4bVVrdjYwVmVxaVJZNVJfUHQ1d1RfTHRaOU03aF9rYnlMQkRCMjVhR1didDRhMEZzWk5wU0plSDZWMkRLNktET3lsblRyaFRFNmp1TFowVm1wb3QySUlIajlKSlJaWmNua3d6WVhqYVJ6NWpCY1lNdzUyMW9QMXU3OWxOeE56XzhVYldWNTNTSkhLTEhuYWdMQ0EtM2tPdHFkbEJ3UUlPazJESUNoN2tZNHk5TWR6UkJRUGtjckhqS2YtMm1XeUdvRVZyTnVaN2c?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Guardian"
- },
- {
   "id": 134834257,
   "cat": "politics",
   "title": "پیپلز پارٹی کی گفتگو کا صوبوں سے تعلق نہیں، مصطفیٰ کمال",
@@ -316,51 +406,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 223348628,
-  "cat": "sports",
-  "title": "All’s fair in love, war, and Pakistan’s franchise cricket",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Asia News Network",
-  "time": "23 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcldrTFUzc3l1T282bjNWRFhCLTE5UW5ESFZobFF1OVYwY2JCcVg5Y3RhRVE5Y3BvTTNUZEdNQnJvTEgzRTg4VnI1TVNRZTJrT3EyNTBEWDhJWHVqdmVmME1nX1JaS081OWUxSTAyQ3BXZGVzcUI2cDJ3ai1wMWs0OFEyRmlKQQ?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Asia News Network"
- },
- {
-  "id": 52779020,
-  "cat": "pakistan",
-  "title": "Exhibition celebrating Quaid’s 150th birth anniversary opens",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "23 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPODdxWDlQMTFfU3RneUJUNmM1SEd2Zlpydm55VkgxcDdZYWZ3cHpoN25XTklCVVlmTDVBYXZyYWRTRkNnOWVvZ0tqOTNxanJHZDJFTUVleE0tdTVJV0NKWFktRDREUVZVWlhpeXJzel9DNnh4bnJaWGxzYnpNTldzclhoSTQ4M2pkSDM2dDI1d0VoZml1aHNhZg?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 51819174,
-  "cat": "pakistan",
-  "title": "New provinces alone won’t fix issues, say speakers",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "23 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5WVFcyeDdhNFNCUW5hQ0psdVYtbTJtdWpTM0pUTW9KN1d0QnBxYTFHX2tpbGdUaWgwVUN4ekpZQTUtOFZlS0hXXw?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 268054804,
@@ -436,21 +481,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 75875406,
-  "cat": "pakistan",
-  "title": "Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Phys.org",
-  "time": "23 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVFyTnhqOEs1MWZaeG52c1JDaXd1MmllckNzY1hSc0pmSnVleFA0eUNQeHQ0S0dYTWpBa1kyVHRmRzV4bS0xZVplVnk4cTIxNEQ5N3NSWEZhOGdXdC1udDV4bXpPR3dQRGpTczJoMllGUURNZS14M2RZRUY0T1YyakM5OGFPRVdl?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Phys.org"
  },
  {
   "id": 202568554,
@@ -738,36 +768,6 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 126720049,
-  "cat": "pakistan",
-  "title": "ریکوڈک ، حقائق اور دستاویزی ثبوت",
-  "sum": "پاکستان دہشت گردی کے خلاف اپنی جنگ جیتنے کے عزم پر قائم ہے اور یہی عزم قومی بقا، معاشی استحکام اور روشن مستقبل کی ضمانت ہے",
-  "img": "",
-  "body": "پاکستان دہشت گردی کے خلاف اپنی جنگ جیتنے کے عزم پر قائم ہے اور یہی عزم قومی بقا، معاشی استحکام اور روشن مستقبل کی ضمانت ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850727/reko-diq-haqaiq-aur-dastaveezi-saboot-2850727",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 45951164,
-  "cat": "pakistan",
-  "title": "سربیا، بارودی فیکٹری میں قیامت خیز دھماکے میں ہلاکتوں کی تعداد 20 ہو گئی، 1700 سے زائد زخمی",
-  "sum": "حکام نے دھماکوں میں تخریب کاری کے امکان کو بھی مسترد نہیں کیا",
-  "img": "",
-  "body": "حکام نے دھماکوں میں تخریب کاری کے امکان کو بھی مسترد نہیں کیا |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "23 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850746/in-serbia-the-death-toll-from-a-catastrophic-explosion-at-an-explosives-factory-has-reached-20-with-over-1700-people-injured-2850746",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
   "id": 160975661,
   "cat": "districts",
   "title": "پشاور: کنزیومر پروٹیکشن کورٹ کا نجی موٹر کار کمپنی پر 20 لاکھ روپے جرمانہ",
@@ -1008,6 +1008,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 52000827,
+  "cat": "districts",
+  "title": "A man waits for handouts outside a distribution point for internally displaced persons (IDPs) in Dera Ismail Khan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Reuters Connect",
+  "time": "16 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPWk1RTUNUYmpIRTk5VGdCUjNWVGdhMEtZbkZSMktkbGwyX2ticUJ5VGRvOTN6b29HcEFDRG9CdXBSOVNYbHJEc2xMVFA5S05nNGZ1NXdENTVfa0JjcjRsQ1FHbFkxR2w2VE5QQ1hnaF9XMncyUE80SlQzek42d1VzNXpDWi1fLXZMdm1kMGxKNmlCQTFZaUJtbW9oeFdSRWpfMXcwaHh5TmxhZDIyY1ktVEFrLU5vQ2lIbHdnRktoNDhIS25tbWdfZ2FjM3ZCczdVb01xVXlrWkJrQ2tzRDdFYktkd0RuVVJrbEJVR0pVZU4wbDdwVWE1d210SlZrOUgzaWtxV1Z5cmJIVjBDQXZVLWN2WVptdnNZblJDQWJzN0lmNU12cVYxV3R4YUV4MFhLVkszUTFXc3R2Q3c3MGNTQW5vUVMxTVVHYlJWajV6eTItQnlSMzJieWd1RS14QnF1WDJmb1VuNTNwUjlFT3FMLXpobGVMTmNTQ255VlRJMzdLb1ZzYVdoT1Faaml0ZDEzaG5B?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Reuters Connect"
+ },
+ {
   "id": 40547568,
   "cat": "districts",
   "title": "Pakistani Forces Kill 11 Suspected Militants in North Waziristan",
@@ -1188,21 +1203,6 @@
   "sourceName": "The Express Tribune"
  },
  {
-  "id": 103759021,
-  "cat": "districts",
-  "title": "Subsidized flour distributed at 12 points in Dera Ismail Khan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Nation (Pakistan )",
-  "time": "28 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzZ5ajVzNDJYM3BoYy1LYmx6NE1ldEVXZlN5QkN5T3RIV0dTb1l1N0ZLdjlmTFR1dlFwZUMwSHM2UmFqY0RZQmVXcDl1RE0yRkhoS1dwbzdRMGtZbGlqaG0tbzQwTmdLdUIxUmtDakJJaUw0VExRbzczbllqMjFneFE1akhWa09JSGtzOVlUeTZRZGZ2WUpvdw?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Nation (Pakistan )"
- },
- {
   "id": 25373655,
   "cat": "districts",
   "title": "22 terrorists killed in multiple K-P operations: ISPR",
@@ -1213,7 +1213,7 @@
   "time": "19 نومبر 2026",
   "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcWdUYmNjTXRWR1ItZkVlbUw4XzZtd0Z4RERrLXE3M1JJb3BoV05CNVRCbjFRSEx6R0pwRkhDeGwwRVk2V0pHbzlpelpoR19XS1E2UmRMMzFhdUVzMnpqNlJ4dTA4cnRZdHNwZ0VTaXUxVE9iWExOZUQzaTdiMWgtcnhRdVBEOXBDbnNENFlHTkZ1Vlk?oc=5",
   "lang": "en",
-  "district": "Tank",
+  "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
  },
@@ -1338,21 +1338,6 @@
   "sourceName": "thekabultribune.com"
  },
  {
-  "id": 93046681,
-  "cat": "districts",
-  "title": "Security forces respond to unprovoked firing from Afghan border posts: DC South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "1 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWZXa1FpX2ZjUDE3Y2hiS2ZYMEtoTE1hSHNDeGR6dE03Y0FXbklwQ2JHZVRCeUhqQUFobWUxeUhqQ0lXVmJLdTJ4eW93ZnQyNXhYc3ZWbzA0UE1yajJxNnY2TEVjTy04ZUd3Z1NiZlFmY0RORWpBWm1tVVMzbkFTeTBZQ0FNTTd0YTNFa2FUMUxNc2tTQ1RfczYzelZIS2tYMjQxb1A3MGZlbU5tU2tHSFA5c2ltdw?oc=5",
-  "lang": "en",
-  "district": "South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
   "id": 207985137,
   "cat": "districts",
   "title": "Pakistan responds to unprovoked firing from Afghan posts along border in Lower South Waziristan: DC",
@@ -1458,6 +1443,21 @@
   "sourceName": "Dunya News"
  },
  {
+  "id": 221199855,
+  "cat": "districts",
+  "title": "Cop martyred, another injured in attack on police in KP’s Tank district",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "2 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE80bEZ6YURUaWdLY3AtQ2pxd25FWHNPQjdGNU1kNkZUREFSa1RkNGtoblZQRGNaOWhrLUxjUWl5N2JfWGxiWWpTRA?oc=5",
+  "lang": "en",
+  "district": "Tank",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
   "id": 50793399,
   "cat": "districts",
   "title": "Rally held against curfew restrictions in South Waziristan",
@@ -1533,6 +1533,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 604876,
+  "cat": "districts",
+  "title": "Tribal district breaks new ground as first woman joins Dispute Resolution Council in K-P's South Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "7 جولائی 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR0Q5d2hpT1JaYnpWTjdlazJUeU5YSkk3TThWQU5MR1drRC1nb0o2eUJvTzhoVUE4alJodWxMV0wxZDBVWkQ3WjM2ZmthMXRYb1FtVHFGWlhCZUNUbFhUX0NiN3g3R2xYRUlEV1NOX3VZUzhnV3VxN1gzRER4czFWV0NlUkhubVRaTmdMVGVBaEo2VzN6UzVkWExwclJFWDZBR2Rua19oSnRvNndXemlXZGNkNWZmN2RNSEHSAcIBQVVfeXFMUDFEbGxWTGNacXl1c1Z3ZEswV2xmRkt6NFRVMGlXbmNjRXVxN0dWOGZQR2RhdkVrUy03MUVxWkJQLUpfMElGR1Zfc3RUWWtxUTVrcUhpdkFJeEpncUY1WGhKQ0RZcDdPaGpMVmJQODlqOEVZYzMycmlrZ0ZGWldMSHpOTzcweHY5WGRpai1aMkZEeVVrOHgyTERTLWVGeFVfeWpaYkh3b3B1b013N25rdzZGNzBXWHFnbWdRNjlqbW94OUE?oc=5",
+  "lang": "en",
+  "district": "Upper South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
   "id": 32944636,
   "cat": "districts",
   "title": "SHO and BDU Members Kidnapped After UXO Mission in S. Waziri",
@@ -1576,21 +1591,6 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 75553457,
-  "cat": "districts",
-  "title": "Garlic cultivation brings new hope for farmers in S. Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "9 نومبر 2025",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nazNiVGxOTndiaWFacWJwVXNkYURwZHFuZkhpa0gycDhSek9MUnM0ZzdTYWVmQm5LOThlQWpYTGhObUVTdk15Mw?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  }
 ];
 })();
