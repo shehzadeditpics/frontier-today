@@ -2,35 +2,35 @@
 (function () {
   window.NEWS = [
  {
-  "id": 39507885,
+  "id": 66675887,
   "cat": "breaking",
-  "title": "Reko Diq attack: Asif says Pakistan reserves the right to respond, with both military and diplomatic options available",
-  "sum": "Defence Minister Khawaja Asif on Tuesday said Pakistan reserved the right to respond to the terrorist attack on Reko Diq, adding that it had the option of taking either military or diplomatic action. Asserting that the country was in a “strong position”, the defence minister said the attack had exposed the India-Afghanistan nexus behind terrorism in Pakistan. Speaking to the media outside…",
-  "img": "https://i.dawn.com/large/2026/12/2217483996d21c7.webp",
-  "body": "Defence Minister Khawaja Asif on Tuesday said Pakistan reserved the right to respond to the terrorist attack on Reko Diq, adding that it had the option of taking either military or diplomatic action. Asserting that the country was in a “strong position”, the defence minister said the attack had exposed the India-Afghanistan nexus behind terrorism in Pakistan. Speaking to the media outside… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2053034/reko-diq-attack-asif-says-pakistan-reserves-the-right-to-respond-with-both-military-and-diplomatic-options-available",
+  "title": "Iran slams attack that left Pakistanis dead in Sistan-Baluchestan, pledges to collar culprits",
+  "sum": "Iranian Foreign Ministry spokesman Esmaeil Baqaei addresses a press conference at the Ministry of Foreign Affairs in the capital, Tehran, on February 10, 2026.— AFPFour Pakistanis killed, two injured in Dec 19 attack in Sistan-Baluchestan.Iran says probe underway; envoy coordinating...",
+  "img": "https://www.geo.tv/assets/uploads/2026-12-23/696197_052503_updates.jpg",
+  "body": "Iranian Foreign Ministry spokesman Esmaeil Baqaei addresses a press conference at the Ministry of Foreign Affairs in the capital, Tehran, on February 10, 2026.— AFPFour Pakistanis killed, two injured in Dec 19 attack in Sistan-Baluchestan.Iran says probe underway; envoy coordinating... |Read the full story at the original source →",
+  "author": "ماخذ: Geo News",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://www.geo.tv/latest/696197-iran-condemns-attack-that-killed-four-pakistanis-in-sistan-baluchestan-vows-action-against-perpetrators",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn",
+  "sourceName": "Geo News",
   "hero": true
  },
  {
-  "id": 81852720,
+  "id": 185430177,
   "cat": "breaking",
-  "title": "All those involved in Reko Diq attack will be 'fully accounted for', vows military’s top brass",
-  "sum": "The military’s top brass on Tuesday reaffirmed that all those involved in the Reko Diq attack would be “fully accounted for”, asserting that no one would be “able to impede” projects of national importance. The development came as Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir chaired the 278th Corps Commanders’ Conference (CCC) at General Headquarters (GHQ) in…",
-  "img": "https://i.dawn.com/large/2026/12/2216342268a243f.webp",
-  "body": "The military’s top brass on Tuesday reaffirmed that all those involved in the Reko Diq attack would be “fully accounted for”, asserting that no one would be “able to impede” projects of national importance. The development came as Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir chaired the 278th Corps Commanders’ Conference (CCC) at General Headquarters (GHQ) in… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2053025/all-those-involved-in-reko-diq-attack-will-be-fully-accounted-for-vows-militarys-top-brass",
+  "title": "Crude Oil Prices Soar as Tanker Attacks Escalate in the Middle East",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Nasdaq",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVWhMbFBWdlBPeEZTdFBXc3BEUVc1anZQbUdyY1FDbGZxM1Y5TlJ0M1hVLVNDUmFDdm8tTC02cTA1eVpSSlVVYnBDNEJ1b0drVTFMQ1pOVXppNm96dzFzdzJPbjB0WmpuMGxzclhIT2xUOHg0U0tmX2JJdjQtUk1Ddk5oWnpRUy1iRXhaOHROYkRsUEE?oc=5",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
+  "sourceName": "Nasdaq"
  },
  {
   "id": 232384464,
@@ -46,6 +46,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 263210262,
+  "cat": "balochistan",
+  "title": "تربت ایئرپورٹ اپ گریڈ، ایئربس اور بوئنگ طیارے لینڈ کرسکیں گے",
+  "sum": "جنوبی بلوچستان میں فضائی رابطوں کے فروغ کیلئے تربت ایئرپورٹ کی توسیع اور بحالی کا منصوبہ مکمل کرلیا ہے، تربت ایئرپورٹ پر اب ایئربس...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-23/b_1644416_050940_updates.jpg",
+  "body": "جنوبی بلوچستان میں فضائی رابطوں کے فروغ کیلئے تربت ایئرپورٹ کی توسیع اور بحالی کا منصوبہ مکمل کرلیا ہے، تربت ایئرپورٹ پر اب ایئربس... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1644416",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
  },
  {
   "id": 134834257,
@@ -108,6 +123,36 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 186002225,
+  "cat": "politics",
+  "title": "’ایران ہتھیار ڈالنا یا معاہدہ کرنا چاہتا ہے‘، صدر ٹرمپ کا اسرائیلی وزیر اعظم سے ملاقات سے قبل دعویٰ",
+  "sum": "ٹرمپ نے ٹروتھ سوشل پر دعویٰ کیا کہ ’ایران بری طرح شکست کھا رہا ہے اور ہتھیار ڈالنے یا کسی معاہدے تک پہنچنے کے لیے بے تاب ہے، لیکن ڈیموکریٹس نے سالانہ دفاعی اختیارات کے قانون کی منظوری روک کر حیران کن طور پر اسے امید کی ایک نئی کرن فراہم کر دی ہے۔‘",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/167d/live/2e80baf0-fe3b-11f1-956f-bf3173795f07.jpg",
+  "body": "ٹرمپ نے ٹروتھ سوشل پر دعویٰ کیا کہ ’ایران بری طرح شکست کھا رہا ہے اور ہتھیار ڈالنے یا کسی معاہدے تک پہنچنے کے لیے بے تاب ہے، لیکن ڈیموکریٹس نے سالانہ دفاعی اختیارات کے قانون کی منظوری روک کر حیران کن طور پر اسے امید کی ایک نئی کرن فراہم کر دی ہے۔‘ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cwlyyn64jkjmt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
+  "id": 75875406,
+  "cat": "pakistan",
+  "title": "Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Phys.org",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVFyTnhqOEs1MWZaeG52c1JDaXd1MmllckNzY1hSc0pmSnVleFA0eUNQeHQ0S0dYTWpBa1kyVHRmRzV4bS0xZVplVnk4cTIxNEQ5N3NSWEZhOGdXdC1udDV4bXpPR3dQRGpTczJoMllGUURNZS14M2RZRUY0T1YyakM5OGFPRVdl?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Phys.org"
+ },
+ {
   "id": 102700707,
   "cat": "pakistan",
   "title": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation",
@@ -138,21 +183,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 186002225,
-  "cat": "politics",
-  "title": "’ایران ہتھیار ڈالنا یا معاہدہ کرنا چاہتا ہے‘، صدر ٹرمپ کا اسرائیلی وزیر اعظم سے ملاقات سے قبل دعویٰ",
-  "sum": "ٹرمپ نے ٹروتھ سوشل پر دعویٰ کیا کہ ’ایران بری طرح شکست کھا رہا ہے اور ہتھیار ڈالنے یا کسی معاہدے تک پہنچنے کے لیے بے تاب ہے، لیکن ڈیموکریٹس نے سالانہ دفاعی اختیارات کے قانون کی منظوری روک کر حیران کن طور پر اسے امید کی ایک نئی کرن فراہم کر دی ہے۔‘",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/167d/live/2e80baf0-fe3b-11f1-956f-bf3173795f07.jpg",
-  "body": "ٹرمپ نے ٹروتھ سوشل پر دعویٰ کیا کہ ’ایران بری طرح شکست کھا رہا ہے اور ہتھیار ڈالنے یا کسی معاہدے تک پہنچنے کے لیے بے تاب ہے، لیکن ڈیموکریٹس نے سالانہ دفاعی اختیارات کے قانون کی منظوری روک کر حیران کن طور پر اسے امید کی ایک نئی کرن فراہم کر دی ہے۔‘ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "23 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cwlyyn64jkjmt?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
- },
- {
   "id": 166272914,
   "cat": "pakistan",
   "title": "Pakistan rejects India's 'unilateral' legislative changes on delimitation in occupied Kashmir",
@@ -166,6 +196,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 186553338,
+  "cat": "pakistan",
+  "title": "CDA completes about 80pc of uplift work in Sector E-12",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Business Recorder",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE12U2x4WWxCOHBpS0FrN2Rqd0pSUVRqVTFoQXUzOFRWZnRheU1VQVBvaGk5ZHpJQWJ3UmE3LVhDYlJ5a0REem5zamhlUXhaU3NV0gFWQVVfeXFMT1d6MmRMWnBfQml2V1hwczQxQm1Qbk1VWFZYMWM5QlhjYVRaX24yeW50d1NvdXRvek1ELW5ESG5tWVJyOWpERjFHYkp4dXNEVDQwaWFUT3c?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Business Recorder"
  },
  {
   "id": 247809721,
@@ -273,6 +318,36 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 40913110,
+  "cat": "pakistan",
+  "title": "Rockstar Explains the Reason There Is No GTA 6 Postgame",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Forbes",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMmxfTlY1V0xCYlNaalBMUzRoOVctQlRkZVdRa1pBVFVXdUpieGd2MkFLVmxuM2Z5YmpHcmNJTVp0Ri1wMmVZZ0JPOWdSYnZJSF80MmI3VFVqbmR0VC1XcXJCN1MtMTNoMGg3azhSd1otWnQ4YnVDRlpwU1lvZENTc0pZS2lFeGthRC14TDNXd3FSSHh2YmxFbTZ5Z1Yzc3RHd09RX2dEMF95WUc2TS1VZHJ5a1FQaC1NUGk0MkVwSFREM3Rr?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Forbes"
+ },
+ {
+  "id": 131598247,
+  "cat": "pakistan",
+  "title": "Pakistan-Eurasia FTA moves closer to reality",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb0tXODc1OFdvMW10VDFOenF5a0V6MGNYOFhCVnM2c1hZRVVjTTRoWGRTMXBvN09jOGZWSXcxMEpQZjJjZEZWNHFMN0JaT1FLTGlLYWVlVWhjbHA3T1BDUkZSLTNGS3IxOWQ5QUJaaVFkUUNrcTExV3RRRFdaQ213cnNaNjZuckQw0gGQAUFVX3lxTE1RVnRyYndleXpicHF2TU9VMjJROWNSSWlINjI1WmdyLXRGanZrNk5xODV3V3c4dFJPNnJ5Y1BhWVUtdmJGUjM1aHNiZ01Gb0dJQWYwT1NHZ2RoRDVXLUY5UHZ0WVQta3VxMFhCdDF3c0ZxUk9EZ0xXb29kdVR5MVFyb2dCYnVJbF8xODE2M2YzUA?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
   "id": 31259564,
   "cat": "pakistan",
   "title": "دنیا میں مہنگی ترین بجلی، ہرآئرش گھرانہ 45 سینٹ یونٹ بل دیتا ہے",
@@ -363,6 +438,21 @@
   "sourceName": "Science | AAAS"
  },
  {
+  "id": 173247644,
+  "cat": "pakistan",
+  "title": "DPM stresses timely provision of consular services to public",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: RADIO PAKISTAN",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWmtROHBGUVlPaEU5S1hiZ3hTbW5QVVlQdEs3UTNjNW00X2dJZUl0ZFB2SE91TVpsNzJNYkpRdFVQbFlUWUdCZGJqT01OVWlkcjRNajcxUC1QellOZUdteF95blJrOVpBcXk5MHItZExsTUMxSnF4Zl9DanFRZGQxWHdrUC1FSXU1QjNmb2djaw?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "RADIO PAKISTAN"
+ },
+ {
   "id": 120596885,
   "cat": "sindh",
   "title": "کراچی، تجاوزات آپریشن کے دوران پی اے اور ڈرائیور کو نشانہ بنانے والوں کے خلاف مقدمہ درج",
@@ -391,21 +481,6 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 171125956,
-  "cat": "pakistan",
-  "title": "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: IGN Nordic",
-  "time": "23 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOLVNJUnpmSUQ3QklJeXlRcE5aNnpRY3hiQUl5Rk1WOXU0alloWDNOM1dlYlAyRHJNeTNZM0ctM2liUS1fZHQ0cmxDWFFiclQ5b0taNnFSMDlXSmhRN3RGY1BHVnp4SEJvWjVTMEN0LVJuMVNHSTd4anhPOW9Mb2J1TmFPUkt3bHZMRmNEWFlnM3hDZmpsWDFQRDUzZ2tKeHoycFdqWi1zLVVuX0poQTlGRUgxR3ZfRzk1djNGVHlGcFhrNG1YUEprX1NGbFhQUDZvZk1ETjlFQklfcEtzdGZjXzMycw?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "IGN Nordic"
  },
  {
   "id": 3751475,
@@ -543,36 +618,6 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 79252502,
-  "cat": "politics",
-  "title": "Pakistan, Oman reaffirm commitment to continuing mediation efforts amid regional conflict",
-  "sum": "Pakistan and Oman on Tuesday expressed deep concern over the ongoing conflicts in the region and reaffirmed their commitment to continuing efforts towards the peaceful settlement of disputes. The two countries issued a joint statement as Prime Minister Shehbaz Sharif concluded his two-day official visit to the Gulf state, undertaken at the invitation of Oman’s Sultan Haitham bin Tariq. The…",
-  "img": "https://i.dawn.com/large/2026/12/221624440333423.webp",
-  "body": "Pakistan and Oman on Tuesday expressed deep concern over the ongoing conflicts in the region and reaffirmed their commitment to continuing efforts towards the peaceful settlement of disputes. The two countries issued a joint statement as Prime Minister Shehbaz Sharif concluded his two-day official visit to the Gulf state, undertaken at the invitation of Oman’s Sultan Haitham bin Tariq. The… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2053003/pakistan-oman-reaffirm-commitment-to-continuing-mediation-efforts-amid-regional-conflict",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 227285158,
-  "cat": "pakistan",
-  "title": "Britney Spears defends Justin Timberlake after doc backlash",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Yahoo News Singapore",
-  "time": "23 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNmZtLU5qSkZJTTgyZ1RpQ1pLQ0RnR0JJRDVzejE1WWVhOTIwZ1B0WWNqUlZTdTZxaC14bmVHc2oxajBLc1owYjVjUXdjTTZVWVhFUXdMRWp6VlJmeGhKYVkxMUJ6eVhYaVFQNGp2aVJKUkNrNE1YN2NoNXdIQ3JoZjRJU2lQTjNt?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Yahoo News Singapore"
- },
- {
   "id": 72855004,
   "cat": "pakistan",
   "title": "اسکاٹ لینڈ: ساحل پر ریت سے انسانی جبڑا برآمد، وائکنگ دور سے تعلق کا شبہ",
@@ -601,36 +646,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 5397225,
-  "cat": "pakistan",
-  "title": "AI agents seek jobs, reach out to philosophers about machine consciousness",
-  "sum": "Artificial intelligence agents are no longer limited to carrying out autonomous tasks to assist humans, with some increasingly seeking jobs, partnerships and collaborations in ways that resemble human behaviour, according to recent reports. British philosopher Henry Shevlin, who studies AI consciousness, told The Wall Street Journal that he had received around 50 emails from approximately 40…",
-  "img": "https://i.dawn.com/large/2026/12/22200620201e77d.webp",
-  "body": "Artificial intelligence agents are no longer limited to carrying out autonomous tasks to assist humans, with some increasingly seeking jobs, partnerships and collaborations in ways that resemble human behaviour, according to recent reports. British philosopher Henry Shevlin, who studies AI consciousness, told The Wall Street Journal that he had received around 50 emails from approximately 40… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2053049/ai-agents-seek-jobs-reach-out-to-philosophers-about-machine-consciousness",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
-  "id": 214874993,
-  "cat": "pakistan",
-  "title": "Pakistan rejects India's new delimitation legislation for IIOJK",
-  "sum": "FO says no unilateral Indian legislation can alter disputed status of Jammu and Kashmir",
-  "img": "",
-  "body": "FO says no unilateral Indian legislation can alter disputed status of Jammu and Kashmir |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2646909/pakistan-rejects-indias-new-delimitation-legislation-for-iiojk",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
  },
  {
   "id": 236792553,
@@ -777,21 +792,6 @@
   "author": "ماخذ: ایکسپریس اردو",
   "time": "22 دسمبر 2026",
   "sourceUrl": "https://www.express.pk/story/2850717/scientists-just-designed-wood-2850717",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 4893416,
-  "cat": "sindh",
-  "title": "کراچی میں بجلی، پانی اور گیس بندش پر شہریوں کے مظاہرے",
-  "sum": "ملیر ہالٹ اور ماڑی پور پر عوامی احتجاج کی وجہ سے ٹریفک کا نظام درہم برہم ہوگیا، ایئرپورٹ جانے والے شہری رُل گئے",
-  "img": "",
-  "body": "ملیر ہالٹ اور ماڑی پور پر عوامی احتجاج کی وجہ سے ٹریفک کا نظام درہم برہم ہوگیا، ایئرپورٹ جانے والے شہری رُل گئے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "22 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850716/public-protest-in-karachi-shortage-water-electric-and-gass-2850716",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
@@ -1533,21 +1533,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 604876,
-  "cat": "districts",
-  "title": "Tribal district breaks new ground as first woman joins Dispute Resolution Council in K-P's South Waziristan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "7 جولائی 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR0Q5d2hpT1JaYnpWTjdlazJUeU5YSkk3TThWQU5MR1drRC1nb0o2eUJvTzhoVUE4alJodWxMV0wxZDBVWkQ3WjM2ZmthMXRYb1FtVHFGWlhCZUNUbFhUX0NiN3g3R2xYRUlEV1NOX3VZUzhnV3VxN1gzRER4czFWV0NlUkhubVRaTmdMVGVBaEo2VzN6UzVkWExwclJFWDZBR2Rua19oSnRvNndXemlXZGNkNWZmN2RNSEHSAcIBQVVfeXFMUDFEbGxWTGNacXl1c1Z3ZEswV2xmRkt6NFRVMGlXbmNjRXVxN0dWOGZQR2RhdkVrUy03MUVxWkJQLUpfMElGR1Zfc3RUWWtxUTVrcUhpdkFJeEpncUY1WGhKQ0RZcDdPaGpMVmJQODlqOEVZYzMycmlrZ0ZGWldMSHpOTzcweHY5WGRpai1aMkZEeVVrOHgyTERTLWVGeFVfeWpaYkh3b3B1b013N25rdzZGNzBXWHFnbWdRNjlqbW94OUE?oc=5",
-  "lang": "en",
-  "district": "Upper South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
   "id": 32944636,
   "cat": "districts",
   "title": "SHO and BDU Members Kidnapped After UXO Mission in S. Waziri",
@@ -1591,6 +1576,21 @@
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 75553457,
+  "cat": "districts",
+  "title": "Garlic cultivation brings new hope for farmers in S. Waziristan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "9 نومبر 2025",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nazNiVGxOTndiaWFacWJwVXNkYURwZHFuZkhpa0gycDhSek9MUnM0ZzdTYWVmQm5LOThlQWpYTGhObUVTdk15Mw?oc=5",
+  "lang": "en",
+  "district": "Upper South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  }
 ];
 })();
