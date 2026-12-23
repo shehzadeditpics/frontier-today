@@ -213,6 +213,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 227968361,
+  "cat": "pakistan",
+  "title": "افغانستان میں پاکستانی فضائی حملوں پر انڈیا کا مذمتی بیان، روس کا سفارتی حل تلاش کرنے پر زور",
+  "sum": "انڈیا نے افغانستان میں پاکستانی فضائی حملوں کو بین الاقوامی قوانین کی خلاف ورزی اور خطے کے امن کے لیے خطرہ قرار دیا ہے، جبکہ کابل میں روسی سفارت خانے نے شہریوں کی ہلاکتوں پر افسوس کا اظہار کرتے ہوئے پاکستان اور افغانستان پر زور دیا ہے کہ وہ اپنے اختلافات سیاسی اور سفارتی ذرائع سے حل کریں۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9461/live/b2ee6900-fee9-11f1-b9c5-a5d8fb8034de.jpg",
+  "body": "انڈیا نے افغانستان میں پاکستانی فضائی حملوں کو بین الاقوامی قوانین کی خلاف ورزی اور خطے کے امن کے لیے خطرہ قرار دیا ہے، جبکہ کابل میں روسی سفارت خانے نے شہریوں کی ہلاکتوں پر افسوس کا اظہار کرتے ہوئے پاکستان اور افغانستان پر زور دیا ہے کہ وہ اپنے اختلافات سیاسی اور سفارتی ذرائع سے حل کریں۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "24 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cxnvvdp9zn5dt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 152929430,
   "cat": "pakistan",
   "title": "AKF, NDRMF ink Rs857.8m deal to strengthen climate resilience in mountain communities",
@@ -226,6 +241,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Geo News"
+ },
+ {
+  "id": 150182711,
+  "cat": "politics",
+  "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: UN News",
+  "time": "24 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jZ3E0NVhGR3dZT2VjeGtqZXJHcUxfYmpFMDFZODVXcWhqOTR3dEhGTm83SzRWaEJsUFdOYnRyZllpclJTNzNSOWs0NDZXM3hCNUZGc0VLWQ?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "UN News"
  },
  {
   "id": 51246105,
@@ -273,21 +303,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 227968361,
-  "cat": "pakistan",
-  "title": "افغانستان میں پاکستانی فضائی حملوں پر انڈیا کا مذمتی بیان، روس کا سفارتی حل تلاش کرنے پر زور",
-  "sum": "انڈیا نے افغانستان میں پاکستانی فضائی حملوں کو بین الاقوامی قوانین کی خلاف ورزی اور خطے کے امن کے لیے خطرہ قرار دیا ہے، جبکہ کابل میں روسی سفارت خانے نے شہریوں کی ہلاکتوں پر افسوس کا اظہار کرتے ہوئے پاکستان اور افغانستان پر زور دیا ہے کہ وہ اپنے اختلافات سیاسی اور سفارتی ذرائع سے حل کریں۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9461/live/b2ee6900-fee9-11f1-b9c5-a5d8fb8034de.jpg",
-  "body": "انڈیا نے افغانستان میں پاکستانی فضائی حملوں کو بین الاقوامی قوانین کی خلاف ورزی اور خطے کے امن کے لیے خطرہ قرار دیا ہے، جبکہ کابل میں روسی سفارت خانے نے شہریوں کی ہلاکتوں پر افسوس کا اظہار کرتے ہوئے پاکستان اور افغانستان پر زور دیا ہے کہ وہ اپنے اختلافات سیاسی اور سفارتی ذرائع سے حل کریں۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "24 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cxnvvdp9zn5dt?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
- },
- {
   "id": 151712380,
   "cat": "pakistan",
   "title": "Govt raises petrol, diesel prices by Re1 per litre",
@@ -316,6 +331,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Geo News"
+ },
+ {
+  "id": 230676895,
+  "cat": "pakistan",
+  "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Reuters",
+  "time": "24 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Reuters"
  },
  {
   "id": 210345057,
@@ -438,21 +468,6 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
-  "id": 52341660,
-  "cat": "pakistan",
-  "title": "Rare supermoon will illuminate night skies on Christmas Eve",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: newscentermaine.com",
-  "time": "24 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObjU5bnR5cEp4VGx4Q1gya01fVzVBTmduOUpNaGJZX1IwbmFKeXZGZHE3cW1TR0luT0t6ZGhHVHl3Sm1oUW9RUExBUjktTmJNamhWUnN5LWVFQWRoR3FIeXlnQ0lvV2ZQaFhlT3ZocHEyZFI3SWFWcVQzSjNkV1pWZ0NmMVhNWmdNSnJTQWM3aGo2TDlXb3NaOFlacGhOYlRRMWFpYWpsc1ZnNDJmeHowTzVtZXlERnNISTlLQ3JyODh1M1BTb3E2YThVWnFFMVJ3a3c2MQ?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "newscentermaine.com"
- },
- {
   "id": 110337807,
   "cat": "pakistan",
   "title": "احتساب کا نظام",
@@ -543,30 +558,15 @@
   "sourceName": "Express Tribune"
  },
  {
-  "id": 192537651,
-  "cat": "education",
-  "title": "Privatisation board approves DISCO advisers",
-  "sum": "IMF says competitive bidding for first-batch of DISCOs to begin by end-March 2027",
-  "img": "",
-  "body": "IMF says competitive bidding for first-batch of DISCOs to begin by end-March 2027 |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "23 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2647119/privatisation-board-approves-disco-advisers",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
- },
- {
-  "id": 156470473,
+  "id": 88153974,
   "cat": "pakistan",
-  "title": "Halal trade MoUs signed with Oman",
-  "sum": ".",
+  "title": "Trade-enhancing visit to Maldives concludes",
+  "sum": "21-member delegation offers medicines, healthcare support to Male",
   "img": "",
-  "body": ". |Read the full story at the original source →",
+  "body": "21-member delegation offers medicines, healthcare support to Male |Read the full story at the original source →",
   "author": "ماخذ: Express Tribune",
   "time": "23 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2647118/halal-trade-mous-signed-with-oman",
+  "sourceUrl": "https://tribune.com.pk/story/2647123/trade-enhancing-visit-to-maldives-concludes",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
@@ -828,6 +828,21 @@
   "sourceName": "Daily Times"
  },
  {
+  "id": 23831184,
+  "cat": "districts",
+  "title": "Rs1 billion SIUT hospital project launched in Dera Ismail Khan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Nation (Pakistan )",
+  "time": "21 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWF9hdHYzQ3JVWUFLR0doQmZEZTZPak4yUjhWOUJ5c3hQeGpqQVJudlJMMjlxS09yQ1NuTzlDeHF3SE5oQ3NmdVQ2eVJNdFIyOFpSdnAwZFZSSE8tT1ptdFUzYTBFYkVHQnE2VzFkaHpReTlvTnoydGQ0NEw4S0dZYU5iSmc1Yy1hUUNEcWZPdWp3TDlxSV9QMTM0VzBHUQ?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Nation (Pakistan )"
+ },
+ {
   "id": 55200658,
   "cat": "districts",
   "title": "KP launches app to monitor Peshawar water supply and complaints",
@@ -839,6 +854,21 @@
   "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd0JNaFdsZjR4ZHh0OTJDR2h4dzNzM1lWRzlneWtyM0tNTzlzX19EeU1HcUI2LUV4a3B3VGZ2TEhqQXh2d3hfSFQ2QTAwNUhKRmtWM2lGQ184NEZSZkxDdXFoRHExV3pvM0F0V203MmZTNmc0UGF0anAtdHpmYWxZUWcwM0tRS2kyc3kwS1VrenJSTVc3dlpiYldn?oc=5",
   "lang": "en",
   "district": "Peshawar",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Nation (Pakistan )"
+ },
+ {
+  "id": 67528608,
+  "cat": "districts",
+  "title": "DHO directs measures to improve hospitals’ performance in DIKhan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Nation (Pakistan )",
+  "time": "21 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb1ZlZ2xVeWQ5RUQ1UlN4VWpvc3hoYXJPWERQZXF3SEZBREJaLWc4akFucllONjNxOTNIbVgydEdBOHAxQlRIVmREeERLZTFfTE9WdlBtbWlSd2FaWUF1QkFFbjlnOHJTRHJuNG4xYXEyQWJzbVJ6NVByZlo2S1hmUENGQjNQMGlhS1VLRTdBTU04N2EwZzFEZERqUQ?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Nation (Pakistan )"
  },
@@ -856,6 +886,21 @@
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 149599578,
+  "cat": "districts",
+  "title": "Rs1bn SIUT hospital project launched in DI Khan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Business Recorder",
+  "time": "21 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMkpWcWRDWmZTUEhvdHNkNU1ROTdjZnVUMzdCdjBVeFFjMVhLOUh4RFBrdzZEaERnS2JDeWE1aWN5eG9QaElvUjV4enRKVGwwN01pdzVYdWtqVGtETEF1UWVzck83MW4xU05Zdk5CQTBSSlprT3Y1SnBXckxGcHNFYTIzRklKYVh2bjRzZm1OUGvSAVZBVV95cUxOYlg0Q1Y5WHpDampwUTl6TnZNRmVlemNvN0ZvVkpsM1h5Z20zSHVEOXZGTm5wOGpuRm1mMTRCdHV0emtZeERkdmgzQXNXbnAzZzQ2cnZNQQ?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Business Recorder"
  },
  {
   "id": 72869677,
@@ -898,7 +943,7 @@
   "time": "19 دسمبر 2026",
   "sourceUrl": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPWFFnYnkzSTliTjliM280SVZiaklWUm91TGZKR3Q0RmZ3eDJIMVdnbTlwOC1ablpadXhtLXh0eWdfWlFOY2djdkVveW1XTWlrYkRnYlR1WmdvcjBuTkFScG1YblhOTUlCaG00QmJHUVlNZWoxR2oxVXlRX1NKNTlZLTAwV3V3bVpUYjNKc3MzdUUtMG9WNTVWVTNKb2ZoLXJRcHFRb1FYYkVQWW0xYXQyZFp6Y0lpUEZPdWpFQjEzZzVxaTBHQVp4WjFhYnEtSUo4NjJJMkVDNWplWWdUNmdyUkhhUXVCbmNSZWRUM2hKU3ZJNjAzUW92WVdFLU5PRFFNRFNuWU9VSm1Wd0dCaTVET0pRZGhMODVsRDJENXU4YTBLRTA2R3d4TEI3S0ZzYU1MY3hGanZoM2hTcUMzVlhRM3NUcnl1NHRDXzRUdG1HanRwc19mbEhzSXQ5cDNRMEYwUXpRZFZZdTJtLWVBYkdMbERKWHNEVFAxbW9UOVFoMnVXOWFiLUNnTFlDZm5QdWYtejFkd3p5VmpRaFJKN3QtM1RwaG1IQVNFb0lzSllKV0J5RjVLZ2YwUGNsX25pUQ?oc=5",
   "lang": "en",
-  "district": "South Waziristan",
+  "district": "Dera Ismail Khan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Reuters Connect"
  },
@@ -946,6 +991,21 @@
   "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 52000827,
+  "cat": "districts",
+  "title": "A man waits for handouts outside a distribution point for internally displaced persons (IDPs) in Dera Ismail Khan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Reuters Connect",
+  "time": "16 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPWk1RTUNUYmpIRTk5VGdCUjNWVGdhMEtZbkZSMktkbGwyX2ticUJ5VGRvOTN6b29HcEFDRG9CdXBSOVNYbHJEc2xMVFA5S05nNGZ1NXdENTVfa0JjcjRsQ1FHbFkxR2w2VE5QQ1hnaF9XMncyUE80SlQzek42d1VzNXpDWi1fLXZMdm1kMGxKNmlCQTFZaUJtbW9oeFdSRWpfMXcwaHh5TmxhZDIyY1ktVEFrLU5vQ2lIbHdnRktoNDhIS25tbWdfZ2FjM3ZCczdVb01xVXlrWkJrQ2tzRDdFYktkd0RuVVJrbEJVR0pVZU4wbDdwVWE1d210SlZrOUgzaWtxV1Z5cmJIVjBDQXZVLWN2WVptdnNZblJDQWJzN0lmNU12cVYxV3R4YUV4MFhLVkszUTFXc3R2Q3c3MGNTQW5vUVMxTVVHYlJWajV6eTItQnlSMzJieWd1RS14QnF1WDJmb1VuNTNwUjlFT3FMLXpobGVMTmNTQ255VlRJMzdLb1ZzYVdoT1Faaml0ZDEzaG5B?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Reuters Connect"
  },
  {
   "id": 40547568,
@@ -1098,6 +1158,36 @@
   "sourceName": "The Express Tribune"
  },
  {
+  "id": 106812125,
+  "cat": "districts",
+  "title": "Art, calligraphy exhibition held in Dera Ismail Khan - Newspaper",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "2 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5pczRZem5BN3RQSk5CWTRJMTZ2UFlERGh5SnFFVlVQZHF0VnRoMnBUN05oYjU1MWdUYjA3Wnd6RzBHcEVVQXdwYQ?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
+ },
+ {
+  "id": 196945232,
+  "cat": "districts",
+  "title": "DI Khan flyover delay hits businesses",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Express Tribune",
+  "time": "2 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYQzJlSzVKVmZsWjFlTTNFV2tvUnNaY3NwSjdUTmFIT2Jtb1VxdnFZdGk4eTE1Z0ppeHNYMmliZEFmY0txNFpZSjhFMzNEV0ViRGtvT01nazVCQ3ZPcHRjZF9GUHMxZ041NXk0djRLOFR0MDhhb2kxYlYyS0pUdjTSAYcBQVVfeXFMT1JxZE5DbjZLWUV4eG45WkdEbVlmNkR0Mm9OY1V2ZjlMUjhzVmxEcUpISEdVRnFrWnc4c05zd3UyQmloRldaRkRJUE01VTdlNTJYR2RNeERUWmdIZFQzbnJ5bmlSVGJRbmxsQi1XUkxkWjZHT2xhUnV2WGw3LXpFQ2RJVzl5ZWNn?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Express Tribune"
+ },
+ {
   "id": 25373655,
   "cat": "districts",
   "title": "22 terrorists killed in multiple K-P operations: ISPR",
@@ -1233,6 +1323,21 @@
   "sourceName": "thekabultribune.com"
  },
  {
+  "id": 79485057,
+  "cat": "districts",
+  "title": "Security forces target Afghan Taliban posts after unprovoked firing in South Waziristan: DC",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Geo News",
+  "time": "1 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTTVjOUNtVGxWb05yV29BYTEyMGNsODRBekk3UDctQWMzb0ZDdjZFN2d5SkdPa2ZiNjhrT1hiSEZ1TUdNSXQwVmdoQzAzU09iT0JfYkVmM3Rlbjd3bHNUcFVnYTQ5NWhDMnV3aEo3cjBIR0poNlFOcV9UT0piUm0zcGFETndBa3N5Z21mcWJIX050WC1fb0oyc2hJLVJvbUVBeWdZcVRnOWl0VDR5cmluSVNldkwwd3RMT194d1FmNDFmZw?oc=5",
+  "lang": "en",
+  "district": "South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Geo News"
+ },
+ {
   "id": 93046681,
   "cat": "districts",
   "title": "Security forces respond to unprovoked firing from Afghan border posts: DC South Waziristan",
@@ -1338,21 +1443,6 @@
   "sourceName": "The Express Tribune"
  },
  {
-  "id": 81137242,
-  "cat": "districts",
-  "title": "Three terrorists killed in Dera Ismail Khan IBO: state media",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "5 اکتوبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR0VvRVlGU01vS1Z3aExlWXlFUDlBemY1TU81OUZGM1RJb3FWNndJV202TWlxdDhGY2tRODd2cEN6azJHNFQzaHBMb1N1R1VqUllZa3B3bEotcllzSG9jZXhLZXdnbGE1c0NLcjFMdEluQ3dVYW1HWFlSTmN3OXdCeGg1TXgwdHBzYjRrSXBiX003S3RWb29BZXBxTmY?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
   "id": 135867059,
   "cat": "districts",
   "title": "Section 144 imposed in parts of KP amid security concerns",
@@ -1366,66 +1456,6 @@
   "district": "Tank",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dunya News"
- },
- {
-  "id": 160322567,
-  "cat": "districts",
-  "title": "12 martyred in DI Khan checkpoint suicide blast; two rescuers killed in follow-up attack",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Pakistan Today",
-  "time": "27 ستمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLTdTV0tIaWZEblRnUjZiWE43RWo4RjdMYW5BMFNJZFd1R1NaQkl3d1ZXRnVHVXdSdHNMcXhiSVUteWwwWWhsX25xOE4tLVJnUy1sYkVLVm5jMl93dVhEUnM1TlMtUnlQekF4TU5TX0p1S2VpSWdkU3JnbFUzcVBIS2R2WlQ4dUtna2Zmc2xsQVBYN3Utci16VFdUWmstaTAzU2RTWjdGWHA1aVVPSHNtTDRvaGxHRVg0aVFsZVdvVjk4NFRxYUx5emdxRQ?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Pakistan Today"
- },
- {
-  "id": 213553708,
-  "cat": "districts",
-  "title": "13 martyred in suicide attack on DI Khan checkpost",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Dunya News",
-  "time": "27 ستمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdVZXcnloNUYtV0pfczBwa0oxLXpIZ0EycS05V1RXNmswNDZVd1Zad0l1dEFBblJtTlpFb25vdGhiODNYdUxrQkQ1WkdDZC1PR1NiVXZQd0cwRkV1Z3MzNFpCNEtqc2lJMVA0WUhqMDY3M1VTQ05ZRzh5ZFZkWnVCX3dxYUI1VUtrMFpEM3JUNHdVTDdX0gFWQVVfeXFMTVdKQkRfamdadUdNTDNUN3VrWktLb2NXbVVpOGdLOWw0M1ZpM05tM01yTDNVYXMtaWktaklXb3hUZU1uMkJwRHEzdzRqV3BWMUdES1hjc0E?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dunya News"
- },
- {
-  "id": 179796683,
-  "cat": "districts",
-  "title": "At least 11 killed, 18 injured in K-P's Dera Ismail Khan blast",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "26 ستمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT1NzYWR1emxEZmR2VjM2TGd3bjloWXVsdUlVRDJJQnFwVDJGNmJsMlZZT2JTZk9CNXJ5WmpUZDBkaDBLdGhSV2ZmR3RpdjUwQ2dDX1EteHBzRzd6SG45QXdmSGVTY2tGU190TFMweVdoLVltQ3Q0RGhLa1lxRHdMUXdfSFJsWG1vZUE?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
- },
- {
-  "id": 255567576,
-  "cat": "districts",
-  "title": "11 killed in suspected suicide attack on DI Khan police post; 18 workers abducted in Duki",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Nation (Pakistan )",
-  "time": "26 ستمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVUxyeURjOWdEd2RqS1AwQjB3X3VxdXF4dzlPTXRmN28wTmxlU01LXzVuYnU3M1J5eWNfQXpzcUZNM3h3eHVWMWNiOFVQMTBkRWdYTnhQdVg4V1c0b0RRNl9XS3pNUTVFU2MxX2tpSnRvNFkxSWllZUxmcFZkeXd6bU9zN0VON3pibm5aa2xCbnFyQ2FfSjRlb2ZMNkZvTDc2endCemlZRENETnpGbVdGQjgxLThQVWhr?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Nation (Pakistan )"
  },
  {
   "id": 50793399,
