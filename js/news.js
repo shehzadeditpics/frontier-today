@@ -18,6 +18,21 @@
   "hero": true
  },
  {
+  "id": 255838633,
+  "cat": "breaking",
+  "title": "کراچی، گلستان جوہر میں فائرنگ سے نوجوان زخمی",
+  "sum": "مضروب کی شناخت 25 سالہ علی کے نام سے کی گئی",
+  "img": "",
+  "body": "مضروب کی شناخت 25 سالہ علی کے نام سے کی گئی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "24 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2851077/young-man-injured-in-a-shooting-in-karachis-gulistan-e-johar-2851077",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
   "id": 260788406,
   "cat": "breaking",
   "title": "PM Shehbaz extends Christmas greetings, lauds Christian community’s role in national development",
@@ -31,21 +46,6 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Express Tribune"
- },
- {
-  "id": 46593225,
-  "cat": "breaking",
-  "title": "کراچی، صدر لکی اسٹار کے قریب ٹریفک حادثے میں موٹر سائیکل سوار جاں بحق",
-  "sum": "حادثہ نامعلوم گاڑی کی ٹکر سے پیش آنے کا بتایا جا رہا ہے",
-  "img": "",
-  "body": "حادثہ نامعلوم گاڑی کی ٹکر سے پیش آنے کا بتایا جا رہا ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "24 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2851068/motorcyclist-killed-in-a-traffic-accident-near-lucky-star-saddar-karachi-2851068",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 78985636,
@@ -138,6 +138,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 227968361,
+  "cat": "pakistan",
+  "title": "کویت کا ’دشمن کے ڈرون حملوں‘ کو روکنے کا دعویٰ، شہریوں کو حفاظتی ہدایات پر عمل کی تلقین",
+  "sum": "کویتی فوج نے سوشل میڈیا پلیٹ فارم ایکس پر ایک پیغام میں لکھا: ’فوج کے جنرل سٹاف نے اعلان کیا ہے کہ دھماکوں کی جو بھی آوازیں سنی گئی ہیں، وہ فضائی دفاعی نظام کی جانب سے دشمن کے حملوں کو ناکام بنانے کے نتیجے میں پیدا ہوئی ہیں۔‘ اس پیغام میں کویتی شہریوں سے کہا گیا ہے کہ وہ متعلقہ حکام کی جانب سے جاری کردہ سکیورٹی اور حفاظتی ہدایات پر عمل کریں۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03cc/live/cadc05d0-ffd5-11f1-936e-8705fd0a0d6d.jpg",
+  "body": "کویتی فوج نے سوشل میڈیا پلیٹ فارم ایکس پر ایک پیغام میں لکھا: ’فوج کے جنرل سٹاف نے اعلان کیا ہے کہ دھماکوں کی جو بھی آوازیں سنی گئی ہیں، وہ فضائی دفاعی نظام کی جانب سے دشمن کے حملوں کو ناکام بنانے کے نتیجے میں پیدا ہوئی ہیں۔‘ اس پیغام میں کویتی شہریوں سے کہا گیا ہے کہ وہ متعلقہ حکام کی جانب سے جاری کردہ سکیورٹی اور حفاظتی ہدایات پر عمل کریں۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "25 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cxnvvdp9zn5dt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 141677303,
   "cat": "pakistan",
   "title": "Govt raises petrol price by Rs2 per litre, keeps diesel rate unchanged at Rs314",
@@ -196,21 +211,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 227968361,
-  "cat": "pakistan",
-  "title": "کویت کا ’دشمن کے ڈرون حملوں‘ کو روکنے کا دعویٰ، شہریوں کو حفاظتی ہدایات پر عمل کی تلقین",
-  "sum": "کویتی فوج نے سوشل میڈیا پلیٹ فارم ایکس پر ایک پیغام میں لکھا: ’فوج کے جنرل سٹاف نے اعلان کیا ہے کہ دھماکوں کی جو بھی آوازیں سنی گئی ہیں، وہ فضائی دفاعی نظام کی جانب سے دشمن کے حملوں کو ناکام بنانے کے نتیجے میں پیدا ہوئی ہیں۔‘ اس پیغام میں کویتی شہریوں سے کہا گیا ہے کہ وہ متعلقہ حکام کی جانب سے جاری کردہ سکیورٹی اور حفاظتی ہدایات پر عمل کریں۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03cc/live/cadc05d0-ffd5-11f1-936e-8705fd0a0d6d.jpg",
-  "body": "کویتی فوج نے سوشل میڈیا پلیٹ فارم ایکس پر ایک پیغام میں لکھا: ’فوج کے جنرل سٹاف نے اعلان کیا ہے کہ دھماکوں کی جو بھی آوازیں سنی گئی ہیں، وہ فضائی دفاعی نظام کی جانب سے دشمن کے حملوں کو ناکام بنانے کے نتیجے میں پیدا ہوئی ہیں۔‘ اس پیغام میں کویتی شہریوں سے کہا گیا ہے کہ وہ متعلقہ حکام کی جانب سے جاری کردہ سکیورٹی اور حفاظتی ہدایات پر عمل کریں۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "25 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cxnvvdp9zn5dt?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
  },
  {
   "id": 266079718,
@@ -423,6 +423,21 @@
   "sourceName": "ایکسپریس اردو"
  },
  {
+  "id": 205341412,
+  "cat": "pakistan",
+  "title": "Trade strategy overhaul sought",
+  "sum": "Industry fears heavy order losses after EU-India deal",
+  "img": "",
+  "body": "Industry fears heavy order losses after EU-India deal |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "24 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2647295/trade-strategy-overhaul-sought",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
+ },
+ {
   "id": 184494942,
   "cat": "politics",
   "title": "Govt courts global textile buyers",
@@ -492,6 +507,21 @@
   "author": "ماخذ: ایکسپریس اردو",
   "time": "24 دسمبر 2026",
   "sourceUrl": "https://www.express.pk/story/2851069/pakistan-ki-difai-baseerat-aur-safarti-wusat-2851069",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 46593225,
+  "cat": "sindh",
+  "title": "کراچی، صدر لکی اسٹار کے قریب ٹریفک حادثے میں موٹر سائیکل سوار جاں بحق",
+  "sum": "حادثہ نامعلوم گاڑی کی ٹکر سے پیش آنے کا بتایا جا رہا ہے",
+  "img": "",
+  "body": "حادثہ نامعلوم گاڑی کی ٹکر سے پیش آنے کا بتایا جا رہا ہے |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "24 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2851068/motorcyclist-killed-in-a-traffic-accident-near-lucky-star-saddar-karachi-2851068",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
@@ -571,21 +601,6 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 231120563,
-  "cat": "pakistan",
-  "title": "AI uncovers possible nuclear explosion in NASA photo overlooked for 58 years",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Geo News",
-  "time": "25 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeHhYSk9oNlhud21JNl9lNWR2WEkwZWVidDJBRjJaTFZvU2tNSHBJYmFFajhIakxyMXU5TDYyMTllMzkyN19jSFp4VUVKcXdCVEpjX01aRVpfUE5tUzUyOERyUnVtYlVDLXBRY2FTT0hzNG82SzB1VUZzbmMxUW5EUE9vZEd2QW5VbnU1TGtoZUtCOWEtX1NWSFZpUWhzNUtNWXlCUWVpTVVfdDZhOVE?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Geo News"
  },
  {
   "id": 3466647,
@@ -783,21 +798,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 100209208,
-  "cat": "pakistan",
-  "title": "بانی سے ملاقات میں شکوک و شبہات ہیں تو محسن نقوی بھی موجود ہوں، اخوانزادہ حسین یوسفزئی",
-  "sum": "فوٹو: ایکس ترجمان اپوزیشن اتحاد اخوانزادہ حسین یوسفزئی کا کہنا ہے کہ محمود خان اچکزئی نے کہا کہ بانی پی ٹی آئی سے علامہ ناصر عباس کی...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-24/b_1644747_072951_updates.jpg",
-  "body": "فوٹو: ایکس ترجمان اپوزیشن اتحاد اخوانزادہ حسین یوسفزئی کا کہنا ہے کہ محمود خان اچکزئی نے کہا کہ بانی پی ٹی آئی سے علامہ ناصر عباس کی... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "24 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1644747",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
   "id": 107617101,
   "cat": "districts",
   "title": "Pakistan Rejects Afghan Taliban Claims on North Waziristan Airstrikes - Aaj News",
@@ -871,21 +871,6 @@
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
- },
- {
-  "id": 100615232,
-  "cat": "districts",
-  "title": "باڑہ دھماکا؛ کور کمانڈر پشاور کا شہدا کے ورثا کو ایک کروڑ، زخمی کو 25 لاکھ دینے کا اعلان",
-  "sum": "کور کمانڈر پشاور نے فرنٹیئر کور ٹیچنگ اسپتال کا دورہ کیا، باڑہ جنازہ خودکش دھماکے میں زخمیوں کی عیادت کی",
-  "img": "",
-  "body": "کور کمانڈر پشاور نے فرنٹیئر کور ٹیچنگ اسپتال کا دورہ کیا، باڑہ جنازہ خودکش دھماکے میں زخمیوں کی عیادت کی |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "24 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2851018/bara-blast-peshawar-corps-commander-announces-rs-10-million-for-the-families-of-the-martyrs-and-rs-25-million-for-the-injured-2851018",
-  "lang": "ur",
-  "district": "Peshawar",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 55484665,
@@ -1021,6 +1006,21 @@
   "district": "North Waziristan",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "انڈیپنڈنٹ اردو"
+ },
+ {
+  "id": 58713313,
+  "cat": "districts",
+  "title": "Peshawar police deny knowledge of Sohail Afridi’s whereabouts",
+  "sum": "PESHAWAR: Mystery over the whereabouts of non-functional Khyber Pakhtun­khwa chief minister Muhammad Sohail Afridi deepened on Wednesday, as Pesh­awar police told an anti-terrorism court (ATC) they were unaware of his whereabouts, saying he might have been detained under the Maintenance of Public Order (MPO) orders issued in other districts. “Sohail Afridi has neither been arrested by Peshawar…",
+  "img": "https://i.dawn.com/large/2026/10/12071756e6ada0f.webp",
+  "body": "PESHAWAR: Mystery over the whereabouts of non-functional Khyber Pakhtun­khwa chief minister Muhammad Sohail Afridi deepened on Wednesday, as Pesh­awar police told an anti-terrorism court (ATC) they were unaware of his whereabouts, saying he might have been detained under the Maintenance of Public Order (MPO) orders issued in other districts. “Sohail Afridi has neither been arrested by Peshawar… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "24 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2053414/peshawar-police-deny-knowledge-of-sohail-afridis-whereabouts",
+  "lang": "en",
+  "district": "Peshawar",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  },
  {
   "id": 23831184,
@@ -1578,15 +1578,15 @@
   "sourceName": "The Express Tribune"
  },
  {
-  "id": 17762021,
+  "id": 75553457,
   "cat": "districts",
-  "title": "JUI-F leader succumbs to injuries following blast in Lower South Waziristan",
+  "title": "Garlic cultivation brings new hope for farmers in S. Waziristan",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
   "author": "ماخذ: Dawn",
-  "time": "10 جنوری 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsbTNNSjRXNGY3bTItTU93bEZZUVZKU0J5ZjhSQm40ajVraG5TaUlRdWZMcG5FR0xPOXpOX2xyR1JzV3JhU2k2Nw?oc=5",
+  "time": "9 نومبر 2025",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nazNiVGxOTndiaWFacWJwVXNkYURwZHFuZkhpa0gycDhSek9MUnM0ZzdTYWVmQm5LOThlQWpYTGhObUVTdk15Mw?oc=5",
   "lang": "en",
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
