@@ -48,6 +48,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 3139824,
+  "cat": "pakistan",
+  "title": "سال کا آخری اور سب سے بڑا سپر مون آج پاکستان سمیت دنیا بھر میں دیکھا جائے گا",
+  "sum": "سال 2026 کا آخری اور سب سے بڑا سپر مون آج پاکستان سمیت دنیا بھر میں دیکھا جائے گا۔ایک طرف سال کا اختتام قریب ہے تو دوسری طرف آسمان پر...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-24/b_1644664_043105_updates.jpg",
+  "body": "سال 2026 کا آخری اور سب سے بڑا سپر مون آج پاکستان سمیت دنیا بھر میں دیکھا جائے گا۔ایک طرف سال کا اختتام قریب ہے تو دوسری طرف آسمان پر... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "24 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1644664",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
+ },
+ {
   "id": 177311506,
   "cat": "pakistan",
   "title": "صحت کی عالمی معیار کی سہولتیں دے رہے ہیں، بلاول",
@@ -183,6 +198,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 227968361,
+  "cat": "pakistan",
+  "title": "افغانستان میں پاکستانی فضائی حملوں پر انڈیا کا مذمتی بیان، روس کا سفارتی حل تلاش کرنے پر زور",
+  "sum": "انڈیا نے افغانستان میں پاکستانی فضائی حملوں کو بین الاقوامی قوانین کی خلاف ورزی اور خطے کے امن کے لیے خطرہ قرار دیا ہے، جبکہ کابل میں روسی سفارت خانے نے شہریوں کی ہلاکتوں پر افسوس کا اظہار کرتے ہوئے پاکستان اور افغانستان پر زور دیا ہے کہ وہ اپنے اختلافات سیاسی اور سفارتی ذرائع سے حل کریں۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9461/live/b2ee6900-fee9-11f1-b9c5-a5d8fb8034de.jpg",
+  "body": "انڈیا نے افغانستان میں پاکستانی فضائی حملوں کو بین الاقوامی قوانین کی خلاف ورزی اور خطے کے امن کے لیے خطرہ قرار دیا ہے، جبکہ کابل میں روسی سفارت خانے نے شہریوں کی ہلاکتوں پر افسوس کا اظہار کرتے ہوئے پاکستان اور افغانستان پر زور دیا ہے کہ وہ اپنے اختلافات سیاسی اور سفارتی ذرائع سے حل کریں۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "24 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cxnvvdp9zn5dt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 63231973,
   "cat": "politics",
   "title": "Bangladesh ex-PM Hasina to return home on Saturday by land: aide",
@@ -196,6 +226,21 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
+ },
+ {
+  "id": 196815415,
+  "cat": "pakistan",
+  "title": "2027 میں عالمی منڈی میں تیل کتنا سستا ہوگا؟ بڑی پیش گوئی سامنے آگئی",
+  "sum": "مشرق وسطیٰ تنازع ختم ہونے کی صورت میں تیل کی دستیابی بڑھ جائے گی، برطانوی اخبار",
+  "img": "",
+  "body": "مشرق وسطیٰ تنازع ختم ہونے کی صورت میں تیل کی دستیابی بڑھ جائے گی، برطانوی اخبار |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850906/how-much-cheaper-will-oil-be-in-the-global-market-by-2027-a-major-forecast-has-emerged-2850906",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 97947888,
@@ -213,19 +258,19 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 227968361,
+  "id": 55482230,
   "cat": "pakistan",
-  "title": "افغانستان میں پاکستانی فضائی حملوں پر انڈیا کا مذمتی بیان، روس کا سفارتی حل تلاش کرنے پر زور",
-  "sum": "انڈیا نے افغانستان میں پاکستانی فضائی حملوں کو بین الاقوامی قوانین کی خلاف ورزی اور خطے کے امن کے لیے خطرہ قرار دیا ہے، جبکہ کابل میں روسی سفارت خانے نے شہریوں کی ہلاکتوں پر افسوس کا اظہار کرتے ہوئے پاکستان اور افغانستان پر زور دیا ہے کہ وہ اپنے اختلافات سیاسی اور سفارتی ذرائع سے حل کریں۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9461/live/b2ee6900-fee9-11f1-b9c5-a5d8fb8034de.jpg",
-  "body": "انڈیا نے افغانستان میں پاکستانی فضائی حملوں کو بین الاقوامی قوانین کی خلاف ورزی اور خطے کے امن کے لیے خطرہ قرار دیا ہے، جبکہ کابل میں روسی سفارت خانے نے شہریوں کی ہلاکتوں پر افسوس کا اظہار کرتے ہوئے پاکستان اور افغانستان پر زور دیا ہے کہ وہ اپنے اختلافات سیاسی اور سفارتی ذرائع سے حل کریں۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "24 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cxnvvdp9zn5dt?at_medium=RSS&at_campaign=rss",
+  "title": "قائداعظم 1909 میں کس برطانوی کمپنی کے گاہک بنے؟ پاکستان ہائی کمیشن میں بڑا انکشاف",
+  "sum": "بانی پاکستان قائداعظم محمد علی جناح کے 150ویں یوم پیدائش کے حوالے سے خصوصی تقریب",
+  "img": "",
+  "body": "بانی پاکستان قائداعظم محمد علی جناح کے 150ویں یوم پیدائش کے حوالے سے خصوصی تقریب |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: ایکسپریس اردو",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://www.express.pk/story/2850905/quaid-e-azam-became-a-customer-of-which-british-company-in-1909-big-revelation-in-pakistan-high-commission-2850905",
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
+  "sourceName": "ایکسپریس اردو"
  },
  {
   "id": 152929430,
@@ -241,21 +286,6 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Geo News"
- },
- {
-  "id": 150182711,
-  "cat": "politics",
-  "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: UN News",
-  "time": "24 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jZ3E0NVhGR3dZT2VjeGtqZXJHcUxfYmpFMDFZODVXcWhqOTR3dEhGTm83SzRWaEJsUFdOYnRyZllpclJTNzNSOWs0NDZXM3hCNUZGc0VLWQ?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "UN News"
  },
  {
   "id": 51246105,
@@ -408,21 +438,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 255560739,
-  "cat": "pakistan",
-  "title": "Afghanistan says it carried out airstrikes in northern Pakistan",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Reuters",
-  "time": "24 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUkZpdkVGTmdEZ3d0QmRpRXVKQ1hEd05NNXlsbmZfdk13M1FGeXZoU2VzaUdueGtpSkFIbFliRjlXbTk0ZVhxVndkNkdzbkIzY1E3ckJvd0tOV043ckdNS3pieVFZNU94Z2FoYVBBcUVTTmp6SHFvc0VmNFVKbmROSnN0Nl85Ump1d281M1dJTjNGQ2NvR0NPUWl3Z3V6OXhuOEFqQkxiNmJ1Sngtakd6Mm5GV3FXdw?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Reuters"
- },
- {
   "id": 191572266,
   "cat": "pakistan",
   "title": "رجال الفجر، احیائے نماز کی تحریک",
@@ -436,6 +451,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 49940523,
+  "cat": "pakistan",
+  "title": "Afghanistan says it carried out airstrikes in northern Pakistan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Hindu",
+  "time": "24 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU3BGb0djcXI1dDZDd1lLdTlYTWZfbnB6a1ZGR0hzaDVyNjAxSmZETHcyZWozOXgtWTN2Mk1GN2NJaklqeXBvXzVsWWhVSTZUcm5IMEVRU3U4MEN0S3dDblhXQUU0UERCMlZVU29ZWFp4dGVXWXFWaVVMVnBqYmZNdGJhckJweUhodVNoQmxpOEdlN3pMbmctWGdiZWU0UnFGX1VuZExhX1VCUUJlV20tOE5oWUk1X25MUlA4Y1QwS25XNjhtOVHSAcwBQVVfeXFMUFJvZWxDd25tV2lxVHA1QnF2dUNHdENwWnBQZGx6OHJ5WEtwaGQ5RnZPXzU0bWhmUWhNU0x5YURzSkxFUVNMLVZ5eURtS3lBUjBobzNHTmwyVHMxM3ZHNUtURzRJT3dPeDBWNHBDbTkya0hMUHBJazZVeWZRRmdIX0g3eDd0UjIzVXhEbUdLUzZ4MVEySXRBeE5fdEN1VWRkaEs3d05KTTVTRER3SF85ejJQZ2F5a2gxb0JBZDROU0JqbXFpbkZqeDVxY0Fh?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Hindu"
  },
  {
   "id": 156671099,
@@ -567,6 +597,21 @@
   "author": "ماخذ: Express Tribune",
   "time": "23 دسمبر 2026",
   "sourceUrl": "https://tribune.com.pk/story/2647123/trade-enhancing-visit-to-maldives-concludes",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
+ },
+ {
+  "id": 6084074,
+  "cat": "pakistan",
+  "title": "Brunei energy partnership proposed",
+  "sum": "Seeks test crude cargo and LPG supplies; Tatarstan agrees to consulate, JWG",
+  "img": "",
+  "body": "Seeks test crude cargo and LPG supplies; Tatarstan agrees to consulate, JWG |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "23 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2647121/brunei-energy-partnership-proposed",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
@@ -736,51 +781,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 149512292,
-  "cat": "pakistan",
-  "title": "چین: بے زبان جانور پر ظلم، گردن میں تار پھنسنے سے کتے کا سر سوج گیا",
-  "sum": "کتا دس روز سے زائد عرصے سے اس پھندے میں پھنسا ہوا تھا: عینی شاہد",
-  "img": "",
-  "body": "کتا دس روز سے زائد عرصے سے اس پھندے میں پھنسا ہوا تھا: عینی شاہد |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: ایکسپریس اردو",
-  "time": "23 دسمبر 2026",
-  "sourceUrl": "https://www.express.pk/story/2850880/puppy-left-with-severely-2850880",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 156041934,
-  "cat": "pakistan",
-  "title": "بانی کے سوشل میڈیا اکاؤنٹ کو پی ٹی آئی نہیں چلاتی، سلمان اکرم راجا",
-  "sum": "پاکستان تحریک انصاف کے رہنما سلمان اکرم راجا کا کہنا ہے کہ پی ٹی آئی بطور جماعت بانی کے سوشل میڈیا اکاؤنٹ کو نہیں چلاتی، یہ...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-23/b_1644496_063504_updates.jpg",
-  "body": "پاکستان تحریک انصاف کے رہنما سلمان اکرم راجا کا کہنا ہے کہ پی ٹی آئی بطور جماعت بانی کے سوشل میڈیا اکاؤنٹ کو نہیں چلاتی، یہ... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "23 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1644496",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
- },
- {
-  "id": 76634866,
-  "cat": "kpk",
-  "title": "پاکستانی سیاست میں صوبوں کی بحث سب سے اہم ایشو ہے، بیرسٹر سیف",
-  "sum": "خیبر پختونخوا حکومت کے سابق ترجمان بیرسٹر سیف نے کہا ہے کہ پاکستانی سیاست میں اس وقت صوبوں کی بحث سب سے اہم ایشو ہے۔اسلام آباد میں...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-23/b_1644489_061637_updates.jpg",
-  "body": "خیبر پختونخوا حکومت کے سابق ترجمان بیرسٹر سیف نے کہا ہے کہ پاکستانی سیاست میں اس وقت صوبوں کی بحث سب سے اہم ایشو ہے۔اسلام آباد میں... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "23 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1644489",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
  },
  {
   "id": 132677816,
@@ -1128,21 +1128,6 @@
   "sourceName": "Dawn"
  },
  {
-  "id": 8453750,
-  "cat": "districts",
-  "title": "Motorway M-4 section closed due to fog",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: HUM News English",
-  "time": "8 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa0pCM25lQThSUFVSMjlobWVsTm92NHhhNVdSbUw2d0NoVGZ2VTNuV1lOWFVRZ3F0aUc5c2RCblhPd1g1Tmxnb2tKSWRERHBSU0gwWUNyaFAxVXlOQ0FScE82WTF4UnluZWUxMkJleGlwWDhLZnFBRE1xbWRBY2pfRDB2eG8?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "HUM News English"
- },
- {
   "id": 187524318,
   "cat": "districts",
   "title": "Policeman injured in terrorist drone attack on police post in K-P's Tank",
@@ -1186,6 +1171,21 @@
   "district": "Dera Ismail Khan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 103759021,
+  "cat": "districts",
+  "title": "Subsidized flour distributed at 12 points in Dera Ismail Khan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Nation (Pakistan )",
+  "time": "28 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzZ5ajVzNDJYM3BoYy1LYmx6NE1ldEVXZlN5QkN5T3RIV0dTb1l1N0ZLdjlmTFR1dlFwZUMwSHM2UmFqY0RZQmVXcDl1RE0yRkhoS1dwbzdRMGtZbGlqaG0tbzQwTmdLdUIxUmtDakJJaUw0VExRbzczbllqMjFneFE1akhWa09JSGtzOVlUeTZRZGZ2WUpvdw?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Nation (Pakistan )"
  },
  {
   "id": 25373655,
@@ -1323,21 +1323,6 @@
   "sourceName": "thekabultribune.com"
  },
  {
-  "id": 79485057,
-  "cat": "districts",
-  "title": "Security forces target Afghan Taliban posts after unprovoked firing in South Waziristan: DC",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Geo News",
-  "time": "1 نومبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTTVjOUNtVGxWb05yV29BYTEyMGNsODRBekk3UDctQWMzb0ZDdjZFN2d5SkdPa2ZiNjhrT1hiSEZ1TUdNSXQwVmdoQzAzU09iT0JfYkVmM3Rlbjd3bHNUcFVnYTQ5NWhDMnV3aEo3cjBIR0poNlFOcV9UT0piUm0zcGFETndBa3N5Z21mcWJIX050WC1fb0oyc2hJLVJvbUVBeWdZcVRnOWl0VDR5cmluSVNldkwwd3RMT194d1FmNDFmZw?oc=5",
-  "lang": "en",
-  "district": "South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Geo News"
- },
- {
   "id": 93046681,
   "cat": "districts",
   "title": "Security forces respond to unprovoked firing from Afghan border posts: DC South Waziristan",
@@ -1351,6 +1336,21 @@
   "district": "South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "The Express Tribune"
+ },
+ {
+  "id": 79485057,
+  "cat": "districts",
+  "title": "Security forces target Afghan Taliban posts after unprovoked firing in South Waziristan: DC",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Geo News",
+  "time": "1 نومبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTTVjOUNtVGxWb05yV29BYTEyMGNsODRBekk3UDctQWMzb0ZDdjZFN2d5SkdPa2ZiNjhrT1hiSEZ1TUdNSXQwVmdoQzAzU09iT0JfYkVmM3Rlbjd3bHNUcFVnYTQ5NWhDMnV3aEo3cjBIR0poNlFOcV9UT0piUm0zcGFETndBa3N5Z21mcWJIX050WC1fb0oyc2hJLVJvbUVBeWdZcVRnOWl0VDR5cmluSVNldkwwd3RMT194d1FmNDFmZw?oc=5",
+  "lang": "en",
+  "district": "South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Geo News"
  },
  {
   "id": 207985137,
