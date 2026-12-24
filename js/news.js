@@ -228,6 +228,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 227968361,
+  "cat": "pakistan",
+  "title": "کویت کا ’دشمن کے ڈرون حملوں‘ کو روکنے کا دعویٰ، شہریوں کو حفاظتی ہدایات پر عمل کی تلقین",
+  "sum": "کویتی فوج نے سوشل میڈیا پلیٹ فارم ایکس پر ایک پیغام میں لکھا: ’فوج کے جنرل سٹاف نے اعلان کیا ہے کہ دھماکوں کی جو بھی آوازیں سنی گئی ہیں، وہ فضائی دفاعی نظام کی جانب سے دشمن کے حملوں کو ناکام بنانے کے نتیجے میں پیدا ہوئی ہیں۔‘ اس پیغام میں کویتی شہریوں سے کہا گیا ہے کہ وہ متعلقہ حکام کی جانب سے جاری کردہ سکیورٹی اور حفاظتی ہدایات پر عمل کریں۔",
+  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03cc/live/cadc05d0-ffd5-11f1-936e-8705fd0a0d6d.jpg",
+  "body": "کویتی فوج نے سوشل میڈیا پلیٹ فارم ایکس پر ایک پیغام میں لکھا: ’فوج کے جنرل سٹاف نے اعلان کیا ہے کہ دھماکوں کی جو بھی آوازیں سنی گئی ہیں، وہ فضائی دفاعی نظام کی جانب سے دشمن کے حملوں کو ناکام بنانے کے نتیجے میں پیدا ہوئی ہیں۔‘ اس پیغام میں کویتی شہریوں سے کہا گیا ہے کہ وہ متعلقہ حکام کی جانب سے جاری کردہ سکیورٹی اور حفاظتی ہدایات پر عمل کریں۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: BBC اردو",
+  "time": "25 دسمبر 2026",
+  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cxnvvdp9zn5dt?at_medium=RSS&at_campaign=rss",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "BBC اردو"
+ },
+ {
   "id": 40126218,
   "cat": "politics",
   "title": "PPP has 'no issues' with devolution of power, will extend cooperation for govt's consensus efforts: Bilawal",
@@ -303,6 +318,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 265041232,
+  "cat": "pakistan",
+  "title": "MERS Update: WHO Group Says China Hasn’t Found Link Between Cases",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Forbes",
+  "time": "25 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOODhPLWwycjlYWk1nRWZtTnJFemg5bkdhT3QxU05MREpWYVFNU2NLU3poWmZVamZlMlR3WjlwVF80eGM1UG9rUHlsZVBsT3pmeHlxZHR1WkNFRzI2TTVoSDZpeDFMWUZZR0g3OUJBT0txRlZ5bE12Z29uWHl5VU5GMGRXVUFQejU3bHNLaTI2Q244SEdmZFhhOF82QXJLcWhmVjMyNzJWNGNGUXd6bEhIQUtSQ0VhU1Ewb0xPMg?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Forbes"
+ },
+ {
   "id": 46262777,
   "cat": "sindh",
   "title": "Defence production bill sails through Senate after getting National Assembly's nod",
@@ -318,19 +348,34 @@
   "sourceName": "Geo News"
  },
  {
-  "id": 227968361,
-  "cat": "politics",
-  "title": "عمان کے ساحل کے قریب آئل ٹینکر پر حملے میں دو انڈین شہری لاپتہ: انڈین وزیر",
-  "sum": "انڈیا کے وزیر برائے جہاز رانی سربانندا سونووال کا کہنا ہے کہ عمان کے ساحل کے قریب ایک آئل ٹینکر کو پروجیکٹائل سے نشانہ بنایا گیا، ٹینکر پر سوار انڈین عملے کے 13 ارکان میں سے اٹھ کو جہاز سے بحفاظت نکال لیا گیا جبکہ تین زخمی ہوئے اور دو اب بھی لاپتہ ہیں۔",
-  "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/332a/live/881d5fc0-ffa1-11f1-ac92-95e673322aa2.jpg",
-  "body": "انڈیا کے وزیر برائے جہاز رانی سربانندا سونووال کا کہنا ہے کہ عمان کے ساحل کے قریب ایک آئل ٹینکر کو پروجیکٹائل سے نشانہ بنایا گیا، ٹینکر پر سوار انڈین عملے کے 13 ارکان میں سے اٹھ کو جہاز سے بحفاظت نکال لیا گیا جبکہ تین زخمی ہوئے اور دو اب بھی لاپتہ ہیں۔ |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: BBC اردو",
-  "time": "25 دسمبر 2026",
-  "sourceUrl": "https://www.bbc.co.uk/urdu/live/cxnvvdp9zn5dt?at_medium=RSS&at_campaign=rss",
-  "lang": "ur",
+  "id": 152648890,
+  "cat": "sindh",
+  "title": "Three of a family found murdered at Karachi home, police suspect missing nursing attendant",
+  "sum": "Elderly couple and their 35-year-old daughter were found murdered at their home in Karachi's PECHS Block 6",
+  "img": "",
+  "body": "Elderly couple and their 35-year-old daughter were found murdered at their home in Karachi's PECHS Block 6 |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "24 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2647276/three-of-a-family-found-murdered-at-karachi-home-police-suspect-missing-nursing-attendant",
+  "lang": "en",
   "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "BBC اردو"
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
+ },
+ {
+  "id": 146121777,
+  "cat": "pakistan",
+  "title": "Israeli army plans to reduce troop presence in Gaza: report",
+  "sum": "Number of regular brigades to be reduced from five to four, while troops will remain deployed along the Yellow Line",
+  "img": "",
+  "body": "Number of regular brigades to be reduced from five to four, while troops will remain deployed along the Yellow Line |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "24 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2647275/israeli-army-plans-to-reduce-troop-presence-in-gaza-report",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
  },
  {
   "id": 96219755,
@@ -453,49 +498,19 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 233215245,
+  "id": 193721627,
   "cat": "pakistan",
-  "title": "Petrol price in Pakistan from 25 December: Rs305 per litre",
+  "title": "Crude Oil Prices Pressured as Supplies Flow Through the Middle East",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
-  "author": "ماخذ: Investify",
+  "author": "ماخذ: Nasdaq",
   "time": "25 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWmZ3cXlfdGxpanI4SFV1d25RNk94YmI4NnVwLVNpU2ZONE1fUHlTSXJSUFNNb1VKRm9PVTJVdTVvQUhDLURSWGl4eUlIVFF3eC1kZnlIdlYyQ2UtVmtTVWI2cVUzd1pIWDJlXzFhUlVfaENYMkRUOGNSX2RTNHVyaWNHVkIyT1M1YVNWbzFLYThiLUpQNzhJTVp4YnR3ZllXZHc?oc=5",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRkc4eFpNeS1ERXJJUTRlUGtsaXR3LS14Snh6dDcwNjh5cHRPZG92S09hSGVweHpwRG1KbkdKUE9aV1ZKVzZySE9FOXJ2NGFSU0Y2TVV6a09Cd2JDUUpPVUJFYnhZNjU4NGY3Rms1WjdDREdSeGhxeHRBa2QwV3VYc2prNEFFWE5BVHFfRWVLREdQYnExa2JR?oc=5",
   "lang": "en",
   "district": "",
   "linkText": "Read the full story at the original source →",
-  "sourceName": "Investify"
- },
- {
-  "id": 192954470,
-  "cat": "sports",
-  "title": "'Sounding arrogant leads to karma': Former Pakistan spinner takes dig at PSL owners, says IPL is in a different league",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Yahoo Sports",
-  "time": "24 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQVo4OVAxUFozaTlrRjlTYTdZRXBtQ0c5QjNWVnRPbVN0UDdrTkFlcTU2Q0FPUWFHdW01SDFObV93dVRBeVo0SUFvRVFxMUpWeVZiZmpJbFNacC05UVNFd09KREgtUUFhYld3YU5UMTBxd2poU3hkZ2ppekFTczl0QS1BQkw5OWc2cmFPMTdwbTVZa1RSLUNXRg?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Yahoo Sports"
- },
- {
-  "id": 128081513,
-  "cat": "punjab",
-  "title": "NA, Senate opposition leaders write to Adiala jail superintendent, seek 'immediate' meeting with Imran",
-  "sum": "ISLAMABAD: Opposition leaders in the National Assembly (NA) and Senate on Thursday dispatched a letter to the superintendent of Rawalpindi’s Adiala jail, seeking a “immediate” meeting with incarcerated PTI founder and former prime minister Imran Khan. Imran has been imprisoned since Aug 5, 2023. The Islamabad High Court has allowed Imran twice-a-week meetings — on Tuesdays and Thursdays — with…",
-  "img": "https://i.dawn.com/large/2026/12/2418395297d66c1.webp",
-  "body": "ISLAMABAD: Opposition leaders in the National Assembly (NA) and Senate on Thursday dispatched a letter to the superintendent of Rawalpindi’s Adiala jail, seeking a “immediate” meeting with incarcerated PTI founder and former prime minister Imran Khan. Imran has been imprisoned since Aug 5, 2023. The Islamabad High Court has allowed Imran twice-a-week meetings — on Tuesdays and Thursdays — with… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "24 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2053481/na-senate-opposition-leaders-write-to-adiala-jail-superintendent-seek-immediate-meeting-with-imran",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
+  "sourceName": "Nasdaq"
  },
  {
   "id": 241108324,
@@ -616,21 +631,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "جنگ"
- },
- {
-  "id": 156189068,
-  "cat": "pakistan",
-  "title": "Newly invented noodle batteries could power devices in the body, scientists say",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Live Science",
-  "time": "24 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT3dhNGFzVzd3YmliWnRMa3hlY0JiSVl0TUdlMTRsa0xnOHRBZVpnVlVidVUtVWVuMy1JQU1MaHVPS3FQcVNuWGMyZGZZbXRkUzBzRjlLcExDT1BJb1VyZDFFT19aZVNWYmNzZ2xkTTMwekVoeTJZQnIyMGVNVUxGUDVVak1XMjNrTE9Pd2J2bkVhY0UzYXhZUTRuNVI4WGlFeWVGelVtYXpnQ0lnWVcwcmhB?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Live Science"
  },
  {
   "id": 235227799,
@@ -1083,6 +1083,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 173859785,
+  "cat": "districts",
+  "title": "Licensable picture: Men fleeing a military offensive in South Waziristan are checked by police after arriving at a registration point for internally displaced persons (IDPs) in Dera Ismail Khan",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Reuters Connect",
+  "time": "20 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxQNnRud1d0eS0xc2lNd05CVVh4cW16c2FBb0UwRTZKdUwyNXhyY3lIcXRRNWUtbjhzaVRFWlNtUW5qVThrdDhuTmZuTHByT3lRbUtCdFltNzl5YjJodDhuQWdydVRwOS1GSmhGRWlYcVdvYzhyLVRfNzVaWWVNVUUwbFF3TTh3aFEwclBkSlpyVnF2NjRiLTJkYWpmSzBGTDg2bnlYWV9ocUgxZjZDRTdMZDAzQVB5UTItSkRfdm41eTRsTUItZEFHbGkyOG1KUUVQc1BPbXhSQUpWVk9wV1BkSzJtb3dSaE1SSGh2QjdKZWZOZ1dHZzNDdFY3YlJTTlBFc1V6UC00LV8tZEVZcEFYLTBEb0x2dTM2NXBiS3FZNGRORUx4SlJlRmswVS0yZFZOcDRUYTFRYlJpZWlVODByNGExdlVmQWswMnJyVWtYMmwxakhVdWpMWkx4bUdlbFFPbV9BS2MtZEY1Q0x4VnpFbUh4cTNmOGREaHlqNVlMSWhOclpMc1EwaXFuNzRoZUh0em0xU1dtVXMydUs0d1YwSUZpdXFTcTNWUEx3Z2dZckpzUXJxUk5PdHljUnBWN3RsZmJZYU1Eb251YkVNMGwyTThHc3VmNTNmU2xRdTQ4RjBxM1E?oc=5",
+  "lang": "en",
+  "district": "Dera Ismail Khan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Reuters Connect"
+ },
+ {
   "id": 139291684,
   "cat": "districts",
   "title": "Licensable picture: An elderly man, fleeing a military offensive in South Waziristan, waits with others for handouts for internally displaced persons at a distribution point on the outskirts of Dera Ismail Khan",
@@ -1126,21 +1141,6 @@
   "district": "Tank",
   "linkText": "Read the full story at the original source →",
   "sourceName": "thekabultribune.com"
- },
- {
-  "id": 86980890,
-  "cat": "districts",
-  "title": "A Pakistani doctor examines a man injured during a suicide bombing in Dera Ismail Khan at a hospital in Peshawar",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Reuters Connect",
-  "time": "17 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMikgNBVV95cUxOU2VvT2NnWjlUWFEtaGRoeUVBSW9Oc3duUzlUempmV2VoY1o2cHR4RGVLY3R4clFVQkNhV1dYS2RVSXk2NmYwaFFqQWRhRk5BYjJRMXlwZkJsTk90SU5fZlEyUm52NkR1T21NbkdmVlYwR3M4NHM1QkRoVnVRekdKczVPNHdBTExKN0txZVQwY3VvUUVOcjhuRF9OZUpUNWQ2dXRDXzItYnJVckRyMWR6dm9MRUR1eDVCTjNtdml3VWtObS13WWh0Qk1LZHlwYnJpUnlOYTBzNnNUd2Zrb0VRbHoteEhoa0hucXhfZC1fMHhrSy10aDR0MWFLaGFTU00yc05JWmRuUXZOOFp2ZmVnSm9GZlBZWVF6S2lvek81ZkVONHhlX3FVQ0p2dFVvR2F5YzBDaV91a09Hb25KeVJ4dUU5MjBYd1dDaDRqdzVrd3NFVDMzajduSzZsaTFRTTg0ZzFFUWhhOGptbUx5SEhNajJCWWt2Q2ZnaHlXYkNhMkxEdXpEckUtTDdXcFpQaHlfZVE?oc=5",
-  "lang": "en",
-  "district": "Dera Ismail Khan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Reuters Connect"
  },
  {
   "id": 104370549,
@@ -1413,6 +1413,21 @@
   "sourceName": "The News Pakistan"
  },
  {
+  "id": 177440590,
+  "cat": "districts",
+  "title": "Pakistan will never tolerate attacks on its people, KP governor warns Afghan Taliban",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Dunya News",
+  "time": "28 اکتوبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaE1BQ19xWl9sdTJQZlpmVUNJUHRWd0lMalQ4V0JoR3k4alpmNHMwSXEtaFhRdGdXNG5fYnlySjhfMWpTQTFlUHFNaHc4NkpSLWIybVRNcXB1Zlo1R1E5dEd5dnhaS3l1MlpuZHE4dHZoRHh6RmVwa2xDeXBkT00wYThKUHUxVFdJNVYzVk1mTlNwU3NsdFo5VkNZbGhTel9kWGI5eU45M0tsMnBUQ0HSAVZBVV95cUxOR0RzaHhZUkI2Q1p1UEE0dDZxbnBGbmh5UWJpbTF3dDE3NDgxZ0tkR0dEd21iSWtCWjNGeVFWV3Q2TkdIQkJVUzRsTFJ0M2pkdlR1aHZqUQ?oc=5",
+  "lang": "en",
+  "district": "Lower South Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dunya News"
+ },
+ {
   "id": 235185738,
   "cat": "districts",
   "title": "Khyber Pakhtunkhwa in governor’s hands after Centre slaps emergency",
@@ -1486,21 +1501,6 @@
   "district": "Lower South Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Dawn"
- },
- {
-  "id": 253866262,
-  "cat": "districts",
-  "title": "Cleric dies in suspected Wana bomb attack",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Pakistan Today",
-  "time": "3 اگست 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNejJyRzR5eE00bWVLNklETnVMRjIwbFZJS2tybzdHQUxTQmM3Q0Z1blBiZEdJZEdXR2hQZEdqSU5yUHpHcERGbURpQ3plckZVYWlRXzZlcUFhenBUTTYteFpreEdmbGlJQXllcHZLb19zemNqWkFYaUVmYWhKUWhVU0dQRFFoelhrRTZjMS1xQUZUUnlZN1lMS3NZQ3JVQzFMT2YzOQ?oc=5",
-  "lang": "en",
-  "district": "Lower South Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Pakistan Today"
  },
  {
   "id": 169818898,
