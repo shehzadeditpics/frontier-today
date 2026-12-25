@@ -5,7 +5,7 @@ img{max-width:100%;display:block;background:#e9e7e2}
 a{color:inherit;text-decoration:none}
 :focus-visible{outline:3px solid var(--crim);outline-offset:2px}
 .wrap{max-width:1200px;margin:auto;padding:0 16px}
-.skip{position:absolute;top:-999px;right:8px}.skip:focus{top:8px;background:#fff;padding:8px;z-index:99}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:99}
 .topbar{background:var(--char);color:#cfd3da;font-size:.85rem}
 .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:8px;padding-bottom:8px}
 .search{display:flex;flex:1;max-width:380px}
@@ -26,10 +26,7 @@ a{color:inherit;text-decoration:none}
 .ticker .wrap{display:flex;align-items:center;gap:12px}
 .ticker-tag{display:flex;align-items:center;gap:6px;background:var(--crim);padding:8px 14px;font-weight:700;flex:none}
 .ticker-tag img{background:none;filter:brightness(0) invert(1)}
-.ticker-track{overflow:hidden;flex:1;min-width:0;direction:ltr}
-#tickerMove a{direction:rtl}
-html,body{overflow-x:hidden}
-html{overflow-x:clip}
+.ticker-track{overflow:hidden;flex:1}
 #tickerMove{display:inline-flex;gap:48px;white-space:nowrap;animation:tick 55s linear infinite;padding-left:100%}
 #tickerMove:hover{animation-play-state:paused}
 #tickerMove a:hover{text-decoration:underline}
@@ -108,3 +105,24 @@ main{padding-top:24px;padding-bottom:32px}
 .a-body p{font:1.08rem/1.8 var(--serif);margin-bottom:16px}
 .article h3{margin:28px 0 8px}
 .related{padding-left:20px;margin-bottom:24px}.related li{margin-bottom:6px}
+
+/* Refresh */
+[hidden]{display:none!important}
+:root{--serif:"Source Serif 4","Noto Naskh Arabic",Georgia,serif}
+h1[dir],h3[dir]{line-height:1.6!important}
+.chips{flex-wrap:nowrap;overflow-x:auto;margin:20px 0;padding-bottom:4px}.chip{flex:none}
+.grid{grid-template-columns:repeat(3,1fr)}
+.card{border:0;border-top:3px solid var(--navy);border-radius:0}
+.by{justify-content:space-between}
+.hero-side{grid-auto-rows:1fr}.hero-side:empty{display:none}.hero:has(.hero-side:empty){grid-template-columns:1fr}
+.hero-side p{display:none}
+.more{display:block;margin:24px auto 0;padding:10px 32px;background:var(--navy);color:#fff;border:0;border-radius:4px;font:700 1rem var(--serif);cursor:pointer}
+.editorial{grid-template-columns:1fr}.editorial>img{display:none}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+/* Urdu ticker: left se right */
+.ticker-track{direction:rtl}
+#tickerMove{padding-left:0;padding-right:100%;animation-name:tick-ur}
+#tickerMove a{unicode-bidi:plaintext}
+@keyframes tick-ur{to{transform:translateX(100%)}}
+@media(prefers-reduced-motion:reduce){#tickerMove{padding-right:0}}
