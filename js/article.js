@@ -2,14 +2,14 @@
 'use strict';
 const A='./assets/';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const LBL={kpk:'KPK',districts:'Districts',pakistan:'Pakistan',politics:'Politics',weather:'Weather',local:'Local',opinion:'Opinion',education:'Education',sports:'Sports',breaking:'Breaking'};
+const LBL={kpk:'خیبر پختونخوا',districts:'اضلاع',pakistan:'پاکستان',politics:'سیاست',weather:'موسم',local:'مقامی',opinion:'رائے',education:'تعلیم',sports:'کھیل',breaking:'بریکنگ',sindh:'سندھ',balochistan:'بلوچستان',punjab:'پنجاب'};
 const PH={kpk:'kpk-placeholder.jpg',districts:'kpk-placeholder.jpg',local:'kpk-placeholder.jpg',pakistan:'pakistan-placeholder.jpg',politics:'pakistan-placeholder.jpg'};
 const NEWS=window.NEWS||[];
 const id=new URLSearchParams(location.search).get('id');
 const n=NEWS.find(x=>String(x.id)===id);
 const root=document.getElementById('article');
 document.getElementById('yr').textContent=new Date().getFullYear();
-if(!n){root.innerHTML='<h1>Story not found</h1><p><a href="./">Back to home</a></p>';}
+if(!n){root.innerHTML='<h1>خبر نہیں ملی</h1><p><a href="./">صفحہ اول پر واپس</a></p>';}
 else{
  document.title=n.title+' | Frontier Today';
  const ph=A+'placeholders/'+(PH[n.cat]||'news-placeholder.jpg');
@@ -19,8 +19,8 @@ else{
   '<p class="meta">'+esc(n.author)+' &middot; '+esc(n.time)+'</p>'+
   '<img class="a-img" src="'+esc(n.img||ph)+'" alt="'+esc(n.title)+'">'+
   '<div class="a-body">'+paras+'</div>'+
-  (related?'<h3>More in '+esc(LBL[n.cat]||n.cat)+'</h3><ul class="related">'+related+'</ul>':'')+
-  '<p><a href="./">&larr; Back to home</a></p>';
+  (related?'<h3>'+esc(LBL[n.cat]||n.cat)+' کی مزید خبریں</h3><ul class="related">'+related+'</ul>':'')+
+  '<p><a href="./">صفحہ اول پر واپس</a></p>';
  const im=root.querySelector('.a-img');
  im.addEventListener('error',function(){if(!im.dataset.f){im.dataset.f=1;im.src=ph;}});
 }

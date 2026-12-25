@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ur">
+<html lang="ur" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,13 +9,13 @@
 <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">خبروں پر جائیں</a>
 
 <div class="topbar"><div class="wrap">
   <span id="today"></span>
   <form class="search" id="searchForm" role="search">
-    <input id="q" type="search" placeholder="Search news, districts, topics" aria-label="Search news">
-    <button type="submit">Search</button>
+    <input id="q" type="search" placeholder="خبر یا ضلع تلاش کریں" aria-label="Search news">
+    <button type="submit">تلاش</button>
   </form>
 </div></div>
 
@@ -23,14 +23,14 @@
   <a class="brand" href="./" aria-label="Frontier Today home">
     <img src="./assets/logo/frontier-today-logo.png" alt="Frontier Today" height="56" data-fallback="logo">
   </a>
-  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">Menu</button>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">مینو</button>
 </div>
 <nav class="tabs" id="tabs" aria-label="Categories"><div class="wrap" id="tabList"></div></nav>
 </header>
 
 <section class="ticker" aria-label="Breaking news">
   <div class="wrap">
-    <span class="ticker-tag"><img src="./assets/icons/breaking.png" alt="" width="18" height="18" data-fallback="icon">Breaking</span>
+    <span class="ticker-tag"><img src="./assets/icons/breaking.png" alt="" width="18" height="18" data-fallback="icon">بریکنگ</span>
     <div class="ticker-track"><div id="tickerMove"></div></div>
   </div>
 </section>
@@ -40,27 +40,27 @@
 
   <section class="band" id="breakingBand">
     <img src="./assets/banners/breaking-news.jpg" alt="" data-fallback="news">
-    <div><h2>Breaking now</h2><p id="breakingLine"></p></div>
+    <div><h2>بریکنگ نیوز</h2><p id="breakingLine"></p></div>
   </section>
 
   <div class="cols">
     <section>
-      <div class="sec-head"><h2 id="listTitle">Latest</h2><span id="count"></span></div>
+      <div class="sec-head"><h2 id="listTitle">تازہ ترین</h2><span id="count"></span></div>
       <div id="grid" class="grid"></div>
-      <p id="empty" class="empty" hidden>No stories match. Try another word or pick a different category.</p>
+      <p id="empty" class="empty" hidden>کوئی خبر نہیں ملی۔</p>
     </section>
 
     <aside>
       <div class="widget">
-        <h3><img src="./assets/icons/weather.png" alt="" width="20" height="20" data-fallback="icon"> Weather</h3>
+        <h3><img src="./assets/icons/weather.png" alt="" width="20" height="20" data-fallback="icon"> موسم</h3>
         <ul class="weather" id="weather"></ul>
       </div>
       <div class="widget">
-        <h3><img src="./assets/icons/districts.png" alt="" width="20" height="20" data-fallback="icon"> KPK districts</h3>
+        <h3><img src="./assets/icons/districts.png" alt="" width="20" height="20" data-fallback="icon"> خیبر پختونخوا کے اضلاع</h3>
         <div class="chips" id="districts"></div>
       </div>
       <div class="widget">
-        <h3>Most read</h3>
+        <h3>زیادہ پڑھی گئی</h3>
         <ol class="most" id="most"></ol>
       </div>
     </aside>
@@ -69,7 +69,7 @@
   <section class="editorial">
     <img src="./assets/banners/editorial-banner.jpg" alt="" data-fallback="news">
     <div class="ed-body">
-      <h2><img src="./assets/icons/opinion.png" alt="" width="22" height="22" data-fallback="icon"> Opinion</h2>
+      <h2><img src="./assets/icons/opinion.png" alt="" width="22" height="22" data-fallback="icon"> رائے</h2>
       <div id="opinions"></div>
     </div>
   </section>

@@ -7,36 +7,32 @@ from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone, timedelta
 
 GN = lambda q: "https://news.google.com/rss/search?q="+urllib.parse.quote(q)+"&hl=ur&gl=PK&ceid=PK:ur"
-FEEDS = [  # URDU sources pehle (zyada), phir English. Dead feeds khud skip ho jate hain - link add/remove kar sakte hain
- ("BBC اردو", "https://feeds.bbci.co.uk/urdu/rss.xml"),
- ("ایکسپریس اردو", "https://www.express.pk/feed/"),
- ("جنگ", "https://jang.com.pk/rss/1/1"),
- ("جیو اردو", "https://urdu.geo.tv/rss/1/1"),
- ("ڈان اردو", "https://www.dawnnews.tv/rss"),
+def GNS(site): return GN("site:"+site+" when:1d")
+# "@نام" = Google News سے اسی سائٹ کی خبریں (براہ راست فیڈ بند ہو تو بھی خبر آتی رہے)
+FEEDS = [  # صرف اردو ذرائع
+ ("ڈیلی قدرت", "https://dailyqudrat.pk/pakistan/kpk/feed/"),
+ ("ڈیلی قدرت", "https://dailyqudrat.pk/feed/"),
+ ("@ڈیلی قدرت", GNS("dailyqudrat.pk")),
  ("اردو پوائنٹ", "https://www.urdupoint.com/rss/daily/pakistan-news.rss"),
+ ("@اردو پوائنٹ", GNS("urdupoint.com")),
+ ("ڈیلی پاکستان", "https://dailypakistan.com.pk/feed/"),
+ ("@ڈیلی پاکستان", GNS("dailypakistan.com.pk")),
+ ("ایکسپریس اردو", "https://www.express.pk/feed/"),
+ ("@ایکسپریس اردو", GNS("express.pk")),
+ ("@اردو نیوز", GNS("urdunews.com")),
+ ("BBC اردو", "https://feeds.bbci.co.uk/urdu/rss.xml"),
+ ("جنگ", "https://jang.com.pk/rss/1/1"),
  ("انڈیپنڈنٹ اردو", "https://www.independenturdu.com/rss.xml"),
- ("نوائے وقت", "https://www.nawaiwaqt.com.pk/rss"),
- ("GN", "https://news.google.com/rss?hl=ur&gl=PK&ceid=PK:ur"),
- ("GN", GN("پشاور خیبر پختونخوا")),
- ("GN", GN("پاکستان بریکنگ نیوز")),
- ("GN", GN("کرکٹ پاکستان")),
- ("Dawn", "https://www.dawn.com/feeds/home"),
- ("Express Tribune", "https://tribune.com.pk/feed/home"),
- ("Express Tribune", "https://tribune.com.pk/feed/pakistan"),
- ("The Nation", "https://www.nation.com.pk/rss/pakistan"),
- ("The News", "https://www.thenews.com.pk/rss/1/1"),
- ("Geo News", "https://www.geo.tv/rss/1/1"),
+ ("GN", GN("خیبر پختونخوا when:1d")),
+ ("GN", GN("پشاور بریکنگ نیوز when:1d")),
+ ("GN", GN("مردان OR سوات OR بنوں OR کوہاٹ OR ایبٹ آباد when:1d")),
+ ("GN", GN("ٹانک OR ڈیرہ اسماعیل خان OR وزیرستان when:1d")),
 ]
-GNE = lambda q: "https://news.google.com/rss/search?q="+urllib.parse.quote(q)+"&hl=en-PK&gl=PK&ceid=PK:en"
-# Zila-war khabrein: (zila, feed url). Sirf neeche wali mustanad akhbaron/channels ki khabar li jati hai.
+# ضلع وار خبریں
 DISTRICT_FEEDS = [
- ("Tank", GN("ٹانک")), ("Tank", GNE("Tank district Khyber Pakhtunkhwa")),
- ("Dera Ismail Khan", GN("ڈیرہ اسماعیل خان")), ("Dera Ismail Khan", GNE("Dera Ismail Khan")),
- ("Peshawar", GN("پشاور")), ("Peshawar", GNE("Peshawar")),
- ("North Waziristan", GN("شمالی وزیرستان")), ("North Waziristan", GNE("North Waziristan")),
- ("South Waziristan", GN("جنوبی وزیرستان")), ("South Waziristan", GNE("South Waziristan")),
- ("Upper South Waziristan", GN("اپر جنوبی وزیرستان")), ("Upper South Waziristan", GNE("Upper South Waziristan")),
- ("Lower South Waziristan", GN("لوئر جنوبی وزیرستان")), ("Lower South Waziristan", GNE("Lower South Waziristan")),
+ ("Tank", GN("ٹانک")), ("Dera Ismail Khan", GN("ڈیرہ اسماعیل خان")), ("Peshawar", GN("پشاور")),
+ ("North Waziristan", GN("شمالی وزیرستان")), ("South Waziristan", GN("جنوبی وزیرستان")),
+ ("Upper South Waziristan", GN("اپر جنوبی وزیرستان")), ("Lower South Waziristan", GN("لوئر جنوبی وزیرستان")),
 ]
 DIST_KEYS = {"Tank":["tank district","district tank","ٹانک"],
  "Dera Ismail Khan":["dera ismail khan","d.i. khan","d i khan","dera ismail","ڈیرہ اسماعیل","ڈی آئی خان","ڈیرہ اسمعیل"],
@@ -45,8 +41,10 @@ DIST_KEYS = {"Tank":["tank district","district tank","ٹانک"],
  "Lower South Waziristan":["lower south waziristan","south waziristan lower","لوئر جنوبی وزیرستان","لوئر ساؤتھ وزیرستان"],
  "South Waziristan":["south waziristan","جنوبی وزیرستان","ساؤتھ وزیرستان"],
  "North Waziristan":["north waziristan","miranshah","شمالی وزیرستان","نارتھ وزیرستان","میران شاہ"]}
-TRUSTED = ["dawn","tribune","the news","geo","ary","samaa","dunya","bbc","app.com.pk","associated press of pakistan","jang","express","nawa","aaj","92 news","independent urdu","independenturdu","business recorder","daily times","the nation","pakistan today","radio pakistan","ptv","hum news","24 news","abbtakk","abb takk","urdu point","reuters","al jazeera","anadolu","voa","ڈان","جیو","جنگ","ایکسپریس","اے آر وائی","سماء","دنیا","نوائے وقت","آج نیوز","بی بی سی","انڈیپنڈنٹ","ریڈیو پاکستان","پاکستان ٹوڈے","اے پی پی","اردو پوائنٹ","ہم نیوز","92 نیوز","ٹوئنٹی فور"]
-def trusted(src): s=src.lower(); return any(w in s for w in TRUSTED)
+# صرف منظور شدہ ذرائع (پورا لفظ میچ ہوتا ہے)
+TRUSTED = ["ڈیلی قدرت","daily qudrat","اردو پوائنٹ","urdupoint","urdu point","ڈیلی پاکستان","daily pakistan","ایکسپریس","express.pk","express urdu","اردو نیوز","urdu news","urdunews","بی بی سی","bbc","جنگ","jang","جیو","geo","انڈیپنڈنٹ","independent urdu","independenturdu","اے آر وائی","ary","سماء","samaa","دنیا","dunya","آج نیوز","aaj","مشرق","mashriq","نوائے وقت","nawaiwaqt","اے پی پی","ریڈیو پاکستان"]
+def trusted(src):
+    s=src.lower(); return any(re.search(r"(?<!\w)"+re.escape(w)+r"(?!\w)",s) for w in TRUSTED)
 def find_district(text):
     t=text.lower()
     for d,ks in DIST_KEYS.items():
@@ -89,7 +87,9 @@ def parse(xml_bytes, source):
             src=clean(f.get("source")) or "Google News"
             title=re.sub(r"\s+[-–—]\s+"+re.escape(src)+r"$","",title)
             summ=""
-        if title and f.get("link"):
+        elif source.startswith("@"):
+            src=source[1:]; title=re.sub(r"\s+[-–—|]\s+[^-–—|]{2,40}$","",title); summ=""
+        if title and is_urdu(title) and f.get("link") and (source!="GN" or trusted(src)):
             out.append(dict(title=title,summary=summ,url=f["link"],image=img,source=src,date=d.isoformat()))
     return out
 
@@ -101,7 +101,8 @@ TOPIC = [("sports","cricket match psl hockey football olympic sports کرکٹ م
  ("weather","rain snow weather flood forecast temperature بارش برفباری موسم سیلاب".split()),
  ("education","school university students exam board hec education تعلیم یونیورسٹی امتحان".split()),
  ("politics","assembly senate pti pml ppp minister election parliament court prime وزیر اسمبلی سینیٹ عدالت انتخاب".split())]
-BREAKING += "دھماکہ حملہ جاں بحق زلزلہ فائرنگ".split()
+BREAKING += ["بریکنگ","دھماکہ","دھماکا","حملہ","جاں بحق","شہید","ہلاک","قتل","زلزلہ","فائرنگ","حادثہ","سیلاب"]
+PROV[0]=("kpk",KPK+"خیبرپختونخوا پختونخوا مردان سوات بنوں کوہاٹ ایبٹ صوابی چارسدہ مانسہرہ چترال نوشہرہ وزیرستان ٹانک ڈیرہ".split())
 MONTHS = "جنوری فروری مارچ اپریل مئی جون جولائی اگست ستمبر اکتوبر نومبر دسمبر".split()
 
 def classify(it):
@@ -155,16 +156,18 @@ def main():
         d=x.get("district")
         if d and cnt.get(d,0)<8: cnt[d]=cnt.get(d,0)+1; dist.append(x)
     rest=[x for x in uniq if x not in dist]
-    ur_items=[x for x in rest if is_urdu(x["title"])][:34]   # Urdu akhbaar zyada
-    en_items=[x for x in rest if not is_urdu(x["title"])][:16]
-    uniq=sorted(dist+ur_items+en_items,key=lambda x:x["date"],reverse=True)
+    kpk=[x for x in rest if x["category"]=="kpk"][:24]   # پہلے کے پی
+    other=[x for x in rest if x["category"]!="kpk"][:30]
+    uniq=sorted(dist+kpk+other,key=lambda x:x["date"],reverse=True)
     if len(uniq)<5: print("too few items; keeping old file"); return
     now=datetime.now(timezone.utc); nb=0
-    for it in uniq:
-        fresh=(now-datetime.fromisoformat(it["date"])).total_seconds()<12*3600
-        if it["breaking"] and fresh and nb<3: it["cat"]="breaking"; nb+=1
-        else: it["cat"]=it["category"]
-    uniq.sort(key=lambda x:(x["cat"]!="breaking"))
+    fresh=lambda it:(now-datetime.fromisoformat(it["date"])).total_seconds()<12*3600
+    for it in uniq: it["cat"]=it["category"]
+    cand=[x for x in uniq if x["breaking"] and fresh(x)]
+    cand.sort(key=lambda x:x["category"] not in ("kpk","districts"))   # مقامی بریکنگ پہلے
+    for it in cand[:8]: it["cat"]="breaking"
+    rank={"breaking":0,"districts":1,"kpk":1}
+    uniq.sort(key=lambda x:rank.get(x["cat"],2))
     stories=[to_story(it,i==0) for i,it in enumerate(uniq)]
     js="/* Auto-generated by scripts/fetch_news.py - do not edit by hand */\n(function () {\n  window.NEWS = "+json.dumps(stories,ensure_ascii=False,indent=1)+";\n})();\n"
     open("js/news.js","w",encoding="utf-8").write(js)
