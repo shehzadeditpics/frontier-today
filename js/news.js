@@ -2,22 +2,6 @@
 (function () {
   window.NEWS = [
  {
-  "id": 138196869,
-  "cat": "breaking",
-  "title": "12 suspects arrested, case registered in connection with suicide attack in Khyber",
-  "sum": "KHYBER: Police said on Friday that 12 suspects had been arrested and a case had been registered with the Counter-Terrorism Department (CTD) in connection with the suicide attack in Khyber district’s Bara tehsil a day earlier. Over 20 people were killed and 30 injured in a suicide blast during a funeral congregation in Bara on Thursday. “Twelve suspects—including two alleged facilitators—have been…",
-  "img": "https://i.dawn.com/large/2026/12/24221457ad290a1.webp",
-  "body": "KHYBER: Police said on Friday that 12 suspects had been arrested and a case had been registered with the Counter-Terrorism Department (CTD) in connection with the suicide attack in Khyber district’s Bara tehsil a day earlier. Over 20 people were killed and 30 injured in a suicide blast during a funeral congregation in Bara on Thursday. “Twelve suspects—including two alleged facilitators—have been… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "25 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2053707/12-suspects-arrested-case-registered-in-connection-with-suicide-attack-in-khyber",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn",
-  "hero": true
- },
- {
   "id": 60578369,
   "cat": "breaking",
   "title": "خیبر دھماکہ، خوراک سے زیادہ امن چاہیے: لواحقین",
@@ -30,7 +14,23 @@
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "انڈیپنڈنٹ اردو"
+  "sourceName": "انڈیپنڈنٹ اردو",
+  "hero": true
+ },
+ {
+  "id": 216009300,
+  "cat": "breaking",
+  "title": "Dense fog forces closure of several motorway sections; snowfall hits northern areas",
+  "sum": "A motorist rides his bike amid dense fog on a winter morning in Islamabad on January 6, 2026. — AFPAstore residents stranded amid road closures.Two killed by lightning in Narowal district.Rain, thunderstorms expected in lower KP, upper Punjab. Dense fog reduced visibility...",
+  "img": "https://www.geo.tv/assets/uploads/2026-12-25/696514_092902_updates.jpg",
+  "body": "A motorist rides his bike amid dense fog on a winter morning in Islamabad on January 6, 2026. — AFPAstore residents stranded amid road closures.Two killed by lightning in Narowal district.Rain, thunderstorms expected in lower KP, upper Punjab. Dense fog reduced visibility... |Read the full story at the original source →",
+  "author": "ماخذ: Geo News",
+  "time": "26 دسمبر 2026",
+  "sourceUrl": "https://www.geo.tv/latest/696514-snowfall-cuts-off-northern-areas-fog-shuts-motorways-lightning-kills-two",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Geo News"
  },
  {
   "id": 165979884,
@@ -76,21 +76,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "BBC اردو"
- },
- {
-  "id": 238993056,
-  "cat": "sports",
-  "title": "'Amazing opportunity': Shorter PSL season, family time lure Mitchell Marsh away from IPL",
-  "sum": "Australia Twenty20 captain Mitchell Marsh said the Pakistan Super League’s (PSL) shorter schedule was a key factor behind his decision to leave the Indian Premier League (IPL) and ​ sign a lucrative three-year contract with Hyderabad Kingsmen. Marsh has signed a deal worth $8.47 ‌million over three seasons, averaging about $2.8 million per season, making him the highest-paid player in PSL…",
-  "img": "https://i.dawn.com/large/2026/12/17101456f1656c1.webp",
-  "body": "Australia Twenty20 captain Mitchell Marsh said the Pakistan Super League’s (PSL) shorter schedule was a key factor behind his decision to leave the Indian Premier League (IPL) and ​ sign a lucrative three-year contract with Hyderabad Kingsmen. Marsh has signed a deal worth $8.47 ‌million over three seasons, averaging about $2.8 million per season, making him the highest-paid player in PSL… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "25 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2053713/amazing-opportunity-shorter-psl-season-family-time-lure-mitchell-marsh-away-from-ipl",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
  },
  {
   "id": 170290847,
@@ -166,21 +151,6 @@
   "district": "Peshawar",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Profit by Pakistan Today"
- },
- {
-  "id": 199713909,
-  "cat": "districts",
-  "title": "Pakistan rebuts India on Afghan strikes",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Express Tribune",
-  "time": "25 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU2U1aEE1cU9KRklMZjVYLTNqS0VxOHl5c2NHcEZ2NWVFREw4OEI5T0tFTnRZc1RDcTktSkJGN0Izd1ltWGNGcXNzMlBuVUYzc0JkVTBGclhmTHZKb29UZ2VDRzdYTURmN2tCRl9hRlY0VnRwSWRfVTF5UWFSLUZ4M3ZB0gGKAUFVX3lxTE9iaGNSREZkWmxjYVczNEZIZlREZFVVVlluckdwSmd1WDBxc0xMdmhQM1paZXM4YldHZUhBWHhvamZ6dWdneHlHQ052QkRDZjh4WnNveGJXS0cwVVNHUllybkpRZm0yeG1zS1lUOEM3cC1pS1p0TnlrXzR4U0tBZV90YTM3cW44eEZjdw?oc=5",
-  "lang": "en",
-  "district": "North Waziristan",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Express Tribune"
  },
  {
   "id": 241108324,
@@ -361,6 +331,21 @@
   "district": "North Waziristan",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Anadolu Ajansı"
+ },
+ {
+  "id": 75217453,
+  "cat": "districts",
+  "title": "Pakistan rebuffs Afghan Taliban's 'frivolous' claim of airstrikes in North Waziristan",
+  "sum": "Info ministry says such 'hilarious' claims of strikes by make-believe Air Force only demonstrate extreme frustration",
+  "img": "",
+  "body": "Info ministry says such 'hilarious' claims of strikes by make-believe Air Force only demonstrate extreme frustration |Read the full story at the original source →",
+  "author": "ماخذ: Express Tribune",
+  "time": "24 دسمبر 2026",
+  "sourceUrl": "https://tribune.com.pk/story/2647200/pakistan-rebuffs-afghan-talibans-frivolous-claim-of-airstrikes-in-north-waziristan",
+  "lang": "en",
+  "district": "North Waziristan",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Express Tribune"
  },
  {
   "id": 23831184,
@@ -1398,21 +1383,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 29189802,
-  "cat": "punjab",
-  "title": "'Pink for girls and blue for boys': Punjab CM Maryam says students to get Apple laptops",
-  "sum": "Punjab Chief Minister Maryam Nawaz on Friday announced that the provincial government would distribute Apple laptops among university students under its laptop scheme. CM Maryam made the announcement while addressing an event in at Punjab University in Lahore, held to commemorate the 150th birth anniversary of Quaid-i-Azam Muhammad Ali Jinnah. “I want to give you the good news. This time, you…",
-  "img": "https://i.dawn.com/large/2026/12/251453188cd1d5c.webp",
-  "body": "Punjab Chief Minister Maryam Nawaz on Friday announced that the provincial government would distribute Apple laptops among university students under its laptop scheme. CM Maryam made the announcement while addressing an event in at Punjab University in Lahore, held to commemorate the 150th birth anniversary of Quaid-i-Azam Muhammad Ali Jinnah. “I want to give you the good news. This time, you… |Read the full story at the original source →",
-  "author": "ماخذ: Dawn",
-  "time": "25 دسمبر 2026",
-  "sourceUrl": "https://www.dawn.com/news/2053712/pink-for-girls-and-blue-for-boys-punjab-cm-maryam-says-students-to-get-apple-laptops",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Dawn"
- },
- {
   "id": 48437140,
   "cat": "politics",
   "title": "شیخ حسینہ 28 دسمبر کو زمینی راستے سے انڈیا سے بنگلہ دیش پہنچیں گی، عوامی لیگ کی کارکنوں کو بیناپول پہنچنے کی ہدایت",
@@ -1426,6 +1396,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "BBC اردو"
+ },
+ {
+  "id": 29189802,
+  "cat": "punjab",
+  "title": "'Pink for girls and blue for boys': Punjab CM Maryam says students to get Apple laptops",
+  "sum": "Punjab Chief Minister Maryam Nawaz on Friday announced that the provincial government would distribute Apple laptops among university students under its laptop scheme. CM Maryam made the announcement while addressing an event in at Punjab University in Lahore, held to commemorate the 150th birth anniversary of Quaid-i-Azam Muhammad Ali Jinnah. “I want to give you the good news. This time, you…",
+  "img": "https://i.dawn.com/large/2026/12/251453188cd1d5c.webp",
+  "body": "Punjab Chief Minister Maryam Nawaz on Friday announced that the provincial government would distribute Apple laptops among university students under its laptop scheme. CM Maryam made the announcement while addressing an event in at Punjab University in Lahore, held to commemorate the 150th birth anniversary of Quaid-i-Azam Muhammad Ali Jinnah. “I want to give you the good news. This time, you… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "25 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2053712/pink-for-girls-and-blue-for-boys-punjab-cm-maryam-says-students-to-get-apple-laptops",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  },
  {
   "id": 165565644,
@@ -1443,6 +1428,21 @@
   "sourceName": "جنگ"
  },
  {
+  "id": 267682289,
+  "cat": "pakistan",
+  "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: The Guardian",
+  "time": "25 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "The Guardian"
+ },
+ {
   "id": 267413512,
   "cat": "pakistan",
   "title": "ماہی گیری کا تنازعہ ڈیڈلاک کا شکار، یومیہ ڈیڑھ ارب روپے کا نقصان",
@@ -1456,6 +1456,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
+ },
+ {
+  "id": 171333339,
+  "cat": "pakistan",
+  "title": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
+  "sum": "",
+  "img": "",
+  "body": "Read the full story at the original source →",
+  "author": "ماخذ: Reuters",
+  "time": "25 دسمبر 2026",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Reuters"
  },
  {
   "id": 220498978,
@@ -1486,21 +1501,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 231532351,
-  "cat": "sindh",
-  "title": "Karachi police arrest house help for triple murder in PECHS",
-  "sum": "Suspect allegedly killed retired man, his wife and daughter following an argument with the latter",
-  "img": "",
-  "body": "Suspect allegedly killed retired man, his wife and daughter following an argument with the latter |Read the full story at the original source →",
-  "author": "ماخذ: Express Tribune",
-  "time": "25 دسمبر 2026",
-  "sourceUrl": "https://tribune.com.pk/story/2647399/karachi-police-arrest-house-help-for-triple-murder-in-pechs",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Express Tribune"
  },
  {
   "id": 190116808,
