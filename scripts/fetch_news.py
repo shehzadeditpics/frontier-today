@@ -7,15 +7,13 @@ from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone, timedelta
 
 GN = lambda q: "https://news.google.com/rss/search?q="+urllib.parse.quote(q)+"&hl=ur&gl=PK&ceid=PK:ur"
-def GNS(site): return GN("site:"+site+" when:1d")
+def GNS(site): return GN("site:"+site+"")
 # "@نام" = Google News سے اسی سائٹ کی خبریں (براہ راست فیڈ بند ہو تو بھی خبر آتی رہے)
 FEEDS = [  # صرف اردو ذرائع
  ("ڈیلی قدرت", "https://dailyqudrat.pk/pakistan/kpk/feed/"),
  ("ڈیلی قدرت", "https://dailyqudrat.pk/feed/"),
  ("@ڈیلی قدرت", GNS("dailyqudrat.pk")),
- ("اردو پوائنٹ", "https://www.urdupoint.com/rss/daily/pakistan-news.rss"),
  ("@اردو پوائنٹ", GNS("urdupoint.com")),
- ("ڈیلی پاکستان", "https://dailypakistan.com.pk/feed/"),
  ("@ڈیلی پاکستان", GNS("dailypakistan.com.pk")),
  ("ایکسپریس اردو", "https://www.express.pk/feed/"),
  ("@ایکسپریس اردو", GNS("express.pk")),
@@ -23,10 +21,10 @@ FEEDS = [  # صرف اردو ذرائع
  ("BBC اردو", "https://feeds.bbci.co.uk/urdu/rss.xml"),
  ("جنگ", "https://jang.com.pk/rss/1/1"),
  ("انڈیپنڈنٹ اردو", "https://www.independenturdu.com/rss.xml"),
- ("GN", GN("خیبر پختونخوا when:1d")),
- ("GN", GN("پشاور بریکنگ نیوز when:1d")),
- ("GN", GN("مردان OR سوات OR بنوں OR کوہاٹ OR ایبٹ آباد when:1d")),
- ("GN", GN("ٹانک OR ڈیرہ اسماعیل خان OR وزیرستان when:1d")),
+ ("GN", GN("خیبر پختونخوا")),
+ ("GN", GN("پشاور بریکنگ نیوز")),
+ ("GN", GN("مردان OR سوات OR بنوں OR کوہاٹ OR ایبٹ آباد")),
+ ("GN", GN("ٹانک OR ڈیرہ اسماعیل خان OR وزیرستان")),
 ]
 # ضلع وار خبریں
 DISTRICT_FEEDS = [
@@ -82,6 +80,7 @@ def parse(xml_bytes, source):
         try: d=parsedate_to_datetime(f.get("pubDate") or f.get("published") or f.get("updated"))
         except Exception: d=datetime.now(timezone.utc)
         if d.tzinfo is None: d=d.replace(tzinfo=timezone.utc)
+        if (source=="GN" or source.startswith("@")) and datetime.now(timezone.utc)-d>timedelta(days=3): continue
         title=clean(f.get("title")); src=source; summ=trim(clean(raw),400)
         if source=="GN":
             src=clean(f.get("source")) or "Google News"
