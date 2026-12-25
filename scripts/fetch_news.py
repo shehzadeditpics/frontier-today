@@ -12,26 +12,13 @@ def GNS(site): return GN("site:"+site+"")
 FEEDS = [  # صرف اردو ذرائع
  ("ڈیلی قدرت", "https://dailyqudrat.pk/pakistan/kpk/feed/"),
  ("ڈیلی قدرت", "https://dailyqudrat.pk/feed/"),
- ("@ڈیلی قدرت", GNS("dailyqudrat.pk")),
- ("@اردو پوائنٹ", GNS("urdupoint.com")),
- ("@ڈیلی پاکستان", GNS("dailypakistan.com.pk")),
  ("ایکسپریس اردو", "https://www.express.pk/feed/"),
- ("@ایکسپریس اردو", GNS("express.pk")),
- ("@اردو نیوز", GNS("urdunews.com")),
  ("BBC اردو", "https://feeds.bbci.co.uk/urdu/rss.xml"),
  ("جنگ", "https://jang.com.pk/rss/1/1"),
  ("انڈیپنڈنٹ اردو", "https://www.independenturdu.com/rss.xml"),
- ("GN", GN("خیبر پختونخوا")),
- ("GN", GN("پشاور بریکنگ نیوز")),
- ("GN", GN("مردان OR سوات OR بنوں OR کوہاٹ OR ایبٹ آباد")),
- ("GN", GN("ٹانک OR ڈیرہ اسماعیل خان OR وزیرستان")),
 ]
 # ضلع وار خبریں
-DISTRICT_FEEDS = [
- ("Tank", GN("ٹانک")), ("Dera Ismail Khan", GN("ڈیرہ اسماعیل خان")), ("Peshawar", GN("پشاور")),
- ("North Waziristan", GN("شمالی وزیرستان")), ("South Waziristan", GN("جنوبی وزیرستان")),
- ("Upper South Waziristan", GN("اپر جنوبی وزیرستان")), ("Lower South Waziristan", GN("لوئر جنوبی وزیرستان")),
-]
+DISTRICT_FEEDS = []  # ضلع، خبر کے متن سے پہچانا جاتا ہے
 DIST_KEYS = {"Tank":["tank district","district tank","ٹانک"],
  "Dera Ismail Khan":["dera ismail khan","d.i. khan","d i khan","dera ismail","ڈیرہ اسماعیل","ڈی آئی خان","ڈیرہ اسمعیل"],
  "Peshawar":["peshawar","پشاور"],
@@ -131,8 +118,59 @@ def to_story(it, hero=False):
     return s
 
 
+# جن سائٹس کی RSS فیڈ نہیں، ان کے صفحے سے سرخیاں: (نام، صفحہ، خبر کے لنک کا نمونہ)
+DP = r"dailypakistan\.com\.pk/(?P<date>\d{2}-[A-Za-z]{3}-\d{4})/(?P<id>\d+)$"
+SCRAPE = [
+ ("ڈیلی پاکستان", "https://dailypakistan.com.pk/khyer-pakhton-khwa", DP),
+ ("ڈیلی پاکستان", "https://dailypakistan.com.pk/latest", DP),
+ ("اردو پوائنٹ", "https://www.urdupoint.com/", r"urdupoint\.com/daily/livenews/(?P<date>\d{4}-\d{2}-\d{2})/news-(?P<id>\d+)\.html$"),
+ ("اردو نیوز", "https://www.urdunews.com/", r"urdunews\.com/node/(?P<id>\d+)/?$"),
+]
+def headline(t):
+    t=clean(t)
+    if " .. " in t:
+        a,b=t.split(" .. ",1)
+        if b.startswith(a[:20]): t=b
+    n=t.find(t[:30],30) if len(t)>60 else -1   # دہرائی گئی سرخی
+    if n>0: t=t[:n].strip()
+    return trim(t,170)
+
+def scrape(page, source, base, pattern):
+    found={}
+    for attrs,inner in re.findall(r"<a\b([^>]*)>(.*?)</a>",page,re.S|re.I):
+        h=re.search(r'href=["\']([^"\']+)',attrs)
+        if not h: continue
+        url=urllib.parse.urljoin(base,html.unescape(h.group(1)))
+        m=re.search(pattern,url)
+        if not m: continue
+        a=re.search(r'title="([^"]+)"',attrs)
+        for c in (inner, a.group(1) if a else ""):
+            t=headline(c)
+            if len(t)>=20 and is_urdu(t):
+                old=found.get(url)
+                # مکمل سرخی، کٹی ہوئی (...) پر ترجیح
+                if not old or old[0].endswith(("...","…","..")): found[url]=(t,m)
+    now=datetime.now(timezone.utc); out=[]
+    ranked=sorted(found.items(),key=lambda x:int(x[1][1].group("id")),reverse=True)[:25]
+    for i,(url,(t,m)) in enumerate(ranked):
+        d=now-timedelta(minutes=5*i+5)
+        ds=m.groupdict().get("date")
+        if ds:
+            day=datetime.strptime(ds,"%d-%b-%Y" if ds[2]=="-" else "%Y-%m-%d").date()
+            age=(now.astimezone(timezone(timedelta(hours=5))).date()-day).days
+            if age>1: continue
+            if age==1: d=d-timedelta(days=1)
+        out.append(dict(title=t,summary="",url=url,image="",source=source,date=d.isoformat()))
+    return out
+
 def main():
     items=[]
+    for src,url,pat in SCRAPE:
+        try:
+            req=urllib.request.Request(url,headers=dict(UA,Accept="text/html"))
+            got=scrape(urllib.request.urlopen(req,timeout=25).read().decode("utf-8","replace"),src,url,pat)
+            print("ok  ",src,len(got),"items",url); items+=got
+        except Exception as e: print("skip",src,url,e,file=sys.stderr)
     for src,url in FEEDS:
         try:
             req=urllib.request.Request(url,headers=UA)
