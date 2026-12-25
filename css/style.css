@@ -126,3 +126,37 @@ h1[dir],h3[dir]{line-height:1.6!important}
 #tickerMove a{unicode-bidi:plaintext}
 @keyframes tick-ur{to{transform:translateX(100%)}}
 @media(prefers-reduced-motion:reduce){#tickerMove{padding-right:0}}
+
+#sections .block{margin-top:32px}
+#sections[hidden]{display:none}
+
+/* ===== Newspaper design ===== */
+body{background:#eef0f3}
+.masthead{border:0}
+.masthead>.wrap{justify-content:center;position:relative}
+.brand img{height:88px}
+.burger{position:absolute;right:16px}
+.tabs{background:var(--navy);border:0}
+.tabs .wrap{direction:rtl;gap:0}
+.tab{color:#fff;font:700 1rem var(--serif);padding:10px 15px;border:0}
+.tab:hover,.tab[aria-selected=true]{background:var(--crim);color:#fff}
+.masthead{display:contents}
+.masthead>.wrap{max-width:none;background:#fff}
+.tabs{position:sticky;top:0;z-index:20}
+.ticker{background:#fff;color:var(--ink);border-bottom:1px solid var(--line)}
+.hero{gap:12px}.hero-side{gap:12px}
+.hero-main{border-radius:0;min-height:440px}
+.hero h1[dir],.card h3[dir],.card p[dir]{text-align:start}
+.card{border:0;box-shadow:0 0 0 1px var(--line)}
+.sec-head{direction:rtl;align-items:center;border-bottom:3px solid var(--navy)}
+.sec-head h2{background:var(--navy);color:#fff;padding:2px 18px;border-right:6px solid var(--crim);font-size:1.25rem}
+#sections .block{background:#fff;padding:14px;margin-top:24px}
+.news-block{display:grid;grid-template-columns:1.4fr 1fr;gap:0 20px;direction:rtl}
+.news-block .card{box-shadow:none;border:0}
+.news-block .card:first-child{grid-row:span 4}
+.news-block .card:not(:first-child){flex-direction:row;border-bottom:1px solid var(--line)}
+.news-block .card:not(:first-child)>div:not(.card-body){flex:0 0 108px;padding-top:12px}
+.news-block .card:not(:first-child) img{aspect-ratio:4/3}
+.news-block .card:not(:first-child) p,.news-block .card:not(:first-child) .tag{display:none}
+.news-block .card:not(:first-child) h3{font-size:.98rem}
+@media(max-width:700px){.news-block{grid-template-columns:1fr}.news-block .card:first-child{grid-row:auto}.brand img{height:60px}.burger{position:static;margin-left:auto}.tabs{position:static}}
