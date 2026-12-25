@@ -4,8 +4,6 @@ const A='./assets/';
 const CATS=[
  {id:'all',label:'صفحہ اول'},
  {id:'breaking',label:'بریکنگ'},
- {id:'geo',label:'جیو نیوز'},
- {id:'ary',label:'اے آر وائی'},
  {id:'pakistan',label:'پاکستان'},
  {id:'world',label:'دنیا'},
  {id:'sports',label:'کھیل'},
@@ -48,7 +46,7 @@ const phFor=c=>A+'placeholders/'+(PH[c]||'news-placeholder.jpg');
 const iconOf=id=>A+'icons/'+id+'.png';
 const label=id=>(CATS.find(c=>c.id===id)||{}).label||id;
 const state={cat:'all',q:'',limit:30};
-const link=n=>`href="${esc(/^https?:\/\//i.test(n.sourceUrl||'')?n.sourceUrl:'article.html?id='+n.id)}" target="_blank" rel="noopener noreferrer"`;
+const link=n=>`href="article.html?id=${encodeURIComponent(n.id)}"`;
 let top=[];
 
 function img(src,alt,cat){return `<img src="${esc(src||phFor(cat))}" alt="${esc(alt||'')}" loading="lazy" data-cat="${esc(cat||'')}">`;}
@@ -78,11 +76,7 @@ function filtered(){
   return !q||(n.title+' '+n.sum+' '+label(n.cat)+' '+(n.sourceName||'')).toLowerCase().includes(q);
  });
 }
-function srcLink(n){
- if(!n.sourceUrl||!/^https?:\/\//i.test(n.sourceUrl))return '';
- const t=n.linkText||(n.lang==='en'?'Read the full story at the original source →':'مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←');
- return `<a class="src-link" dir="auto" href="${esc(n.sourceUrl)}" target="_blank" rel="noopener noreferrer nofollow" style="display:inline-block;margin:8px 0 0;padding:6px 12px;background:#0a1f3d;color:#fff;border-radius:6px;font-size:.85rem;text-decoration:none">${esc(t)}</a>`;
-}
+function srcLink(n){return "";}
 function card(n){
  const poster=n.video?A+'placeholders/video-placeholder.jpg':n.img;
  return `<a class="card" ${link(n)}>
@@ -90,7 +84,7 @@ function card(n){
   <div class="card-body">
    <span class="tag">${esc(label(n.cat))}</span>
    <h3 dir="auto">${esc(n.title)}</h3><p dir="auto">${esc(n.sum)}</p>
-   <div class="by"><span class="meta">${esc(n.author)}</span><span class="meta">${esc(n.time)}</span></div>
+   <div class="by"><span class="meta">${esc(n.time)}</span></div>
   </div></a>`;
 }
 function renderTabs(){
