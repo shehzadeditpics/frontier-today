@@ -7,18 +7,41 @@ from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone, timedelta
 
 GN = lambda q: "https://news.google.com/rss/search?q="+urllib.parse.quote(q)+"&hl=ur&gl=PK&ceid=PK:ur"
-def GNS(site): return GN("site:"+site+"")
-# "@نام" = Google News سے اسی سائٹ کی خبریں (براہ راست فیڈ بند ہو تو بھی خبر آتی رہے)
-FEEDS = [  # صرف اردو ذرائع
- ("ڈیلی قدرت", "https://dailyqudrat.pk/pakistan/kpk/feed/"),
- ("ڈیلی قدرت", "https://dailyqudrat.pk/feed/"),
- ("ایکسپریس اردو", "https://www.express.pk/feed/"),
+FEEDS = [  # URDU sources pehle (zyada), phir English. Dead feeds khud skip ho jate hain - link add/remove kar sakte hain
  ("BBC اردو", "https://feeds.bbci.co.uk/urdu/rss.xml"),
+ ("روزنامہ مشرق", "https://mashriqtv.pk/feed/"),
+ ("روزنامہ اوصاف", "https://dailyausaf.com/feed/"),
+ ("GN", GN("site:mashriqtv.pk")),
+ ("GN", GN("site:dailyausaf.com")),
+ ("ایکسپریس اردو", "https://www.express.pk/feed/"),
  ("جنگ", "https://jang.com.pk/rss/1/1"),
+ ("جیو اردو", "https://urdu.geo.tv/rss/1/1"),
+ ("ڈان اردو", "https://www.dawnnews.tv/rss"),
+ ("اردو پوائنٹ", "https://www.urdupoint.com/rss/daily/pakistan-news.rss"),
  ("انڈیپنڈنٹ اردو", "https://www.independenturdu.com/rss.xml"),
+ ("نوائے وقت", "https://www.nawaiwaqt.com.pk/rss"),
+ ("GN", "https://news.google.com/rss?hl=ur&gl=PK&ceid=PK:ur"),
+ ("GN", GN("پشاور خیبر پختونخوا")),
+ ("GN", GN("پاکستان بریکنگ نیوز")),
+ ("GN", GN("کرکٹ پاکستان")),
+ ("Dawn", "https://www.dawn.com/feeds/home"),
+ ("Express Tribune", "https://tribune.com.pk/feed/home"),
+ ("Express Tribune", "https://tribune.com.pk/feed/pakistan"),
+ ("The Nation", "https://www.nation.com.pk/rss/pakistan"),
+ ("The News", "https://www.thenews.com.pk/rss/1/1"),
+ ("Geo News", "https://www.geo.tv/rss/1/1"),
 ]
-# ضلع وار خبریں
-DISTRICT_FEEDS = []  # ضلع، خبر کے متن سے پہچانا جاتا ہے
+GNE = lambda q: "https://news.google.com/rss/search?q="+urllib.parse.quote(q)+"&hl=en-PK&gl=PK&ceid=PK:en"
+# Zila-war khabrein: (zila, feed url). Sirf neeche wali mustanad akhbaron/channels ki khabar li jati hai.
+DISTRICT_FEEDS = [
+ ("Tank", GN("ٹانک")), ("Tank", GNE("Tank district Khyber Pakhtunkhwa")),
+ ("Dera Ismail Khan", GN("ڈیرہ اسماعیل خان")), ("Dera Ismail Khan", GNE("Dera Ismail Khan")),
+ ("Peshawar", GN("پشاور")), ("Peshawar", GNE("Peshawar")),
+ ("North Waziristan", GN("شمالی وزیرستان")), ("North Waziristan", GNE("North Waziristan")),
+ ("South Waziristan", GN("جنوبی وزیرستان")), ("South Waziristan", GNE("South Waziristan")),
+ ("Upper South Waziristan", GN("اپر جنوبی وزیرستان")), ("Upper South Waziristan", GNE("Upper South Waziristan")),
+ ("Lower South Waziristan", GN("لوئر جنوبی وزیرستان")), ("Lower South Waziristan", GNE("Lower South Waziristan")),
+]
 DIST_KEYS = {"Tank":["tank district","district tank","ٹانک"],
  "Dera Ismail Khan":["dera ismail khan","d.i. khan","d i khan","dera ismail","ڈیرہ اسماعیل","ڈی آئی خان","ڈیرہ اسمعیل"],
  "Peshawar":["peshawar","پشاور"],
@@ -26,10 +49,8 @@ DIST_KEYS = {"Tank":["tank district","district tank","ٹانک"],
  "Lower South Waziristan":["lower south waziristan","south waziristan lower","لوئر جنوبی وزیرستان","لوئر ساؤتھ وزیرستان"],
  "South Waziristan":["south waziristan","جنوبی وزیرستان","ساؤتھ وزیرستان"],
  "North Waziristan":["north waziristan","miranshah","شمالی وزیرستان","نارتھ وزیرستان","میران شاہ"]}
-# صرف منظور شدہ ذرائع (پورا لفظ میچ ہوتا ہے)
-TRUSTED = ["ڈیلی قدرت","daily qudrat","اردو پوائنٹ","urdupoint","urdu point","ڈیلی پاکستان","daily pakistan","ایکسپریس","express.pk","express urdu","اردو نیوز","urdu news","urdunews","بی بی سی","bbc","جنگ","jang","جیو","geo","انڈیپنڈنٹ","independent urdu","independenturdu","اے آر وائی","ary","سماء","samaa","دنیا","dunya","آج نیوز","aaj","مشرق","mashriq","نوائے وقت","nawaiwaqt","اے پی پی","ریڈیو پاکستان"]
-def trusted(src):
-    s=src.lower(); return any(re.search(r"(?<!\w)"+re.escape(w)+r"(?!\w)",s) for w in TRUSTED)
+TRUSTED = ["mashriq","مشرق","ausaf","اوصاف","dawn","tribune","the news","geo","ary","samaa","dunya","bbc","app.com.pk","associated press of pakistan","jang","express","nawa","aaj","92 news","independent urdu","independenturdu","business recorder","daily times","the nation","pakistan today","radio pakistan","ptv","hum news","24 news","abbtakk","abb takk","urdu point","reuters","al jazeera","anadolu","voa","ڈان","جیو","جنگ","ایکسپریس","اے آر وائی","سماء","دنیا","نوائے وقت","آج نیوز","بی بی سی","انڈیپنڈنٹ","ریڈیو پاکستان","پاکستان ٹوڈے","اے پی پی","اردو پوائنٹ","ہم نیوز","92 نیوز","ٹوئنٹی فور"]
+def trusted(src): s=src.lower(); return any(w in s for w in TRUSTED)
 def find_district(text):
     t=text.lower()
     for d,ks in DIST_KEYS.items():
@@ -67,15 +88,12 @@ def parse(xml_bytes, source):
         try: d=parsedate_to_datetime(f.get("pubDate") or f.get("published") or f.get("updated"))
         except Exception: d=datetime.now(timezone.utc)
         if d.tzinfo is None: d=d.replace(tzinfo=timezone.utc)
-        if (source=="GN" or source.startswith("@")) and datetime.now(timezone.utc)-d>timedelta(days=3): continue
         title=clean(f.get("title")); src=source; summ=trim(clean(raw),400)
         if source=="GN":
             src=clean(f.get("source")) or "Google News"
             title=re.sub(r"\s+[-–—]\s+"+re.escape(src)+r"$","",title)
             summ=""
-        elif source.startswith("@"):
-            src=source[1:]; title=re.sub(r"\s+[-–—|]\s+[^-–—|]{2,40}$","",title); summ=""
-        if title and is_urdu(title) and f.get("link") and (source!="GN" or trusted(src)):
+        if title and f.get("link"):
             out.append(dict(title=title,summary=summ,url=f["link"],image=img,source=src,date=d.isoformat()))
     return out
 
@@ -87,8 +105,7 @@ TOPIC = [("sports","cricket match psl hockey football olympic sports کرکٹ م
  ("weather","rain snow weather flood forecast temperature بارش برفباری موسم سیلاب".split()),
  ("education","school university students exam board hec education تعلیم یونیورسٹی امتحان".split()),
  ("politics","assembly senate pti pml ppp minister election parliament court prime وزیر اسمبلی سینیٹ عدالت انتخاب".split())]
-BREAKING += ["بریکنگ","دھماکہ","دھماکا","حملہ","جاں بحق","شہید","ہلاک","قتل","زلزلہ","فائرنگ","حادثہ","سیلاب"]
-PROV[0]=("kpk",KPK+"خیبرپختونخوا پختونخوا مردان سوات بنوں کوہاٹ ایبٹ صوابی چارسدہ مانسہرہ چترال نوشہرہ وزیرستان ٹانک ڈیرہ".split())
+BREAKING += "دھماکہ حملہ جاں بحق زلزلہ فائرنگ".split()
 MONTHS = "جنوری فروری مارچ اپریل مئی جون جولائی اگست ستمبر اکتوبر نومبر دسمبر".split()
 
 def classify(it):
@@ -118,59 +135,8 @@ def to_story(it, hero=False):
     return s
 
 
-# جن سائٹس کی RSS فیڈ نہیں، ان کے صفحے سے سرخیاں: (نام، صفحہ، خبر کے لنک کا نمونہ)
-DP = r"dailypakistan\.com\.pk/(?P<date>\d{2}-[A-Za-z]{3}-\d{4})/(?P<id>\d+)$"
-SCRAPE = [
- ("ڈیلی پاکستان", "https://dailypakistan.com.pk/khyer-pakhton-khwa", DP),
- ("ڈیلی پاکستان", "https://dailypakistan.com.pk/latest", DP),
- ("اردو پوائنٹ", "https://www.urdupoint.com/", r"urdupoint\.com/daily/livenews/(?P<date>\d{4}-\d{2}-\d{2})/news-(?P<id>\d+)\.html$"),
- ("اردو نیوز", "https://www.urdunews.com/", r"urdunews\.com/node/(?P<id>\d+)/?$"),
-]
-def headline(t):
-    t=clean(t)
-    if " .. " in t:
-        a,b=t.split(" .. ",1)
-        if b.startswith(a[:20]): t=b
-    n=t.find(t[:30],30) if len(t)>60 else -1   # دہرائی گئی سرخی
-    if n>0: t=t[:n].strip()
-    return trim(t,170)
-
-def scrape(page, source, base, pattern):
-    found={}
-    for attrs,inner in re.findall(r"<a\b([^>]*)>(.*?)</a>",page,re.S|re.I):
-        h=re.search(r'href=["\']([^"\']+)',attrs)
-        if not h: continue
-        url=urllib.parse.urljoin(base,html.unescape(h.group(1)))
-        m=re.search(pattern,url)
-        if not m: continue
-        a=re.search(r'title="([^"]+)"',attrs)
-        for c in (inner, a.group(1) if a else ""):
-            t=headline(c)
-            if len(t)>=20 and is_urdu(t):
-                old=found.get(url)
-                # مکمل سرخی، کٹی ہوئی (...) پر ترجیح
-                if not old or old[0].endswith(("...","…","..")): found[url]=(t,m)
-    now=datetime.now(timezone.utc); out=[]
-    ranked=sorted(found.items(),key=lambda x:int(x[1][1].group("id")),reverse=True)[:25]
-    for i,(url,(t,m)) in enumerate(ranked):
-        d=now-timedelta(minutes=5*i+5)
-        ds=m.groupdict().get("date")
-        if ds:
-            day=datetime.strptime(ds,"%d-%b-%Y" if ds[2]=="-" else "%Y-%m-%d").date()
-            age=(now.astimezone(timezone(timedelta(hours=5))).date()-day).days
-            if age>1: continue
-            if age==1: d=d-timedelta(days=1)
-        out.append(dict(title=t,summary="",url=url,image="",source=source,date=d.isoformat()))
-    return out
-
 def main():
     items=[]
-    for src,url,pat in SCRAPE:
-        try:
-            req=urllib.request.Request(url,headers=dict(UA,Accept="text/html"))
-            got=scrape(urllib.request.urlopen(req,timeout=25).read().decode("utf-8","replace"),src,url,pat)
-            print("ok  ",src,len(got),"items",url); items+=got
-        except Exception as e: print("skip",src,url,e,file=sys.stderr)
     for src,url in FEEDS:
         try:
             req=urllib.request.Request(url,headers=UA)
@@ -187,27 +153,22 @@ def main():
     for it in sorted(items,key=lambda x:x["date"],reverse=True):
         k=re.sub(r"\W+","",it["title"].lower())[:60]
         if k in seen: continue
-        # کٹی ہوئی (...) سرخی اگر پوری سرخی کی نقل ہو تو چھوڑ دیں
-        short=re.sub(r"\W+","",it["title"].rstrip(". …").lower())
-        if it["title"].endswith(("...","…","..")) and any(re.sub(r"\W+","",o["title"].lower()).startswith(short) and o["title"]!=it["title"] for o in items): continue
         seen.add(k); uniq.append(classify(it))
     dist=[]; cnt={}
     for x in uniq:
         d=x.get("district")
         if d and cnt.get(d,0)<8: cnt[d]=cnt.get(d,0)+1; dist.append(x)
     rest=[x for x in uniq if x not in dist]
-    kpk=[x for x in rest if x["category"]=="kpk"][:24]   # پہلے کے پی
-    other=[x for x in rest if x["category"]!="kpk"][:30]
-    uniq=sorted(dist+kpk+other,key=lambda x:x["date"],reverse=True)
+    ur_items=[x for x in rest if is_urdu(x["title"])][:34]   # Urdu akhbaar zyada
+    en_items=[x for x in rest if not is_urdu(x["title"])][:16]
+    uniq=sorted(dist+ur_items+en_items,key=lambda x:x["date"],reverse=True)
     if len(uniq)<5: print("too few items; keeping old file"); return
     now=datetime.now(timezone.utc); nb=0
-    fresh=lambda it:(now-datetime.fromisoformat(it["date"])).total_seconds()<12*3600
-    for it in uniq: it["cat"]=it["category"]
-    cand=[x for x in uniq if x["breaking"] and fresh(x)]
-    cand.sort(key=lambda x:x["category"] not in ("kpk","districts"))   # مقامی بریکنگ پہلے
-    for it in cand[:8]: it["cat"]="breaking"
-    rank={"breaking":0,"districts":1,"kpk":1}
-    uniq.sort(key=lambda x:rank.get(x["cat"],2))
+    for it in uniq:
+        fresh=(now-datetime.fromisoformat(it["date"])).total_seconds()<12*3600
+        if it["breaking"] and fresh and nb<3: it["cat"]="breaking"; nb+=1
+        else: it["cat"]=it["category"]
+    uniq.sort(key=lambda x:(x["cat"]!="breaking"))
     stories=[to_story(it,i==0) for i,it in enumerate(uniq)]
     js="/* Auto-generated by scripts/fetch_news.py - do not edit by hand */\n(function () {\n  window.NEWS = "+json.dumps(stories,ensure_ascii=False,indent=1)+";\n})();\n"
     open("js/news.js","w",encoding="utf-8").write(js)
