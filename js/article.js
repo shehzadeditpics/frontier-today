@@ -14,12 +14,12 @@ else{
  document.title=n.title+' | Frontier Today';
  const ph=A+'placeholders/'+(PH[n.cat]||'news-placeholder.jpg');
  const paras=(n.body||n.sum||'').split('|').map(p=>p.trim()).filter(Boolean).map(p=>'<p>'+esc(p)+'</p>').join('');
- const related=NEWS.filter(x=>x.cat===n.cat&&x.id!==n.id).slice(0,3).map(x=>'<li><a href="article.html?id='+x.id+'">'+esc(x.title)+'</a></li>').join('');
+ const related=NEWS.filter(x=>x.cat===n.cat&&x.id!==n.id).slice(0,3).map(x=>'<li><a href="article.html?id='+encodeURIComponent(x.id)+'">'+esc(x.title)+'</a></li>').join('');
+ const original=(n.sourceUrl&&/^https?:\/\//i.test(n.sourceUrl))?'<p dir="rtl"><a class="src-link" href="'+esc(n.sourceUrl)+'" target="_blank" rel="noopener noreferrer nofollow" style="display:inline-block;padding:12px 22px;background:#0a1f3d;color:#fff;border-radius:7px;text-decoration:none;font-weight:bold">مکمل خبر پڑھیں ←</a></p>':'';
  root.innerHTML='<span class="kicker">'+esc(LBL[n.cat]||n.cat)+'</span><h1>'+esc(n.title)+'</h1>'+
   '<p class="meta">'+esc(n.time)+'</p>'+
   '<img class="a-img" src="'+esc(n.img||ph)+'" alt="'+esc(n.title)+'">'+
-  '<div class="a-body">'+paras+'</div>'+
-  (!n.body?'<p class="meta" dir="rtl">یہ دستیاب نیوز فیڈ کا خلاصہ ہے؛ مکمل مضمون فیڈ میں فراہم نہیں کیا گیا۔</p>':'')+
+  '<div class="a-body">'+paras+'</div>'+original+
   (related?'<h3>'+esc(LBL[n.cat]||n.cat)+' کی مزید خبریں</h3><ul class="related">'+related+'</ul>':'')+
   '<p><a href="./">صفحہ اول پر واپس</a></p>';
  const im=root.querySelector('.a-img');
