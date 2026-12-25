@@ -5,7 +5,7 @@ img{max-width:100%;display:block;background:#e9e7e2}
 a{color:inherit;text-decoration:none}
 :focus-visible{outline:3px solid var(--crim);outline-offset:2px}
 .wrap{max-width:1200px;margin:auto;padding:0 16px}
-.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:99}
+.skip{position:absolute;top:-999px;right:8px}.skip:focus{top:8px;background:#fff;padding:8px;z-index:99}
 .topbar{background:var(--char);color:#cfd3da;font-size:.85rem}
 .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:8px;padding-bottom:8px}
 .search{display:flex;flex:1;max-width:380px}
@@ -26,7 +26,10 @@ a{color:inherit;text-decoration:none}
 .ticker .wrap{display:flex;align-items:center;gap:12px}
 .ticker-tag{display:flex;align-items:center;gap:6px;background:var(--crim);padding:8px 14px;font-weight:700;flex:none}
 .ticker-tag img{background:none;filter:brightness(0) invert(1)}
-.ticker-track{overflow:hidden;flex:1}
+.ticker-track{overflow:hidden;flex:1;min-width:0;direction:ltr}
+#tickerMove a{direction:rtl}
+html,body{overflow-x:hidden}
+html{overflow-x:clip}
 #tickerMove{display:inline-flex;gap:48px;white-space:nowrap;animation:tick 55s linear infinite;padding-left:100%}
 #tickerMove:hover{animation-play-state:paused}
 #tickerMove a:hover{text-decoration:underline}

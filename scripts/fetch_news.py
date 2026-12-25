@@ -187,6 +187,9 @@ def main():
     for it in sorted(items,key=lambda x:x["date"],reverse=True):
         k=re.sub(r"\W+","",it["title"].lower())[:60]
         if k in seen: continue
+        # کٹی ہوئی (...) سرخی اگر پوری سرخی کی نقل ہو تو چھوڑ دیں
+        short=re.sub(r"\W+","",it["title"].rstrip(". …").lower())
+        if it["title"].endswith(("...","…","..")) and any(re.sub(r"\W+","",o["title"].lower()).startswith(short) and o["title"]!=it["title"] for o in items): continue
         seen.add(k); uniq.append(classify(it))
     dist=[]; cnt={}
     for x in uniq:
