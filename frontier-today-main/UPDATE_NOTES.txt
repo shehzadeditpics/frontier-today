@@ -1,0 +1,7 @@
+Frontier Today update:
+- All news cards, hero and ticker now open article.html on this site.
+- Existing Geo/ARY fetching workflow, source URLs and update schedule are unchanged.
+- External original-source button removed from article page.
+- Source-brand labels removed from visible navigation, footer and bylines.
+- The feed only provides a short summary for most stories; full article text cannot be shown unless independently provided/licensed.
+- Internal source metadata remains in js/news.js for feed functionality and provenance.
