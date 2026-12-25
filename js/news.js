@@ -2,6 +2,22 @@
 (function () {
   window.NEWS = [
  {
+  "id": 138196869,
+  "cat": "breaking",
+  "title": "12 suspects arrested, case registered in connection with suicide attack in Khyber",
+  "sum": "KHYBER: Police said on Friday that 12 suspects had been arrested and a case had been registered with the Counter-Terrorism Department (CTD) in connection with the suicide attack in Khyber district’s Bara tehsil a day earlier. Over 20 people were killed and 30 injured in a suicide blast during a funeral congregation in Bara on Thursday. “Twelve suspects—including two alleged facilitators—have been…",
+  "img": "https://i.dawn.com/large/2026/12/24221457ad290a1.webp",
+  "body": "KHYBER: Police said on Friday that 12 suspects had been arrested and a case had been registered with the Counter-Terrorism Department (CTD) in connection with the suicide attack in Khyber district’s Bara tehsil a day earlier. Over 20 people were killed and 30 injured in a suicide blast during a funeral congregation in Bara on Thursday. “Twelve suspects—including two alleged facilitators—have been… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "25 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2053707/12-suspects-arrested-case-registered-in-connection-with-suicide-attack-in-khyber",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn",
+  "hero": true
+ },
+ {
   "id": 60578369,
   "cat": "breaking",
   "title": "خیبر دھماکہ، خوراک سے زیادہ امن چاہیے: لواحقین",
@@ -14,13 +30,12 @@
   "lang": "ur",
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "انڈیپنڈنٹ اردو",
-  "hero": true
+  "sourceName": "انڈیپنڈنٹ اردو"
  },
  {
   "id": 216009300,
   "cat": "breaking",
-  "title": "Dense fog forces closure of several motorway sections; snowfall hits northern areas",
+  "title": "Dense fog closes several motorway sections as snowfall hits northern areas",
   "sum": "A motorist rides his bike amid dense fog on a winter morning in Islamabad on January 6, 2026. — AFPAstore residents stranded amid road closures.Two killed by lightning in Narowal district.Rain, thunderstorms expected in lower KP, upper Punjab. Dense fog reduced visibility...",
   "img": "https://www.geo.tv/assets/uploads/2026-12-25/696514_092902_updates.jpg",
   "body": "A motorist rides his bike amid dense fog on a winter morning in Islamabad on January 6, 2026. — AFPAstore residents stranded amid road closures.Two killed by lightning in Narowal district.Rain, thunderstorms expected in lower KP, upper Punjab. Dense fog reduced visibility... |Read the full story at the original source →",
@@ -31,21 +46,6 @@
   "district": "",
   "linkText": "Read the full story at the original source →",
   "sourceName": "Geo News"
- },
- {
-  "id": 165979884,
-  "cat": "breaking",
-  "title": "کراچی: لیاری میں 4 افراد گڑھے میں گر گئے، 1 جاں بحق، 3 زخمی",
-  "sum": "اسکرین گریب/ ایکس کراچی کے علاقے لیاری میں کمیلا اسٹاپ کے قریب چار افراد گڑھے میں گرگئے واقعے میں ایک شخص جاں بحق جبکہ تین افراد زخمی...",
-  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-25/b_1645005_072200_updates.jpg",
-  "body": "اسکرین گریب/ ایکس کراچی کے علاقے لیاری میں کمیلا اسٹاپ کے قریب چار افراد گڑھے میں گرگئے واقعے میں ایک شخص جاں بحق جبکہ تین افراد زخمی... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "author": "ماخذ: جنگ",
-  "time": "25 دسمبر 2026",
-  "sourceUrl": "https://jang.com.pk/news/1645005",
-  "lang": "ur",
-  "district": "",
-  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
-  "sourceName": "جنگ"
  },
  {
   "id": 229008190,
@@ -76,6 +76,21 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "BBC اردو"
+ },
+ {
+  "id": 238993056,
+  "cat": "sports",
+  "title": "'Amazing opportunity': Shorter PSL season, family time lure Mitchell Marsh away from IPL",
+  "sum": "Australia Twenty20 captain Mitchell Marsh said the Pakistan Super League’s (PSL) shorter schedule was a key factor behind his decision to leave the Indian Premier League (IPL) and ​ sign a lucrative three-year contract with Hyderabad Kingsmen. Marsh has signed a deal worth $8.47 ‌million over three seasons, averaging about $2.8 million per season, making him the highest-paid player in PSL…",
+  "img": "https://i.dawn.com/large/2026/12/17101456f1656c1.webp",
+  "body": "Australia Twenty20 captain Mitchell Marsh said the Pakistan Super League’s (PSL) shorter schedule was a key factor behind his decision to leave the Indian Premier League (IPL) and ​ sign a lucrative three-year contract with Hyderabad Kingsmen. Marsh has signed a deal worth $8.47 ‌million over three seasons, averaging about $2.8 million per season, making him the highest-paid player in PSL… |Read the full story at the original source →",
+  "author": "ماخذ: Dawn",
+  "time": "25 دسمبر 2026",
+  "sourceUrl": "https://www.dawn.com/news/2053713/amazing-opportunity-shorter-psl-season-family-time-lure-mitchell-marsh-away-from-ipl",
+  "lang": "en",
+  "district": "",
+  "linkText": "Read the full story at the original source →",
+  "sourceName": "Dawn"
  },
  {
   "id": 170290847,
@@ -903,15 +918,15 @@
   "sourceName": "The Express Tribune"
  },
  {
-  "id": 17762021,
+  "id": 75553457,
   "cat": "districts",
-  "title": "JUI-F leader succumbs to injuries following blast in Lower South Waziristan",
+  "title": "Garlic cultivation brings new hope for farmers in S. Waziristan",
   "sum": "",
   "img": "",
   "body": "Read the full story at the original source →",
   "author": "ماخذ: Dawn",
-  "time": "10 جنوری 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsbTNNSjRXNGY3bTItTU93bEZZUVZKU0J5ZjhSQm40ajVraG5TaUlRdWZMcG5FR0xPOXpOX2xyR1JzV3JhU2k2Nw?oc=5",
+  "time": "9 نومبر 2025",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nazNiVGxOTndiaWFacWJwVXNkYURwZHFuZkhpa0gycDhSek9MUnM0ZzdTYWVmQm5LOThlQWpYTGhObUVTdk15Mw?oc=5",
   "lang": "en",
   "district": "Upper South Waziristan",
   "linkText": "Read the full story at the original source →",
@@ -1293,6 +1308,21 @@
   "sourceName": "Dawn"
  },
  {
+  "id": 165979884,
+  "cat": "sindh",
+  "title": "کراچی: لیاری میں 4 افراد گڑھے میں گر گئے، 1 جاں بحق، 3 زخمی",
+  "sum": "اسکرین گریب/ ایکس کراچی کے علاقے لیاری میں کمیلا اسٹاپ کے قریب چار افراد گڑھے میں گرگئے واقعے میں ایک شخص جاں بحق جبکہ تین افراد زخمی...",
+  "img": "https://jang.com.pk/assets/uploads/updates/2026-12-25/b_1645005_072200_updates.jpg",
+  "body": "اسکرین گریب/ ایکس کراچی کے علاقے لیاری میں کمیلا اسٹاپ کے قریب چار افراد گڑھے میں گرگئے واقعے میں ایک شخص جاں بحق جبکہ تین افراد زخمی... |مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "author": "ماخذ: جنگ",
+  "time": "25 دسمبر 2026",
+  "sourceUrl": "https://jang.com.pk/news/1645005",
+  "lang": "ur",
+  "district": "",
+  "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
+  "sourceName": "جنگ"
+ },
+ {
   "id": 227668278,
   "cat": "pakistan",
   "title": "Iraqis return to deserted Saddam hometown after years away",
@@ -1428,21 +1458,6 @@
   "sourceName": "جنگ"
  },
  {
-  "id": 267682289,
-  "cat": "pakistan",
-  "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: The Guardian",
-  "time": "25 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "The Guardian"
- },
- {
   "id": 267413512,
   "cat": "pakistan",
   "title": "ماہی گیری کا تنازعہ ڈیڈلاک کا شکار، یومیہ ڈیڑھ ارب روپے کا نقصان",
@@ -1456,21 +1471,6 @@
   "district": "",
   "linkText": "مکمل خبر کے لیے اصل ماخذ کا لنک دیکھیں ←",
   "sourceName": "ایکسپریس اردو"
- },
- {
-  "id": 171333339,
-  "cat": "pakistan",
-  "title": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
-  "sum": "",
-  "img": "",
-  "body": "Read the full story at the original source →",
-  "author": "ماخذ: Reuters",
-  "time": "25 دسمبر 2026",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5",
-  "lang": "en",
-  "district": "",
-  "linkText": "Read the full story at the original source →",
-  "sourceName": "Reuters"
  },
  {
   "id": 220498978,
