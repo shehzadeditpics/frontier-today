@@ -2,6 +2,18 @@
 (function () {
   window.NEWS = [
  {
+  "id": 691432583790,
+  "cat": "world",
+  "title": "فرانس میں ڈیڑھ لاکھ سے زائد صحافیوں کا ڈیٹا چوری",
+  "sum": "ڈیٹا چوری ہونے سے صحافیوں کی سلامتی کو خطرات لاحق ہونے کا خدشہ ہے",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-26/l_447704_012924_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447704-",
+  "time": "26 دسمبر 2026، 02:09",
+  "ts": 1798232969
+ },
+ {
   "id": 159782174980,
   "cat": "crime",
   "title": "کراچی میں 100 روپے کے تنازع پر دکاندار کی فائرنگ سے شہری جاں بحق",
