@@ -2,6 +2,54 @@
 (function () {
   window.NEWS = [
  {
+  "id": 385834534125,
+  "cat": "pakistan",
+  "title": "واٹس ایپ میں شیڈول فیچر کو اب مزید بہتر بنا دیا گیا",
+  "sum": "اس نئے فیچر سے صارفین کے لیے واٹس ایپ میں میسج شیڈول کرنا زیادہ آسان ہو جائے گا۔",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-27/l_447747_034621_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447747-",
+  "time": "27 دسمبر 2026، 15:59",
+  "ts": 1798369180
+ },
+ {
+  "id": 40764621608,
+  "cat": "pakistan",
+  "title": "موجودہ نظام میں بہتری لانا ہوگی، آئین میں عوام کی بہتری کیلئے ایک سے زائد راستے موجود ہیں: علی پرویز ملک",
+  "sum": "ہر وقت بہتری کی گنجائش ہے، اتحاد کے ساتھ ہر بڑے چیلنج کا مقابلہ کیا جا سکتا ہے، وفاقی وزیربرائے پیٹرولیم",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-27/l_447746_032947_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447746-",
+  "time": "27 دسمبر 2026، 15:59",
+  "ts": 1798369180
+ },
+ {
+  "id": 18842285575,
+  "cat": "amazing",
+  "title": "دنیا کی عجیب ترین ریس جس میں ایتھلیٹس کو کئی دنوں تک دوڑنا پڑتا ہے",
+  "sum": "بیک یارڈ الٹرا نامی مقابلے کو دنیا کی عجیب ترین دوڑ کہا جاتا ہے.",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-27/l_447745_031118_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447745-",
+  "time": "27 دسمبر 2026، 15:59",
+  "ts": 1798369180
+ },
+ {
+  "id": 1015923540319,
+  "cat": "entertainment",
+  "title": "مرد اداکاروں کے ساتھ رومانوی سین ریکارڈ کروانا پسند نہیں، اپنی حدود پر آغاز سے ہی قائم ہوں : سارہ خان",
+  "sum": "ایسا فلک سے شادی کے بعد نہیں ہوا نہ ہی فلک کی وجہ سے ہوا : سارہ خان کی انٹرویو میں گفتگو",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-27/l_447743_032913_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447743-",
+  "time": "27 دسمبر 2026، 15:59",
+  "ts": 1798369180
+ },
+ {
   "id": 56053554816,
   "cat": "pakistan",
   "title": "ریاست کیخلاف ہتھیار اٹھانے والوں سے کوئی رعایت نہیں ہوگی: فیصل کریم کنڈی",
