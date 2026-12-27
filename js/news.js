@@ -2,6 +2,18 @@
 (function () {
   window.NEWS = [
  {
+  "id": 877639296889,
+  "cat": "crime",
+  "title": "کوہاٹ میں گھریلو تنازع پر فائرنگ سے 2 سگے بھائی جاں بحق، والدہ شدید زخمی",
+  "sum": "ریسکیو اہلکاروں نے ابتدائی طبی امداد کے بعد لاشوں اور زخمی خاتون کو اسپتال منتقل کر دیا",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-27/l_447738_102213_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447738-",
+  "time": "27 دسمبر 2026، 10:36",
+  "ts": 1798349799
+ },
+ {
   "id": 925149492804,
   "cat": "pakistan",
   "title": "سیاسی تقسیم، معاشی مشکلات اور دہشتگردی سے نمٹنے کیلئے اتحاد، مکالمے اور جمہوری اتفاق رائے کی ضرورت ہے: بلاول",
@@ -360,6 +372,18 @@
   "sourceUrl": "https://www.geonewsurdu.tv/latest/447707-",
   "time": "26 دسمبر 2026، 06:49",
   "ts": 1798249788
+ },
+ {
+  "id": 663706236584,
+  "cat": "pakistan",
+  "title": "- ARY News Urdu",
+  "sum": "",
+  "img": "",
+  "author": "اے آر وائی نیوز",
+  "sourceName": "اے آر وائی نیوز",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZEowbzM0eG16eWpiXzAyNWJJbE12LUtwdU9fa1FZVy1JUVFocVZiLTF2cTlsWkpnZkdWeHJpZFg5NTdYOEN2S1JmdVhJcUN4eG1UNEhtUEVLNjAwYVNYZTlFQVBLRmcxOUIzQlllamZDc25kemZlUnpXNlJpcndlS2pDTHBJX2JCbjBrcExyeTloQVpwVkRJ?oc=5",
+  "time": "26 دسمبر 2026، 05:49",
+  "ts": 1798246157
  },
  {
   "id": 1019734313897,
@@ -852,18 +876,6 @@
   "sourceUrl": "https://www.geonewsurdu.tv/latest/447702-",
   "time": "25 دسمبر 2026، 12:00",
   "ts": 1798182000
- },
- {
-  "id": 251149568686,
-  "cat": "pakistan",
-  "title": "- ARY News Urdu",
-  "sum": "",
-  "img": "",
-  "author": "اے آر وائی نیوز",
-  "sourceName": "اے آر وائی نیوز",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HV1RWVHUtdE5OdGV3dExRZkdNeEdMRzlkcnJ6dGM0UzZ1LTcwWmx6YjNfWUcyS280dFRydmFiTVBCVWJZcGpwMmM3ZkdrMTRmSFpqTUtPSlV6YmFDTElzU1Qtd002bDA?oc=5",
-  "time": "25 دسمبر 2026، 10:26",
-  "ts": 1798176388
  },
  {
   "id": 73758934991,
