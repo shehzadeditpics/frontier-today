@@ -2,6 +2,18 @@
 (function () {
   window.NEWS = [
  {
+  "id": 408485919220,
+  "cat": "pakistan",
+  "title": "لوئر دیر ، مالاکنڈ اور گردونواح میں زلزلے کے جھٹکے، شدت 5.6 ریکارڈ",
+  "sum": "زلزلے کی گہرائی 225 کلو میٹر ریکارڈ کی گئی ہے۔زلزلے کا مرکز کوہ ہندوکش ریجن تھا۔",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-28/l_447765_033230_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447765-",
+  "time": "28 دسمبر 2026، 03:35",
+  "ts": 1798410916
+ },
+ {
   "id": 91052194333,
   "cat": "entertainment",
   "title": "’ تمہیں مجھ سے بہتر بننا ہے‘، عاطف اسلم کی اپنے بیٹے کو الگ پہچان بنانے کی ترغیب",
