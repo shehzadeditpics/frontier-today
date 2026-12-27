@@ -2,6 +2,18 @@
 (function () {
   window.NEWS = [
  {
+  "id": 1004221415125,
+  "cat": "amazing",
+  "title": "ہاتھی کے یتیم بچے کو سائنسدانوں نے خاندان سے ملایا، پھر جو ہوا وہ حیران کن تھا",
+  "sum": "ایک نئے واقعے نے ہاتھیوں پر تحقیقی کام کرنے والے سائنسدانوں کو بھی دنگ کر دیا۔",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-27/l_447748_044258_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447748-",
+  "time": "27 دسمبر 2026، 17:37",
+  "ts": 1798375046
+ },
+ {
   "id": 385834534125,
   "cat": "pakistan",
   "title": "واٹس ایپ میں شیڈول فیچر کو اب مزید بہتر بنا دیا گیا",
