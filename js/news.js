@@ -2,6 +2,30 @@
 (function () {
   window.NEWS = [
  {
+  "id": 545054056783,
+  "cat": "world",
+  "title": "کیوبا پر امریکی بمباری کے بعد صدر ٹرمپ نے مذاکرات کی پیشکش کردی",
+  "sum": "ٹرمپ نے کہا کہ بات چیت کی پیشکش مختصر مدت کے لیے ہے، اس کےبعد عملی قدم اٹھائیں گے",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-28/l_447800_101636_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447800-",
+  "time": "28 دسمبر 2026، 22:39",
+  "ts": 1798479588
+ },
+ {
+  "id": 490729159196,
+  "cat": "business",
+  "title": "حکومت کا پیٹرول اور ڈیزل کی قیمتیں برقرار رکھنے کا اعلان",
+  "sum": "29 دسمبر کے لیے پیٹرول کی قیمت 305 روپے جبکہ ڈیزل کی قیمت 314 روپے فی لیٹر برقر رہے گی",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-28/l_447798_095926_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447798-",
+  "time": "28 دسمبر 2026، 22:39",
+  "ts": 1798479588
+ },
+ {
   "id": 1057745428,
   "cat": "sports",
   "title": "بنگلادیش کے سابق کپتان مشرفی مرتضیٰ کو ڈھاکا میں گرفتار کرلیا گیا",
