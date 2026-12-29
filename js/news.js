@@ -2,6 +2,54 @@
 (function () {
   window.NEWS = [
  {
+  "id": 157367437923,
+  "cat": "amazing",
+  "title": "1967 میں روانہ کیا گیا خط لگ بھگ 60 سال بعد منزل پر پہنچ گیا",
+  "sum": "یقین کرنا مشکل ہوگا مگر کینیڈا میں ایسا ہی ایک حیرت انگیز واقعہ سامنے آیا ہے۔",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-29/l_447829_030522_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447829-",
+  "time": "29 دسمبر 2026، 15:18",
+  "ts": 1798539524
+ },
+ {
+  "id": 19292266213,
+  "cat": "pakistan",
+  "title": "وزیر اعظم اور پنجاب کیخلاف کسی سازش کا حصہ نہیں بنوں گا، چاہتاہوں وزیراعظم 5 سال پورے کریں: بلاول",
+  "sum": "کچھ وزیر سازش کررہے ہیں اس میں ان کا کیا مفاد ہے نہیں معلوم لیکن اس میں ملک کا نقصان ہے، چیئرمین پیپلز پارٹی",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-29/l_447828_030317_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447828-",
+  "time": "29 دسمبر 2026، 15:18",
+  "ts": 1798539524
+ },
+ {
+  "id": 980738530839,
+  "cat": "entertainment",
+  "title": "انتہائی تکلیف دہ ہے کہ میری والدہ مجھے اب پہچان بھی نہیں پاتیں: جان ابراہم",
+  "sum": "میری والدہ ایران سے تعلق رکھتی ہیں لیکن اس بیماری کی وجہ سے وہ فارسی بولنے کی صلاحیت بھی کھوچکی ہیں : جان ابراہم",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-29/l_447827_025427_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447827-",
+  "time": "29 دسمبر 2026، 15:18",
+  "ts": 1798539524
+ },
+ {
+  "id": 1009854343508,
+  "cat": "pakistan",
+  "title": "ایپل کا آئی فون 18 کب متعارف کرایا جائے گا؟",
+  "sum": "ایپل کی جانب سے 10 مارچ 2027 کو آئی فون 18، 18 ای اور آئی فون ائیر 2 کو متعارف کرایا جاسکتا ہے۔",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-29/l_447826_023537_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447826-",
+  "time": "29 دسمبر 2026، 15:18",
+  "ts": 1798539524
+ },
+ {
   "id": 490024167218,
   "cat": "health",
   "title": "سرد موسم میں ہارٹ اٹیک کیسز کیوں بڑھ جاتے ہیں؟ جان لیوا مرض کی علامات جانیں",
