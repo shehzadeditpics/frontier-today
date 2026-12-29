@@ -2,6 +2,30 @@
 (function () {
   window.NEWS = [
  {
+  "id": 560074292440,
+  "cat": "amazing",
+  "title": "دنیا کا وہ انوکھا مقام جہاں آپ ایک پیر آج اور دوسرا کل (یا گزرے کل) میں رکھ سکتے ہیں",
+  "sum": "جنوبی بحر الکاہل میں واقع جزائر پر مشتمل ملک فجی میں ایک ایسا ہی انوکھا مقام موجود ہے۔",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-29/l_447833_044531_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447833-",
+  "time": "29 دسمبر 2026، 17:09",
+  "ts": 1798546166
+ },
+ {
+  "id": 829407922199,
+  "cat": "business",
+  "title": "ملک میں سونے کی قیمت میں اضافہ ہوگیا",
+  "sum": "عالمی مارکیٹ میں بھی سونے کی قیمت 19 ڈالر اضافے سے 3619 ڈالر فی اونس ہے۔",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-29/l_447832_043406_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447832-",
+  "time": "29 دسمبر 2026، 17:09",
+  "ts": 1798546166
+ },
+ {
   "id": 1078328809224,
   "cat": "pakistan",
   "title": "پی پی اور ایم کیو ایم کے پاس اتفاق رائے سے آگے بڑھنےکے علاوہ کوئی دوسرا آپشن نہیں: رانا ثنا",
