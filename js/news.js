@@ -2,6 +2,18 @@
 (function () {
   window.NEWS = [
  {
+  "id": 745763868067,
+  "cat": "world",
+  "title": "احسن اقبال کی ڈھاکا میں بنگلادیش جماعت اسلامی کے امیر سے ملاقات، باہمی دلچسپی کے امور پر تبادلہ خیال",
+  "sum": "ملاقات کے دوران احسن اقبال نے دونوں ممالک کے درمیان خیر سگالی اور دوستی کے اظہار کے طور پر ڈاکٹر محمد شفیق الرحمان کے ساتھ یادگاری تحائف کا تبادلہ بھی کیا",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-29/l_447843_074354_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447843-",
+  "time": "29 دسمبر 2026، 20:41",
+  "ts": 1798558892
+ },
+ {
   "id": 423364637309,
   "cat": "health",
   "title": "جسمانی وزن میں کمی لانے کیلئے ناشتے میں اس مزیدار غذا کا استعمال آج ہی عادت بنالیں",
@@ -312,6 +324,18 @@
   "sourceUrl": "https://www.geonewsurdu.tv/latest/447813-",
   "time": "29 دسمبر 2026، 10:24",
   "ts": 1798521894
+ },
+ {
+  "id": 46104369382,
+  "cat": "pakistan",
+  "title": "- ARY News Urdu",
+  "sum": "",
+  "img": "",
+  "author": "اے آر وائی نیوز",
+  "sourceName": "اے آر وائی نیوز",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnTE9KWGhod2puQmZOUHRoWDB1NXljdmtOYnRJRXdwYU5DNkMwcDlZenYxQnc1WXRDRFkweGlpZ29oU2MwTjRiX3RjcVY2YzBDenZUbTdYSmh3ejBHT1JITnpuZ25KTmdO?oc=5",
+  "time": "29 دسمبر 2026، 08:45",
+  "ts": 1798515953
  },
  {
   "id": 1076230694252,
@@ -876,18 +900,6 @@
   "sourceUrl": "https://www.geonewsurdu.tv/latest/447757-",
   "time": "27 دسمبر 2026، 21:35",
   "ts": 1798389334
- },
- {
-  "id": 663706236584,
-  "cat": "pakistan",
-  "title": "- ARY News Urdu",
-  "sum": "",
-  "img": "",
-  "author": "اے آر وائی نیوز",
-  "sourceName": "اے آر وائی نیوز",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZEowbzM0eG16eWpiXzAyNWJJbE12LUtwdU9fa1FZVy1JUVFocVZiLTF2cTlsWkpnZkdWeHJpZFg5NTdYOEN2S1JmdVhJcUN4eG1UNEhtUEVLNjAwYVNYZTlFQVBLRmcxOUIzQlllamZDc25kemZlUnpXNlJpcndlS2pDTHBJX2JCbjBrcExyeTloQVpwVkRJ?oc=5",
-  "time": "27 دسمبر 2026، 19:35",
-  "ts": 1798382115
  },
  {
   "id": 772152525057,
