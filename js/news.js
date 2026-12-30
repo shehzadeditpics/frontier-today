@@ -2,6 +2,30 @@
 (function () {
   window.NEWS = [
  {
+  "id": 352167075430,
+  "cat": "amazing",
+  "title": "سائنسدان حادثاتی طور پر ایک چٹان کے اندر چھپے 10 کروڑ سال پرانے پھول کو دریافت کرنے میں کامیاب",
+  "sum": "پھول کا نام Tomlinsoniella pedicellata رکھا گیا ہے اور یہ چاول کے دانے سے بھی چھوٹا ہے۔",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-30/l_447877_022926_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447877-",
+  "time": "30 دسمبر 2026، 14:43",
+  "ts": 1798623813
+ },
+ {
+  "id": 375752394793,
+  "cat": "health",
+  "title": "بشریٰ بی بی آنکھوں کے مسائل کے علاوہ طبی طور پر صحت مند قرار ، رپورٹ عدالت میں جمع",
+  "sum": "میڈیکل بورڈ نے بشریٰ بی بی کی آنکھ کی سرجری ان کی مرضی سے مشروط کردی ہے",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-30/l_447873_022847_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447873-",
+  "time": "30 دسمبر 2026، 14:43",
+  "ts": 1798623813
+ },
+ {
   "id": 266957218887,
   "cat": "business",
   "title": "سونا فی تولہ 5 ہزار 900 روپے سستا ہوگیا",
