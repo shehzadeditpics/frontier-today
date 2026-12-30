@@ -2,6 +2,18 @@
 (function () {
   window.NEWS = [
  {
+  "id": 514581404691,
+  "cat": "world",
+  "title": "کیوبا کیلئے جاسوسی کرنے والے سابق امریکی سفیر کی شہریت منسوخ",
+  "sum": "کیوبا کیلئے جاسوسی پر سابق سفیر وکٹرروچا کو 15 سال قید کی سزا بھی سنائی گئی",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-30/l_447853_074147_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447853-",
+  "time": "30 دسمبر 2026، 08:45",
+  "ts": 1798602345
+ },
+ {
   "id": 261457481050,
   "cat": "pakistan",
   "title": "ملک بھر سے 526 پروازیں آپریٹ، 53 منسوخ",
