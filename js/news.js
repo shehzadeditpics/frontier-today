@@ -2,6 +2,30 @@
 (function () {
   window.NEWS = [
  {
+  "id": 266957218887,
+  "cat": "business",
+  "title": "سونا فی تولہ 5 ہزار 900 روپے سستا ہوگیا",
+  "sum": "عالمی مارکیٹ میں سونا 59 ڈالر کمی سے 3560 ڈالر فی اونس ہوگیا۔",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-30/l_447875_014024_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447875-",
+  "time": "30 دسمبر 2026، 13:52",
+  "ts": 1798620753
+ },
+ {
+  "id": 662051112272,
+  "cat": "scitech",
+  "title": "گوگل سسٹمز پر سائبر حملہ، 2 جدید ترین اے آئی ماڈلز کا کوڈ ڈیٹا چرا لیا گیا",
+  "sum": "اس سے یہ خدشہ پیدا ہو گیا ہے کہ اس ٹیکنالوجی کو خطرناک سائبر ہتھیاروں کے طور پر استعمال کیا جا سکتا ہے۔",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-30/l_447874_012355_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447874-",
+  "time": "30 دسمبر 2026، 13:52",
+  "ts": 1798620753
+ },
+ {
   "id": 130018964529,
   "cat": "world",
   "title": "ایریزونا میں امریکی فضائیہ کے 2 ایف 16 طیارے آپس میں ٹکرا کر تباہ",
