@@ -2,6 +2,54 @@
 (function () {
   window.NEWS = [
  {
+  "id": 830319066152,
+  "cat": "amazing",
+  "title": "دوران پرواز بچے کی پیدائش پر فضائی کمپنی کا اس کے لیے حیرت انگیز تحفہ",
+  "sum": "یہ پرواز 16 دسمبر کو گواڈیلوپ سے فرانس کے لیے روانہ ہوئی تھی۔",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-30/l_447885_042137_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447885-",
+  "time": "30 دسمبر 2026، 16:36",
+  "ts": 1798630560
+ },
+ {
+  "id": 929511338573,
+  "cat": "amazing",
+  "title": "خلا کے قریب سے گرنے کے باوجود بالکل محفوظ رہنے والا اسمارٹ فون",
+  "sum": "ایک چینی کمپنی کا فون خلا کے قریب سے گرنے کے بعد بھی حیران کن طور پر محفوظ رہا اور درست طریقے سے کام کرتا رہا۔",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-30/l_447884_035610_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447884-",
+  "time": "30 دسمبر 2026، 16:36",
+  "ts": 1798630560
+ },
+ {
+  "id": 312838802598,
+  "cat": "business",
+  "title": "قومی دولت لوٹنے والوں کو معاف نہیں کریں گے، ایک ایک پائی وصول کی جائیگی: وزیراعظم",
+  "sum": "معیشت کے ہر شعبے میں ٹیکس چوری برداشت نہیں ہوگی، وزیراعظم شہباز شریف",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-30/l_447882_035425_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447882-",
+  "time": "30 دسمبر 2026، 16:36",
+  "ts": 1798630560
+ },
+ {
+  "id": 1020369928752,
+  "cat": "pakistan",
+  "title": "کراچی کی 31 مخدوش تاریخی عمارتیں گرانے کی منظوری",
+  "sum": "شہر میں خطرناک قرار دی گئی عمارتوں میں 17 آباد اور14 خالی ہیں",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2026-12-30/l_447880_035044_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447880-",
+  "time": "30 دسمبر 2026، 16:36",
+  "ts": 1798630560
+ },
+ {
   "id": 139143397660,
   "cat": "scitech",
   "title": "چین کا خلائی سفر میں نیا قدم، چاند کی سطح پر دوڑنے والی میگلیو گاڑی تیار",
