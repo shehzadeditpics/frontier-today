@@ -2,6 +2,30 @@
 (function () {
   window.NEWS = [
  {
+  "id": 754327555025,
+  "cat": "business",
+  "title": "چین کا 2027 میں یوآن کرنسی باسکٹ میں یوروکاحصہ امریکی ڈالر سے بڑھانے کا فیصلہ",
+  "sum": "چین 2027 میں اپنے یوآن کرنسی باسکٹ میں مختلف کرنسیوں کے وزن میں تبدیلی کرے گا",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2027-01-01/l_447963_073743_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447963-",
+  "time": "1 جنوری 2027، 08:06",
+  "ts": 1798772796
+ },
+ {
+  "id": 98145184678,
+  "cat": "pakistan",
+  "title": "اسلام آباد کی قائداعظم یونیورسٹی 3 ہفتوں کے لیے بند کرنے کا فیصلہ",
+  "sum": "جامعہ میں موسم سرما کی تعطیلات کا نوٹیفکیشن جاری کردیا گیا ہے",
+  "img": "https://www.geonewsurdu.tv/assets/uploads/updates/2027-01-01/l_447962_051238_updates.jpg",
+  "author": "جیو نیوز",
+  "sourceName": "جیو نیوز",
+  "sourceUrl": "https://www.geonewsurdu.tv/latest/447962-",
+  "time": "1 جنوری 2027، 08:06",
+  "ts": 1798772796
+ },
+ {
   "id": 101709455993,
   "cat": "business",
   "title": "پیٹرول کی قیمت میں 2 روپے فی لیٹر اضافہ، ڈیزل کی قیمت میں کمی",
