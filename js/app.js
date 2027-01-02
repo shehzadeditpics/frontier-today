@@ -16,44 +16,33 @@ const CATS=[
  {id:'factcheck',label:'فیکٹ چیک'},
  {id:'blog',label:'بلاگ'}
 ];
-const PH={pakistan:'pakistan-placeholder.svg'};
+const PH={pakistan:'pakistan-placeholder.jpg'};
 
-/* NEWS is loaded from ./js/news.js (Geo/ARY feed) + ./js/manual.js before
-   this file. Admin ki apni khabrain admin-news.json se aa kar sab se
-   oopar judti hain (48 ghante, phir auto-expire). */
-let NEWS = Array.isArray(window.NEWS) ? window.NEWS : [];
-const H48=48*60*60*1000;
-function computeSecs(n){
- n.secs=new Set([n.cat]);
- /* Sirf asal Geo/ARY khabar hi geo/ary hisse mein gini jaye —
-    apni (Frontier Today) khabar ghalti se ARY mein nahi jayegi. */
- if(n.sourceName==='جیو نیوز')n.secs.add('geo');
- else if(n.sourceName==='اے آر وائی نیوز')n.secs.add('ary');
- if(n.type==='Breaking News'||n.cat==='breaking')n.secs.add('breaking');
- else if(n.ts&&Date.now()/1000-n.ts<6*3600&&/دھماک|حملہ|زلزلہ|جاں بحق|شہید|بریکنگ/.test(n.title))n.secs.add('breaking');
-}
-NEWS.forEach(computeSecs);
+/* NEWS is loaded from ./js/news.js before this file. */
+const NEWS = Array.isArray(window.NEWS) ? window.NEWS : [];
 
-/* Nayi khabrein: har 5 minute sirf HEAD check (poori news.js file
-   dobara download nahi hoti). ETag/Last-Modified badla ho tab hi
-   page taaza hota hai; search likhi ho to reload nahi hota. */
-let seenTag=null;
+NEWS.forEach(n=>{
+ n.secs=new Set([n.cat,n.sourceName==='جیو نیوز'?'geo':'ary']);
+ if(Date.now()/1000-n.ts<6*3600&&/دھماک|حملہ|زلزلہ|جاں بحق|شہید|بریکنگ/.test(n.title))n.secs.add('breaking');
+});
+
+/* Nayi khabrein: har minute check, badli hon to page taaza */
+let seen=null;
 async function checkNews(){
  if(document.hidden)return;
  try{
-  const r=await fetch('./js/news.js',{method:'HEAD',cache:'no-cache'});if(!r.ok)return;
-  const tag=r.headers.get('etag')||r.headers.get('last-modified')||r.headers.get('content-length');
-  if(!tag)return;
-  if(seenTag===null)seenTag=tag;
-  else if(tag!==seenTag&&!$('#q').value)location.reload();
+  const r=await fetch('./js/news.js',{cache:'no-cache'});if(!r.ok)return;
+  const t=await r.text();
+  if(seen===null)seen=t;
+  else if(t!==seen&&!$('#q').value)location.reload();
  }catch(e){}
 }
-setTimeout(checkNews,0);setInterval(checkNews,300000);
+setTimeout(checkNews,0);setInterval(checkNews,60000);
 
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const SVG='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360"><rect width="100%" height="100%" fill="#e9e7e2"/><text x="50%" y="50%" fill="#8a909b" font-family="sans-serif" font-size="24" text-anchor="middle">Frontier Today</text></svg>');
-const phFor=c=>A+'placeholders/'+(PH[c]||'news-placeholder.svg');
+const phFor=c=>A+'placeholders/'+(PH[c]||'news-placeholder.jpg');
 const iconOf=id=>A+'icons/'+id+'.png';
 const label=id=>(CATS.find(c=>c.id===id)||{}).label||id;
 const state={cat:'all',q:'',limit:30};
@@ -72,7 +61,7 @@ function wire(root){
    if(f==='icon'){im.style.visibility='hidden';return;}
    if(f==='author'){if(s==='0'){im.dataset.step='2';im.src=SVG;}return;}
    if(s==='0'){im.dataset.step='1';im.src=phFor(im.dataset.cat);}
-   else if(s==='1'){im.dataset.step='2';im.src=A+'placeholders/news-placeholder.svg';}
+   else if(s==='1'){im.dataset.step='2';im.src=A+'placeholders/news-placeholder.jpg';}
    else if(s==='2'){im.dataset.step='3';im.src=SVG;}
   };
   im.addEventListener('error',fail);
@@ -89,19 +78,17 @@ function filtered(){
 }
 function srcLink(n){return "";}
 function card(n){
- const poster=n.video?A+'placeholders/video-placeholder.svg':n.img;
+ const poster=n.video?A+'placeholders/video-placeholder.jpg':n.img;
  return `<a class="card" ${link(n)}>
   ${poster?`<div class="${n.video?'video':''}">${img(poster,n.title,n.cat)}</div>`:''}
   <div class="card-body">
    <span class="tag">${esc(label(n.cat))}</span>
    <h3 dir="auto">${esc(n.title)}</h3><p dir="auto">${esc(n.sum)}</p>
-   <div class="by"><span class="meta">${esc(n.time)}</span><span class="meta">${esc(n.sourceName||n.author||'')}</span></div>
+   <div class="by"><span class="meta">${esc(n.time)}</span></div>
   </div></a>`;
 }
 function renderTabs(){
- const visible=CATS.filter(c=>c.id==='all'||NEWS.some(n=>n.secs.has(c.id)));
- if(!visible.some(c=>c.id===state.cat))state.cat='all';
- $('#tabList').innerHTML=visible.map(c=>`<button class="tab" role="tab" aria-selected="${c.id===state.cat}" data-cat="${c.id}">${c.label}</button>`).join('');
+ $('#tabList').innerHTML=CATS.map(c=>`<button class="tab" role="tab" aria-selected="${c.id===state.cat}" data-cat="${c.id}">${c.label}</button>`).join('');
  wire($('#tabList'));
 }
 function renderHero(){
@@ -145,9 +132,6 @@ function renderStatic(){
  $('#tickerMove').innerHTML=br.map(n=>`<a ${link(n)}>${esc(n.title)}</a>`).join('');
  $('#tickerMove').style.animationDuration='150s';
  $('#today').textContent=new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
- const newest=Math.max(0,...NEWS.map(n=>n.ts||0));
- const upd=$('#updated');
- if(upd&&newest)upd.textContent='آخری اپڈیٹ: '+new Date(newest*1000).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit',hour12:true});
  $('#yr').textContent=new Date().getFullYear();
 }
 function setCat(c){state.cat=c;state.limit=30;renderTabs();renderList();$('#tabs').classList.remove('open');$('#burger').setAttribute('aria-expanded','false');}
@@ -161,108 +145,5 @@ $('#q').addEventListener('input',e=>{state.q=e.target.value;renderList();});
 $('#more').addEventListener('click',()=>{state.limit+=30;renderList();});
 $('#burger').addEventListener('click',()=>{const o=$('#tabs').classList.toggle('open');$('#burger').setAttribute('aria-expanded',o);});
 
-
-/* ===== Admin panel (#admin) — Pas-e-Parda wala tareeqa =====
-   Apni khabar admin-news.json mein save hoti hai (bot sirf js/news.js
-   chherta hai, is file ko kabhi nahi), sab visitors ko dikhti hai,
-   48 ghante sab se oopar, phir khud hat jati hai. Publish Methue ke
-   apne fine-grained GitHub token se hota hai jo sirf isi phone ke
-   browser mein save hota hai — chat mein kabhi nahi. */
-const REPO='shehzadeditpics/frontier-today';
-let adminItems=[];
-function adminToItem(n){
- return {id:n.id,cat:n.cat||'pakistan',type:n.type||'News',title:n.title,
-  sum:String(n.text||'').split(/\n+/)[0].slice(0,220),
-  body:String(n.text||'').replace(/\n+/g,'|'),img:n.img||'',
-  author:'Frontier Today Desk',sourceName:'Frontier Today',
-  time:new Date(n.createdAt).toLocaleString('en-GB',{day:'numeric',month:'short',year:'numeric',hour:'numeric',minute:'2-digit',hour12:true}),
-  ts:Math.floor(n.createdAt/1000),admin:true,createdAt:n.createdAt};
-}
-async function loadAdmin(){
- try{
-  const r=await fetch('./admin-news.json',{cache:'no-cache'});if(!r.ok)return;
-  const list=await r.json();if(!Array.isArray(list))return;
-  adminItems=list.filter(n=>n&&typeof n.title==='string'&&Number.isFinite(n.createdAt)&&Date.now()-n.createdAt<=H48)
-   .sort((a,b)=>b.createdAt-a.createdAt);
-  if(adminItems.length){
-   const items=adminItems.map(adminToItem);items.forEach(computeSecs);
-   NEWS=items.concat(NEWS.filter(n=>!n.admin));
-   renderTabs();renderHero();renderStatic();renderList();
-  }
-  renderAdminList();
- }catch(e){}
-}
-const b64encode=s=>btoa(unescape(encodeURIComponent(s)));
-const b64decode=s=>decodeURIComponent(escape(atob(s.replace(/\s/g,''))));
-function getToken(){try{return localStorage.getItem('ft-token')||''}catch(e){return''}}
-function adminStatus(t){const el=$('#adminStatus');if(el)el.textContent=t;}
-async function ghAdminFile(token){
- const r=await fetch('https://api.github.com/repos/'+REPO+'/contents/admin-news.json',
-  {headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json'}});
- if(!r.ok)throw new Error('GitHub '+r.status);
- const j=await r.json();let list=[];
- try{list=JSON.parse(b64decode(j.content))}catch(e){}
- return {sha:j.sha,list:Array.isArray(list)?list:[]};
-}
-async function ghSaveAdmin(token,list,sha,msg){
- const r=await fetch('https://api.github.com/repos/'+REPO+'/contents/admin-news.json',{
-  method:'PUT',
-  headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json','Content-Type':'application/json'},
-  body:JSON.stringify({message:msg,content:b64encode(JSON.stringify(list,null,1)),sha:sha,branch:'main'})});
- if(!r.ok)throw new Error('GitHub '+r.status);
-}
-function renderAdminList(){
- const box=$('#adminList');if(!box)return;
- box.innerHTML=adminItems.length
-  ? '<p class="meta"><b>Aapki live news ('+adminItems.length+'):</b></p>'+adminItems.map(n=>
-     '<p class="meta" style="display:flex;justify-content:space-between;gap:8px;align-items:center"><span dir="auto">'+esc(n.title)+'</span><button type="button" class="chip" data-del="'+esc(n.id)+'">Hatao</button></p>').join('')
-  : '<p class="meta">Abhi aapki koi news live nahi.</p>';
-}
-async function publishNews(e){
- e.preventDefault();
- const title=$('#aTitle').value.trim(),text=$('#aText').value.trim(),img=$('#aImg').value.trim();
- if(title.length<5)return adminStatus('Title kam az kam 5 characters likhen.');
- if(text.length<10)return adminStatus('News detail kam az kam 10 characters likhen.');
- if(img&&!/^https:\/\//i.test(img))return adminStatus('Image URL https:// se shuru karein, ya khali chhor dein.');
- const token=$('#aToken').value.trim()||getToken();
- if(!token)return adminStatus('Pehle GitHub Token likhen (sirf pehli dafa).');
- try{
-  adminStatus('Publish ho rahi hai...');
-  const got=await ghAdminFile(token);
-  const fresh=got.list.filter(n=>n&&Number.isFinite(n.createdAt)&&Date.now()-n.createdAt<=H48);
-  fresh.unshift({id:'a'+Date.now(),type:$('#aType').value,cat:$('#aCat').value,title:title,text:text,img:img,createdAt:Date.now()});
-  await ghSaveAdmin(token,fresh,got.sha,'Admin news: '+title.slice(0,60));
-  try{localStorage.setItem('ft-token',token)}catch(err){}
-  e.target.reset();
-  adminStatus('News publish ho gayi — sab visitors ko dikhegi, 48 ghante top par. Page kuch seconds mein taaza hoga.');
-  setTimeout(()=>location.reload(),4000);
- }catch(err){adminStatus('Publish nahi hui — token check karein ('+err.message+')');}
-}
-async function deleteAdmin(id){
- const token=getToken()||($('#aToken')?$('#aToken').value.trim():'');
- if(!token)return adminStatus('Pehle GitHub Token likhen.');
- try{
-  adminStatus('Hata raha hon...');
-  const got=await ghAdminFile(token);
-  const next=id?got.list.filter(n=>n.id!==id):[];
-  await ghSaveAdmin(token,next,got.sha,id?'Admin news hatayi':'Admin news saaf');
-  adminStatus('Ho gaya — page taaza ho raha hai.');
-  setTimeout(()=>location.reload(),3000);
- }catch(err){adminStatus('Nahi hata — token check karein ('+err.message+')');}
-}
-function showAdmin(){
- const p=$('#admin');if(!p)return;
- if(location.hash==='#admin'){p.hidden=false;p.scrollIntoView({behavior:'smooth'});}
-}
-window.addEventListener('hashchange',showAdmin);
-document.addEventListener('click',e=>{
- const d=e.target.closest('[data-del]');if(d)deleteAdmin(d.dataset.del);
-});
-const adminForm=$('#adminForm');
-if(adminForm)adminForm.addEventListener('submit',publishNews);
-const clearBtn=$('#clearBtn');
-if(clearBtn)clearBtn.addEventListener('click',()=>deleteAdmin(null));
-if(getToken()&&$('#aToken'))$('#aToken').placeholder='GitHub Token save hai — dobara likhne ki zaroorat nahi';
-
-renderTabs();renderHero();renderStatic();renderList();wire();showAdmin();loadAdmin();
+renderTabs();renderHero();renderStatic();renderList();wire();
 })();

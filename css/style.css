@@ -160,12 +160,3 @@ body{background:#eef0f3}
 .news-block .card:not(:first-child) p,.news-block .card:not(:first-child) .tag{display:none}
 .news-block .card:not(:first-child) h3{font-size:.98rem}
 @media(max-width:700px){.news-block{grid-template-columns:1fr}.news-block .card:first-child{grid-row:auto}.brand img{height:60px}.burger{position:static;margin-left:auto}.tabs{position:static}}
-
-/* Audit batch-1: last-updated, footer links, admin panel */
-.updated{white-space:nowrap}
-.foot-links{margin-top:8px}.foot-links a{text-decoration:underline}
-.admin{margin:32px 0;background:#fff;border:1px solid var(--line);border-top:3px solid var(--crim);border-radius:6px;padding:18px}
-.admin form{display:grid;gap:10px}
-.admin input,.admin select,.admin textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:4px;font:inherit;background:#fff}
-.admin .more{margin:0}
-.admin .chip{justify-self:start}
