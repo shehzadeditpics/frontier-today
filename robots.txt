@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shehzadeditpics.github.io/frontier-today/sitemap.xml
