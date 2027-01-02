@@ -12,7 +12,7 @@ const CATS=[
  {id:'sports',label:'کھیل',icon:'sports'}
 ];
 const PH={kpk:'kpk-placeholder.jpg',districts:'kpk-placeholder.jpg',local:'kpk-placeholder.jpg',pakistan:'pakistan-placeholder.jpg',politics:'pakistan-placeholder.jpg'};
-const DISTRICTS=['Peshawar','Mardan','Swat','Abbottabad','Kohat','Bannu','Dera Ismail Khan','Swabi','Charsadda','Mansehra','Chitral','Nowshera'];
+const DISTRICTS=['Peshawar','Mardan','Swat','Abbottabad','Kohat','Bannu','Dera Ismail Khan','Tank','North Waziristan','South Waziristan','Upper South Waziristan','Lower South Waziristan','Swabi','Charsadda','Mansehra','Chitral','Nowshera'];
 
 /* NEWS is loaded from ./js/news.js before this file. */
 const NEWS = Array.isArray(window.NEWS) ? window.NEWS : [];
@@ -50,7 +50,7 @@ function filtered(){
  const q=state.q.trim().toLowerCase();
  return NEWS.filter(n=>{
   if(state.cat!=='all'&&n.cat!==state.cat&&!(state.cat==='kpk'&&n.cat==='districts'))return false;
-  return !q||(n.title+' '+n.sum+' '+label(n.cat)).toLowerCase().includes(q);
+  return !q||(n.title+' '+n.sum+' '+label(n.cat)+' '+(n.district||'')).toLowerCase().includes(q);
  });
 }
 function srcLink(n){
