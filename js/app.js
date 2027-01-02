@@ -2,14 +2,10 @@
 'use strict';
 const A='./assets/';
 const CATS=[
- {id:'all',label:'صفحہ اول',icon:'pakistan'},{id:'breaking',label:'بریکنگ',icon:'breaking'},
- {id:'kpk',label:'خیبر پختونخوا',icon:'kpk'},{id:'sindh',label:'سندھ',icon:'pakistan'},
- {id:'balochistan',label:'بلوچستان',icon:'pakistan'},{id:'punjab',label:'پنجاب',icon:'pakistan'},
- {id:'districts',label:'اضلاع',icon:'districts'},
- {id:'pakistan',label:'پاکستان',icon:'pakistan'},{id:'politics',label:'سیاست',icon:'politics'},
- {id:'weather',label:'موسم',icon:'weather'},{id:'local',label:'مقامی',icon:'local'},
- {id:'opinion',label:'رائے',icon:'opinion'},{id:'education',label:'تعلیم',icon:'education'},
- {id:'sports',label:'کھیل',icon:'sports'}
+ {id:'all',label:'صفحہ اول',icon:'pakistan'},
+ {id:'pakistan',label:'دیگر خبریں',icon:'pakistan'},
+ {id:'sports',label:'کھیل',icon:'sports'},
+ {id:'weather',label:'موسم',icon:'weather'}
 ];
 const PH={kpk:'kpk-placeholder.jpg',districts:'kpk-placeholder.jpg',local:'kpk-placeholder.jpg',pakistan:'pakistan-placeholder.jpg',politics:'pakistan-placeholder.jpg'};
 const DISTRICTS=['Peshawar','Mardan','Swat','Abbottabad','Kohat','Bannu','Dera Ismail Khan','Tank','North Waziristan','South Waziristan','Upper South Waziristan','Lower South Waziristan','Swabi','Charsadda','Mansehra','Chitral','Nowshera'];
