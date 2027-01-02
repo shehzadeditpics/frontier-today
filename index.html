@@ -1,61 +1,69 @@
-<!DOCTYPE html>
-<html lang="ur">
+<!doctype html>
+<html lang="ur" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Frontier Today | Geo News &amp; ARY News Urdu</title>
-<meta name="description" content="جیو نیوز اور اے آر وائی نیوز اردو کی تازہ خبریں">
-<link rel="icon" type="image/png" href="./assets/logo/frontier-today-icon.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;700&family=Source+Serif+4:wght@400;700&display=swap">
-<link rel="stylesheet" href="./css/style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frontier Today | تازہ خبریں</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f8f7;--card:#fff;--ink:#14201c;--mute:#5d6b66;--main:#0b5d46;--hot:#b3261e}
+@media(prefers-color-scheme:dark){:root{--bg:#101614;--card:#19221f;--ink:#e8efec;--mute:#9db0a8;--main:#4cc9a0;--hot:#ff8a80}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Noto Nastaliq Urdu',serif;line-height:2.2}
+header{position:sticky;top:0;background:var(--card);border-bottom:3px solid var(--main);padding:8px 14px}
+header img{height:38px;background:#0b5d46;padding:4px;border-radius:4px}
+input{width:100%;box-sizing:border-box;font:inherit;padding:4px 10px;background:var(--bg);color:var(--ink);border:1px solid var(--mute);border-radius:6px}
+nav{display:flex;gap:6px;overflow-x:auto;padding-top:8px}
+button,.go{font:inherit;border:1px solid var(--main);border-radius:6px;padding:0 14px;background:none;color:var(--main);white-space:nowrap;text-decoration:none;cursor:pointer}
+button[aria-pressed=true],.go{background:var(--main);color:var(--card)}
+main{max-width:760px;margin:auto;padding:10px}
+article{background:var(--card);padding:10px 14px;margin-bottom:10px;border-radius:8px}
+article img{width:100%;max-height:260px;object-fit:cover;border-radius:6px}
+h2{font-size:1.15rem;line-height:2.1;margin:4px 0}
+small{color:var(--mute);display:block}small b{color:var(--hot)}
+#more{display:block;margin:10px auto}
+</style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-
-<div class="topbar"><div class="wrap">
-  <span id="today"></span>
-  <form class="search" id="searchForm" role="search">
-    <input id="q" type="search" placeholder="Search news" aria-label="Search news">
-    <button type="submit">Search</button>
-  </form>
-</div></div>
-
-<header class="masthead"><div class="wrap">
-  <a class="brand" href="./" aria-label="Frontier Today home">
-    <img src="./assets/logo/frontier-today-logo.png" alt="Frontier Today" height="56" data-fallback="logo">
-  </a>
-  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">Menu</button>
-</div>
-<nav class="tabs" id="tabs" aria-label="Categories"><div class="wrap" id="tabList"></div></nav>
+<header>
+<img src="assets/logo/frontier-today-white.png" alt="Frontier Today">
+<input id="q" type="search" placeholder="خبر تلاش کریں">
+<nav id="tabs"></nav>
 </header>
-
-<section class="ticker" aria-label="Breaking news">
-  <div class="wrap">
-    <span class="ticker-tag"><img src="./assets/icons/breaking.png" alt="" width="18" height="18" data-fallback="icon">Breaking</span>
-    <div class="ticker-track"><div id="tickerMove"></div></div>
-  </div>
-</section>
-
-<main id="main" class="wrap">
-  <section id="heroSection" class="hero"></section>
-  <section>
-    <div class="sec-head"><h2 id="listTitle">تازہ خبریں</h2><span id="count"></span></div>
-    <div id="grid" class="grid"></div>
-    <p id="empty" class="empty" hidden>کوئی خبر نہیں ملی۔ دوسرا لفظ یا زمرہ آزمائیں۔</p>
-    <button type="button" id="more" class="more">مزید خبریں</button>
-  </section>
-
-  <div id="sections"></div>
-</main>
-
-<footer class="foot"><div class="wrap">
-  <img src="./assets/logo/frontier-today-white.png" alt="Frontier Today" height="96" data-fallback="logo-white">
-  <p>تازہ خبریں بشکریہ جیو نیوز اور اے آر وائی نیوز۔</p>
-  <p class="small">&copy; <span id="yr"></span> Frontier Today</p>
-</div></footer>
-
-<script src="./js/news.js"></script>
-<script src="./js/manual.js"></script>
-<script src="./js/app.js"></script>
+<main><small id="status">خبریں لوڈ ہو رہی ہیں…</small><div id="list"></div><button id="more" hidden>مزید خبریں</button></main>
+<script>
+const $=id=>document.getElementById(id);
+let all=[],src="سب",limit=30;
+const el=(tag,text,parent)=>{const e=document.createElement(tag);if(text)e.textContent=text;parent.append(e);return e};
+function draw(){
+  const q=$("q").value.trim();
+  const rows=all.filter(x=>(src==="سب"||x.source===src)&&(x.title+x.summary).includes(q));
+  $("list").replaceChildren();
+  rows.slice(0,limit).forEach(x=>{
+    const a=el("article","",$("list"));
+    if(x.image){const i=el("img","",a);i.src=x.image;i.alt="";i.loading="lazy";i.onerror=()=>i.remove()}
+    el("h2",x.title,a);
+    const s=el("small","",a);el("b",x.source,s);
+    if(x.date)s.append(" "+new Date(x.date).toLocaleString("ur-PK",{dateStyle:"medium",timeStyle:"short"}));
+    if(x.summary)el("p",x.summary+"…",a);
+    const l=el("a","مزید تفصیل سرکاری سائٹ پر",a);l.className="go";l.href=x.link;l.target="_blank";l.rel="noopener";
+  });
+  $("more").hidden=rows.length<=limit;
+  $("status").textContent=rows.length?"کل خبریں: "+rows.length:"کوئی خبر نہیں ملی";
+  $("tabs").replaceChildren();
+  ["سب",...new Set(all.map(x=>x.source))].forEach(n=>{
+    const b=el("button",n,$("tabs"));b.setAttribute("aria-pressed",n===src);
+    b.onclick=()=>{src=n;limit=30;draw()};
+  });
+}
+async function load(){
+  try{
+    const r=await fetch("feeds.json?t="+Date.now());
+    if(!r.ok)throw 0;
+    all=(await r.json()).items;draw();
+  }catch(e){if(!all.length)$("status").textContent="خبریں لوڈ نہیں ہو سکیں۔ GitHub Actions میں Fetch news چلائیں، پھر صفحہ دوبارہ کھولیں۔"}
+}
+$("q").oninput=()=>{limit=30;draw()};
+$("more").onclick=()=>{limit+=30;draw()};
+load();setInterval(load,300000);
+</script>
 </body>
 </html>
